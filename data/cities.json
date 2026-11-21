@@ -1059,6 +1059,266 @@
         "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
         "diabetes-surabaya": "https://keslan.kemkes.go.id/rumahsakit/profile/dElla2MxcGVEdGNTK1ZrRndFK3RwUT09"
       }
+    },
+    {
+      "code": "bog",
+      "file": "bogota.json",
+      "name": {
+        "en": "Bogotá",
+        "es": "Bogotá"
+      },
+      "country": "CO",
+      "countryName": "Colombia",
+      "jurisdiction": "Bogotá D.C., Colombia",
+      "dialCode": "+57",
+      "timezone": "America/Bogota",
+      "currency": "COP",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Colombia's emergency number is 123 (ask for an ambulance). The UK government says private clinics in large cities give good care, while public facilities are often poorly funded; have travel health insurance and funds to pay. The UK FCDO publishes a list of facilities in Bogotá and Medellín with English-speaking staff. Colombian prescriptions must be written in Spanish with the generic medicine name.",
+        "hiv": "Colombia's Ministry of Health guideline (June 2023) says anyone exposed to HIV should go straight to an emergency department (urgencias) for PEP, which must start as soon as possible and no later than 72 hours after exposure, and is taken for 28–30 days. PrEP (oral tenofovir/emtricitabine) can be offered by hospitals, clinics and NGO or community services; the guideline sets no nationality requirement, but it doesn't say what people outside the Colombian health system pay, so ask the clinic first. In Bogotá, the city's 'Pruébate' points give free HIV tests (bring an ID document); Hospital Universitario San Ignacio runs an HIV programme with free PrEP, and AHF offers free rapid tests.",
+        "adhd": "Under Colombia's Resolución 1478 de 2006 (article 83), travellers entering Colombia may carry controlled medicines for personal use, up to a standard 30-day course, with a copy of the prescription. If you stay longer than a month and need to continue, a doctor licensed in Colombia must write a new prescription. Methylphenidate is a controlled medicine sold only by pharmacies authorised by the Fondo Nacional de Estupefacientes or the departmental fund, on a special prescription (recetario oficial or institutional form) collected within 15 days. Amphetamine-type stimulants are controlled with a 30-day prescription limit; this guide hasn't confirmed which amphetamine or lisdexamfetamine products are sold in Colombia. Keep medicines in their original packaging in your hand luggage. In Bogotá, Fundación Santa Fe's child and adolescent psychiatry lists ADHD among the problems it treats, and Hospital San Ignacio has child and adult psychiatry clinics.",
+        "diabetes": "Bring enough insulin and supplies for your trip in your hand luggage, in original containers, with a copy of your prescription (the UK government advises this for Colombia). Colombian prescriptions must be in Spanish and use generic names. This guide hasn't confirmed whether pharmacies sell insulin without a local prescription; the large private hospitals listed have emergency departments. In Bogotá, Fundación Santa Fe and Hospital San Ignacio have endocrinology services, and the Asociación Colombiana de Diabetes runs a diabetes centre with education and a foot clinic."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "general-facilities": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+        "hiv": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-profilaxis-preesposicion-vih-prep.pdf",
+        "adhd": "https://normograma.invima.gov.co/compilacion/docs/resolucion_minproteccion_1478_2006.htm",
+        "adhd-methylphenidate": "https://fne.minsalud.gov.co/Medicamentos-del-Estado/PublishingImages/Paginas/Portafolio/Metilfenidato/Informacion_para_pacientes.pdf",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "hiv-testing": "https://www.saludcapital.gov.co/cmpas/Documents/VIH_en_Bogota.pdf",
+        "hiv-prep": "https://www.husi.org.co/en/servicios-y-especialidades/especialidades-clinicas/infectologia"
+      }
+    },
+    {
+      "code": "bue",
+      "file": "buenos-aires.json",
+      "name": {
+        "en": "Buenos Aires",
+        "es": "Buenos Aires"
+      },
+      "country": "AR",
+      "countryName": "Argentina",
+      "jurisdiction": "Ciudad Autónoma de Buenos Aires, Argentina",
+      "dialCode": "+54",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "currency": "ARS",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "For an emergency call 107 (SAME ambulance) or 911, or go to a hospital emergency department (guardia). Public hospitals must treat emergencies whatever your migration status or ability to pay. Since March 2025 the City of Buenos Aires charges foreigners without Argentine residence for scheduled, non-emergency care in its public hospitals, and since 12 August 2026 national hospitals do too (Resolución 1066/2026): outside emergencies, care is given on showing health insurance or after paying. Bring travel insurance that covers treatment.",
+        "hiv": "PEP must start within 72 hours: go to the nearest hospital guardia and ask for it. Fundación Huésped says public guardias, obras sociales and prepagas must give PEP free, immediately and confidentially, and that PrEP is free in public hospitals and health centres; whether non-resident visitors are charged for scheduled PrEP visits under the 2025–2026 rules isn't confirmed, so ask. Free, confidential rapid HIV and syphilis tests are offered at City health centres (CeSAC), several hospitals and NGOs such as Fundación Huésped (WhatsApp +54 9 11 6468-1673). National HIV line: 0800 333 3444.",
+        "adhd": "Argentina's psychotropics law (Ley 19.303) tightly controls prescribing: for List II psychotropics a doctor must write an official prescription form, it is dispensed once, and no more than 20 days' treatment can be prescribed. Under Mercosur rules, travellers carrying medicines that contain narcotics or psychotropics must carry a legalised prescription giving patient name and address, drug, active ingredient, strength, form, quantity and dose, and the doctor's name, signature and registration number. Quantity limits for visitors aren't published: bring your prescription and check with ANMAT before you travel. INECO offers adult and child ADHD assessment privately.",
+        "diabetes": "The City's public diabetes network (Red de Diabetes) runs diabetes care and education in its hospitals and some health centres, but non-emergency visits are charged to non-resident foreigners. Private hospitals such as the Hospital Británico have 24-hour emergency departments and international patient offices. Bring enough insulin and supplies, and your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.elsol.com.ar/wp-content/uploads/2026/08/aviso_345792.pdf",
+        "general-emergencies": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-argentina",
+        "general-caba": "https://chequeado.com/el-explicador/cobro-a-extranjeros-en-hospitales-publicos-claves-para-entender-como-esta-funcionando-en-caba-y-otras-jurisdicciones/",
+        "hiv": "https://huesped.org.ar/informacion/vih-informacion",
+        "hiv-testing": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+        "hiv-line": "https://www.argentina.gob.ar/node/45795",
+        "adhd": "https://www.argentina.gob.ar/normativa/nacional/norma-20966/texto",
+        "adhd-travel": "https://www.argentina.gob.ar/node/160068",
+        "diabetes": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes"
+      }
+    },
+    {
+      "code": "lim",
+      "file": "lima.json",
+      "name": {
+        "en": "Lima",
+        "es": "Lima"
+      },
+      "country": "PE",
+      "countryName": "Peru",
+      "jurisdiction": "Lima, Peru",
+      "dialCode": "+51",
+      "timezone": "America/Lima",
+      "currency": "PEN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "For an ambulance call 106. Private ambulance services operate in Lima and must be paid for; have insurance or funds for treatment. Many medicines are sold over the counter in Peru, but some need a local prescription. Medical care is harder to get outside Lima.",
+        "hiv": "PEP is free from Ministry of Health (MINSA) facilities, especially emergency departments, and must start within 72 hours. Since 2023 MINSA has given PrEP free at public facilities in Lima, including Hospital María Auxiliadora, Hospital de Emergencias Villa El Salvador and several health centres; call MINSA's line 113 (option 3) to find one. Antiretroviral treatment is given at major MINSA hospitals. A November 2024 law (Ley 32154) lets uninsured non-resident foreigners with HIV join the public SIS insurance temporarily, with a passport or other ID. Pre-treatment lab tests may not be covered.",
+        "adhd": "Methylphenidate (e.g. Ritalin) is a controlled psychotropic in Peru (List IIIA), as is dexamphetamine. Medicines on Lists IA and IB, including methamphetamine, are prohibited. Lisdexamfetamine and atomoxetine are not on the controlled-substances catalogue, which doesn't mean they are sold in Peru. Methylphenidate 10 mg tablets are on the national essential medicines list and are dispensed by public mental health hospitals. Pharmacies are fined for selling psychotropics without a prescription. Customs allows medicines clearly for a traveller's personal use, but DIGEMID says psychotropics are subject to control and its personal-import authorisation needs a prescription from a prescriber in Peru. This guide found no official rule for travellers carrying stimulants, so contact DIGEMID before you travel (+51 1 631 4300, ext. 6300) and carry your prescription.",
+        "diabetes": "Hospital Loayza's endocrinology service runs a diabetic-foot programme. Free type 1 diabetes care for children is offered under the Changing Diabetes in Children programme in Lima Sur, including at Hospital de Emergencias Villa El Salvador; INSN Breña has a children's diabetes programme. Private hospitals such as Clínica Ricardo Palma have 24-hour emergency departments. This guide hasn't confirmed whether pharmacies need a prescription for insulin; bring enough insulin and supplies and your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/peru/health",
+        "hiv": "https://www.elperuano.pe/noticia/257045-nuevo-beneficio-sis-extranjeros-con-tb-o-vih-podran-afiliarse-temporalmente",
+        "hiv-prep": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+        "hiv-pep": "https://andina.pe/ingles/noticia-tuviste-una-conducta-sexual-riesgo-este-tratamiento-evita-transmision-del-vih-734292.aspx",
+        "hiv-treatment": "https://data.unhcr.org/ar/documents/download/69617",
+        "adhd": "https://www.digemid.minsa.gob.pe/Archivos/PortalWeb/Informativo/Catalogacion/SUSTANCIA_CONTROLADA_NOVIEMBRE_2024.pdf",
+        "adhd-import": "https://www.digemid.minsa.gob.pe/Archivos/PortalWeb/Tramites/PersonaNatural/ProductosFarmaceuticos/Consideraciones_%202026.pdf",
+        "adhd-customs": "https://www.sunat.gob.pe/orientacionaduanera/viajeros/formatos/DDJJ-Espanol.pdf",
+        "adhd-pnume": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+        "adhd-prescription": "https://andina.pe/agencia/noticia-multa-vender-psicofarmacos-sin-exigir-receta-medica-es-4950-soles-942321.aspx",
+        "diabetes": "https://andina.pe/agencia/noticia-clinica-diabetes-tipo-1-inicia-atencion-hospital-emergencias-villa-salvador-892647.aspx",
+        "diabetes-loayza": "https://andina.pe/agencia/noticia-hospital-loayza-alerta-sobre-aumento-pie-diabetico-temporada-verano-1060529.aspx"
+      }
+    },
+    {
+      "code": "mde",
+      "file": "medellin.json",
+      "name": {
+        "en": "Medellín",
+        "es": "Medellín"
+      },
+      "country": "CO",
+      "countryName": "Colombia",
+      "jurisdiction": "Antioquia, Colombia",
+      "dialCode": "+57",
+      "timezone": "America/Bogota",
+      "currency": "COP",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Colombia's emergency number is 123 (ask for an ambulance). The UK government says private clinics in large cities give good care, while public facilities are often poorly funded; have travel health insurance and funds to pay. The UK FCDO publishes a list of facilities in Bogotá and Medellín with English-speaking staff. Colombian prescriptions must be written in Spanish with the generic medicine name.",
+        "hiv": "Colombia's Ministry of Health guideline (June 2023) says anyone exposed to HIV should go straight to an emergency department (urgencias) for PEP, which must start as soon as possible and no later than 72 hours after exposure, and is taken for 28–30 days. PrEP (oral tenofovir/emtricitabine) can be offered by hospitals, clinics and NGO or community services; the guideline sets no nationality requirement, but it doesn't say what people outside the Colombian health system pay, so ask the clinic first. In Medellín, the city health department gives free HIV tests at a fixed point at the Gerencia de Diversidades on Tuesdays, mainly for key populations; uninsured people and migrants who test positive are referred to the public network (Metrosalud).",
+        "adhd": "Under Colombia's Resolución 1478 de 2006 (article 83), travellers entering Colombia may carry controlled medicines for personal use, up to a standard 30-day course, with a copy of the prescription. If you stay longer than a month and need to continue, a doctor licensed in Colombia must write a new prescription. Methylphenidate is a controlled medicine sold only by pharmacies authorised by the Fondo Nacional de Estupefacientes or the departmental fund, on a special prescription (recetario oficial or institutional form) collected within 15 days. Amphetamine-type stimulants are controlled with a 30-day prescription limit; this guide hasn't confirmed which amphetamine or lisdexamfetamine products are sold in Colombia. Keep medicines in their original packaging in your hand luggage. In the Medellín area, the public Hospital Mental de Antioquia (in Bello) assesses ADHD through neuropsychology and has child psychiatry.",
+        "diabetes": "Bring enough insulin and supplies for your trip in your hand luggage, in original containers, with a copy of your prescription (the UK government advises this for Colombia). Colombian prescriptions must be in Spanish and use generic names. This guide hasn't confirmed whether pharmacies sell insulin without a local prescription; the large private hospitals listed have emergency departments. In Medellín, San Vicente Fundación (adult and children's hospitals) and Clínica Las Américas have endocrinology services that treat diabetes."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "general-facilities": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+        "hiv": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-profilaxis-preesposicion-vih-prep.pdf",
+        "adhd": "https://normograma.invima.gov.co/compilacion/docs/resolucion_minproteccion_1478_2006.htm",
+        "adhd-methylphenidate": "https://fne.minsalud.gov.co/Medicamentos-del-Estado/PublishingImages/Paginas/Portafolio/Metilfenidato/Informacion_para_pacientes.pdf",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "hiv-testing": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-fortalece-la-educacion-y-atencion-en-salud-sexual-con-5-000-personas-impactadas-en-2025/"
+      }
+    },
+    {
+      "code": "mex",
+      "file": "mexico-city.json",
+      "name": {
+        "en": "Mexico City",
+        "es": "Ciudad de México"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Ciudad de México, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Mexico_City",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front, or leave a deposit, and claim from your insurer later; not all deal directly with insurers. In an emergency dial 911; in Mexico City the emergency buttons on street CCTV posts connect straight to emergency services. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them.",
+        "hiv": "The city's public HIV service is the Clínicas Especializadas Condesa (Benjamín Hill 24 in Condesa, and Iztapalapa): HIV and STI tests, PrEP, PEP and antiretroviral treatment. Testing is free, and treatment is free for people living with HIV in Mexico City who have no social security. Their programme for survivors of sexual violence, including prophylaxis, is free whatever your nationality; official sources don't say whether short-term visitors can start PrEP, so ask. The city's trans health unit (USIPT) also offers PrEP and PEP. PEP has to start within 72 hours and lasts 28 days; Mexican state health guidance says you can ask for it at any hospital. IMSS members can ask their family medicine unit (UMF) about PrEP.",
+        "adhd": "Mexico's consulates say you can bring medicines, including psychotropic ones, if you carry the prescription, bring only the amount you need for your stay, and have your doctor's professional licence number or contact details. Rules for controlled medicines such as stimulants are set by COFEPRIS; if in doubt contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish. The public children's psychiatric hospital's ADHD guide uses methylphenidate (immediate and extended release), lisdexamfetamine and atomoxetine. Public child psychiatry is at Hospital Psiquiátrico Infantil Juan N. Navarro (under-18s); the Instituto Nacional de Psiquiatría sees people aged 13 and over after a Preconsulta assessment.",
+        "diabetes": "The Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán runs a diabetes clinic (including type 1, insulin pumps and diabetic foot care) and the CAIPaDi programme for adults with recently diagnosed type 2 diabetes; entry is through Preconsulta with a doctor's referral and can take weeks. The city government runs free diabetes clinics for people with type 2 diabetes and a free paediatric endocrinology clinic at Hospital Pediátrico Azcapotzalco. For urgent problems go to a 24-hour emergency department (Médica Sur, ABC, Hospital Angeles) and expect to pay up front. Many pharmacies in large cities open 24 hours and many have a doctor who can assess you and prescribe; bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "general-payment": "https://gpa-mprod-mwp.s3.amazonaws.com/uploads/sites/15/2021/04/CDMX_HospitalList20200407.pdf",
+        "hiv": "https://condesa.cdmx.gob.mx/boletin/boletin-condesa-abr-jun-2025.pdf",
+        "hiv-system": "https://salud.cdmx.gob.mx/storage/app/media/2026/16042026-secretaria-de-salud-publica-crea-el-sistema-condesa-para-fortalecer-la-prevencion-y-atencion-del-vih-y-sida-en-la-cdmx.pdf",
+        "hiv-free": "https://condesa.cdmx.gob.mx/boletin/abr-jun-2026/boletin-condesa-6.pdf",
+        "hiv-testing": "https://salud.cdmx.gob.mx/storage/app/uploads/public/66d/75f/ea2/66d75fea23983398515479.pdf",
+        "hiv-trans": "https://salud.cdmx.gob.mx/storage/app/uploads/public/667/1e4/648/6671e4648365b562824433.pdf",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "hiv-prep-imss": "https://www.imss.gob.mx/node/101410",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-bringing-medicines": "https://consulmex.sre.gob.mx/montreal/index.php/es/viaje-a-mexico/396-que-puedo-llevar-en-mi-viaje-a-mexico",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "adhd-medicines": "https://www.gob.mx/cms/uploads/attachment/file/304293/Trastorno_por_Deficit_de_Atencion_e_Hiperactividad__TDAH__2018.pdf",
+        "adhd-inprf": "https://tutoria.unam.mx/assets/pdfs/DAD/DAD107.pdf",
+        "diabetes": "https://www.incmnsz.mx/2023/manuales/Organizacion_Endocrinologia_y_Metabolismo_de_Lipidos_2021.pdf",
+        "diabetes-preconsulta": "https://www.incmnsz.mx/2026/triptico-Preconsulta.pdf",
+        "diabetes-caipadi": "https://www.incmnsz.mx/2023/CAIPaDi/CAIPaDi_SECTEI.pdf",
+        "diabetes-city-clinics": "https://salud.cdmx.gob.mx/storage/app/media/2018-2024/manual-para-pacientes-viviendo-con-diabetes-viviendo-bien-clinica-diabetes-portada-4-1.pdf",
+        "diabetes-children": "https://www.salud.cdmx.gob.mx/storage/app/uploads/public/644/eb5/b23/644eb5b23cc40824298604.pdf",
+        "diabetes-pharmacies": "https://www.gov.uk/foreign-travel-advice/mexico/health"
+      }
+    },
+    {
+      "code": "mty",
+      "file": "monterrey.json",
+      "name": {
+        "en": "Monterrey",
+        "es": "Monterrey"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Nuevo León, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Monterrey",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front and claim from your insurer later; not all deal directly with insurers. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them. This guide covers the Monterrey metro area, including San Pedro Garza García, San Nicolás de los Garza and Guadalupe.",
+        "hiv": "The state's HIV clinic is CAPASITS Monterrey (Calle Miguel Barragán s/n, Colonia Industrial; +52 81 8374 4773), which treats people with HIV who have no social security cover. The state HIV programme, Coesida, offers free rapid HIV, syphilis and hepatitis C tests at events and has said people with a risky exposure can come to it for PrEP or PEP. IMSS offers PrEP to its insured members through their family-medicine unit. PEP has to start within 72 hours; Mexican state health guidance says you can ask for it at any hospital.",
+        "adhd": "Public psychiatry is at the Hospital Universitario (UANL): first visits must be booked by phone and its website does not describe an ADHD clinic. TecSalud's Hospital Zambrano Hellion in San Pedro Garza García has a neurodevelopmental clinic that includes ADHD, and child psychiatry. Rules for bringing controlled medicines such as stimulants into Mexico are set by COFEPRIS, and this guide hasn't confirmed them: contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish.",
+        "diabetes": "The Hospital Universitario (UANL) has endocrinology and paediatric endocrinology clinics; a paediatric endocrinology visit costs 310 pesos, with reductions for people who cannot pay. TecSalud's Hospital Zambrano Hellion has a 24-hour emergency department and adult and paediatric endocrinologists who treat diabetes. Many pharmacies in large Mexican cities open 24 hours; bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "hiv": "https://www.cedhnl.org.mx/bs/secciones/publicaciones/cartillas/Cartilla-VIH-2022.pdf",
+        "hiv-coesida": "https://www.publimetro.com.mx/nuevo-leon/2026/06/14/coesida-entregara-200-mil-preservativos-y-aplicara-pruebas-de-vih-durante-el-mundial/",
+        "hiv-imss-prep": "https://www.imss.gob.mx/node/101410",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "adhd-public": "https://www.medicina.uanl.mx/psiquiatria/?page_id=385",
+        "adhd-private": "https://www.tecsalud.mx/neurologia",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes-public": "https://www.medicina.uanl.mx/pediatria/?page_id=660",
+        "diabetes-emergency": "https://www.tecsalud.mx/urgencias"
+      }
+    },
+    {
+      "code": "pvr",
+      "file": "puerto-vallarta.json",
+      "name": {
+        "en": "Puerto Vallarta",
+        "es": "Puerto Vallarta"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Jalisco, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Mexico_City",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front and claim from your insurer later; not all deal directly with insurers. The German embassy notes that the first phone contact with a hospital is usually in Spanish and that bills are often paid in instalments every 2–3 days before discharge. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them. Nuevo Vallarta and Bucerías, across the bay, are in the state of Nayarit, which runs its own public health services.",
+        "hiv": "The state's HIV clinic is CAPASITS Puerto Vallarta (Aldama 1013, Villas del Real; +52 322 299 4715), which offers free testing, treatment and PrEP; free PrEP is for Mexicans and residents, and a 2026 guide says it needs a CURP and a Jalisco address. Visitors can get free rapid HIV tests and fee-based PrEP and PEP at the Vallarta Gay+ Community Center in Centro. PEP has to start within 72 hours; Mexican state health guidance says you can ask for it at any hospital.",
+        "adhd": "No ADHD specialist service in Puerto Vallarta is confirmed yet; ask the private hospitals whether a psychiatrist can see you. Rules for bringing controlled medicines such as stimulants into Mexico are set by COFEPRIS, and this guide hasn't confirmed them: contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish.",
+        "diabetes": "No specialist adult diabetes centre is confirmed yet. CMQ's three hospitals (two in Puerto Vallarta, one in Bucerías) have 24/7 emergency departments and internists who treat diabetes, and Hospiten has a paediatric endocrinologist. Jalisco's 'Somos Uno' programme provides insulin, glucose sensors and care for children and young people with type 1 diabetes, including in the Puerto Vallarta health region. Bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "general-hospitals": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+        "hiv": "https://outandaboutpv.com/prep-offered-free-by-capasits/",
+        "hiv-visitors": "https://gaypv.com/blog/lifestyletrending/vallarta-gay-center-guide/",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes-private": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/",
+        "diabetes-children": "https://www.cronica.com.mx/jalisco/bienestar/2026/07/18/supervisan-en-puerto-vallarta-atencion-a-menores-con-diabetes-tipo-1-del-programa-somos-uno/"
+      }
     }
   ]
 }

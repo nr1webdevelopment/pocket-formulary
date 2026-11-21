@@ -1,0 +1,1754 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "mex",
+  "providers": [
+    {
+      "id": "mx-mex-clinica-condesa-cuauhtemoc",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Condesa Specialised Clinic – Cuauhtémoc (Clínica Condesa)",
+        "es": "Clínica Especializada Condesa-Cuauhtémoc"
+      },
+      "organization": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México (Secretaría de Salud de la CDMX)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Condesa",
+        "district": "Cuauhtémoc",
+        "address": {
+          "es": "General Benjamín Hill 24, Col. Condesa, Alcaldía Cuauhtémoc, C.P. 06140, Ciudad de México",
+          "en": "Benjamín Hill 24, Condesa, Cuauhtémoc, 06140 Mexico City"
+        },
+        "postcode": "06140",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5515 8311"
+        ],
+        "line": null,
+        "website": "https://condesa.cdmx.gob.mx/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Monday–Friday 7:00–20:00 per a UNAM services directory; other reports give 7:00–19:00. Arrive early.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "genderAffirmingHormones": true,
+        "basis": "site",
+        "note": "Mexico City's main public HIV clinic, open since 2000. Free HIV, syphilis and hepatitis B/C testing; PrEP and PEP; antiretroviral treatment, which is free for people living with HIV in Mexico City who have no social security (IMSS/ISSSTE members are referred to their own institution for some care). Also STI diagnosis and treatment (including mpox), hepatitis C treatment for uninsured people, gender-affirming hormone therapy (since 2009) and a free, confidential programme for survivors of sexual violence (including prophylaxis within 72 hours) open regardless of nationality. News reports say testing needs official photo ID. PEP must start within 72 hours."
+      },
+      "populationFocus": [
+        "general",
+        "lgbtqia",
+        "transgender",
+        "migrants"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://condesa.cdmx.gob.mx/boletin/boletin-condesa-abr-jun-2025.pdf",
+          "title": "Boletín Condesa, abril–junio 2025",
+          "publisher": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://condesa.cdmx.gob.mx/boletin/abr-jun-2026/boletin-condesa-6.pdf",
+          "title": "Boletín Condesa no. 6 (abril–junio 2026)",
+          "publisher": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://salud.cdmx.gob.mx/storage/app/media/2026/16042026-secretaria-de-salud-publica-crea-el-sistema-condesa-para-fortalecer-la-prevencion-y-atencion-del-vih-y-sida-en-la-cdmx.pdf",
+          "title": "Secretaría de Salud pública crea el Sistema Condesa (16 Apr 2026)",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://salud.cdmx.gob.mx/storage/app/uploads/public/66d/75f/ea2/66d75fea23983398515479.pdf",
+          "title": "Comunicado SEDESA: Clínicas Especializadas Condesa (3 Sep 2024)",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://tutoria.unam.mx/assets/pdfs/DAD/DAD147.pdf",
+          "title": "Directorio de atención: Clínica Especializada Condesa",
+          "publisher": "UNAM, Sistema Institucional de Tutoría",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/noticias/clinica-condesa-modulo-app-cdmx-prep-pep-y-pruebas-de-vih/",
+          "title": "Clínica Condesa estrena módulo en App CDMX: PrEP, PEP y pruebas de VIH",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.razon.com.mx/ciudad/2025/05/05/lugares-donde-puedes-hacerte-una-prueba-de-vih-completamente-gratis-en-la-cdmx/",
+          "title": "Lugares donde puedes hacerte una prueba de VIH completamente gratis en la CDMX (6 May 2025)",
+          "publisher": "La Razón",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/ocio/prueba-de-vih-gratis-cdmx/",
+          "title": "¿Dónde me hago una prueba de VIH gratis en la CDMX? (1 Dec 2020)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The App CDMX has a Clínica Condesa module that checks whether you are a candidate for PEP, starts a PrEP request and shows prescriptions and appointments. The clinic's bulletin says it gives differentiated care to migrants and people without social security; most ART patients live in Mexico City, and whether short-term visitors can start PrEP isn't stated, so ask. A third Condesa clinic in Gustavo A. Madero (Deportivo Los Galeana) was reported to be opening on 1 December 2026.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-clinica-condesa-iztapalapa",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Condesa Specialised Clinic – Iztapalapa",
+        "es": "Clínica Especializada Condesa-Iztapalapa"
+      },
+      "organization": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México (Secretaría de Salud de la CDMX)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Unidad Habitacional Vicente Guerrero",
+        "district": "Iztapalapa",
+        "address": {
+          "es": "Av. Combate de Celaya s/n, U.H. Vicente Guerrero, Alcaldía Iztapalapa, C.P. 09730, Ciudad de México",
+          "en": "Av. Combate de Celaya s/n, Vicente Guerrero housing estate, Iztapalapa, 09730 Mexico City"
+        },
+        "postcode": "09730",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5038 1700 ext. 7902"
+        ],
+        "line": null,
+        "website": "https://condesa.cdmx.gob.mx/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Monday–Friday 7:30–15:00.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "genderAffirmingHormones": true,
+        "basis": "site",
+        "note": "Second Condesa clinic, opened November 2015. Free HIV, syphilis and hepatitis tests (bring official ID; allow about two hours), PrEP and PEP, antiretroviral treatment (free for Mexico City residents without social security), infectious disease, gynaecology, laboratory, pharmacy, psychology and psychiatry, and hormone therapy for trans people. A 2016 listing said most services were free and the rest low-cost."
+      },
+      "populationFocus": [
+        "general",
+        "lgbtqia",
+        "transgender",
+        "sex_workers"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://condesa.cdmx.gob.mx/boletin/boletin-condesa-abr-jun-2025.pdf",
+          "title": "Boletín Condesa, abril–junio 2025",
+          "publisher": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://salud.cdmx.gob.mx/storage/app/media/2026/16042026-secretaria-de-salud-publica-crea-el-sistema-condesa-para-fortalecer-la-prevencion-y-atencion-del-vih-y-sida-en-la-cdmx.pdf",
+          "title": "Secretaría de Salud pública crea el Sistema Condesa (16 Apr 2026)",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://condesa.cdmx.gob.mx/boletin/abr-jun-2026/boletin-condesa-6.pdf",
+          "title": "Boletín Condesa no. 6 (abril–junio 2026)",
+          "publisher": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.nmas.com.mx/salud/prep-en-mexico-donde-puedo-conseguir-este-medicamento-para-prevenir-el-vih/",
+          "title": "¿Dónde puedo conseguir PrEP? (20 Jun 2023)",
+          "publisher": "N+",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.razon.com.mx/ciudad/2025/05/05/lugares-donde-puedes-hacerte-una-prueba-de-vih-completamente-gratis-en-la-cdmx/",
+          "title": "Lugares donde puedes hacerte una prueba de VIH completamente gratis en la CDMX (6 May 2025)",
+          "publisher": "La Razón",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/gay-y-lesbico/clinica-especializada-condesa-iztapalapa",
+          "title": "Clínica Especializada Condesa Iztapalapa (2016)",
+          "publisher": "Time Out México",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/ocio/prueba-de-vih-gratis-cdmx/",
+          "title": "¿Dónde me hago una prueba de VIH gratis en la CDMX? (1 Dec 2020)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Named after Dr. Jaime Sepúlveda Amor.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-usipt-personas-trans",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Comprehensive Health Unit for Trans People (USIPT)",
+        "es": "Unidad de Salud Integral para Personas Trans (USIPT)"
+      },
+      "organization": "Secretaría de Salud de la Ciudad de México",
+      "type": "key_population_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Santo Tomás",
+        "district": "Miguel Hidalgo",
+        "address": {
+          "es": "Plan de San Luis esq. Manuel Carpio, Col. Casco de Santo Tomás, Alcaldía Miguel Hidalgo, C.P. 11350, Ciudad de México",
+          "en": "Plan de San Luis at Manuel Carpio, Santo Tomás, Miguel Hidalgo, 11350 Mexico City"
+        },
+        "postcode": "11350",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 9102 2417"
+        ],
+        "line": null,
+        "website": "https://www.salud.cdmx.gob.mx/acciones/unidad-de-salud-integral-para-personas-trans-usipt",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Monday–Friday; SEDESA gives 7:30–20:00, a UNAM directory gives 8:00–21:00.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "genderAffirmingHormones": true,
+        "basis": "site",
+        "note": "Free care for trans women, trans men, non-binary people, trans adolescents and their families: rapid HIV, syphilis and hepatitis B/C tests, PrEP and PEP, gender-affirming hormone therapy, general medicine, gynaecology, psychology, psychiatry and child psychiatry. First visits need official ID (such as an INE card); minors need a printed CURP and a parent or guardian with ID. Appointments by phone or in person."
+      },
+      "populationFocus": [
+        "transgender"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://salud.cdmx.gob.mx/storage/app/uploads/public/667/1e4/648/6671e4648365b562824433.pdf",
+          "title": "Comunicado SEDESA sobre la Unidad de Salud Integral para Personas Trans",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://tutoria.unam.mx/assets/pdfs/DAD/DAD145.pdf",
+          "title": "Directorio de atención: Unidad de Salud Integral para Personas Trans",
+          "publisher": "UNAM, Sistema Institucional de Tutoría",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://condesa.cdmx.gob.mx/boletin/boletin-condesa-abr-jun-2025.pdf",
+          "title": "Boletín Condesa, abril–junio 2025",
+          "publisher": "Centro para la Prevención y Atención Integral del VIH/sida de la Ciudad de México",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-ahf-wellness-center",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "AHF Mexico Wellness Center",
+        "es": "Wellness Center AHF México"
+      },
+      "organization": "AIDS Healthcare Foundation (AHF) México",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Juárez (Zona Rosa)",
+        "district": "Cuauhtémoc",
+        "address": {
+          "es": "Estocolmo 21, Col. Juárez, Alcaldía Cuauhtémoc, Ciudad de México",
+          "en": "Estocolmo 21, Juárez (Zona Rosa), Cuauhtémoc, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": "Reopened at this Zona Rosa address in August 2026; AHF's own site still lists Calle Darwin 31, Anzures (C.P. 11590).",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5264 8208"
+        ],
+        "line": null,
+        "website": "https://ahfmexico.org.mx/cdmx/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Monday–Friday 11:00–19:00, Saturday 9:00–13:00 (August 2026).",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Free, confidential HIV, syphilis and hepatitis C tests and STI tests without an appointment; STI consultations for people with symptoms on request; free condoms and lubricant; referral and help getting treatment after a reactive result. PrEP and PEP not mentioned."
+      },
+      "populationFocus": [
+        "general",
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.publimetro.com.mx/noticias/2026/08/21/reabre-en-zona-rosa-centro-gratuito-para-deteccion-y-atencion-de-vih-e-its/",
+          "title": "Reabre en Zona Rosa centro gratuito para detección y atención de VIH e ITS (20 Aug 2026)",
+          "publisher": "Publimetro",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.aidshealth.org/global/mexico/",
+          "title": "AHF Mexico",
+          "publisher": "AIDS Healthcare Foundation",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.razon.com.mx/ciudad/2025/05/05/lugares-donde-puedes-hacerte-una-prueba-de-vih-completamente-gratis-en-la-cdmx/",
+          "title": "Lugares donde puedes hacerte una prueba de VIH completamente gratis en la CDMX (6 May 2025)",
+          "publisher": "La Razón",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone is AHF México's headquarters line; confirm the current address before going.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-salud-diversa",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Salud Diversa",
+        "es": "Salud Diversa"
+      },
+      "organization": "Salud Diversa",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Juárez",
+        "district": "Cuauhtémoc",
+        "address": {
+          "es": "Bruselas 6, Col. Juárez, Alcaldía Cuauhtémoc, Ciudad de México",
+          "en": "Bruselas 6, Juárez, Cuauhtémoc, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.saluddiversa.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "Private clinic specialising in LGBT+ people. In 2020 it offered free rapid HIV and syphilis tests (and hepatitis tests), psychological support after a reactive result, and gynaecology for trans men and women; other services are paid. Book through the website. Information is from 2020: check current services."
+      },
+      "populationFocus": [
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.chilango.com/ocio/salud-diversa-clinica/",
+          "title": "Nueva clínica para población LGBT+: hay pruebas gratis de VIH (31 Oct 2020)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/ocio/prueba-de-vih-gratis-cdmx/",
+          "title": "¿Dónde me hago una prueba de VIH gratis en la CDMX? (1 Dec 2020)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-injuve-pruebas-vih",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Mexico City Youth Institute (INJUVE) – free HIV testing",
+        "es": "Instituto de la Juventud de la Ciudad de México (INJUVE) – pruebas de VIH"
+      },
+      "organization": "Gobierno de la Ciudad de México",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Un Hogar para Nosotros",
+        "district": "Miguel Hidalgo",
+        "address": {
+          "es": "Calzada México-Tacuba 235, Col. Un Hogar para Nosotros, Alcaldía Miguel Hidalgo, Ciudad de México",
+          "en": "Calzada México-Tacuba 235, Un Hogar para Nosotros, Miguel Hidalgo, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": "Metro Colegio Militar",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5341 7488"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Tuesday–Thursday 10:00–15:00 (2025 reports); schedules are posted on INJUVE's social media.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "Free rapid HIV and syphilis tests (2025 reports also mention hepatitis) with counselling, no appointment needed. Positive results are referred on for treatment."
+      },
+      "populationFocus": [
+        "youth",
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.razon.com.mx/ciudad/2025/05/05/lugares-donde-puedes-hacerte-una-prueba-de-vih-completamente-gratis-en-la-cdmx/",
+          "title": "Lugares donde puedes hacerte una prueba de VIH completamente gratis en la CDMX (6 May 2025)",
+          "publisher": "La Razón",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.record.com.mx/historia/pruebas-gratuitas-de-vih-en-cdmx-ubicaciones-y-horarios-2025101511390012155",
+          "title": "Pruebas gratuitas de VIH en CDMX: ubicaciones y horarios (Oct 2025)",
+          "publisher": "Récord",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/ocio/prueba-de-vih-gratis-cdmx/",
+          "title": "¿Dónde me hago una prueba de VIH gratis en la CDMX? (1 Dec 2020)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone number is from a 2020 report.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-hospital-psiquiatrico-infantil-juan-n-navarro",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Dr. Juan N. Navarro Children's Psychiatric Hospital",
+        "es": "Hospital Psiquiátrico Infantil Dr. Juan N. Navarro"
+      },
+      "organization": "Secretaría de Salud (Servicios de Atención Psiquiátrica)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Belisario Domínguez",
+        "district": "Tlalpan",
+        "address": {
+          "es": "San Buenaventura 86, Col. Belisario Domínguez, Alcaldía Tlalpan, C.P. 14080, Ciudad de México",
+          "en": "San Buenaventura 86, Belisario Domínguez, Tlalpan, 14080 Mexico City"
+        },
+        "postcode": "14080",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5573 4866"
+        ],
+        "line": null,
+        "website": "https://www.gob.mx/salud/sap/acciones-y-programas/hospital-psiquiatrico-infantil-juan-n-navarro",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Monday–Friday 7:00–19:00 (outpatient).",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": true,
+        "basis": "site",
+        "note": "Mexico's national public child and adolescent psychiatric hospital; only under-18s with a legal guardian. ADHD was the diagnosis in 22.8% of first-time patients in 2017, and the hospital's ADHD clinical guide uses methylphenidate (immediate and extended release) and lisdexamfetamine first, then atomoxetine. Free for people without social security; IMSS/ISSSTE members pay a fee. Appointments in person; for urgent problems go to the hospitalisation service, where triage is followed by a child psychiatrist's assessment."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://tutoria.unam.mx/assets/pdfs/DAD/DAD128.pdf",
+          "title": "Directorio de atención: Hospital Psiquiátrico Infantil Dr. Juan N. Navarro",
+          "publisher": "UNAM, Sistema Institucional de Tutoría",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/304293/Trastorno_por_Deficit_de_Atencion_e_Hiperactividad__TDAH__2018.pdf",
+          "title": "Guía clínica: Trastorno por Déficit de Atención e Hiperactividad (TDAH), 2018",
+          "publisher": "Hospital Psiquiátrico Infantil Dr. Juan N. Navarro / Secretaría de Salud",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-instituto-nacional-psiquiatria",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Ramón de la Fuente Muñiz National Institute of Psychiatry (INPRFM)",
+        "es": "Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz"
+      },
+      "organization": "Secretaría de Salud (Institutos Nacionales de Salud)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "San Lorenzo Huipulco",
+        "district": "Tlalpan",
+        "address": {
+          "es": "Calzada México-Xochimilco 101, Col. San Lorenzo Huipulco, Alcaldía Tlalpan, Ciudad de México",
+          "en": "Calzada México-Xochimilco 101, San Lorenzo Huipulco, Tlalpan, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 4160 5387",
+          "+52 55 4160 5294"
+        ],
+        "line": null,
+        "website": "https://www.inprf.gob.mx/clinicos/pregunta2.html",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Outpatient: Monday–Friday 8:00–14:00.",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "National psychiatric institute for people aged 13 and over. New patients go first to the free Preconsulta, which decides whether you are accepted and which clinic sees you (general psychiatry or a subspecialty clinic such as the adolescence clinic); the first full visit takes about 4 hours, and fees after that depend on a socioeconomic study. Its clinicians wrote a 2017 ADHD treatment guide, but its organisation manual lists no dedicated ADHD clinic: ask at Preconsulta whether ADHD assessment and prescribing are available."
+      },
+      "populationFocus": [
+        "general",
+        "youth"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://tutoria.unam.mx/assets/pdfs/DAD/DAD107.pdf",
+          "title": "Directorio de atención: Instituto Nacional de Psiquiatría, Consulta Externa",
+          "publisher": "UNAM, Sistema Institucional de Tutoría",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://inprf.gob.mx/normateca/archivos/manuales_organizacion/MO-05-SCE-2023.pdf",
+          "title": "Manual de organización, Subdirección de Consulta Externa (2023)",
+          "publisher": "Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://inprf.gob.mx/clinicos/archivos/Guia_TDAH_2017.pdf",
+          "title": "Guía para el tratamiento del TDAH (2017)",
+          "publisher": "Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-abc-observatorio",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "ABC Medical Center – Observatorio Campus",
+        "es": "Centro Médico ABC – Campus Observatorio"
+      },
+      "organization": "Centro Médico ABC (The American British Cowdray Medical Center I.A.P.)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Las Américas",
+        "district": "Álvaro Obregón",
+        "address": {
+          "es": "Sur 136 No. 116, Col. Las Américas, Alcaldía Álvaro Obregón, C.P. 01120, Ciudad de México",
+          "en": "Sur 136 No. 116, Las Américas, Álvaro Obregón, 01120 Mexico City"
+        },
+        "postcode": "01120",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5230 8000",
+          "+52 55 5230 8161 (emergency department, 2020 list)"
+        ],
+        "line": null,
+        "website": "https://centromedicoabc.com/en/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "ADHD: ABC's ADHD page says the condition is treated with multidisciplinary care, including stimulant and non-stimulant medicines, behavioural therapy and parent training, through its Neurological Center (neurology and neuropsychology); adult assessment isn't specifically mentioned, so ask. Diabetes: the Diabetes Clinic (Internal Medicine) offers endocrinology, nutrition, psychology and sports-medicine assessments; the hospital has an emergency department. "
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://centromedicoabc.com/padecimientos/trastorno-por-deficit-de-atencion/",
+          "title": "Trastorno por déficit de atención e hiperactividad",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/internal-medicine/diabetes-clinic/",
+          "title": "Diabetes Clinic",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/neurological-center/",
+          "title": "Neurological Center",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/international-patients/",
+          "title": "International patients",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gpa-mprod-mwp.s3.amazonaws.com/uploads/sites/15/2021/04/CDMX_HospitalList20200407.pdf",
+          "title": "Hospital list, Mexico City and states (7 Apr 2020)",
+          "publisher": "U.S. Embassy Mexico City",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "International patient (medical tourism) advisor: +52 55 5230 8034, Mon–Fri 9:00–17:00, Sat–Sun 10:00–18:00. Hospitals in Mexico generally ask for payment or a deposit up front.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-abc-santa-fe",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "ABC Medical Center – Santa Fe Campus",
+        "es": "Centro Médico ABC – Campus Santa Fe"
+      },
+      "organization": "Centro Médico ABC (The American British Cowdray Medical Center I.A.P.)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Santa Fe",
+        "district": "Cuajimalpa de Morelos",
+        "address": {
+          "es": "Av. Carlos Graef Fernández 154, Col. Santa Fe, Alcaldía Cuajimalpa, C.P. 05300, Ciudad de México",
+          "en": "Av. Carlos Graef Fernández 154, Santa Fe, Cuajimalpa, 05300 Mexico City"
+        },
+        "postcode": "05300",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 1103 1600",
+          "+52 55 1103 1666 (emergency department, 2020 list)"
+        ],
+        "line": null,
+        "website": "https://centromedicoabc.com/en/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "ADHD: ABC's ADHD page says the condition is treated with multidisciplinary care, including stimulant and non-stimulant medicines, behavioural therapy and parent training, through its Neurological Center (neurology and neuropsychology); adult assessment isn't specifically mentioned, so ask. Diabetes: the Diabetes Clinic (Internal Medicine) offers endocrinology, nutrition, psychology and sports-medicine assessments; the hospital has an emergency department. The Adolescent Clinic at this campus (Gynaecology-Obstetrics and Paediatrics Tower, 3rd floor, office 337) includes psychology, psychiatry and psychotherapy."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://centromedicoabc.com/padecimientos/trastorno-por-deficit-de-atencion/",
+          "title": "Trastorno por déficit de atención e hiperactividad",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/internal-medicine/diabetes-clinic/",
+          "title": "Diabetes Clinic",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/neurological-center/",
+          "title": "Neurological Center",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/international-patients/",
+          "title": "International patients",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gpa-mprod-mwp.s3.amazonaws.com/uploads/sites/15/2021/04/CDMX_HospitalList20200407.pdf",
+          "title": "Hospital list, Mexico City and states (7 Apr 2020)",
+          "publisher": "U.S. Embassy Mexico City",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://centromedicoabc.com/en/pediatric-center/adolescent-clinic/",
+          "title": "Adolescent Clinic",
+          "publisher": "Centro Médico ABC",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "International patient (medical tourism) advisor: +52 55 5230 8034, Mon–Fri 9:00–17:00, Sat–Sun 10:00–18:00. Hospitals in Mexico generally ask for payment or a deposit up front.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-hospital-angeles-pedregal",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Hospital Angeles Pedregal",
+        "es": "Hospital Angeles Pedregal"
+      },
+      "organization": "Grupo Empresarial Ángeles (Hospital Angeles Health System)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Héroes de Padierna",
+        "district": null,
+        "address": {
+          "es": "Camino a Santa Teresa 1055-S, Col. Héroes de Padierna, C.P. 10700, Ciudad de México",
+          "en": "Camino a Santa Teresa 1055-S, Héroes de Padierna, 10700 Mexico City"
+        },
+        "postcode": "10700",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5449 5500",
+          "+52 55 5652 6987 (emergency)"
+        ],
+        "line": null,
+        "website": "https://hospitalangeles.com/hospital/pedregal",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours, 365 days.",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Large private hospital listing psychiatry, child psychiatry, endocrinology, paediatric endocrinology and infectious diseases among its specialties, with a 24-hour emergency department. ADHD and diabetes services aren't described specifically: ask for a child psychiatrist or (paediatric) endocrinologist. Useful for urgent diabetes care."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hospitalangeles.com/hospital/pedregal",
+          "title": "Hospital Angeles Pedregal",
+          "publisher": "Hospital Angeles Health System",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://en.hospitalangeles.com/pedregal/directorio-medico/endocrinologia-pediatrica",
+          "title": "Pediatric endocrinology specialists, Angeles Pedregal",
+          "publisher": "Hospital Angeles Health System",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gpa-mprod-mwp.s3.amazonaws.com/uploads/sites/15/2021/04/CDMX_HospitalList20200407.pdf",
+          "title": "Hospital list, Mexico City and states (7 Apr 2020)",
+          "publisher": "U.S. Embassy Mexico City",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-hospital-angeles-santa-monica",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Hospital Angeles Santa Mónica",
+        "es": "Hospital Angeles Santa Mónica"
+      },
+      "organization": "Grupo Empresarial Ángeles (Hospital Angeles Health System)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Polanco",
+        "district": "Miguel Hidalgo",
+        "address": {
+          "es": "Temístocles 210, Col. Polanco IV Sección, C.P. 11560, Ciudad de México",
+          "en": "Temístocles 210, Polanco IV Sección, 11560 Mexico City"
+        },
+        "postcode": "11560",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5531 3120"
+        ],
+        "line": null,
+        "website": "https://en.hospitalangeles.com/santamonica/servicios/medicina-interna-y-endocrinologia",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Internal medicine and endocrinology: Monday–Friday 15:00–20:00.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Internal medicine and endocrinology service that manages endocrine and metabolic diseases such as diabetes and thyroid disorders. Private fees."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://en.hospitalangeles.com/santamonica/servicios/medicina-interna-y-endocrinologia",
+          "title": "Internal Medicine and Endocrinology – Hospital Angeles Santa Mónica",
+          "publisher": "Hospital Angeles Health System",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalangeles.com/servicio/medicina-interna-y-endocrinologia",
+          "title": "Medicina Interna y Endocrinología",
+          "publisher": "Hospital Angeles Health System",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gpa-mprod-mwp.s3.amazonaws.com/uploads/sites/15/2021/04/CDMX_HospitalList20200407.pdf",
+          "title": "Hospital list, Mexico City and states (7 Apr 2020)",
+          "publisher": "U.S. Embassy Mexico City",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-medica-sur",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Médica Sur Hospital",
+        "es": "Médica Sur"
+      },
+      "organization": "Médica Sur, S.A.B. de C.V.",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Toriello Guerra",
+        "district": "Tlalpan",
+        "address": {
+          "es": "Puente de Piedra 150, Col. Toriello Guerra, Alcaldía Tlalpan, C.P. 14050, Ciudad de México",
+          "en": "Puente de Piedra 150, Toriello Guerra, Tlalpan, 14050 Mexico City"
+        },
+        "postcode": "14050",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5424 7200",
+          "800 999 8743 (emergency, toll-free)",
+          "+52 55 5424 6807 (endocrinology centre)"
+        ],
+        "line": null,
+        "website": "https://www.medicasur.com.mx/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours, every day. Endocrinology centre: Monday–Friday 8:00–20:00, Saturday 8:00–15:00.",
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private hospital with a 24-hour emergency department, including paediatric emergencies (ages 0–15) with paediatricians on duty around the clock. Its Centro Integral de Endocrinología y Control de Peso (Tower III, 1st floor; WhatsApp +52 55 8535 7203) lists prediabetes and insulin resistance among conditions treated, with endocrinology, internal medicine and clinical nutrition; diabetes care isn't described in detail. Admission requires a payment guarantee (card, cheque or deposit) or a major-medical insurance policy."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": [
+          "es",
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://medicasur.com.mx/urgencias/",
+          "title": "Urgencias",
+          "publisher": "Médica Sur",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicasur.com.mx/especialidades/endocrinologia/",
+          "title": "Centro Integral de Endocrinología y Control de Peso",
+          "publisher": "Médica Sur",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicasur.com.mx/",
+          "title": "Médica Sur",
+          "publisher": "Médica Sur",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.topdoctors.mx/centro/medica-sur",
+          "title": "Médica Sur",
+          "publisher": "Top Doctors México",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "walkIn refers to the emergency department. Languages (Spanish, English) are from a Top Doctors listing.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-incmnsz-clinica-diabetes",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Salvador Zubirán National Institute of Medical Sciences and Nutrition (INCMNSZ) – Diabetes Clinic",
+        "es": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán – Clínica de Diabetes"
+      },
+      "organization": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán (Secretaría de Salud)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": null,
+        "district": "Tlalpan",
+        "address": {
+          "es": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán; Preconsulta: Unidad de Apoyo al Paciente Ambulatorio Gonzalo Río Arronte, 2.º piso, calle Martín de la Cruz s/n (puerta 3), Ciudad de México",
+          "en": "INCMNSZ; Preconsulta: Gonzalo Río Arronte outpatient support unit, 2nd floor, Martín de la Cruz s/n (gate 3), Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5487 0900 ext. 2935 or 1121 (Preconsulta)"
+        ],
+        "line": null,
+        "website": "https://www.incmnsz.mx/",
+        "email": "preconsulta@incmnsz.mx",
+        "booking": null
+      },
+      "hours": "Preconsulta scheduling: Monday–Friday 7:30–14:00.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": false,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "cgm": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "National referral institute. The Endocrinology department's Diabetes Clinic covers general diabetes, type 1 diabetes, insulin-pump patients and diabetic foot care; the CAIPaDi programme provides education. Adults only (no minors). New patients need a Preconsulta appointment (book in person, by email or online) with a doctor's referral or clinical summary dated within a month, plus CURP; acceptance isn't guaranteed, priority goes to people without IMSS/ISSSTE cover, and it can take weeks, so use another service for urgent problems."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": false,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.incmnsz.mx/2023/manuales/Organizacion_Endocrinologia_y_Metabolismo_de_Lipidos_2021.pdf",
+          "title": "Manual de organización, Departamento de Endocrinología y Metabolismo de Lípidos (2021)",
+          "publisher": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.incmnsz.mx/2026/triptico-Preconsulta.pdf",
+          "title": "Preconsulta: requisitos para primera vez (2026)",
+          "publisher": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.incmnsz.mx/",
+          "title": "INCMNSZ",
+          "publisher": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-incmnsz-caipadi",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Comprehensive Diabetes Care Centre (CAIPaDi), INCMNSZ",
+        "es": "Centro de Atención Integral del Paciente con Diabetes (CAIPaDi)"
+      },
+      "organization": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán (Secretaría de Salud)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": null,
+        "district": "Tlalpan",
+        "address": {
+          "es": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán; Preconsulta: Unidad de Apoyo al Paciente Ambulatorio Gonzalo Río Arronte, 2.º piso, calle Martín de la Cruz s/n (puerta 3), Ciudad de México",
+          "en": "INCMNSZ; Preconsulta: Gonzalo Río Arronte outpatient support unit, 2nd floor, Martín de la Cruz s/n (gate 3), Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5487 0900 ext. 5045",
+          "+52 55 2183 0299 (mobile/WhatsApp)"
+        ],
+        "line": null,
+        "website": "https://www.incmnsz.mx/",
+        "email": "caipadi@incmnsz.mx",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": false,
+        "endocrinologist": true,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "Multidisciplinary programme for adults (18–70) diagnosed with type 2 diabetes within the last 5 years and without advanced complications: endocrinology, diabetes education, nutrition, psychology and psychiatry, eye checks, dentistry, exercise and foot care. Needs referral from a doctor who will follow you up afterwards; visits at start, 1, 2 and 3 months, then yearly. Fees depend on a socioeconomic assessment. Not for type 1 diabetes or children."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": false,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.incmnsz.mx/2023/CAIPaDi/CAIPaDi_SECTEI.pdf",
+          "title": "CAIPaDi",
+          "publisher": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.incmnsz.mx/2023/manuales/Procedimientos_de_CAiPADi_2022.pdf",
+          "title": "Manual de procedimientos de CAIPaDi (2022)",
+          "publisher": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.incmnsz.mx/2023/manuales/Organizacion_Endocrinologia_y_Metabolismo_de_Lipidos_2021.pdf",
+          "title": "Manual de organización, Departamento de Endocrinología y Metabolismo de Lípidos (2021)",
+          "publisher": "Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-clinica-diabetes-iztapalapa",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Specialised Diabetes Management Clinic – Iztapalapa",
+        "es": "Clínica Especializada en el Manejo de la Diabetes – Iztapalapa"
+      },
+      "organization": "Secretaría de Salud de la Ciudad de México",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Escuadrón 201",
+        "district": "Iztapalapa",
+        "address": {
+          "es": "Calle Alfonso Toro 1759, esq. Fausto Vega, Col. Escuadrón 201, Alcaldía Iztapalapa, Ciudad de México",
+          "en": "Calle Alfonso Toro 1759 at Fausto Vega, Escuadrón 201, Iztapalapa, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 55 5038 1700 ext. 6696"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Monday–Friday 8:00–14:00 (2023 report).",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "third_party",
+        "note": "Mexico City government programme for people with type 2 diabetes (six months): individual and group diabetes education, endocrinologist or internist visits, nutrition and cooking sessions, eye checks for retinopathy, podiatry, psychology and dentistry. Free. Reported eligibility: Mexico City residents, priority for people without social security; ideally bring a referral (pase) from your nearest Centro de Salud, though people who come on their own are seen if there is space."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": false,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://datanoticias.com/2023/08/10/clinica-especializada-en-el-manejo-de-diabetes",
+          "title": "Clínica Especializada en el Manejo de Diabetes (10 Aug 2023)",
+          "publisher": "Datanoticias",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://salud.cdmx.gob.mx/storage/app/media/2018-2024/manual-para-pacientes-viviendo-con-diabetes-viviendo-bien-clinica-diabetes-portada-4-1.pdf",
+          "title": "Manual para pacientes: Viviendo con diabetes, viviendo bien",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/noticias/clinicas-especializadas-en-cdmx/",
+          "title": "De diabetes a VIH: 5 clínicas especializadas (y gratuitas) en CDMX (Oct 2021)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "foreignersAccepted is false because the programme is reported to be for Mexico City residents; visitors should use a hospital instead.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-clinica-diabetes-miguel-hidalgo",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Specialised Diabetes Management Clinic – Miguel Hidalgo",
+        "es": "Clínica Especializada en el Manejo de la Diabetes – Miguel Hidalgo"
+      },
+      "organization": "Secretaría de Salud de la Ciudad de México",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Santo Tomás",
+        "district": "Miguel Hidalgo",
+        "address": {
+          "es": "Plan de San Luis, entre Manuel Carpio y Salvador Díaz Mirón, Col. Santo Tomás, Alcaldía Miguel Hidalgo, Ciudad de México",
+          "en": "Plan de San Luis between Manuel Carpio and Salvador Díaz Mirón, Santo Tomás, Miguel Hidalgo, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": "At the Centro de Salud Manuel González Rivera.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Open 365 days (2023 report): Monday–Friday 7:00–15:00 and 14:00–20:00; weekends 8:00–20:00.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "third_party",
+        "note": "Mexico City government programme for people with type 2 diabetes (six months): individual and group diabetes education, endocrinologist or internist visits, nutrition and cooking sessions, eye checks for retinopathy, podiatry, psychology and dentistry. Free. Reported eligibility: Mexico City residents, priority for people without social security; ideally bring a referral (pase) from your nearest Centro de Salud, though people who come on their own are seen if there is space."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": false,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://datanoticias.com/2023/08/10/clinica-especializada-en-el-manejo-de-diabetes",
+          "title": "Clínica Especializada en el Manejo de Diabetes (10 Aug 2023)",
+          "publisher": "Datanoticias",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.chilango.com/noticias/clinicas-especializadas-en-cdmx/",
+          "title": "De diabetes a VIH: 5 clínicas especializadas (y gratuitas) en CDMX (Oct 2021)",
+          "publisher": "Chilango",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://salud.cdmx.gob.mx/storage/app/media/2018-2024/manual-para-pacientes-viviendo-con-diabetes-viviendo-bien-clinica-diabetes-portada-4-1.pdf",
+          "title": "Manual para pacientes: Viviendo con diabetes, viviendo bien",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No phone number found; the Iztapalapa clinic's line is +52 55 5038 1700 ext. 6696. foreignersAccepted is false because the programme is reported to be for Mexico City residents.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mex-hospital-pediatrico-azcapotzalco-endocrinologia",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mex",
+      "name": {
+        "en": "Azcapotzalco Paediatric Hospital – Paediatric Endocrinology Clinic",
+        "es": "Hospital Pediátrico Azcapotzalco – Clínica de Endocrinología Pediátrica"
+      },
+      "organization": "Secretaría de Salud de la Ciudad de México",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Ciudad de México",
+        "city": "Ciudad de México",
+        "area": "Azcapotzalco",
+        "district": "Azcapotzalco",
+        "address": {
+          "es": "Av. Azcapotzalco 731, Col. Azcapotzalco, Alcaldía Azcapotzalco, Ciudad de México",
+          "en": "Av. Azcapotzalco 731, Azcapotzalco, Mexico City"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "The city health ministry says this is the only paediatric endocrinology clinic at second-level care in its public network, treating children with diabetes and obesity free of charge (with nutrition support for families), plus growth, puberty, thyroid and adrenal problems. Referral and eligibility rules weren't stated."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.salud.cdmx.gob.mx/storage/app/uploads/public/644/eb5/b23/644eb5b23cc40824298604.pdf",
+          "title": "Comunicado SEDESA: Clínica de Endocrinología Pediátrica del Hospital Pediátrico Azcapotzalco (30 Apr 2023)",
+          "publisher": "Secretaría de Salud de la Ciudad de México",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No direct phone number found.",
+      "updated": "2026-11-21"
+    }
+  ]
+}

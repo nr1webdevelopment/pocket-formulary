@@ -1,0 +1,781 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "bog",
+  "providers": [
+    {
+      "id": "co-bog-fundacion-santa-fe-de-bogota",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Fundación Santa Fe de Bogotá",
+        "en": "Fundación Santa Fe de Bogotá (Santa Fe de Bogotá Foundation hospital)"
+      },
+      "organization": "Fundación Santa Fe de Bogotá",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Carrera 7 No. 117-15, Bogotá D.C.",
+          "en": "Carrera 7 No. 117-15, Bogotá D.C."
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 601 603 0303",
+          "+57 320 420 4201",
+          "+57 311 296 1151"
+        ],
+        "line": null,
+        "website": "https://fundacionsantafedebogota.com/",
+        "email": "internacional@fsfb.org.co",
+        "booking": "https://fundacionsantafedebogota.com/portalpacientes/agenda-tu-cita"
+      },
+      "hours": "International patient office channels 24/7; in person Mon–Fri 06:30–18:00, Sat 08:00–12:00.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Mental health department: child and adolescent psychiatry lists ADHD (TDAH) among the problems it treats; adult psychiatry and neuropsychology (attention, memory) are also offered. Adult ADHD assessment and prescribing are not described. Endocrinology covers type 1, type 2 and other diabetes; paediatric endocrinology (with paediatrics) covers diabetes in children. Insulin pumps, CGM and diabetes education are not mentioned on the page. +57 601 603 0303 is the main line (also WhatsApp); +57 320 420 4201 (phone) and +57 311 296 1151 (WhatsApp) are the international patient office."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://fundacionsantafedebogota.com/servicios-en-salud/especialidades/salud-mental",
+          "title": "Salud mental",
+          "publisher": "Fundación Santa Fe de Bogotá",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://fundacionsantafedebogota.com/servicios-en-salud/especialidades/endocrinologia",
+          "title": "Endocrinología",
+          "publisher": "Fundación Santa Fe de Bogotá",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://fundacionsantafedebogota.com/servicios-en-salud/paciente-internacional",
+          "title": "Paciente internacional",
+          "publisher": "Fundación Santa Fe de Bogotá",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+          "title": "List of medical facilities in Colombia (updated 8 Sep 2025)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The international patient office has a bilingual team and works with foreign insurers; the UK FCDO list says the hospital has English-speaking staff.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-hospital-universitario-san-ignacio",
+      "conditions": [
+        "hiv",
+        "adhd",
+        "diabetes"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Hospital Universitario San Ignacio (HUSI)",
+        "en": "Hospital Universitario San Ignacio (HUSI)"
+      },
+      "organization": "Pontificia Universidad Javeriana / Hospital Universitario San Ignacio",
+      "type": "private_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Carrera 7 # 40-62, Bogotá D.C.",
+          "en": "Carrera 7 # 40-62, Bogotá D.C."
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 601 5946161"
+        ],
+        "line": null,
+        "website": "https://www.husi.org.co/",
+        "email": null,
+        "booking": "https://www.husi.org.co/servicios-virtuales/gestion-de-citas"
+      },
+      "hours": "Infectious diseases unit Mon–Thu 07:00–19:00, Sat 07:00–12:00; HIV pharmacy Mon–Fri 07:00–19:00, Sat 07:00–12:00; psychiatry outpatients Mon–Fri 07:00–17:00; psychiatric emergencies 24/7.",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": false,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "HIV: the 'Siente HUSI' programme gives integrated care for people living with HIV (diagnosis, treatment follow-up, adherence support, psychosocial care) and a combined-prevention (PrEP) strategy with free antiretrovirals for people at risk. PEP isn't mentioned (go to an emergency department). ADHD: child and adult psychiatry outpatient clinics, plus the Intellectus child and adolescent centre (child psychiatry, neuropsychology, neurodevelopment and learning clinic for ages 2–18, with medication as a possible treatment); ADHD is not named on these pages. Diabetes: adult endocrinology only (over 18) with insulin pump management, diabetes nursing and nutrition consultations."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.husi.org.co/en/servicios-y-especialidades/especialidades-clinicas/infectologia",
+          "title": "Unidad de Infectología",
+          "publisher": "Hospital Universitario San Ignacio",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.husi.org.co/en/servicios-y-especialidades/especialidades-clinicas/endocrinologia",
+          "title": "Unidad de Endocrinología",
+          "publisher": "Hospital Universitario San Ignacio",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.husi.org.co/en/servicios-y-especialidades/especialidades-clinicas/psiquiatria",
+          "title": "Psiquiatría",
+          "publisher": "Hospital Universitario San Ignacio",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.husi.org.co/en/intellectus-ninos-y-adolescentes/servicios",
+          "title": "Intellectus Niños y Adolescentes: servicios",
+          "publisher": "Hospital Universitario San Ignacio",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Switchboard 594 6161 (listed without the 601 Bogotá prefix on the hospital site). Ask whether visitors without Colombian insurance can join the HIV/PrEP programme.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-lacardio-fundacion-cardioinfantil",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "LaCardio – Fundación Cardioinfantil",
+        "en": "LaCardio – Fundación Cardioinfantil"
+      },
+      "organization": "Fundación Cardioinfantil – Instituto de Cardiología",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Calle 163A # 13B-60, Bogotá D.C.",
+          "en": "Calle 163A # 13B-60, Bogotá D.C."
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 601 744 2000",
+          "01 8000 513700",
+          "+57 317 893 8441"
+        ],
+        "line": null,
+        "website": "https://lacardio.org/",
+        "email": null,
+        "booking": "https://lacardio.org/citas-y-teleconsultas/"
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "basis": "site",
+        "note": "LaCardio says it supports families facing type 1 diabetes in children; adult diabetes care, pumps and CGM aren't described on the pages used. +57 317 893 8441 is the appointments WhatsApp chatbot."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://lacardio.org/lacardiokids/blog/diabetes-tipo-1-en-ninos-sintomas-y-cuidados/",
+          "title": "Guía rápida sobre la diabetes tipo 1 en niños",
+          "publisher": "LaCardio (Fundación Cardioinfantil)",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The paediatric endocrinology service page could not be opened; confirm the diabetes service by phone.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-asociacion-colombiana-de-diabetes",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Asociación Colombiana de Diabetes",
+        "en": "Asociación Colombiana de Diabetes (Colombian Diabetes Association)"
+      },
+      "organization": "Asociación Colombiana de Diabetes",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Diagonal 39a bis # 14-78, Bogotá D.C.",
+          "en": "Diagonal 39a bis # 14-78, Bogotá D.C."
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 601 7440888",
+          "+57 316 2389714"
+        ],
+        "line": null,
+        "website": "https://asodiabetes.org",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 06:45–15:30; Sat 07:15–11:00.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "Non-profit diabetes centre (an IDF Centre of Excellence) with endocrinology, nutrition and psychology consultations, group diabetes education, a foot unit and wound clinic, eye care and a laboratory. It has a type 1 diabetes section, but care for children isn't described. +57 316 2389714 is also WhatsApp."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://asodiabetes.org",
+          "title": "Asociación Colombiana de Diabetes",
+          "publisher": "Asociación Colombiana de Diabetes",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://idf.org/our-network/centres-of-excellence/asociacion-colombiana-de-diabetes/",
+          "title": "Asociación Colombiana de Diabetes (Centre of Excellence)",
+          "publisher": "International Diabetes Federation",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The IDF says the association serves low-income people with diabetes. Ask whether private patients and visitors can book.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-hospital-universitario-nacional",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Hospital Universitario Nacional de Colombia (HUN)",
+        "en": "Hospital Universitario Nacional de Colombia (HUN)"
+      },
+      "organization": "Universidad Nacional de Colombia",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "area": "CAN (Centro Administrativo Nacional)",
+        "district": "Teusaquillo",
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.hun.edu.co/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "University hospital with an outpatient clinical endocrinology unit (also by telemedicine). Its inpatient diabetes standard covers insulin pump and flash glucose monitoring users, nursing education before discharge and endocrinology follow-up. Paediatric diabetes care isn't stated."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.hun.edu.co/sites/default/files/2025-09/Portafolio%20de%20servicios%20HUN_V7_baja.pdf",
+          "title": "Portafolio de servicios HUN (v7, 2025)",
+          "publisher": "Hospital Universitario Nacional de Colombia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.hun.edu.co/sites/default/files/2025-07/Diabetes-mellitus.pdf",
+          "title": "Estándar de atención: diabetes mellitus (2025)",
+          "publisher": "Hospital Universitario Nacional de Colombia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No street address or phone number in the sources used; the hospital is in the CAN area of Teusaquillo.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-ahf-colombia-bogota",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "AHF Colombia – Sede Bogotá",
+        "en": "AHF Colombia – Bogotá office (AIDS Healthcare Foundation)"
+      },
+      "organization": "AIDS Healthcare Foundation (AHF) Colombia",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Carrera 49 # 94-75, Bogotá D.C.",
+          "en": "Carrera 49 # 94-75, Bogotá D.C."
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 313 2580319",
+          "+57 320 767 4860"
+        ],
+        "line": null,
+        "website": "https://www.aidshealth.org/global/colombia/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "AHF says its Colombian offices offer free rapid HIV tests, rapid syphilis and hepatitis B/C tests, condoms and sexual health counselling, and that AHF provides medical care including antiretroviral treatment; it doesn't say which services are at the Bogotá office. PrEP and PEP aren't mentioned. +57 320 767 4860 is AHF Colombia's linkage-to-care line."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.aidshealth.org/global/colombia/",
+          "title": "Colombia",
+          "publisher": "AIDS Healthcare Foundation",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone before going to confirm testing hours at the Bogotá office.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-profamilia-bogota",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Profamilia – clínicas de Bogotá",
+        "en": "Profamilia – Bogotá clinics"
+      },
+      "organization": "Asociación Probienestar de la Familia Colombiana (Profamilia)",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Check the clinic list on Profamilia's website or call the national line for the nearest Bogotá clinic.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 300 912 4560",
+          "+57 318 531 0121"
+        ],
+        "line": null,
+        "website": "https://profamilia.org.co/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "Sexual and reproductive health non-profit with more than 50 clinics in Colombia. Its PrEP service requires a medical evaluation, a negative HIV test and regular follow-up tests; only oral PrEP is available in Colombia. Its PrEP page also explains PEP (30 days, start within 72 hours) but doesn't say Profamilia dispenses it. Prices aren't published. +57 318 531 0121 is the 'Chat Emilia' line."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://profamilia.org.co/en/services/pre-exposure-prophylaxis-prep/",
+          "title": "Pre-exposure prophylaxis (PrEP)",
+          "publisher": "Profamilia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://profamilia.org.co/en/services/",
+          "title": "Services",
+          "publisher": "Profamilia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Clinic addresses could not be retrieved; which Bogotá clinics offer PrEP is not confirmed.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-clinica-del-country",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Clínica del Country",
+        "en": "Clínica del Country"
+      },
+      "organization": "Administradora Country S.A.S.",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Carrera 16 No. 82-57, Bogotá D.C.",
+          "en": "Carrera 16 No. 82-57, Bogotá D.C."
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [
+          "+57 601 3905099",
+          "+57 601 3904887",
+          "+57 300 912 5057",
+          "+57 318 4524484",
+          "+57 601 5300470"
+        ],
+        "line": null,
+        "website": "https://www.clinicadelcountry.com",
+        "email": "internacional@clinicadelcountry.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "Private hospital with adult emergency (Carrera 16 building), paediatric and gynaecological emergency (Carrera 15 building), internal medicine, paediatrics and infectious diseases. Endocrinology isn't listed on the home page: use it for urgent care if your diabetes gets out of control and ask about specialist follow-up. +57 318 4524484 and +57 601 5300470 ext. 2119 are the international office numbers in the UK FCDO list."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.clinicadelcountry.com",
+          "title": "Clínica del Country",
+          "publisher": "Clínica del Country",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+          "title": "List of medical facilities in Colombia (updated 8 Sep 2025)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The UK FCDO list says some staff speak English.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-bog-psicologa-co",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "bog",
+      "name": {
+        "es": "Psicologa.co – Especialistas en Salud Mental",
+        "en": "Psicologa.co – Mental Health Specialists"
+      },
+      "organization": "Psicologa.co",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "GIA, Carrera 7c bis # 139-18, Bogotá D.C.",
+          "en": "GIA, Carrera 7c bis # 139-18, Bogotá D.C."
+        },
+        "postcode": "111121",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Bogotá D.C.",
+        "city": "Bogotá"
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.psicologa.co",
+        "email": "contacto@psicologa.co",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "Private mental health and psychiatry practice listed by the UK FCDO. ADHD assessment and prescribing are not confirmed: ask before booking."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+          "title": "List of medical facilities in Colombia (updated 8 Sep 2025)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The UK FCDO list gives the phone as '+57 601 3148131016', which looks like a mobile number (314 813 1016) with the Bogotá prefix added; confirm it before calling. It says some staff speak English.",
+      "updated": "2026-11-21"
+    }
+  ]
+}

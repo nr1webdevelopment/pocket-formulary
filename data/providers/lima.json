@@ -1,0 +1,2043 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "lim",
+  "providers": [
+    {
+      "id": "pe-lim-hospital-dos-de-mayo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Dos de Mayo National Hospital",
+        "es": "Hospital Nacional Dos de Mayo"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Cercado de Lima",
+        "address": {
+          "es": "Parque Historia de la Medicina Peruana s/n, alt. cdra. 13 de la Av. Grau, Cercado de Lima",
+          "en": "Parque Historia de la Medicina Peruana s/n, alt. cdra. 13 de la Av. Grau, Cercado de Lima"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 328 0028",
+          "+51 1 328 0068"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Bring a passport or carné de extranjería and, if possible, a medical report with your diagnosis."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.elperuano.pe/noticia/257045-nuevo-beneficio-sis-extranjeros-con-tb-o-vih-podran-afiliarse-temporalmente",
+          "title": "Nuevo beneficio SIS: extranjeros con TB o VIH podrán afiliarse temporalmente (5 Nov 2024)",
+          "publisher": "El Peruano",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-arzobispo-loayza",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Arzobispo Loayza National Hospital",
+        "es": "Hospital Nacional Arzobispo Loayza"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Cercado de Lima",
+        "address": {
+          "es": "Av. Alfonso Ugarte 848, Cercado de Lima",
+          "en": "Av. Alfonso Ugarte 848, Cercado de Lima"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 614 4646"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "diabeticFootCare": true,
+        "basis": "third_party",
+        "note": "HIV: listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Diabetes: the endocrinology service sees diabetic-foot patients in outpatients and runs a diabetic-foot prevention programme (January 2026)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://andina.pe/agencia/noticia-hospital-loayza-alerta-sobre-aumento-pie-diabetico-temporada-verano-1060529.aspx",
+          "title": "Hospital Loayza alerta sobre aumento de pie diabético en temporada de verano (24 Jan 2026)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-cayetano-heredia",
+      "conditions": [
+        "hiv",
+        "adhd"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Cayetano Heredia National Hospital",
+        "es": "Hospital Nacional Cayetano Heredia"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Martín de Porres",
+        "address": {
+          "es": "Av. Honorio Delgado 262, Urb. Ingeniería, San Martín de Porres",
+          "en": "Av. Honorio Delgado 262, Urb. Ingeniería, San Martín de Porres"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 482 0402"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "basis": "third_party",
+        "note": "HIV: listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. ADHD: a 2018 DIGEMID report records the hospital dispensing methylphenidate 10 mg; who can be assessed and waiting times are not confirmed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+          "title": "Informe técnico: metilfenidato 20 mg LP para el PNUME (2018), consumo por establecimiento",
+          "publisher": "DIGEMID / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-maria-auxiliadora",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "María Auxiliadora Hospital",
+        "es": "Hospital María Auxiliadora"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Juan de Miraflores",
+        "address": {
+          "es": "Av. Miguel Iglesias 968, San Juan de Miraflores",
+          "en": "Av. Miguel Iglesias 968, San Juan de Miraflores"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 217 1818",
+          "+51 1 619 3030",
+          "+51 1 619 3055"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Named by MINSA (2023) among the Lima Sur facilities giving free PrEP with a prevention package (counselling, condoms, HIV/syphilis/hepatitis screening). Also listed as a hospital giving antiretroviral treatment (TAR)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+          "title": "Minsa entrega gratis pastilla que reduce riesgo de contraer VIH: ¿dónde la encuentras? (2023)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-emergencias-villa-el-salvador",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Villa El Salvador Emergency Hospital",
+        "es": "Hospital de Emergencias Villa El Salvador"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Villa El Salvador",
+        "address": {
+          "es": "Cruce Av. Mariano Pastor Sevilla con Av. 200 Millas s/n, tercer sector, Villa El Salvador",
+          "en": "Cruce Av. Mariano Pastor Sevilla con Av. 200 Millas s/n, tercer sector, Villa El Salvador"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 500 7800",
+          "+51 1 500 7801"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "diabetesEducation": true,
+        "basis": "third_party",
+        "note": "HIV: named by MINSA (2023) among Lima Sur facilities giving free PrEP; also listed as giving antiretroviral treatment (TAR). Diabetes: a type 1 diabetes clinic for children and adolescents opened in May 2022 under the Changing Diabetes in Children programme (Novo Nordisk, DIRIS Lima Sur, Asociación de Diabéticos Juveniles del Perú): endocrinologists, a glucometer and strips for home monitoring, and education by the association's educators and nutritionists. Children come by referral from Lima Sur health centres or from the hospital's own clinics. A 2023 report said CDiC care is free and also listed CSMI San Genaro de Villa (Chorrillos), CSMI Juan Pablo II (Villa El Salvador) and CSMI Manuel Barreto (San Juan de Miraflores)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+          "title": "Minsa entrega gratis pastilla que reduce riesgo de contraer VIH: ¿dónde la encuentras? (2023)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://andina.pe/agencia/noticia-clinica-diabetes-tipo-1-inicia-atencion-hospital-emergencias-villa-salvador-892647.aspx",
+          "title": "Clínica de diabetes tipo 1 inicia atención en Hospital de Emergencias Villa El Salvador (11 May 2022)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://diariocorreo.pe/salud/diabetes-tipo-1-cuales-son-los-signos-de-alerta-en-ninos-y-adolescentes-insn-instituto-nacional-de-salud-del-nino-noticia/",
+          "title": "Diabetes tipo 1: signos de alerta en niños y adolescentes (INSN, 1 Mar 2023)",
+          "publisher": "Diario Correo",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-hipolito-unanue",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Hipólito Unanue National Hospital",
+        "es": "Hospital Nacional Hipólito Unanue"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "El Agustino",
+        "address": {
+          "es": "Av. César Vallejo 1390, El Agustino",
+          "en": "Av. César Vallejo 1390, El Agustino"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 362 0578",
+          "+51 1 362 7777"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Bring a passport or carné de extranjería and, if possible, a medical report with your diagnosis."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-santa-rosa",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Santa Rosa Hospital",
+        "es": "Hospital Santa Rosa"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Pueblo Libre",
+        "address": {
+          "es": "Av. Bolívar cdra. 8 s/n, Pueblo Libre",
+          "en": "Av. Bolívar cdra. 8 s/n, Pueblo Libre"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 615 8200"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Bring a passport or carné de extranjería and, if possible, a medical report with your diagnosis."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-sergio-bernales",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Sergio E. Bernales National Hospital",
+        "es": "Hospital Nacional Sergio E. Bernales"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Comas",
+        "address": {
+          "es": "Av. Túpac Amaru km 14.5, Collique, Comas",
+          "en": "Av. Túpac Amaru km 14.5, Collique, Comas"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 558 0090",
+          "+51 1 558 0186"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Bring a passport or carné de extranjería and, if possible, a medical report with your diagnosis."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-san-juan-de-lurigancho",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "San Juan de Lurigancho Hospital",
+        "es": "Hospital de San Juan de Lurigancho"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Juan de Lurigancho",
+        "address": {
+          "es": "Av. Canto Grande s/n, alt. paradero 11, San Juan de Lurigancho",
+          "en": "Av. Canto Grande s/n, alt. paradero 11, San Juan de Lurigancho"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 388 6513"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Bring a passport or carné de extranjería and, if possible, a medical report with your diagnosis."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-carlos-lanfranco-la-hoz",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Carlos Lanfranco La Hoz Hospital",
+        "es": "Hospital Carlos Lanfranco La Hoz"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Puente Piedra",
+        "address": {
+          "es": "Av. Sáenz Peña cdra. 6 s/n, Puente Piedra",
+          "en": "Av. Sáenz Peña cdra. 6 s/n, Puente Piedra"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 548 4553",
+          "+51 1 548 1989"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Listed as a Lima hospital giving antiretroviral treatment (TAR) in a guide for foreigners living with HIV. Bring a passport or carné de extranjería and, if possible, a medical report with your diagnosis."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-cerits-cmi-san-jose",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "STI Reference Centre (CERITS) at CMI San José",
+        "es": "CERITS del Centro Materno Infantil San José"
+      },
+      "organization": "Ministerio de Salud (MINSA) — DIRIS Lima Sur",
+      "type": "public_clinic",
+      "operator": "government_national",
+      "network": "DIRIS Lima Sur",
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Named by MINSA (2023) as giving free PrEP with a prevention package (counselling, condoms, lubricant, screening for HIV, syphilis and hepatitis B and C). For people without HIV and with no risk exposure in the last 72 hours. Call MINSA's line 113 (option 3) to confirm the right facility."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+          "title": "Minsa entrega gratis pastilla que reduce riesgo de contraer VIH: ¿dónde la encuentras? (2023)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-cs-san-juan-de-miraflores",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "San Juan de Miraflores Health Centre",
+        "es": "Centro de Salud San Juan de Miraflores"
+      },
+      "organization": "Ministerio de Salud (MINSA) — DIRIS Lima Sur",
+      "type": "public_clinic",
+      "operator": "government_national",
+      "network": "DIRIS Lima Sur",
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Juan de Miraflores",
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Named by MINSA (2023) as giving free PrEP with a prevention package (counselling, condoms, lubricant, screening for HIV, syphilis and hepatitis B and C). For people without HIV and with no risk exposure in the last 72 hours. Call MINSA's line 113 (option 3) to confirm the right facility."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+          "title": "Minsa entrega gratis pastilla que reduce riesgo de contraer VIH: ¿dónde la encuentras? (2023)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-cs-santiago-de-surco",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Santiago de Surco Health Centre",
+        "es": "Centro de Salud Santiago de Surco"
+      },
+      "organization": "Ministerio de Salud (MINSA) — DIRIS Lima Sur",
+      "type": "public_clinic",
+      "operator": "government_national",
+      "network": "DIRIS Lima Sur",
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Santiago de Surco",
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Named by MINSA (2023) as giving free PrEP with a prevention package (counselling, condoms, lubricant, screening for HIV, syphilis and hepatitis B and C). For people without HIV and with no risk exposure in the last 72 hours. Call MINSA's line 113 (option 3) to confirm the right facility."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+          "title": "Minsa entrega gratis pastilla que reduce riesgo de contraer VIH: ¿dónde la encuentras? (2023)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-cs-mexico",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "México Health Centre",
+        "es": "Centro de Salud México"
+      },
+      "organization": "Ministerio de Salud (MINSA) — DIRIS Lima Norte",
+      "type": "public_clinic",
+      "operator": "government_national",
+      "network": "DIRIS Lima Norte",
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Martín de Porres",
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Named by MINSA (2023) as giving free PrEP with a prevention package (counselling, condoms, lubricant, screening for HIV, syphilis and hepatitis B and C). For people without HIV and with no risk exposure in the last 72 hours. Call MINSA's line 113 (option 3) to confirm the right facility. Lima Norte information line: +51 926 636 774."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+          "title": "Minsa entrega gratis pastilla que reduce riesgo de contraer VIH: ¿dónde la encuentras? (2023)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-via-libre",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Vía Libre Specialised Health Centre",
+        "es": "Vía Libre — Centro Especializado de Salud"
+      },
+      "organization": "Asociación Vía Libre",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Cercado de Lima",
+        "address": {
+          "es": "Jr. Paraguay 478–486, Cercado de Lima",
+          "en": "Jr. Paraguay 478–486, Cercado de Lima"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 203 9900",
+          "+51 993 505 144"
+        ],
+        "line": null,
+        "website": "https://vialibre.org.pe/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 09:00–18:00 (Saturday hours unclear on the website)",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "site",
+        "note": "Long-standing HIV NGO. Its own site lists a specialised health centre for sexual and reproductive health and HIV/AIDS, a clinical laboratory, a pharmacy and HIV self-test kits; appointments in person or by teleconsultation (WhatsApp +51 993 505 144). Whether it gives ART, PrEP or PEP is not stated."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://vialibre.org.pe/",
+          "title": "Vía Libre — inicio",
+          "publisher": "Vía Libre",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.limaeasy.com/emergencies-help/supporting-institutions/via-libre",
+          "title": "Vía Libre",
+          "publisher": "Lima Easy",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Near Óvalo Bolognesi.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-ahf-peru-wellness-centre",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "AHF Peru Wellness Center Lima",
+        "es": "AHF Perú — Wellness Center Lima"
+      },
+      "organization": "AIDS Healthcare Foundation (AHF) Perú",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Miraflores",
+        "address": {
+          "es": "Av. República de Panamá 5756, Miraflores 15047",
+          "en": "Av. República de Panamá 5756, Miraflores 15047"
+        },
+        "postcode": "15047",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 960 428 950"
+        ],
+        "line": null,
+        "website": "https://ahfperu.org.pe/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "AHF Perú advertises free, confidential rapid HIV tests, free STI diagnosis and treatment, condoms and help linking to HIV treatment. A guide for foreigners with HIV lists AHF for linkage to antiretroviral treatment, psychology and support groups. PrEP and PEP are not mentioned. WhatsApp +51 960 428 950."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.aidshealth.org/global/Peru/",
+          "title": "AHF Peru",
+          "publisher": "AIDS Healthcare Foundation",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://ahfperu.org.pe/",
+          "title": "AHF Perú — inicio",
+          "publisher": "AHF Perú",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-si-da-vida",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Sí da Vida",
+        "es": "Sí da Vida"
+      },
+      "organization": "Asociación Sí da Vida",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 481 0392"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Listed in a guide for foreigners living with HIV in Peru for HIV testing, a medical office, psychological support, social activities and help linking to antiretroviral treatment."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source; call first.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-insm-honorio-delgado-hideyo-noguchi",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Honorio Delgado – Hideyo Noguchi National Institute of Mental Health (INSM)",
+        "es": "Instituto Nacional de Salud Mental \"Honorio Delgado – Hideyo Noguchi\""
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "basis": "third_party",
+        "note": "National mental health institute with separate outpatient units for children and adolescents and for adults. A 2018 DIGEMID report records it dispensing methylphenidate 10 mg. Most outpatients are SIS members, whose care and medicines are free; whether visitors can book, and ADHD-specific waiting times, are not confirmed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+          "title": "Informe técnico: metilfenidato 20 mg LP para el PNUME (2018), consumo por establecimiento",
+          "publisher": "DIGEMID / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/7870759/6632261-plan-cero-colas-2025-insm-hd-hn.pdf",
+          "title": "Plan Cero Colas 2025 — INSM HD-HN",
+          "publisher": "INSM / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source. MINSA mental health line: 113 (option 5).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-victor-larco-herrera",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Víctor Larco Herrera Hospital",
+        "es": "Hospital Víctor Larco Herrera"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Magdalena del Mar",
+        "address": {
+          "es": "Av. del Ejército 600, Magdalena del Mar",
+          "en": "Av. del Ejército 600, Magdalena del Mar"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 261 5303"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "basis": "third_party",
+        "note": "Public psychiatric hospital. Its Department of Child and Adolescent Psychiatry reported (2018) that hyperactivity and attention deficit were the leading reason for child consultations; many children are referred by their schools. The hospital is a major user of methylphenidate in the public system (DIGEMID 2018)."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://andina.pe/ingles/noticia-ninos-dificultades-para-acatar-normas-son-segunda-causa-atencion-hospital-707575.aspx",
+          "title": "Niños con dificultades para acatar normas son segunda causa de atención en hospital (23 Apr 2018)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+          "title": "Informe técnico: metilfenidato 20 mg LP para el PNUME (2018), consumo por establecimiento",
+          "publisher": "DIGEMID / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-hospital-hermilio-valdizan",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Hermilio Valdizán Hospital",
+        "es": "Hospital Hermilio Valdizán"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Ate",
+        "address": {
+          "es": "Carretera Central km 3.5, Ate",
+          "en": "Carretera Central km 3.5, Ate"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 494 2429",
+          "+51 1 211 5350"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "basis": "third_party",
+        "note": "Public psychiatric hospital. A 2018 DIGEMID report shows it as the largest user of methylphenidate 10 mg in the MINSA system. Assessment pathway and waiting times not confirmed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+          "title": "Informe técnico: metilfenidato 20 mg LP para el PNUME (2018), consumo por establecimiento",
+          "publisher": "DIGEMID / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://cdn.www.gob.pe/uploads/document/file/461322/hospitales-de-lima-lima-region-y-callao.pdf",
+          "title": "Hospitales de Lima, Lima Región y Callao (directorio, sin fecha)",
+          "publisher": "Gobierno del Perú (gob.pe)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from an undated government hospital directory; confirm before calling.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-insn-brena",
+      "conditions": [
+        "adhd",
+        "diabetes",
+        "hiv"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "National Institute of Child Health (INSN Breña)",
+        "es": "Instituto Nacional de Salud del Niño (INSN Breña)"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "Breña",
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "third_party",
+        "note": "Paediatric national institute. Diabetes: its Endocrinology and Metabolism service has run a comprehensive programme for children with diabetes since 1986. ADHD: its psychiatry service (mainly autism) dispensed methylphenidate in 2018 (DIGEMID). HIV: listed as a paediatric site giving antiretroviral treatment."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://diariocorreo.pe/salud/diabetes-tipo-1-cuales-son-los-signos-de-alerta-en-ninos-y-adolescentes-insn-instituto-nacional-de-salud-del-nino-noticia/",
+          "title": "Diabetes tipo 1: signos de alerta en niños y adolescentes (INSN, 1 Mar 2023)",
+          "publisher": "Diario Correo",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+          "title": "Informe técnico: metilfenidato 20 mg LP para el PNUME (2018), consumo por establecimiento",
+          "publisher": "DIGEMID / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://data.unhcr.org/ar/documents/download/69617",
+          "title": "La Ruta de la Salud: Guía informativa para personas extranjeras viviendo con VIH en Perú",
+          "publisher": "Mesa de Trabajo de Migración y VIH (UNHCR data portal)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://andina.pe/agencia/noticia-insn-brena-cerca-del-50-atenciones-se-brindan-son-autismo-1024465.aspx",
+          "title": "INSN Breña: cerca del 50 % de atenciones que se brindan son por autismo (2 Apr 2025)",
+          "publisher": "Agencia Andina (Editora Perú)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Children and adolescents only. Address not confirmed by an opened source.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-insn-san-borja",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "National Institute of Child Health San Borja (INSN San Borja)",
+        "es": "Instituto Nacional de Salud del Niño San Borja"
+      },
+      "organization": "Ministerio de Salud (MINSA)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Borja",
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "basis": "third_party",
+        "note": "Paediatric tertiary institute. A 2018 DIGEMID report records it dispensing methylphenidate 10 mg. Access is usually by referral; confirm."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+          "title": "Informe técnico: metilfenidato 20 mg LP para el PNUME (2018), consumo por establecimiento",
+          "publisher": "DIGEMID / MINSA",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not confirmed by an opened source.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-clinica-anglo-americana",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Clínica Anglo Americana",
+        "es": "Clínica Anglo Americana"
+      },
+      "organization": "Clínica Anglo Americana",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Isidro",
+        "address": {
+          "es": "Alfredo Salazar 350, San Isidro",
+          "en": "Alfredo Salazar 350, San Isidro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 616 8900",
+          "+51 1 616 8910"
+        ],
+        "line": null,
+        "website": "https://clinicaangloamericana.pe/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private hospital; lists endocrinology and paediatric endocrinology (also psychiatry, child and adolescent psychiatry, and infectious and tropical diseases), urgent care and a section for foreign patients. Other sites: Edificio Dr. Fleck, Av. Emilio Cavenecia 250, San Isidro; Av. La Fontana 362, La Molina. Appointments +51 1 616 8910."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.clinicaangloamericana.pe/",
+          "title": "Clínica Anglo Americana — inicio",
+          "publisher": "Clínica Anglo Americana",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "pe-lim-clinica-ricardo-palma",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "lim",
+      "name": {
+        "en": "Clínica Ricardo Palma",
+        "es": "Clínica Ricardo Palma"
+      },
+      "organization": "Clínica Ricardo Palma",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "PE",
+        "province": "Lima",
+        "city": "Lima",
+        "area": null,
+        "district": "San Isidro",
+        "address": {
+          "es": "Av. Javier Prado Este 1066, Urb. Corpac, San Isidro",
+          "en": "Av. Javier Prado Este 1066, Urb. Corpac, San Isidro"
+        },
+        "postcode": "15036",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+51 1 411 4550",
+          "+51 1 224 2224",
+          "+51 949 746 153"
+        ],
+        "line": null,
+        "website": "https://crp.com.pe/en",
+        "email": "internacional@crp.com.pe",
+        "booking": null
+      },
+      "hours": "Emergency 24/7",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "basis": "site",
+        "note": "Private hospital with 24/7 emergency care. Lists care for endocrine diseases. Its International Department (WhatsApp +51 949 746 153, internacional@crp.com.pe) arranges insurer guarantee letters for international patients while they are seen in the emergency room."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": true,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://crp.com.pe/en",
+          "title": "Clínica Ricardo Palma (English)",
+          "publisher": "Clínica Ricardo Palma",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://crl.pe/sites/default/files/documentos/2024-08/EmergenciasCRP.pdf",
+          "title": "Emergencias Clínica Ricardo Palma",
+          "publisher": "Clínica Ricardo Palma",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

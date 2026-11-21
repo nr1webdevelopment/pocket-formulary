@@ -1,0 +1,783 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "mde",
+  "providers": [
+    {
+      "id": "co-mde-hospital-pablo-tobon-uribe",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Hospital Pablo Tobón Uribe (HPTU)",
+        "en": "Hospital Pablo Tobón Uribe (HPTU)"
+      },
+      "organization": "Hospital Pablo Tobón Uribe",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": "Robledo",
+        "address": {
+          "es": "Calle 78B No. 69-240, Barrio Robledo, Medellín",
+          "en": "Calle 78B No. 69-240, Barrio Robledo, Medellín"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 445 9000",
+          "+57 604 360 4788",
+          "+57 604 445 9425",
+          "+57 604 445 9412",
+          "+57 317 401 3663"
+        ],
+        "line": null,
+        "website": "https://hptu.org/",
+        "email": "hptu@hptu.org.co",
+        "booking": null
+      },
+      "hours": "International office English support Mon–Fri 07:30–17:30.",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Infectious diseases service offers comprehensive care and management for people with HIV/AIDS and their families (book via the call centre, +57 604 360 4788). HIV testing, PrEP and PEP are not mentioned. Endocrinology is listed among adult specialties; diabetes care isn't described separately. The hospital has an emergency department. International office: +57 604 445 9425 / 445 9412, WhatsApp +57 317 401 3663, int@hptu.org.co."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://hptu.org/en/pages/infectologia",
+          "title": "Infectology",
+          "publisher": "Hospital Pablo Tobón Uribe",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hptu.org/en/pages/especialidades-adultos",
+          "title": "Adult specialties",
+          "publisher": "Hospital Pablo Tobón Uribe",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hptu.org/en/pages/oficina-internacional",
+          "title": "International office",
+          "publisher": "Hospital Pablo Tobón Uribe",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+          "title": "List of medical facilities in Colombia (updated 8 Sep 2025)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The international office has a multilingual team (most staff speak Spanish and English); planned procedures must be paid in full in advance.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-hospital-san-vicente-fundacion",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Hospital San Vicente Fundación Medellín",
+        "en": "Hospital San Vicente Fundación Medellín"
+      },
+      "organization": "San Vicente Fundación",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Adult emergency department: enter by Portería 7 (Policlínica), open 24 hours; emergency is in Bloque 14, first floor.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 448 2626",
+          "+57 604 444 1333",
+          "+57 301 597 6612"
+        ],
+        "line": null,
+        "website": "https://hospitalmedellin.sanvicentefundacion.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Endocrinology appointments Mon–Fri 08:30–12:30 and 13:00–17:00. Emergency entrance open 24 hours.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "basis": "site",
+        "note": "Adult endocrinology service treats diabetes (diagnosis with glucose tolerance tests and HbA1c) and starts insulin pumps for hard-to-control diabetes. CGM, diabetes education and foot care aren't mentioned on the page. Children are seen at the Hospital Infantil (separate record). WhatsApp +57 301 597 6612 is for patients with insurance policies, prepaid plans or paying privately."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hospitalmedellin.sanvicentefundacion.com/especialidades-y-servicios/endocrinologia-adultos",
+          "title": "Endocrinología adultos",
+          "publisher": "San Vicente Fundación",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalmedellin.sanvicentefundacion.com/mapa-medellin",
+          "title": "Ubícate en nuestro Hospital Medellín",
+          "publisher": "San Vicente Fundación",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No street address in the sources used; follow-up teleconsultations are available for existing patients.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-hospital-infantil-san-vicente-fundacion",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Hospital Infantil San Vicente Fundación",
+        "en": "Hospital Infantil San Vicente Fundación (children's hospital)"
+      },
+      "organization": "San Vicente Fundación",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Paediatric endocrinology is in Bloque 11; children's emergency (Urgencias Infantil) is in Bloque 11, basement.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 448 2626",
+          "+57 604 444 1333",
+          "+57 301 597 6612"
+        ],
+        "line": null,
+        "website": "https://hospitalmedellin.sanvicentefundacion.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Paediatric endocrinology gives comprehensive diabetes care including insulin pump therapy, and runs group and individual education workshops on type 1 diabetes. CGM isn't mentioned. Appointments: +57 604 448 2626 (option 1) or WhatsApp +57 301 597 6612 (insured, prepaid or private patients)."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hospitalmedellin.sanvicentefundacion.com/especialidades-y-servicios/pediatria/endocrinologia-pediatrica",
+          "title": "Endocrinología pediátrica",
+          "publisher": "San Vicente Fundación",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalmedellin.sanvicentefundacion.com/mapa-medellin",
+          "title": "Ubícate en nuestro Hospital Medellín",
+          "publisher": "San Vicente Fundación",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-clinica-las-americas-auna",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Clínica Las Américas Auna",
+        "en": "Clínica Las Américas Auna"
+      },
+      "organization": "Auna (Promotora Médica Las Américas)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Diagonal 75B # 2A-80/140, Medellín",
+          "en": "Diagonal 75B # 2A-80/140, Medellín"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 342 1010",
+          "+57 604 322 7900",
+          "+57 311 609 8842"
+        ],
+        "line": null,
+        "website": "https://www.lasamericas.com.co/",
+        "email": "pacientesinternacionales@lasamericas.com.co",
+        "booking": null
+      },
+      "hours": "Appointment line Mon–Fri 07:00–17:00.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Endocrinology lists diabetes among the conditions treated, with endocrinologists for adults and for children. Institutional endocrinology clinics are also held at Centro Médico Las Américas, Calle 36D sur # 27A-105, Sótano 4, C.C. City Plaza, Loma del Escobero (Mon–Fri 07:00–19:00, Sat 08:00–13:00; +57 604 345 8202). Pumps, CGM and education aren't described. International office: ext. 2470 on +57 604 342 1010, WhatsApp +57 311 609 8842."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://clinicalasamericas.lasamericas.com.co/servicios/endocrinologia",
+          "title": "Endocrinología",
+          "publisher": "Clínica Las Américas Auna",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.lasamericas.com.co/oficina-internacional/paso-a-paso/como-contactarnos",
+          "title": "Oficina Internacional: cómo contactarnos",
+          "publisher": "Clínica Las Américas Auna",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.lasamericas.com.co/oficina-internacional/eng/Services/Services",
+          "title": "International Office: Services",
+          "publisher": "Clínica Las Américas Auna",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The international office has bilingual staff, offers language assistance and handles international insurance paperwork; which languages isn't stated.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-hospital-mental-de-antioquia-homo",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "E.S.E. Hospital Mental de Antioquia María Upegui (HOMO)",
+        "en": "E.S.E. Hospital Mental de Antioquia María Upegui (HOMO)"
+      },
+      "organization": "Gobernación de Antioquia",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Calle 38 No. 55-310, Bello, Antioquia",
+          "en": "Calle 38 No. 55-310, Bello, Antioquia"
+        },
+        "postcode": null,
+        "locationNote": "In Bello, a municipality in the Medellín metropolitan area (north of the city).",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 444 8330",
+          "+57 604 520 0510"
+        ],
+        "line": null,
+        "website": "https://homo.gov.co/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Psychiatric emergency 24 hours.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Public psychiatric hospital. Neuropsychology does full evaluations for neurodevelopmental disorders including ADHD (TDAH), for children, adolescents and adults; child psychiatry is offered in outpatients and in the department's only paediatric mental health unit (ages 5–16, admitted on medical criteria). General psychiatry outpatients and telepsychiatry are also offered. Whether adults can get an ADHD diagnosis and medicine here is not stated. +57 604 520 0510 is the appointments line."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://homo.gov.co/wp-content/uploads/2026/05/PORTAFOLIO-DE-SERVICIOS-HOMO-1.pdf",
+          "title": "Portafolio de servicios HOMO (2026)",
+          "publisher": "E.S.E. Hospital Mental de Antioquia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.antioquia.gov.co/oculto-secretaria-de-salud/el-hospital-mental-de-antioquia-abrio-nueva-unidad-de-servicios-para-la-atencion-de-la-ninez-y-la-adolescencia",
+          "title": "El Hospital Mental de Antioquia abrió nueva unidad de servicios para la atención de la niñez y la adolescencia (Aug 2021)",
+          "publisher": "Gobernación de Antioquia",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Public services usually go through your EPS; ask how visitors can be seen.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-alcaldia-punto-pruebas-vih-diversidades",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Punto fijo de pruebas de VIH – Gerencia de Diversidades (Alcaldía de Medellín)",
+        "en": "Fixed HIV testing point – Gerencia de Diversidades (Medellín City Hall)"
+      },
+      "organization": "Alcaldía de Medellín – Secretaría de Salud",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "The city doesn't publish the address of this testing point. The city's Centro para la Diversidad Sexual e Identidades de Género is at Carrera 48 # 57-21 (tel. 444 44 48 or 444 41 44); ask there or on the city line.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 444 4144"
+        ],
+        "line": null,
+        "website": "https://www.medellin.gov.co/es/diversidades-sexualidades-e-identidad-de-genero/rutas-de-atencion/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Tuesdays 09:00–12:00 and 13:00–16:00 (as of July 2025).",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "Free HIV testing by the city health department, aimed mainly at men who have sex with men, trans people, sex workers and people who inject drugs (others who ask are also tested). People who test positive get psychological support and are linked to their EPS, or to Metrosalud if they are uninsured or migrants. PrEP and PEP are not mentioned."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender",
+        "sex_workers",
+        "people_who_use_drugs",
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-fortalece-la-educacion-y-atencion-en-salud-sexual-con-5-000-personas-impactadas-en-2025/",
+          "title": "La Alcaldía de Medellín fortalece la educación y atención en salud sexual (2 Jul 2025)",
+          "publisher": "Alcaldía de Medellín – Secretaría de Salud",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medellin.gov.co/es/diversidades-sexualidades-e-identidad-de-genero/rutas-de-atencion/",
+          "title": "Rutas de atención – Diversidades sexuales e identidad de género",
+          "publisher": "Alcaldía de Medellín",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "+57 604 444 4144 is the general City Hall line.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-profamilia-medellin",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Profamilia – clínicas de Medellín",
+        "en": "Profamilia – Medellín clinics"
+      },
+      "organization": "Asociación Probienestar de la Familia Colombiana (Profamilia)",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Check the clinic list on Profamilia's website or call the national line for the nearest Medellín clinic.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 300 912 4560",
+          "+57 318 531 0121"
+        ],
+        "line": null,
+        "website": "https://profamilia.org.co/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "Sexual and reproductive health non-profit with more than 50 clinics in Colombia. Its PrEP service requires a medical evaluation, a negative HIV test and regular follow-up tests; only oral PrEP is available in Colombia. Its PrEP page also explains PEP (30 days, start within 72 hours) but doesn't say Profamilia dispenses it. Prices aren't published. +57 318 531 0121 is the 'Chat Emilia' line."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://profamilia.org.co/en/services/pre-exposure-prophylaxis-prep/",
+          "title": "Pre-exposure prophylaxis (PrEP)",
+          "publisher": "Profamilia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://profamilia.org.co/en/services/",
+          "title": "Services",
+          "publisher": "Profamilia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Clinic addresses could not be retrieved; which Medellín clinics offer PrEP is not confirmed.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-hospital-general-de-medellin",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "E.S.E. Hospital General de Medellín",
+        "en": "Hospital General de Medellín"
+      },
+      "organization": "Alcaldía de Medellín",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Carrera 48 No. 32-102, Medellín",
+          "en": "Carrera 48 No. 32-102, Medellín"
+        },
+        "postcode": "050015",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 384 7300"
+        ],
+        "line": null,
+        "website": "https://www.hgm.gov.co/",
+        "email": "contacto@hgm.gov.co",
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours.",
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "City public hospital with a 24-hour emergency department. The UK FCDO lists psychiatry, paediatrics and emergency medicine. Endocrinology/diabetes clinics are not mentioned on the hospital's home page: use it for emergencies if your diabetes gets out of control and ask about specialist clinics. ADHD services are not confirmed. User office: ext. 1812/1813."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.hgm.gov.co/",
+          "title": "Hospital General de Medellín",
+          "publisher": "E.S.E. Hospital General de Medellín",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+          "title": "List of medical facilities in Colombia (updated 8 Sep 2025)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The UK FCDO list says some staff speak English.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "co-mde-clinica-medellin",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mde",
+      "name": {
+        "es": "Clínica Medellín",
+        "en": "Clínica Medellín"
+      },
+      "organization": "Clínica Medellín S.A.S.",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Calle 7 # 39-290, Medellín",
+          "en": "Calle 7 # 39-290, Medellín"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null,
+        "country": "CO",
+        "province": "Antioquia",
+        "city": "Medellín"
+      },
+      "contact": {
+        "phone": [
+          "+57 604 444 6152"
+        ],
+        "line": null,
+        "website": "https://www.clinicamedellin.com",
+        "email": "zafiro@clinicamedellin.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "third_party",
+        "note": "Private clinic listed by the UK FCDO with emergency medicine, general and internal medicine and English-speaking staff (phone ext. 350). Endocrinology isn't listed: use it for urgent care if your diabetes gets out of control and ask about specialist follow-up."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+          "title": "List of medical facilities in Colombia (updated 8 Sep 2025)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

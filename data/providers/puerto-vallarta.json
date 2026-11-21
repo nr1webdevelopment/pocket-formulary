@@ -1,0 +1,919 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "pvr",
+  "providers": [
+    {
+      "id": "mx-pvr-capasits-puerto-vallarta",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "CAPASITS Puerto Vallarta (HIV and STI outpatient centre)",
+        "es": "Centro Ambulatorio para la Prevención y Atención en SIDA e Infecciones de Transmisión Sexual (CAPASITS) Puerto Vallarta"
+      },
+      "organization": "Secretaría de Salud Jalisco (OPD Servicios de Salud Jalisco)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Villas del Real",
+        "address": {
+          "es": "Aldama 1013, Col. Villas del Real, C.P. 48290, Puerto Vallarta, Jalisco",
+          "en": "Aldama 1013, Col. Villas del Real, C.P. 48290, Puerto Vallarta, Jalisco"
+        },
+        "postcode": "48290",
+        "locationNote": "Near the Hospital Regional de Puerto Vallarta.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 299 4715"
+        ],
+        "line": null,
+        "website": null,
+        "email": "prepcapasitsvallarta@gmail.com",
+        "booking": null
+      },
+      "hours": "Monday to Friday 7 am–9 pm (reported January 2024); appointments by phone or email.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Public HIV unit: testing, treatment and free PrEP; the doctor in charge said in 2024 that none of its services cost anything. For PrEP bring proof that you have no IMSS/ISSSTE cover and your CURP and/or INE; foreign residents bring their residence card, and foreigners without one were asked for a passport, proof of address and a previous PrEP prescription. A July 2026 guide says the free federal PrEP programme needs a Mexican CURP and a Jalisco address, so short-stay visitors may not qualify. PEP not confirmed: phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": false,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://respuestavih.mx/unidad/jcssa013086/",
+          "title": "CAPASITS Puerto Vallarta",
+          "publisher": "Respuesta VIH (Proyecto Constelaciones)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://outandaboutpv.com/prep-offered-free-by-capasits/",
+          "title": "PrEP Offered Free By CAPASITS (13 Jan 2024)",
+          "publisher": "Out and About PV",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gaypv.com/blog/lifestyletrending/vallarta-gay-center-guide/",
+          "title": "Vallarta Gay+ Community Center: A Traveler's Practical Guide (Jul 2026)",
+          "publisher": "GayPV",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-vallarta-gay-community-center",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Vallarta Gay+ Community Center",
+        "es": "Vallarta Gay+ Community Center"
+      },
+      "organization": "Vallarta Gay+ Community Center",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": "Centro",
+        "district": "Centro",
+        "address": {
+          "es": "Morelos 101, Local 7, Centro, C.P. 48300, Puerto Vallarta, Jalisco",
+          "en": "Morelos 101, Local 7, Centro, C.P. 48300, Puerto Vallarta, Jalisco"
+        },
+        "postcode": "48300",
+        "locationNote": "One directory gives the unit as Local 3B.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 128 6793"
+        ],
+        "line": null,
+        "website": "https://vallartagaycc.org",
+        "email": "info@vallartagaycc.org",
+        "booking": null
+      },
+      "hours": "Monday to Friday 10 am–8 pm; Saturday 10 am–4 pm.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "LGBTQ+ community centre that welcomes visitors: free rapid HIV, syphilis and hepatitis C tests (about 15 minutes), STI testing and treatment, PrEP, PEP and DoxyPEP consultations, and bilingual mental-health support. PrEP/PEP have suggested donations (first PrEP visit about MXN 1,100, follow-up about MXN 500–550; a July 2026 guide quoted MXN 1,300 for a 30-day PEP course); no one is turned away for inability to pay. PrEP and PEP need a valid photo ID. Walk-ins welcome; appointments recommended. No insurance accepted. HIV treatment not offered here."
+      },
+      "populationFocus": [
+        "lgbtqia",
+        "msm"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": true,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "es"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://vallartagaycc.org",
+          "title": "Vallarta Gay+ Community Center",
+          "publisher": "Vallarta Gay+ Community Center",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://outandaboutpv.com/directory/vallarta-gay-community-center",
+          "title": "Vallarta Gay+ Community Center (directory)",
+          "publisher": "Out and About PV",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gaypv.com/blog/lifestyletrending/vallarta-gay-center-guide/",
+          "title": "Vallarta Gay+ Community Center: A Traveler's Practical Guide (Jul 2026)",
+          "publisher": "GayPV",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-setac",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "SETAC",
+        "es": "SETAC"
+      },
+      "organization": "SETAC",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Versalles / Zona Romántica",
+        "address": {},
+        "postcode": null,
+        "locationNote": "No street address published; in 2022 the lab worked from Colonia Versalles and the Zona Romántica.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 224 1974",
+          "+52 322 108 9066"
+        ],
+        "line": null,
+        "website": "http://www.setac.com.mx",
+        "email": "contacto@setac.com.mx",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "Long-running local HIV organisation serving the LGBT+ community and the general public. In 2022 it ran a lower-cost lab: PCR panel for up to 11 STIs, blood tests for HIV, syphilis and hepatitis, CD4 counts for people living with HIV, with medical and psychological support. The second number is WhatsApp. Information is from 2022: confirm it is still operating and what it offers (PrEP/PEP not confirmed)."
+      },
+      "populationFocus": [
+        "lgbtqia",
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://outandaboutpv.com/?p=114648",
+          "title": "SETAC Expands Lab Service (7 Oct 2022)",
+          "publisher": "Out and About PV",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-capasits-bahia-de-banderas",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "CAPASITS Bahía de Banderas (HIV and STI outpatient centre)",
+        "es": "Centro Ambulatorio para la Prevención y Atención en SIDA e Infecciones de Transmisión Sexual (CAPASITS) Bahía de Banderas"
+      },
+      "organization": "Servicios de Salud de Nayarit",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nayarit",
+        "city": "Bahía de Banderas",
+        "area": null,
+        "district": "San Vicente",
+        "address": {
+          "es": "San Vicente (Tondoroque), Municipio de Bahía de Banderas, C.P. 63735, Nayarit",
+          "en": "San Vicente (Tondoroque), Municipio de Bahía de Banderas, C.P. 63735, Nayarit"
+        },
+        "postcode": "63735",
+        "locationNote": "No street address published. Serves the Nayarit side of the bay (Nuevo Vallarta, Bucerías).",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 182 2178"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "third_party",
+        "note": "Nayarit state HIV unit on the north side of Banderas Bay; directory lists awareness, prevention, testing and treatment. PrEP and PEP not confirmed: phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://respuestavih.mx/unidad/ntssa015232/",
+          "title": "CAPASITS Bahía de Banderas",
+          "publisher": "Respuesta VIH (Proyecto Constelaciones)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-hospiten-puerto-vallarta",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Hospiten Puerto Vallarta",
+        "es": "Hospiten Puerto Vallarta"
+      },
+      "organization": "Hospiten",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Hospiten",
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Villa Las Flores (Marina Vallarta)",
+        "address": {
+          "es": "Blvd. Francisco Medina Ascencio 3970, Villa Las Flores, C.P. 48335, Puerto Vallarta, Jalisco",
+          "en": "Blvd. Francisco Medina Ascencio 3970, Villa Las Flores, C.P. 48335, Puerto Vallarta, Jalisco"
+        },
+        "postcode": "48335",
+        "locationNote": "Some local guides still list this address and phone under the name Amerimed.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 226 2080",
+          "+52 322 226 2062"
+        ],
+        "line": null,
+        "website": "https://hospiten.com/en/hospitals/hospiten-puerto-vallarta",
+        "email": "puertovallarta@hospiten.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private hospital with emergency boxes, internal medicine, paediatrics, nephrology, dietetics and nutrition, and paediatric endocrinology. Adult endocrinology is not listed and diabetes care is not described: phone to ask. Appointments: consultorios.pvr@hospiten.com or ext. 2503/2505. Has an international patient service and a programme for long-stay foreign residents."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://hospiten.com/en/hospitals/hospiten-puerto-vallarta",
+          "title": "Hospiten Puerto Vallarta",
+          "publisher": "Hospiten",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-mexico/mexico-list-of-medical-facilities-2021",
+          "title": "Mexico: list of medical facilities (2021)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.puertovallarta.net/health/hospitals-in-puerto-vallarta",
+          "title": "Hospitals in Puerto Vallarta (updated 12 Oct 2026)",
+          "publisher": "PuertoVallarta.net",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-cmq-premiere",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Hospital CMQ Premiere",
+        "es": "Hospital CMQ Premiere"
+      },
+      "organization": "Hospitales CMQ",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Hospitales CMQ",
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Vallarta Villas",
+        "address": {
+          "es": "Av. Francisco Villa 1749, Col. Vallarta Villas, Puerto Vallarta, Jalisco",
+          "en": "Av. Francisco Villa 1749, Col. Vallarta Villas, Puerto Vallarta, Jalisco"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 226 6500"
+        ],
+        "line": null,
+        "website": "https://hospitalcmq.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "24/7 emergency department.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "basis": "network",
+        "note": "CMQ's largest hospital (adult and neonatal ICU, dialysis, cath lab). CMQ internists list diabetes among the conditions they treat and see patients here. No endocrinologist is listed on the CMQ site. Accepts many travel and health insurance plans and has self-pay rates for uninsured patients. Children's diabetes care not confirmed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "es"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://hospitalcmq.com/hospital/cmq-premiere/",
+          "title": "Hospital CMQ Premiere",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/",
+          "title": "Internists in Puerto Vallarta at CMQ Hospitals",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/luz-gardenia-coronel-castaneda/",
+          "title": "Luz Gardenia Coronel Castañeda, MD (Internal Medicine)",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/?p=2725",
+          "title": "Walk-In Clinic & Urgent Care in Puerto Vallarta",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+          "title": "Krankenhausliste Mexiko (December 2025)",
+          "publisher": "Deutsche Botschaft Mexiko-Stadt (German Embassy)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-cmq-city-center",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Hospital CMQ City Center",
+        "es": "Hospital CMQ City Center"
+      },
+      "organization": "Hospitales CMQ",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Hospitales CMQ",
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Emiliano Zapata (Zona Romántica)",
+        "address": {
+          "es": "Basilio Badillo 365, Col. Emiliano Zapata, Puerto Vallarta, Jalisco",
+          "en": "Basilio Badillo 365, Col. Emiliano Zapata, Puerto Vallarta, Jalisco"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 223 1919"
+        ],
+        "line": null,
+        "website": "https://hospitalcmq.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "24/7 emergency department.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "basis": "network",
+        "note": "Central hospital in the Zona Romántica with 24/7 emergency care and pharmacy. CMQ internists list diabetes among the conditions they treat and see patients here. No endocrinologist is listed on the CMQ site. Children's diabetes care not confirmed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "es"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/",
+          "title": "Internists in Puerto Vallarta at CMQ Hospitals",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/luz-gardenia-coronel-castaneda/",
+          "title": "Luz Gardenia Coronel Castañeda, MD (Internal Medicine)",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/?p=2725",
+          "title": "Walk-In Clinic & Urgent Care in Puerto Vallarta",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+          "title": "Krankenhausliste Mexiko (December 2025)",
+          "publisher": "Deutsche Botschaft Mexiko-Stadt (German Embassy)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-cmq-riviera-nayarit",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Hospital CMQ Riviera Nayarit",
+        "es": "Hospital CMQ Riviera Nayarit"
+      },
+      "organization": "Hospitales CMQ",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Hospitales CMQ",
+      "location": {
+        "country": "MX",
+        "province": "Nayarit",
+        "city": "Bucerías (Bahía de Banderas)",
+        "area": null,
+        "district": "Bucerías",
+        "address": {
+          "es": "Av. Héroes de Nacozari 280, Bucerías, Nayarit",
+          "en": "Av. Héroes de Nacozari 280, Bucerías, Nayarit"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 329 298 0717"
+        ],
+        "line": null,
+        "website": "https://hospitalcmq.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "24/7 emergency department. Internist Dr. Luz Gardenia Coronel sees patients here Monday to Friday 9 am–3 pm.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "basis": "network",
+        "note": "CMQ hospital on the Nayarit side of the bay. An English- and Spanish-speaking internist here lists diabetes, high blood pressure and thyroid disorders among her services. No endocrinologist is listed on the CMQ site. Children's diabetes care not confirmed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "es"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/",
+          "title": "Internists in Puerto Vallarta at CMQ Hospitals",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/luz-gardenia-coronel-castaneda/",
+          "title": "Luz Gardenia Coronel Castañeda, MD (Internal Medicine)",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hospitalcmq.com/?p=2725",
+          "title": "Walk-In Clinic & Urgent Care in Puerto Vallarta",
+          "publisher": "Hospitales CMQ",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+          "title": "Krankenhausliste Mexiko (December 2025)",
+          "publisher": "Deutsche Botschaft Mexiko-Stadt (German Embassy)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-hospital-joya-marina",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Hospital Joya Marina Vallarta",
+        "es": "Hospital Joya Marina Vallarta"
+      },
+      "organization": "Hospital Joya",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Zona Hotelera Norte (Marina Vallarta)",
+        "address": {
+          "es": "Blvd. Francisco Medina Ascencio 2760, Zona Hotelera Norte, C.P. 48333, Puerto Vallarta, Jalisco",
+          "en": "Blvd. Francisco Medina Ascencio 2760, Zona Hotelera Norte, C.P. 48333, Puerto Vallarta, Jalisco"
+        },
+        "postcode": "48333",
+        "locationNote": "Same address and phone as the former Hospital San Javier Marina.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 226 1010"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "third_party",
+        "note": "Private hospital in the Marina/hotel zone (formerly listed as Hospital San Javier Marina, whose staff the UK government listed in 2021 as English-speaking). Diabetes and endocrinology services could not be confirmed: phone to ask. A sister hospital, Hospital Joya Riviera Nayarit, is in Nuevo Vallarta (Paseo de los Cocoteros esq. Paseo de las Garzas; +52 322 226 8181)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+          "title": "Krankenhausliste Mexiko (December 2025)",
+          "publisher": "Deutsche Botschaft Mexiko-Stadt (German Embassy)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-mexico/mexico-list-of-medical-facilities-2021",
+          "title": "Mexico: list of medical facilities (2021)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.doctoralia.com.mx/clinicas/hospital-san-javier-marina",
+          "title": "Hospital San Javier Marina",
+          "publisher": "Doctoralia México",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-pvr-hospital-regional",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "pvr",
+      "name": {
+        "en": "Hospital Regional de Puerto Vallarta",
+        "es": "Hospital Regional de Puerto Vallarta"
+      },
+      "organization": "Secretaría de Salud Jalisco (OPD Servicios de Salud Jalisco)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Jalisco",
+        "city": "Puerto Vallarta",
+        "area": null,
+        "district": "Villas del Real",
+        "address": {
+          "es": "Calle Noruega 580, Col. Villas del Real, Puerto Vallarta, Jalisco",
+          "en": "Calle Noruega 580, Col. Villas del Real, Puerto Vallarta, Jalisco"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 322 299 5600",
+          "+52 322 299 5601"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "third_party",
+        "note": "The state's public hospital for the coast region (Región Sanitaria VIII). Its diabetes and endocrinology services could not be confirmed: phone to ask. Local media have reported supply shortages here in the past."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+          "title": "Krankenhausliste Mexiko (December 2025)",
+          "publisher": "Deutsche Botschaft Mexiko-Stadt (German Embassy)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.vallartadaily.com/puerto-vallarta-news/regional-hospital-puerto-vallarta-lacks-needed-supplies-save-lives",
+          "title": "Regional Hospital Puerto Vallarta lacks needed supplies (1 Dec 2017)",
+          "publisher": "Vallarta Daily",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

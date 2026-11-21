@@ -1,0 +1,2252 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "bue",
+  "providers": [
+    {
+      "id": "ar-bue-fundacion-huesped",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Fundación Huésped — HIV and syphilis testing centre",
+        "es": "Fundación Huésped — Centro de testeo de VIH y sífilis"
+      },
+      "organization": "Fundación Huésped",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Chacarita",
+        "address": {
+          "es": "Av. Forest 345, C1427CEA, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Forest 345, C1427CEA, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1427CEA",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 2120-9999",
+          "0800-222-4837",
+          "+54 9 11 6468-1673"
+        ],
+        "line": null,
+        "website": "https://huesped.org.ar/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Free rapid HIV and syphilis tests (finger-prick, result in 20 minutes). Book by WhatsApp on +54 9 11 6468-1673, Monday–Friday 8:00–17:00. The site gives two different opening times (Mon–Fri 11:00–16:30, and 10:00–12:00 / 13:00–17:00), so confirm. Huésped does not list HIV treatment, PrEP or PEP prescribing at the centre; its information line (0800-222-4837) advises on where to get them and on legal access problems."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://huesped.org.ar/servicios",
+          "title": "Servicios",
+          "publisher": "Fundación Huésped",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://huesped.org.ar/informacion/vih-informacion",
+          "title": "VIH: información",
+          "publisher": "Fundación Huésped",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Argentina's best-known HIV NGO. 'Todos nuestros servicios son gratuitos.'",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-ahf-argentina",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "AHF Argentina",
+        "es": "AHF Argentina (AIDS Healthcare Foundation)"
+      },
+      "organization": "AIDS Healthcare Foundation",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "San Martín 899, C1004AAQ, Ciudad Autónoma de Buenos Aires",
+          "en": "San Martín 899, C1004AAQ, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1004AAQ",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 9 11 5885-3333"
+        ],
+        "line": null,
+        "website": "https://www.aidshealth.org/global/argentina/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "network",
+        "note": "AHF says AHF Argentina provides free medical care and HIV testing, with point-of-care viral load and CD4 tests, and that newly diagnosed people can start antiretroviral treatment the same day. Hours and PrEP not stated; phone first."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.aidshealth.org/global/argentina/",
+          "title": "Argentina",
+          "publisher": "AIDS Healthcare Foundation",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-muniz",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Francisco J. Muñiz Infectious Diseases Hospital",
+        "es": "Hospital de Infecciosas Francisco Javier Muñiz"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Uspallata 2272, Ciudad Autónoma de Buenos Aires",
+          "en": "Uspallata 2272, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4360-5700"
+        ],
+        "line": null,
+        "website": "https://buenosaires.gob.ar/hospitalmuniz",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "basis": "site",
+        "note": "The City's infectious diseases hospital. Switchboard 4360-5700: outpatients ext. 5222; infectious diseases follow-up ext. 5239; pharmacy annex that hands out HIV medication ext. 5236; emergency department direct 4360-5713; travel medicine (Medicina del Viajero) ext. 5403 / direct 4360-5703. The City testing list gives a testing number printed as '117040-9816'. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.buenosaires.gob.ar/hospitalmuniz/servicios",
+          "title": "Servicios Hospital Muñiz",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-argerich",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Cosme Argerich General Hospital",
+        "es": "Hospital General de Agudos Dr. Cosme Argerich"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "La Boca",
+        "address": {
+          "es": "Pi y Margall 750, C1155AHD, Ciudad Autónoma de Buenos Aires",
+          "en": "Pi y Margall 750, C1155AHD, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1155AHD",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4121-0700",
+          "+54 11 4121-0833",
+          "+54 11 4121-0828",
+          "+54 11 4121-0829"
+        ],
+        "line": null,
+        "website": "https://buenosaires.gob.ar/hospitalargerich",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "HIV and syphilis testing at the infectious diseases service (Infectología), 1st floor, phones 4121-0833 / 0828 / 0829. Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. The hospital is also part of the City's public diabetes network (Red de Diabetes). Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/argentina-list-of-medical-facilities/argentina-medical-facilities",
+          "title": "List of medical facilities in Argentina (updated 26 July 2023)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-ramos-mejia",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "José María Ramos Mejía General Hospital — Sexual Health Clinic",
+        "es": "Hospital General de Agudos José María Ramos Mejía — Clínica de Salud Sexual"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Balvanera",
+        "address": {
+          "es": "Urquiza 609 (planta baja), Ciudad Autónoma de Buenos Aires",
+          "en": "Urquiza 609 (planta baja), Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 9 11 3386-8530"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "Sexual health clinic (Clínica de Salud Sexual) on the ground floor offers HIV and syphilis testing; contact by WhatsApp only (+54 9 11 3386-8530). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. The hospital is also part of the City's public diabetes network. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-durand",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Carlos G. Durand General Hospital",
+        "es": "Hospital General de Agudos Carlos G. Durand"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Caballito",
+        "address": {
+          "es": "Av. Díaz Vélez 5044, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Díaz Vélez 5044, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4982-5555",
+          "+54 11 4982-5655"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "HIV/AIDS service: Monday and Tuesday 14:00–18:00, admissions at Pabellón Herrera Vega, 2nd floor (testing via Infectología y Salud Mental, J. B. Ambrosetti 743, Pab. Herrera Vega, 2nd floor, ext. 379/381). Endocrinology, nutrition, infectious diseases and paediatrics are listed specialties, and the hospital is in the City's diabetes network. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/salud/hospitales-y-establecimientos-de-salud/hospital-durand/servicios-hospital-durand",
+          "title": "Servicios Hospital Durand",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/hospitaldurand/especialidades-hospital-durand",
+          "title": "Especialidades Hospital Durand",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-alvarez",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Teodoro Álvarez General Hospital",
+        "es": "Hospital General de Agudos Dr. Teodoro Álvarez"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Flores",
+        "address": {
+          "es": "Aranguren 2701, Ciudad Autónoma de Buenos Aires",
+          "en": "Aranguren 2701, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4630-2900"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "HIV and syphilis testing at the infectious diseases service (Infectología). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. Part of the City's diabetes network. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-penna",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "José María Penna General Hospital",
+        "es": "Hospital General de Agudos Dr. José María Penna"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Parque Patricios",
+        "address": {
+          "es": "Pedro Chutro 3380, Ciudad Autónoma de Buenos Aires",
+          "en": "Pedro Chutro 3380, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": "Testing is at Almafuerte 408; the diabetes programme lists the hospital at Pedro Chutro 3380.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4911-5555",
+          "+54 11 4911-3030"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "HIV and syphilis testing at the 'Aula pre-Castells', Almafuerte 408 (phone 4911-3030 ext. 239). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. Part of the City's diabetes network. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-tornu",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Enrique Tornú General Hospital",
+        "es": "Hospital General de Agudos Enrique Tornú"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Villa Ortúzar",
+        "address": {
+          "es": "Av. Combatientes de Malvinas 3002, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Combatientes de Malvinas 3002, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": "The diabetes programme page gives the number as Combatientes de Malvinas 3062.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4521-8700",
+          "+54 11 4521-3600",
+          "+54 11 4521-4485"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "HIV and syphilis testing in consulting room 152 (Consultorio 152). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. Part of the City's diabetes network. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-cesac-11-balvanera",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Primary Health Care Centre No. 11 (Balvanera)",
+        "es": "Centro de Salud y Acción Comunitaria N° 11 (CeSAC 11) — Balvanera"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Balvanera",
+        "address": {
+          "es": "Agüero 940, Ciudad Autónoma de Buenos Aires",
+          "en": "Agüero 940, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 2821-3611"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "Neighbourhood primary care centre (Centro de Salud Nivel 1). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. Also listed in the City's diabetes network. Sexual health counselling (consejería) is offered."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2025/05/RECURSERO-SALUD-SEXUAL-INTEGRAL-CONSEJERIA-DE-SALUD-SEXUAL-INTEGRAL-FSOC-UBA-2025-final.pdf",
+          "title": "Recursero de salud sexual integral 2025",
+          "publisher": "Consejería de Salud Sexual Integral, Facultad de Ciencias Sociales (UBA)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-cesac-10-parque-patricios",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Primary Health Care Centre No. 10 (Parque Patricios)",
+        "es": "Centro de Salud y Acción Comunitaria N° 10 (CeSAC 10) — Parque Patricios"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Parque Patricios",
+        "address": {
+          "es": "Av. Amancio Alcorta 1402, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Amancio Alcorta 1402, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 2821-3610",
+          "+54 11 4304-2002"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "Neighbourhood primary care centre (Centro de Salud Nivel 1). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. Also listed in the City's diabetes network. Sexual health counselling (consejería) is offered."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2025/05/RECURSERO-SALUD-SEXUAL-INTEGRAL-CONSEJERIA-DE-SALUD-SEXUAL-INTEGRAL-FSOC-UBA-2025-final.pdf",
+          "title": "Recursero de salud sexual integral 2025",
+          "publisher": "Consejería de Salud Sexual Integral, Facultad de Ciencias Sociales (UBA)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-cesac-33-palermo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Primary Health Care Centre No. 33 (Palermo)",
+        "es": "Centro de Salud y Acción Comunitaria N° 33 (CeSAC 33) — Palermo"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Palermo",
+        "address": {
+          "es": "Av. Córdoba 5741, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Córdoba 5741, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 2821-3633",
+          "+54 11 5197-5078"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "Neighbourhood primary care centre (Centro de Salud Nivel 1). Listed by the City government as a place for free, confidential rapid HIV and syphilis tests; days and hours vary, so phone before you go. Fundación Huésped says PrEP is free in public hospitals and health centres and that public emergency departments (guardias) must give PEP free; ask here. Sexual health counselling (consejería) is offered."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-cruz-roja-saavedra",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Argentine Red Cross — Saavedra",
+        "es": "Cruz Roja Argentina — Saavedra"
+      },
+      "organization": "Cruz Roja Argentina",
+      "type": "ngo_clinic",
+      "operator": "red_cross",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Saavedra",
+        "address": {
+          "es": "Quesada 2602, Ciudad Autónoma de Buenos Aires",
+          "en": "Quesada 2602, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4544-1188",
+          "+54 11 4544-3024"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "On the City's list of community HIV and syphilis testing sites (free, confidential, with counselling). Phone for days and hours."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-cruz-roja-villa-crespo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Argentine Red Cross — Villa Crespo",
+        "es": "Cruz Roja Argentina — Villa Crespo"
+      },
+      "organization": "Cruz Roja Argentina",
+      "type": "ngo_clinic",
+      "operator": "red_cross",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Maure 3955, Ciudad Autónoma de Buenos Aires",
+          "en": "Maure 3955, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 9 11 3573-3949"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "On the City's list of community HIV and syphilis testing sites (free, confidential, with counselling). Phone for days and hours."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-vihsibles-federacion-lgbt",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "VIHsibles (Argentine LGBT Federation)",
+        "es": "VIHsibles — Federación Argentina LGBT+"
+      },
+      "organization": "Federación Argentina de Lesbianas, Gays, Bisexuales y Trans",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Av. Presidente Perón 683, piso 4, depto. A, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Presidente Perón 683, piso 4, depto. A, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 9 11 6617-7088"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "Community testing point on the City's list: free, confidential HIV and syphilis tests with counselling. Phone for days and hours."
+      },
+      "populationFocus": [
+        "lgbtqia",
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-casa-trans",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Casa Trans",
+        "es": "Casa Trans"
+      },
+      "organization": "Asociación Civil Casa Trans",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Av. Jujuy 1341, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Jujuy 1341, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 5032-6335"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "On the City's list of community testing sites: free, confidential HIV test with counselling (syphilis testing not offered here)."
+      },
+      "populationFocus": [
+        "transgender",
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-tekopora-salud-comunitaria",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Tekoporã Community Health",
+        "es": "Tekoporã Salud Comunitaria"
+      },
+      "organization": "Tekoporã Salud Comunitaria",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "San Cristóbal",
+        "address": {
+          "es": "Cochabamba 2508, Ciudad Autónoma de Buenos Aires",
+          "en": "Cochabamba 2508, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 9 11 5588-2426"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "Community testing point on the City's list: free, confidential HIV and syphilis tests with counselling. The UBA directory lists it at Cochabamba 2509 (Instagram @saludtekopora)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+          "title": "Test de VIH y sífilis y Centros de testeo",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.sociales.uba.ar/wp-content/blogs.dir/219/files/2025/05/RECURSERO-SALUD-SEXUAL-INTEGRAL-CONSEJERIA-DE-SALUD-SEXUAL-INTEGRAL-FSOC-UBA-2025-final.pdf",
+          "title": "Recursero de salud sexual integral 2025",
+          "publisher": "Consejería de Salud Sexual Integral, Facultad de Ciencias Sociales (UBA)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-ineco",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "INECO — Institute of Cognitive Neurology",
+        "es": "INECO — Instituto de Neurología Cognitiva"
+      },
+      "organization": "Fundación INECO",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Marcelo Torcuato de Alvear 1632, Ciudad Autónoma de Buenos Aires",
+          "en": "Marcelo Torcuato de Alvear 1632, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "0810-266-4203",
+          "+54 9 11 2524-6943"
+        ],
+        "line": null,
+        "website": "https://www.ineco.org.ar/",
+        "email": "info@ineco.org.ar",
+        "booking": "https://www.ineco.org.ar/turnos"
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": true,
+        "basis": "site",
+        "note": "Accelerated ADHD diagnosis programme (Programa de Diagnóstico Acelerado) for adults and for children and adolescents: neurobehavioural assessment, cognitive and executive testing and a feedback interview. Treatment combines psychiatry, neuropsychology, CBT and occupational therapy, with medication 'when indicated'; children are seen by child and adolescent psychiatrists. Book by WhatsApp (+54 9 11 2524-6943) or online. Private; fees and insurance not stated."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ineco.org.ar/novedades/tdah-comprender-el-trastorno-y-encontrar-el-abordaje-adecuado-en-cada-etapa-de-la-vida/",
+          "title": "TDAH: comprender el trastorno y encontrar el abordaje adecuado en cada etapa de la vida (3 Jun 2026)",
+          "publisher": "INECO",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.ineco.org.ar/tdah/",
+          "title": "TDAH",
+          "publisher": "INECO",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.ineco.org.ar/sedes/",
+          "title": "Sedes",
+          "publisher": "INECO",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-gutierrez",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Ricardo Gutiérrez Children's Hospital",
+        "es": "Hospital General de Niños Dr. Ricardo Gutiérrez"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Recoleta",
+        "address": {
+          "es": "Gallo 1330, Ciudad Autónoma de Buenos Aires",
+          "en": "Gallo 1330, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4962-9247",
+          "+54 11 4962-9248",
+          "+54 11 4962-9280"
+        ],
+        "line": null,
+        "website": "https://buenosaires.gob.ar/salud/hospitalgutierrez",
+        "email": null,
+        "booking": null
+      },
+      "hours": "24 hours (emergencies)",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Public children's hospital, open 24 hours, 365 days. Diabetes: 'Nutrición y Diabetes' and an Endocrinology Division are listed services, and the hospital is in the City's diabetes network. Mental health unit (Unidad de Salud Mental, Pabellón A', 3rd floor) sees children and teens aged 0–17, with outpatient psychology and psychiatry clinics; intake for information and appointments Monday–Friday 11:00–12:30 (4962-9247/9248/9280 ext. 288, saludmentalhnrg@gmail.com). ADHD is not specifically mentioned. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/salud/hospitalgutierrez/servicios-medicos",
+          "title": "Servicios médicos — Hospital Gutiérrez",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/salud/hospitalgutierrez/unidad-de-salud-mental",
+          "title": "Unidad de Salud Mental — Hospital Gutiérrez",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/salud/hospitales-y-establecimientos-de-salud/hospital-de-ninos-dr-ricardo-gutierrez",
+          "title": "Hospital de Niños Dr. Ricardo Gutiérrez",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-de-clinicas-uba",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "José de San Martín Hospital de Clínicas (University of Buenos Aires)",
+        "es": "Hospital de Clínicas \"José de San Martín\" (UBA)"
+      },
+      "organization": "Universidad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Av. Córdoba 2351, C1120AAR, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Córdoba 2351, C1120AAR, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1120AAR",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 5950-8000",
+          "+54 11 5950-8500",
+          "+54 11 5950-8484"
+        ],
+        "line": null,
+        "website": "https://www.hospitaldeclinicas.uba.ar/",
+        "email": "urgencias@hospitaldeclinicas.uba.ar",
+        "booking": "https://portal.hospitaldeclinicas.uba.ar/#/login"
+      },
+      "hours": "Emergency department 24 hours",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "University teaching hospital with 24-hour emergency care (División Urgencias, 5950-8500 / 5950-8484). Diabetology (Diabetología), Endocrinology and Nutrition divisions are listed, as are Mental Health and Child & Adolescent Mental Health (ADHD not specifically mentioned). Appointments through the hospital's online patient portal. Social work asks foreign patients for a DNI or 'precaria' at the first interview."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.hospitaldeclinicas.uba.ar/?page_id=162",
+          "title": "Pacientes",
+          "publisher": "Hospital de Clínicas — UBA",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.uba.ar/redhospitales",
+          "title": "Red de Hospitales Universitarios",
+          "publisher": "Universidad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-britanico",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "British Hospital of Buenos Aires",
+        "es": "Hospital Británico de Buenos Aires"
+      },
+      "organization": "Asociación Civil Hospital Británico de Buenos Aires",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Perdriel 74, C1280AEB, Ciudad Autónoma de Buenos Aires",
+          "en": "Perdriel 74, C1280AEB, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1280AEB",
+        "locationNote": "The UK FCDO list gives a general number of +54 11 4309-6400.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4309-6400",
+          "+54 11 4309-6899",
+          "+54 9 11 3015-9749"
+        ],
+        "line": null,
+        "website": "https://www.hospitalbritanico.org.ar/",
+        "email": "privilegehb@hbritanico.com.ar",
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private hospital with a 24-hour emergency department (Guardia 24 hs) at the central site and an Endocrinology, Metabolism, Nutrition and Diabetes service. International patients office (+54 11 4309-6899, WhatsApp +54 9 11 3015-9749, privilegehb@hbritanico.com.ar) offers priority appointments and administrative support; an English form is available but English-speaking staff isn't stated. Payment terms for visitors not stated."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://pacientesinternacionales.hospitalbritanico.org.ar/",
+          "title": "Pacientes Internacionales",
+          "publisher": "Hospital Británico",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.hospitalbritanico.org.ar/micrositio/contenido/endocrinologia-metabolismo-nutricion-y-diabetes",
+          "title": "Endocrinología, Metabolismo, Nutrición y Diabetes",
+          "publisher": "Hospital Británico",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/argentina-list-of-medical-facilities/argentina-medical-facilities",
+          "title": "List of medical facilities in Argentina (updated 26 July 2023)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-fernandez",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Juan A. Fernández General Hospital",
+        "es": "Hospital General de Agudos Juan A. Fernández"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Palermo",
+        "address": {
+          "es": "Cerviño 3356, C1425AGP, Ciudad Autónoma de Buenos Aires",
+          "en": "Cerviño 3356, C1425AGP, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1425AGP",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4808-2600",
+          "+54 11 4808-2650"
+        ],
+        "line": null,
+        "website": "https://buenosaires.gob.ar/hospitalfernandez",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Adult endocrinology is a listed specialty and the hospital is part of the City's diabetes network; adult and paediatric psychiatry are also listed. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.buenosaires.gob.ar/hospitalfernandez/especialidades",
+          "title": "Especialidades Hospital Fernández",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/argentina-list-of-medical-facilities/argentina-medical-facilities",
+          "title": "List of medical facilities in Argentina (updated 26 July 2023)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-rivadavia",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Bernardino Rivadavia General Hospital",
+        "es": "Hospital General de Agudos Bernardino Rivadavia"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Recoleta",
+        "address": {
+          "es": "Av. General Las Heras 2670, C1425ASQ, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. General Las Heras 2670, C1425ASQ, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": "C1425ASQ",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4809-2000"
+        ],
+        "line": null,
+        "website": "https://buenosaires.gob.ar/hospitalrivadavia",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "Part of the City's public diabetes network (Red de Diabetes). Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/argentina-list-of-medical-facilities/argentina-medical-facilities",
+          "title": "List of medical facilities in Argentina (updated 26 July 2023)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-elizalde",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Pedro de Elizalde Children's Hospital",
+        "es": "Hospital General de Niños Pedro de Elizalde"
+      },
+      "organization": "Ministerio de Salud del Gobierno de la Ciudad de Buenos Aires",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": "Constitución",
+        "address": {
+          "es": "Av. Montes de Oca 40, Ciudad Autónoma de Buenos Aires",
+          "en": "Av. Montes de Oca 40, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4363-2100"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "basis": "site",
+        "note": "Children's hospital in the City's public diabetes network. Since March 2025 the City charges foreigners without Argentine residence for scheduled (non-emergency) care in its public hospitals; emergencies stay free."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes",
+          "title": "Programa de Prevención y Asistencia a la Diabetes",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.buenosaires.gob.ar/salud/sexual-y-vih/consejerias-en-salud-sexual",
+          "title": "Consejerías en salud sexual",
+          "publisher": "Gobierno de la Ciudad de Buenos Aires",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "ar-bue-hospital-garrahan",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bue",
+      "name": {
+        "en": "Juan P. Garrahan Paediatric Hospital",
+        "es": "Hospital de Pediatría S.A.M.I.C. \"Prof. Dr. Juan P. Garrahan\""
+      },
+      "organization": "Hospital Garrahan (national and City government)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "AR",
+        "province": "Ciudad Autónoma de Buenos Aires",
+        "city": "Buenos Aires",
+        "area": null,
+        "district": null,
+        "address": {
+          "es": "Combate de los Pozos 1881, C1245, Ciudad Autónoma de Buenos Aires",
+          "en": "Combate de los Pozos 1881, C1245, Ciudad Autónoma de Buenos Aires"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+54 11 4122-6000"
+        ],
+        "line": null,
+        "website": "https://www.garrahan.gov.ar/",
+        "email": null,
+        "booking": "https://www.garrahan.gov.ar/turnos"
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "National tertiary paediatric hospital. Endocrinology (ext. 6225) handles medium- and high-complexity endocrine problems in children and teens referred from other centres; nutrition (ext. 6247) and mental health (ext. 6262/6263) services also listed. Diabetes clinic not separately described. Appointments online or by referral. Patient entrance Pichincha 1890."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.garrahan.gov.ar/equipos-y-especialidades/servicios",
+          "title": "Servicios",
+          "publisher": "Hospital Garrahan",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

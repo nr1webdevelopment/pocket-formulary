@@ -1,0 +1,999 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "mty",
+  "providers": [
+    {
+      "id": "mx-mty-capasits-monterrey",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "CAPASITS Monterrey (HIV and STI outpatient centre)",
+        "es": "Centro Ambulatorio para la Prevención y Atención en SIDA e Infecciones de Transmisión Sexual (CAPASITS) Monterrey"
+      },
+      "organization": "Secretaría de Salud de Nuevo León (Servicios de Salud de Nuevo León)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "Colonia Industrial",
+        "address": {
+          "es": "Calle Miguel Barragán S/N, entre Miguel Nieto y Lima, Col. Industrial, C.P. 64440, Monterrey, N.L.",
+          "en": "Calle Miguel Barragán S/N, entre Miguel Nieto y Lima, Col. Industrial, C.P. 64440, Monterrey, N.L."
+        },
+        "postcode": "64440",
+        "locationNote": "The 2021 contact list gives postcode 65650; the 2025 directory gives 64440.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 8374 4773"
+        ],
+        "line": null,
+        "website": null,
+        "email": "contacto@ssnl.gob.mx",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "The state's HIV outpatient centre. It provides antiretroviral treatment to people with HIV who have no social security cover (IMSS, ISSSTE etc.); the state said it was treating 4,189 people through CAPASITS in late 2024. Directory lists awareness, prevention, testing and treatment. PrEP and PEP are not confirmed for this unit: ask by phone. The email is the state health department's general contact address."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://respuestavih.mx/unidad/nlssa014855/",
+          "title": "CAPASITS Monterrey",
+          "publisher": "Respuesta VIH (Proyecto Constelaciones)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.cedhnl.org.mx/bs/secciones/publicaciones/cartillas/Cartilla-VIH-2022.pdf",
+          "title": "Cartilla de derechos de las personas con VIH (2022, contacts from 2021 edition)",
+          "publisher": "Comisión Estatal de Derechos Humanos de Nuevo León (CEDHNL)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Salud/Noticias/20241201_03_salud_dia_sida.docx",
+          "title": "Día Mundial del Sida: comunicado de la Secretaría de Salud (1 Dec 2024)",
+          "publisher": "Gobierno del Estado de Nuevo León, Secretaría de Salud",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-coesida-nuevo-leon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "State Council for AIDS Prevention and Control of Nuevo León (Coesida)",
+        "es": "Consejo Estatal para la Prevención y el Control del Sida (Coesida) de Nuevo León"
+      },
+      "organization": "Secretaría de Salud de Nuevo León",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "Centro",
+        "address": {
+          "es": "Juan Zuazua 250, Interior 4, Centro, C.P. 64000, Monterrey, N.L.",
+          "en": "Juan Zuazua 250, Interior 4, Centro, C.P. 64000, Monterrey, N.L."
+        },
+        "postcode": "64000",
+        "locationNote": "Office address and phones come from a 2021 contact list; confirm before going.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 8047 0380",
+          "+52 81 8340 1155"
+        ],
+        "line": null,
+        "website": null,
+        "email": "contacto@ssnl.gob.mx",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "State HIV programme. In June 2026 Coesida offered free, confidential rapid tests for HIV, syphilis and hepatitis C (results in about 20 minutes) at World Cup events, and an official urged anyone with a risky exposure (sex without a condom, a broken condom) to come to Coesida's facilities for PrEP or PEP. PEP must start within 72 hours. Coesida said it provides antiretroviral treatment to about 5,000 people in the state (through CAPASITS)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.publimetro.com.mx/nuevo-leon/2026/06/14/coesida-entregara-200-mil-preservativos-y-aplicara-pruebas-de-vih-durante-el-mundial/",
+          "title": "Coesida entregará 200 mil preservativos y aplicará pruebas de VIH durante el Mundial (14 Jun 2026)",
+          "publisher": "Publimetro Nuevo León",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://vanguardia.com.mx/noticias/mexico/salud-nuevo-leon-repartira-200-mil-condones-durante-el-mundial-en-monterrey-NA21471873",
+          "title": "Salud Nuevo León repartirá 200 mil condones durante el Mundial en Monterrey (17 Jun 2026)",
+          "publisher": "Vanguardia",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.cedhnl.org.mx/bs/secciones/publicaciones/cartillas/Cartilla-VIH-2022.pdf",
+          "title": "Cartilla de derechos de las personas con VIH (2022, contacts from 2021 edition)",
+          "publisher": "Comisión Estatal de Derechos Humanos de Nuevo León (CEDHNL)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-acodemis",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "Acción Colectiva por los Derechos de las Minorías Sexuales (ACODEMIS)",
+        "es": "Acción Colectiva por los Derechos de las Minorías Sexuales A.C. (ACODEMIS)"
+      },
+      "organization": "Acción Colectiva por los Derechos de las Minorías Sexuales A.C.",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "Centro",
+        "address": {
+          "es": "Isaac Garza 1443 Ote., entre Julián Villarreal y Álvaro Obregón, Centro, C.P. 64000, Monterrey, N.L.",
+          "en": "Isaac Garza 1443 Ote., entre Julián Villarreal y Álvaro Obregón, Centro, C.P. 64000, Monterrey, N.L."
+        },
+        "postcode": "64000",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 1903 3077",
+          "+52 81 8345 1104"
+        ],
+        "line": null,
+        "website": "http://www.acodemis.org",
+        "email": "acodemis1@gmail.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Civil-society organisation (20+ years) for key populations: rapid tests, condoms, lubricant and PrEP distribution, harm reduction, counselling, legal advice and referral/linkage to HIV treatment services. PEP not mentioned. The second phone and the email come from a 2021 list."
+      },
+      "populationFocus": [
+        "lgbtqia",
+        "msm"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://respuestavih.mx/unidad/accion-colectiva-por-los-derechos-de-las-minorias-sexuales-a-c/",
+          "title": "Acción Colectiva por los Derechos de las Minorías Sexuales A.C.",
+          "publisher": "Respuesta VIH (Proyecto Constelaciones)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.cedhnl.org.mx/bs/secciones/publicaciones/cartillas/Cartilla-VIH-2022.pdf",
+          "title": "Cartilla de derechos de las personas con VIH (2022, contacts from 2021 edition)",
+          "publisher": "Comisión Estatal de Derechos Humanos de Nuevo León (CEDHNL)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-imss-hgzmf-2",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "IMSS General Hospital with Family Medicine No. 2, Monterrey",
+        "es": "Hospital General de Zona con Medicina Familiar No. 2 (IMSS) Monterrey"
+      },
+      "organization": "Instituto Mexicano del Seguro Social (IMSS)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "Centro",
+        "address": {
+          "es": "Av. Constitución y Profesor G. Torres S/N, Centro, C.P. 64010, Monterrey, N.L.",
+          "en": "Av. Constitución y Profesor G. Torres S/N, Centro, C.P. 64010, Monterrey, N.L."
+        },
+        "postcode": "64010",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": "enlace.prep@imss.gob.mx",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Listed as an IMSS PrEP unit with HIV testing (directory updated November 2026). IMSS PrEP is for people insured with IMSS (derechohabientes): ask your family doctor or the Medicina Preventiva module at your assigned unit; you need a negative HIV test and a clinical assessment. IMSS PrEP chatbot (VIHRTUAL): +52 55 5497 8251; enlace.prep@imss.gob.mx. PEP and treatment were not confirmed here. No phone for the unit was found; the email is IMSS's national PrEP enquiries address."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://respuestavih.mx/unidad/nlims000373/",
+          "title": "IMSS General Hospital with Family Medicine No. 2, Monterrey",
+          "publisher": "Respuesta VIH (Proyecto Constelaciones)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.imss.gob.mx/node/101410",
+          "title": "PrEP - Prevención de transmisión por VIH",
+          "publisher": "Instituto Mexicano del Seguro Social (IMSS)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.posta.com.mx/nuevo-leon/imss-nuevo-leon-amplia-acceso-al-prep-para-prevenir-el-vih/vl2002856",
+          "title": "IMSS Nuevo León, ¿cuáles son los requisitos para acceder al PrEP? (19 Feb 2025)",
+          "publisher": "Posta",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-imss-hgzmf-6",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "IMSS General Hospital with Family Medicine No. 6, San Nicolás de los Garza",
+        "es": "Hospital General de Zona con Medicina Familiar No. 6 (IMSS) San Nicolás de los Garza"
+      },
+      "organization": "Instituto Mexicano del Seguro Social (IMSS)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "San Nicolás de los Garza",
+        "area": null,
+        "district": "Iturbide",
+        "address": {
+          "es": "Calle Benito Juárez s/n, Col. Iturbide, C.P. 66460, San Nicolás de los Garza, N.L.",
+          "en": "Calle Benito Juárez s/n, Col. Iturbide, C.P. 66460, San Nicolás de los Garza, N.L."
+        },
+        "postcode": "66460",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": "enlace.prep@imss.gob.mx",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "third_party",
+        "note": "Listed as an IMSS PrEP unit with HIV testing (directory updated November 2026). IMSS PrEP is for people insured with IMSS (derechohabientes): ask your family doctor or the Medicina Preventiva module at your assigned unit; you need a negative HIV test and a clinical assessment. IMSS PrEP chatbot (VIHRTUAL): +52 55 5497 8251; enlace.prep@imss.gob.mx. PEP and treatment were not confirmed here. No phone for the unit was found; the email is IMSS's national PrEP enquiries address."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://respuestavih.mx/unidad/nlims000525/",
+          "title": "IMSS General Hospital with Family Medicine No. 6, San Nicolás de los Garza",
+          "publisher": "Respuesta VIH (Proyecto Constelaciones)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.imss.gob.mx/node/101410",
+          "title": "PrEP - Prevención de transmisión por VIH",
+          "publisher": "Instituto Mexicano del Seguro Social (IMSS)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.posta.com.mx/nuevo-leon/imss-nuevo-leon-amplia-acceso-al-prep-para-prevenir-el-vih/vl2002856",
+          "title": "IMSS Nuevo León, ¿cuáles son los requisitos para acceder al PrEP? (19 Feb 2025)",
+          "publisher": "Posta",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-hu-psiquiatria",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "University Hospital Dr. José Eleuterio González — Department of Psychiatry (UANL)",
+        "es": "Departamento de Psiquiatría del Hospital Universitario «Dr. José Eleuterio González» (UANL)"
+      },
+      "organization": "Universidad Autónoma de Nuevo León (UANL), Facultad de Medicina y Hospital Universitario",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "Mitras Centro",
+        "address": {
+          "es": "Av. Francisco I. Madero Pte. y Av. Gonzalitos s/n, Col. Mitras Centro, C.P. 64460, Monterrey, N.L.",
+          "en": "Av. Francisco I. Madero Pte. y Av. Gonzalitos s/n, Col. Mitras Centro, C.P. 64460, Monterrey, N.L."
+        },
+        "postcode": "64460",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 8348 0585",
+          "+52 81 8348 0586",
+          "+52 81 8347 6147"
+        ],
+        "line": null,
+        "website": "https://www.medicina.uanl.mx/psiquiatria/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "First visit (preconsulta) Monday to Friday, two shifts 7–9 am and 9–11 am, by appointment only (it takes about 2 hours; arrive on time). Secretaries answer the phone Monday to Friday 7 am–6 pm (ext. 221 and 227).",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "University hospital psychiatry department with outpatient clinic, community clinic, inpatient care and psychiatric emergencies. It trains child and adolescent psychiatrists, but its website does not describe an ADHD clinic or say whether it assesses ADHD in children or adults: phone to ask. New patients start with a pre-consultation that must be booked by phone."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": false,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.medicina.uanl.mx/psiquiatria/?page_id=385",
+          "title": "Información para pacientes",
+          "publisher": "Departamento de Psiquiatría, Hospital Universitario UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicina.uanl.mx/psiquiatria/?page_id=6",
+          "title": "Contacto",
+          "publisher": "Departamento de Psiquiatría, Hospital Universitario UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicina.uanl.mx/psiquiatria/?page_id=19",
+          "title": "Asistencia",
+          "publisher": "Departamento de Psiquiatría, Hospital Universitario UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicina.uanl.mx/psiquiatria/?page_id=28",
+          "title": "Convocatoria (posgrados, incl. Psiquiatría Infantil y de la Adolescencia)",
+          "publisher": "Departamento de Psiquiatría, Hospital Universitario UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-hu-endocrinologia",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "University Hospital Dr. José Eleuterio González — Endocrinology and diabetes (UANL)",
+        "es": "Hospital Universitario «Dr. José Eleuterio González» — Servicio de Endocrinología (UANL)"
+      },
+      "organization": "Universidad Autónoma de Nuevo León (UANL), Facultad de Medicina y Hospital Universitario",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "Mitras Centro",
+        "address": {
+          "es": "Av. Francisco I. Madero y Av. Gonzalitos s/n, Col. Mitras Centro, C.P. 64460, Monterrey, N.L.",
+          "en": "Av. Francisco I. Madero y Av. Gonzalitos s/n, Col. Mitras Centro, C.P. 64460, Monterrey, N.L."
+        },
+        "postcode": "64460",
+        "locationNote": "Adult endocrinology: 1st floor, Outpatient Building 1 (Edificio de Consulta Externa 1). Paediatric endocrinology: Centro Regional de Especialidades Pediátricas, consulting room 14. Family-medicine diabetes assessment: consulting room 26.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 8123 1241",
+          "+52 81 8348 7871",
+          "+52 81 8346 7605",
+          "+52 81 8347 5321",
+          "+52 81 8333 3619"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Endocrinology office 8 am–4 pm. Paediatric endocrinology clinic Tuesday and Wednesday 10 am–12 noon.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "University teaching hospital. The endocrinology department (ISO 9001-certified service) and the family medicine department assess people with suspected diabetes. Paediatric endocrinology (thyroid, growth, puberty and hormone disorders; obesity clinic) charges 310 pesos per visit, with reductions through social work for people who cannot pay; the hospital's pages do not mention childhood diabetes, so phone first. Phones: endocrinology office 8123 1241 / 8348 7871; paediatric endocrinology 8346 7605 / 8347 5321; family medicine 8333 3619."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.medicina.uanl.mx/en/departamentos/endocrinologia/",
+          "title": "Endocrinology (department directory)",
+          "publisher": "Facultad de Medicina, UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicina.uanl.mx/pediatria/?page_id=660",
+          "title": "Clínica y/o servicio de endocrinología pediátrica",
+          "publisher": "Departamento de Pediatría, Hospital Universitario UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicina.uanl.mx/hu/2013/11/04/diabetes-mellitus/",
+          "title": "Diabetes Mellitus",
+          "publisher": "Hospital Universitario Dr. José Eleuterio González",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medicina.uanl.mx/en/?p=54",
+          "title": "School of Medicine and University Hospital",
+          "publisher": "Facultad de Medicina, UANL",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-tecsalud-zambrano-hellion",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "Hospital Zambrano Hellion (TecSalud)",
+        "es": "Hospital Zambrano Hellion (TecSalud)"
+      },
+      "organization": "TecSalud (Tecnológico de Monterrey)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "San Pedro Garza García",
+        "area": null,
+        "district": "Real San Agustín",
+        "address": {
+          "es": "Av. Batallón de San Patricio 112, Col. Real San Agustín, C.P. 66260, San Pedro Garza García, N.L.",
+          "en": "Av. Batallón de San Patricio 112, Col. Real San Agustín, C.P. 66260, San Pedro Garza García, N.L."
+        },
+        "postcode": "66260",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 8888 0000",
+          "+52 81 8888 0911",
+          "+52 81 8888 0500"
+        ],
+        "line": null,
+        "website": "https://www.tecsalud.mx/ubicaciones/hospital-zambrano-hellion",
+        "email": null,
+        "booking": null
+      },
+      "hours": "24-hour emergency department (switchboard ext. 2788); 24/7 medical advice line 81 8888 0911.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private teaching hospital. The neurology institute runs a neurodevelopmental disorders clinic (autism, cerebral palsy, ADHD) and a child psychiatry (paidopsiquiatría) clinic as well as general psychiatry; book neurology appointments on 81 8888 0500. Adult ADHD assessment and prescribing are not stated: ask. Endocrinologists here treat diabetes (Instituto de Salud Digestiva, 12th floor, ext. 5779) and a paediatric endocrinologist treats diabetes mellitus in children (Instituto de Pediatría, 7th floor, ext. 5506/5507)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.tecsalud.mx/neurologia",
+          "title": "Neurología",
+          "publisher": "TecSalud",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.tecsalud.mx/urgencias",
+          "title": "Urgencias 24 horas",
+          "publisher": "TecSalud",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.tecsalud.mx/medicos/dr-leonardo-guadalupe-mancillas-adame",
+          "title": "Dr. Leonardo Guadalupe Mancillas Adame (Endocrinología)",
+          "publisher": "TecSalud",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.tecsalud.mx/medicos/oscar-flores-caloca",
+          "title": "Dr. Oscar Flores Caloca (Endocrinología pediátrica)",
+          "publisher": "TecSalud",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-mexico/mexico-list-of-medical-facilities-2021",
+          "title": "Mexico: list of medical facilities (2021)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The UK government's 2021 list of medical facilities says staff speak English, and TecSalud has a section for foreign and international patients.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-clinica-orbita",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "Clínica Órbita (child neurodevelopment clinic)",
+        "es": "Clínica Órbita (neurodesarrollo infantil)"
+      },
+      "organization": "Clínica Órbita, with TecSalud primary care clinics",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "San Pedro Garza García",
+        "area": null,
+        "district": "Valle del Campestre",
+        "address": {
+          "es": "Av. Manuel Gómez Morín 300, local 1120-E, Col. Valle del Campestre, San Pedro Garza García, N.L.",
+          "en": "Av. Manuel Gómez Morín 300, local 1120-E, Col. Valle del Campestre, San Pedro Garza García, N.L."
+        },
+        "postcode": null,
+        "locationNote": "Inside TecSalud's Clínica de Atención Primaria Gómez Morín.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "Opened July 2025 for children and young people aged 0–21. ADHD is among the main conditions it sees: developmental and behavioural paediatrics, diagnostic testing, clinical psychology, neuropsychology and speech therapy; child and adolescent psychiatry and paediatric neurology were planned for later. Prescribing not confirmed. Fees not published."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://playersoflife.com/monterrey/centro-neurodesarrollo-infantil-nuevo-leon/",
+          "title": "Inauguran en San Pedro clínica especializada en neurodesarrollo infantil (30 Jun 2025)",
+          "publisher": "Players of Life Monterrey",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-imss-umae-25",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "IMSS Specialty Hospital No. 25 (UMAE 25), Monterrey",
+        "es": "UMAE Hospital de Especialidades No. 25 (IMSS) Monterrey"
+      },
+      "organization": "Instituto Mexicano del Seguro Social (IMSS)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "cgm": true,
+        "basis": "third_party",
+        "note": "Runs the PediatrIMSS 'Viviendo con diabetes' programme for children with type 1 diabetes (paediatric endocrinology, psychology, nutrition, social work and nursing; about 15–20 patients a month) and in 2024 began fitting glucose sensors. IMSS hospitals serve people insured with IMSS; referral is through the family-medicine unit."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.posta.com.mx/nuevoleon/ninos-diabeticos-estrenan-dispositivo-para-monitoreo-de-glucosa-en-imss/vl1614562",
+          "title": "Niños diabéticos estrenan dispositivo para monitoreo de glucosa en IMSS (17 Sep 2024)",
+          "publisher": "Posta",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "mx-mty-christus-muguerza-conchita",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "mty",
+      "name": {
+        "en": "CHRISTUS MUGUERZA Hospital Conchita",
+        "es": "CHRISTUS MUGUERZA Hospital Conchita"
+      },
+      "organization": "CHRISTUS MUGUERZA",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "CHRISTUS MUGUERZA",
+      "location": {
+        "country": "MX",
+        "province": "Nuevo León",
+        "city": "Monterrey",
+        "area": null,
+        "district": "María Luisa",
+        "address": {
+          "es": "Av. 15 de Mayo 1822, Col. María Luisa, C.P. 64040, Monterrey, N.L.",
+          "en": "Av. 15 de Mayo 1822, Col. María Luisa, C.P. 64040, Monterrey, N.L."
+        },
+        "postcode": "64040",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+52 81 8122 8157",
+          "+52 81 8122 8122"
+        ],
+        "line": null,
+        "website": "https://www.christusmuguerza.com.mx/hospital-conchita/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "third_party",
+        "note": "Private general hospital in central Monterrey listed by the UK government (2021) as having English-speaking staff. Its endocrinology and diabetes services could not be confirmed from the hospital's site: phone to ask. CHRISTUS MUGUERZA also runs Hospital Alta Especialidad, Sur, Vidriera, San Nicolás and Clínica San Pedro in the metro area."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-mexico/mexico-list-of-medical-facilities-2021",
+          "title": "Mexico: list of medical facilities (2021)",
+          "publisher": "UK Foreign, Commonwealth & Development Office",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://acercade.christusmuguerza.com.mx/",
+          "title": "Acerca de CHRISTUS MUGUERZA",
+          "publisher": "CHRISTUS MUGUERZA",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}
