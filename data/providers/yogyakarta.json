@@ -1,0 +1,1588 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "jog",
+  "providers": [
+    {
+      "id": "id-jog-sardjito-edelweis-hiv-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RSUP Dr. Sardjito — Edelweis Clinic (Poliklinik Edelweis, HIV care)"
+      },
+      "organization": "RSUP Dr. Sardjito (Ministry of Health central general hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Sleman",
+        "area": "Sekip / Sinduadi",
+        "district": "Mlati",
+        "address": {
+          "en": "Jalan Kesehatan No. 1, Sendowo, Sinduadi, Mlati, Sleman, D.I. Yogyakarta 55284"
+        },
+        "postcode": "55284",
+        "locationNote": "Main public referral hospital for DIY and southern Central Java and the main teaching hospital of Universitas Gadjah Mada (UGM), just north of Yogyakarta city centre.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 705 (contact centre)",
+          "+62 274 583613 (emergency / PSC)",
+          "+62 821 2722 1303 (WhatsApp hotline)"
+        ],
+        "line": null,
+        "website": "https://sardjito.go.id/",
+        "email": null,
+        "booking": "https://pendaftaran.sardjito.go.id/"
+      },
+      "hours": "Outpatient: Mon–Fri registration 07:30–14:00, service 08:00–16:00 WIB; Sat registration 07:00–12:00, service 08:00–14:00 WIB; closed Sundays and public holidays. Emergency department (IGD) 24 hours.",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "The hospital's outpatient list includes the Edelweis clinic (3rd floor) and a dermatology and venereology (Kulit Kelamin) clinic. A 2015 UGM news report describes Poli Edelweis as Sardjito's HIV clinic, with about 1,700 cases and 630 people on antiretroviral therapy at the time; ARVs are free from the government. Testing, PrEP and PEP aren't described on the hospital's pages; for PEP out of hours go to the 24-hour emergency department (IGD)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://sardjito.go.id/rawat-jalan/",
+          "title": "Rawat Jalan (outpatient clinics, hours, registration)",
+          "publisher": "RSUP Dr. Sardjito",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://ugm.ac.id/?p=23275",
+          "title": "News on HIV care in DIY: nine services treat people with HIV (2 Dec 2015)",
+          "publisher": "Universitas Gadjah Mada",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://sardjito.go.id/",
+          "title": "Home (contact, services, emergency)",
+          "publisher": "RSUP Dr. Sardjito",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. General (self-paying) patients register with an ID document; executive clinics Amarta (WhatsApp +62 813 2691 0246) and Alamanda (WhatsApp +62 821 8167 474) offer paid appointments.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-sardjito-child-growth-development",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RSUP Dr. Sardjito — Child Growth and Development Unit (Instalasi Tumbuh Kembang Anak)"
+      },
+      "organization": "RSUP Dr. Sardjito (Ministry of Health central general hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Sleman",
+        "area": "Sekip / Sinduadi",
+        "district": "Mlati",
+        "address": {
+          "en": "Jalan Kesehatan No. 1, Sendowo, Sinduadi, Mlati, Sleman, D.I. Yogyakarta 55284"
+        },
+        "postcode": "55284",
+        "locationNote": "Main public referral hospital for DIY and southern Central Java and the main teaching hospital of Universitas Gadjah Mada (UGM), just north of Yogyakarta city centre.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 705 (contact centre)",
+          "+62 274 583613 (emergency / PSC)",
+          "+62 821 2722 1303 (WhatsApp hotline)"
+        ],
+        "line": null,
+        "website": "https://sardjito.go.id/",
+        "email": null,
+        "booking": "https://pendaftaran.sardjito.go.id/"
+      },
+      "hours": "Outpatient: Mon–Fri registration 07:30–14:00, service 08:00–16:00 WIB; Sat registration 07:00–12:00, service 08:00–14:00 WIB; closed Sundays and public holidays. Emergency department (IGD) 24 hours.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "basis": "third_party",
+        "note": "A 2017 UGM pharmacy study reviewed children with ADHD treated at Sardjito's Instalasi Tumbuh Kembang Anak in 2014; stimulants were the most used medicines, with methylphenidate given to 55% of the sample. The hospital's current outpatient page doesn't name this unit, so ask at registration. Adults: the hospital lists a mental health (Kesehatan Jiwa) clinic, but adult ADHD assessment isn't stated. Public hospitals usually need a referral letter for insured patients; self-paying patients register with ID."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/708621",
+          "title": "Evaluasi penggunaan obat pada terapi anak ADHD di RSUP Dr. Sardjito Yogyakarta (Pramudita, 2017)",
+          "publisher": "Universitas Gadjah Mada (ETD repository)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://sardjito.go.id/rawat-jalan/",
+          "title": "Rawat Jalan (outpatient clinics, hours, registration)",
+          "publisher": "RSUP Dr. Sardjito",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://sardjito.go.id/",
+          "title": "Home (contact, services, emergency)",
+          "publisher": "RSUP Dr. Sardjito",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. General (self-paying) patients register with an ID document; executive clinics Amarta (WhatsApp +62 813 2691 0246) and Alamanda (WhatsApp +62 821 8167 474) offer paid appointments.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-sardjito-endocrine-clinic",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RSUP Dr. Sardjito — Endocrine Clinic (Poliklinik Endokrin)"
+      },
+      "organization": "RSUP Dr. Sardjito (Ministry of Health central general hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Sleman",
+        "area": "Sekip / Sinduadi",
+        "district": "Mlati",
+        "address": {
+          "en": "Jalan Kesehatan No. 1, Sendowo, Sinduadi, Mlati, Sleman, D.I. Yogyakarta 55284"
+        },
+        "postcode": "55284",
+        "locationNote": "Main public referral hospital for DIY and southern Central Java and the main teaching hospital of Universitas Gadjah Mada (UGM), just north of Yogyakarta city centre.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 705 (contact centre)",
+          "+62 274 583613 (emergency / PSC)",
+          "+62 821 2722 1303 (WhatsApp hotline)"
+        ],
+        "line": null,
+        "website": "https://sardjito.go.id/",
+        "email": null,
+        "booking": "https://pendaftaran.sardjito.go.id/"
+      },
+      "hours": "Outpatient: Mon–Fri registration 07:30–14:00, service 08:00–16:00 WIB; Sat registration 07:00–12:00, service 08:00–14:00 WIB; closed Sundays and public holidays. Emergency department (IGD) 24 hours.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "The outpatient list shows internal medicine and endocrine clinics (4th floor); the endocrine clinic's description includes foot care (perawatan kaki). The hospital publishes patient education on injecting insulin and on diabetic neuropathy. Children: UGM paediatric case reports (2022–2023) describe children and teens with type 1 diabetes treated at Sardjito, including an endocrinology outpatient clinic. Pumps and CGM aren't mentioned. For very high or low blood sugar use the 24-hour emergency department."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://sardjito.go.id/rawat-jalan/",
+          "title": "Rawat Jalan (outpatient clinics, hours, registration)",
+          "publisher": "RSUP Dr. Sardjito",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://sardjito.go.id/",
+          "title": "Home (contact, services, emergency)",
+          "publisher": "RSUP Dr. Sardjito",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/1317623",
+          "title": "Kasus panjang: luaran remaja dengan diabetes mellitus tipe 1 (Syahputra, 2023)",
+          "publisher": "Universitas Gadjah Mada (ETD repository)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.indonesia.travel/hk-en/destination/java/yogyakarta/rsup-sardjito-yogyakarta",
+          "title": "RSUP Sardjito Yogyakarta",
+          "publisher": "Ministry of Tourism (Indonesia.travel)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. General (self-paying) patients register with an ID document; executive clinics Amarta (WhatsApp +62 813 2691 0246) and Alamanda (WhatsApp +62 821 8167 474) offer paid appointments.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-rsud-kota-yogyakarta-klinik-melati",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RSUD Kota Yogyakarta — Klinik Melati (HIV/AIDS clinic)"
+      },
+      "organization": "RSUD Kota Yogyakarta (Yogyakarta City government hospital)",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Wirosaban",
+        "district": null,
+        "address": {
+          "en": "Jl. Wirosaban No. 1, Yogyakarta, D.I. Yogyakarta 55162"
+        },
+        "postcode": "55162",
+        "locationNote": "Yogyakarta City government hospital (also known as RS Jogja).",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 371195",
+          "+62 274 386691",
+          "+62 274 386692",
+          "+62 815 7860 0900 (WhatsApp information/complaints)"
+        ],
+        "line": null,
+        "website": "https://rumahsakitjogja.jogjakota.go.id/",
+        "email": "rsud@jogjakota.go.id",
+        "booking": "https://rumahsakitjogja.jogjakota.go.id/info_pengunjung/pendaftaran_online"
+      },
+      "hours": "Clinic registration: morning clinics Mon–Thu 07:15–11:00, Fri–Sat 07:15–10:00 WIB; afternoon clinics Mon–Sat until 14:00 WIB.",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "The hospital lists Klinik Melati as its clinic for people with HIV/AIDS, plus a dermatology and venereology (Kulit & Kelamin) clinic. A 2015 UGM news report lists RS Jogja among the nine DIY services treating people with HIV. ART isn't named explicitly on the page and testing, PrEP and PEP aren't mentioned; call to confirm. For PEP go to the emergency department (IGD)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://rumahsakitjogja.jogjakota.go.id/pelayanan/rajal",
+          "title": "Rawat Jalan (outpatient clinics and registration hours)",
+          "publisher": "RSUD Kota Yogyakarta",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rumahsakitjogja.jogjakota.go.id/",
+          "title": "Home (contact, services)",
+          "publisher": "RSUD Kota Yogyakarta",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://ugm.ac.id/?p=23275",
+          "title": "News on HIV care in DIY: nine services treat people with HIV (2 Dec 2015)",
+          "publisher": "Universitas Gadjah Mada",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-rsud-kota-yogyakarta-child-development-psychiatry",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RSUD Kota Yogyakarta — Child Development Clinic (Klinik Tumbuh Kembang Anak) and Psychiatry Clinic"
+      },
+      "organization": "RSUD Kota Yogyakarta (Yogyakarta City government hospital)",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Wirosaban",
+        "district": null,
+        "address": {
+          "en": "Jl. Wirosaban No. 1, Yogyakarta, D.I. Yogyakarta 55162"
+        },
+        "postcode": "55162",
+        "locationNote": "Yogyakarta City government hospital (also known as RS Jogja).",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 371195",
+          "+62 274 386691",
+          "+62 274 386692",
+          "+62 815 7860 0900 (WhatsApp information/complaints)"
+        ],
+        "line": null,
+        "website": "https://rumahsakitjogja.jogjakota.go.id/",
+        "email": "rsud@jogjakota.go.id",
+        "booking": "https://rumahsakitjogja.jogjakota.go.id/info_pengunjung/pendaftaran_online"
+      },
+      "hours": "Clinic registration: morning clinics Mon–Thu 07:15–11:00, Fri–Sat 07:15–10:00 WIB; afternoon clinics Mon–Sat until 14:00 WIB.",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "The hospital lists a child growth and development clinic (Klinik Tumbuh Kembang Anak), a paediatric clinic, a psychiatry clinic (Klinik Jiwa) and psychology services. ADHD assessment and prescribing aren't named; ask which clinic sees children or adults with ADHD and whether methylphenidate is prescribed."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://rumahsakitjogja.jogjakota.go.id/pelayanan/rajal",
+          "title": "Rawat Jalan (outpatient clinics and registration hours)",
+          "publisher": "RSUD Kota Yogyakarta",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rumahsakitjogja.jogjakota.go.id/",
+          "title": "Home (contact, services)",
+          "publisher": "RSUD Kota Yogyakarta",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-panti-rapih-klinik-carlo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RS Panti Rapih — Klinik Carlo (HIV/AIDS clinic)"
+      },
+      "organization": "RS Panti Rapih",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Terban",
+        "district": "Gondokusuman",
+        "address": {
+          "en": "Jalan Cik Di Tiro 30, Kel. Terban, Kec. Gondokusuman, Kota Yogyakarta"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 514014",
+          "+62 274 514845",
+          "+62 274 563333 (hunting/hotline)",
+          "+62 274 552118 (emergency)"
+        ],
+        "line": null,
+        "website": "https://pantirapih.or.id/",
+        "email": "admin@pantirapih.or.id",
+        "booking": null
+      },
+      "hours": "Mon–Sat 16:00–19:00 WIB (general/self-paying patients); Fri 15:00–16:00 WIB (BPJS and general); closed Sundays and public holidays.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "site",
+        "note": "One-stop HIV clinic in its own area of the hospital: VCT (counselling and testing by a nurse counsellor), medical consultation, antiretroviral (ARV) treatment and side-effect management, pharmacy, and psychosocial support. Fee Rp197,500 covering VCT and laboratory test (2025 page; may change). PrEP, PEP and STI testing aren't mentioned; for PEP use the 24-hour emergency department."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://pantirapih.or.id/rspr/klinik-carlo-rs-panti-rapih-bagi-pasien-hiv-aids/",
+          "title": "Klinik Carlo RS Panti Rapih bagi pasien HIV/AIDS",
+          "publisher": "RS Panti Rapih",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://pantirapih.or.id/",
+          "title": "Home (contact, services)",
+          "publisher": "RS Panti Rapih",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://ugm.ac.id/?p=23275",
+          "title": "News on HIV care in DIY: nine services treat people with HIV (2 Dec 2015)",
+          "publisher": "Universitas Gadjah Mada",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/2601722/2969f316a31aa3a2353c4fd4264c0d8b/aersteliste-indonesien-data.pdf",
+          "title": "Ärzteliste Indonesien (July 2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-panti-rapih-diabetes",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RS Panti Rapih — Diabetes Management (Telenursing Manajemen Diabetes)"
+      },
+      "organization": "RS Panti Rapih",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Terban",
+        "district": "Gondokusuman",
+        "address": {
+          "en": "Jalan Cik Di Tiro 30, Kel. Terban, Kec. Gondokusuman, Kota Yogyakarta"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 514014",
+          "+62 274 514845",
+          "+62 274 563333 (hunting/hotline)",
+          "+62 274 552118 (emergency)"
+        ],
+        "line": null,
+        "website": "https://pantirapih.or.id/",
+        "email": "admin@pantirapih.or.id",
+        "booking": null
+      },
+      "hours": "Emergency department (IGD) 24 hours.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "Free web-based diabetes telenursing: information on diabetes and its management, recording of test results and consultation with nurses, aimed at self-care at home (register with name and phone number). The hospital also lists a nutrition clinic and a 24-hour emergency department. A diabetes clinic, endocrinologist, children's diabetes care, pumps and CGM aren't named; ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://pantirapih.or.id/rspr/telenursing-manajemen-diabetes/",
+          "title": "Telenursing Manajemen Diabetes",
+          "publisher": "RS Panti Rapih",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://pantirapih.or.id/",
+          "title": "Home (contact, services)",
+          "publisher": "RS Panti Rapih",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/2601722/2969f316a31aa3a2353c4fd4264c0d8b/aersteliste-indonesien-data.pdf",
+          "title": "Ärzteliste Indonesien (July 2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-pku-muhammadiyah-vct",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RS PKU Muhammadiyah Yogyakarta — VCT service"
+      },
+      "organization": "RS PKU Muhammadiyah Yogyakarta",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": "Jl. KH Ahmad Dahlan No. 20, Yogyakarta"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 512653"
+        ],
+        "line": null,
+        "website": null,
+        "email": "info@rspkujogja.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "A 2020 study in Epidemiology and Society Health Review describes the hospital's VCT (voluntary HIV counselling and testing) service, running to its SOPs in 2016–2017. A 2015 UGM news report lists RSU PKU Muhammadiyah among nine DIY services treating people with HIV. Current ART, PrEP and PEP provision isn't confirmed; call first."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://journal2.uad.ac.id/index.php/eshr/article/view/Ayu%2C%20Andriyanti",
+          "title": "Voluntary counselling and testing (VCT) services on HIV/AIDS in private hospital of Yogyakarta (2020)",
+          "publisher": "Epidemiology and Society Health Review (Universitas Ahmad Dahlan)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://ugm.ac.id/?p=23275",
+          "title": "News on HIV care in DIY: nine services treat people with HIV (2 Dec 2015)",
+          "publisher": "Universitas Gadjah Mada",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/2601722/2969f316a31aa3a2353c4fd4264c0d8b/aersteliste-indonesien-data.pdf",
+          "title": "Ärzteliste Indonesien (July 2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-puskesmas-gedongtengen",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "Puskesmas Gedongtengen"
+      },
+      "organization": "Dinas Kesehatan Kota Yogyakarta (Yogyakarta City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Pringgokusuman",
+        "district": "Gedongtengen",
+        "address": {
+          "en": "Jl. Pringgokusuman No. 30, Pringgokusuman, Gedongtengen, Yogyakarta 55272"
+        },
+        "postcode": "55272",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 566292",
+          "+62 813 9145 7272 (WhatsApp, complaints)"
+        ],
+        "line": null,
+        "website": "https://gedongtengenpusk.jogjakota.go.id/",
+        "email": "puskgt@gmail.com",
+        "booking": "https://pendaftaran.jogjakota.go.id/periksa/"
+      },
+      "hours": "Mon–Thu 07:30–12:00, Fri 07:30–10:00, Sat 07:30–10:30 WIB (2024 service standard).",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "Yogyakarta City's health office says this puskesmas is one of five that offer HIV tests, PrEP and ARV treatment (with Gedongtengen, Tegalrejo, Mergangsan, Umbulharjo I and Pakualaman); 18 city puskesmas act as referral points for people with HIV, and HIV care including viral load tests and ARVs is free for people living with HIV (VOI, data to Sept 2024). The government PrEP programme is for Indonesian citizens. PEP isn't mentioned; use a hospital emergency department. Its 2024 service standard lists STI (IMS) tests among laboratory services."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://voi.id/en/amp/430530",
+          "title": "Yogyakarta City Targets Zero HIV/AIDS By 2030",
+          "publisher": "VOI",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gedongtengenpusk.jogjakota.go.id/",
+          "title": "Home (contact)",
+          "publisher": "Puskesmas Gedongtengen",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://gedongtengenpusk.jogjakota.go.id/download/hit/16320/artikel-pengumuman-16320.pdf",
+          "title": "Standar Pelayanan Publik Puskesmas Gedongtengen 2024",
+          "publisher": "Puskesmas Gedongtengen",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-puskesmas-tegalrejo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "Puskesmas Tegalrejo"
+      },
+      "organization": "Dinas Kesehatan Kota Yogyakarta (Yogyakarta City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Karangwaru",
+        "district": "Tegalrejo",
+        "address": {
+          "en": "Jl. Magelang KM 2 No. 180, Karangwaru, Tegalrejo, Yogyakarta"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 586841"
+        ],
+        "line": null,
+        "website": "https://tegalrejopusk.jogjakota.go.id/",
+        "email": "pusktr@gmail.com",
+        "booking": "https://pendaftaran.jogjakota.go.id/periksa/"
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Yogyakarta City's health office says this puskesmas is one of five that offer HIV tests, PrEP and ARV treatment (with Gedongtengen, Tegalrejo, Mergangsan, Umbulharjo I and Pakualaman); 18 city puskesmas act as referral points for people with HIV, and HIV care including viral load tests and ARVs is free for people living with HIV (VOI, data to Sept 2024). The government PrEP programme is for Indonesian citizens. PEP isn't mentioned; use a hospital emergency department. A 2026 report says the puskesmas finds cases through walk-in visits and screening and gives ARV treatment with counselling and peer support."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://voi.id/en/amp/430530",
+          "title": "Yogyakarta City Targets Zero HIV/AIDS By 2030",
+          "publisher": "VOI",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://tegalrejopusk.jogjakota.go.id/",
+          "title": "Home (contact)",
+          "publisher": "Puskesmas Tegalrejo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://kumparan.com/pandangan-jogja/penanganan-pasien-aids-tbc-terhambat-stigma-puskesmas-di-yogya-perkuat-edukasi-27vwoZB1FT1",
+          "title": "Penanganan pasien AIDS-TBC terhambat stigma, puskesmas di Yogya perkuat edukasi (6 Aug 2026)",
+          "publisher": "Pandangan Jogja (kumparan)",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-puskesmas-mergangsan",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "Puskesmas Mergangsan"
+      },
+      "organization": "Dinas Kesehatan Kota Yogyakarta (Yogyakarta City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Wirogunan",
+        "district": "Mergangsan",
+        "address": {
+          "en": "Jl. Tamansiswa Gang Brajapermana MG II/1168, Wirogunan, Mergangsan, Yogyakarta"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 382031",
+          "+62 811 2632 014 (WhatsApp)"
+        ],
+        "line": null,
+        "website": "https://mergangsanpusk.jogjakota.go.id/",
+        "email": "puskmg@gmail.com",
+        "booking": "https://pendaftaran.jogjakota.go.id/periksa/"
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Yogyakarta City's health office says this puskesmas is one of five that offer HIV tests, PrEP and ARV treatment (with Gedongtengen, Tegalrejo, Mergangsan, Umbulharjo I and Pakualaman); 18 city puskesmas act as referral points for people with HIV, and HIV care including viral load tests and ARVs is free for people living with HIV (VOI, data to Sept 2024). The government PrEP programme is for Indonesian citizens. PEP isn't mentioned; use a hospital emergency department."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://voi.id/en/amp/430530",
+          "title": "Yogyakarta City Targets Zero HIV/AIDS By 2030",
+          "publisher": "VOI",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://mergangsanpusk.jogjakota.go.id/",
+          "title": "Home (contact)",
+          "publisher": "Puskesmas Mergangsan",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-puskesmas-umbulharjo-1",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "Puskesmas Umbulharjo I"
+      },
+      "organization": "Dinas Kesehatan Kota Yogyakarta (Yogyakarta City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Mujamuju",
+        "district": "Umbulharjo",
+        "address": {
+          "en": "Jl. Veteran No. 43, Mujamuju, Umbulharjo, Yogyakarta"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 419704"
+        ],
+        "line": null,
+        "website": "https://umbulharjo1pusk.jogjakota.go.id/",
+        "email": "puskuh1@jogjakota.go.id",
+        "booking": "https://pendaftaran.jogjakota.go.id/periksa/"
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Yogyakarta City's health office says this puskesmas is one of five that offer HIV tests, PrEP and ARV treatment (with Gedongtengen, Tegalrejo, Mergangsan, Umbulharjo I and Pakualaman); 18 city puskesmas act as referral points for people with HIV, and HIV care including viral load tests and ARVs is free for people living with HIV (VOI, data to Sept 2024). The government PrEP programme is for Indonesian citizens. PEP isn't mentioned; use a hospital emergency department."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://voi.id/en/amp/430530",
+          "title": "Yogyakarta City Targets Zero HIV/AIDS By 2030",
+          "publisher": "VOI",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://umbulharjo1pusk.jogjakota.go.id/",
+          "title": "Home (contact)",
+          "publisher": "Puskesmas Umbulharjo I",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-puskesmas-pakualaman",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "Puskesmas Pakualaman"
+      },
+      "organization": "Dinas Kesehatan Kota Yogyakarta (Yogyakarta City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Purwokinanti",
+        "district": "Pakualaman",
+        "address": {
+          "en": "Jl. Purwanggan No. 41-43, Purwokinanti, Pakualaman, Yogyakarta 55112"
+        },
+        "postcode": "55112",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 547303"
+        ],
+        "line": null,
+        "website": "https://pakualamanpusk.jogjakota.go.id/",
+        "email": "puskpa@jogjakota.go.id",
+        "booking": "https://pendaftaran.jogjakota.go.id/periksa/"
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Yogyakarta City's health office says this puskesmas is one of five that offer HIV tests, PrEP and ARV treatment (with Gedongtengen, Tegalrejo, Mergangsan, Umbulharjo I and Pakualaman); 18 city puskesmas act as referral points for people with HIV, and HIV care including viral load tests and ARVs is free for people living with HIV (VOI, data to Sept 2024). The government PrEP programme is for Indonesian citizens. PEP isn't mentioned; use a hospital emergency department."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://voi.id/en/amp/430530",
+          "title": "Yogyakarta City Targets Zero HIV/AIDS By 2030",
+          "publisher": "VOI",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://pakualamanpusk.jogjakota.go.id/",
+          "title": "Home (contact)",
+          "publisher": "Puskesmas Pakualaman",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-grhasia-child-adolescent-psychiatry",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RS Jiwa Grhasia — Child and Adolescent Psychiatry (Psikiatri Anak Remaja)"
+      },
+      "organization": "RS Jiwa Grhasia (DIY provincial mental hospital)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Sleman",
+        "area": "Pakembinangun",
+        "district": "Pakem",
+        "address": {
+          "en": "Jl. Kaliurang No. 17, Duwetsari, Pakembinangun, Pakem, Sleman, DIY 55582"
+        },
+        "postcode": "55582",
+        "locationNote": "Provincial mental hospital on the road to Kaliurang, north of Yogyakarta.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 895143",
+          "+62 813 8838 3939 (WhatsApp, customer service and emergency)"
+        ],
+        "line": null,
+        "website": "https://grhasia.jogjaprov.go.id/",
+        "email": "grhasiamentalhospital@jogjaprov.go.id",
+        "booking": "https://simrs-grhasia.jogjaprov.go.id/e-reservasi/#/reservasi"
+      },
+      "hours": "Outpatient Mon–Thu 07:30–14:30 (registration 07:30–11:30), Fri 07:30–11:30 (registration 07:30–09:30), Sat 07:30–13:00 (registration 07:30–10:30). Emergency department 24 hours.",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Child and adolescent psychiatry is a featured service, alongside a specialist psychiatry clinic (adults), a paediatric clinic and a psychology clinic offering psychological assessment and intervention. ADHD isn't named on the pages, so ask whether ADHD assessment and methylphenidate prescribing are available. Mental health outpatients need a referral letter, a family card or ID, and a JKN/KIS card where applicable; self-paying patients register with ID. Online booking opens the day before."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://grhasia.jogjaprov.go.id/layanan_detail/index?id_page=681&kategori=420",
+          "title": "Psikiatri Anak Remaja",
+          "publisher": "RS Jiwa Grhasia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://grhasia.jogjaprov.go.id/layanan_detail/index?id_page=667&kategori=310",
+          "title": "Poliklinik Spesialis Jiwa",
+          "publisher": "RS Jiwa Grhasia",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://grhasia.jogjaprov.go.id/",
+          "title": "Home (contact, hours, services)",
+          "publisher": "RS Jiwa Grhasia (DIY provincial government)",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-bethesda-hospital",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RS Bethesda Yogyakarta"
+      },
+      "organization": "RS Bethesda Yogyakarta",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Yogyakarta",
+        "area": "Kotabaru",
+        "district": "Gondokusuman",
+        "address": {
+          "en": "Jl. Jend. Sudirman No. 70, Kotabaru, Gondokusuman, Kota Yogyakarta, DIY 55224"
+        },
+        "postcode": "55224",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 586688",
+          "+62 274 562246",
+          "+62 274 586708 (emergency)"
+        ],
+        "line": null,
+        "website": "https://www.bethesda.or.id/",
+        "email": "bethesda_yogyakarta@bethesda.or.id",
+        "booking": "https://rs.bethesda.or.id:448/"
+      },
+      "hours": "24-hour general clinic (Klinik Umum 24 Jam) and emergency/trauma unit.",
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "The hospital lists internal medicine clinics, clinical nutrition (dietitian) clinics, paediatric clinics, a 24-hour general clinic and a hospital pharmacy, and publishes patient guidance on diabetes diet and hyperglycaemia. A dedicated diabetes or endocrine clinic isn't named; ask for an internal medicine (penyakit dalam) appointment. Useful for urgent problems or an insulin prescription because of its 24-hour clinic and English-speaking staff."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.bethesda.or.id/in/layanan.html",
+          "title": "Layanan (services and clinics)",
+          "publisher": "RS Bethesda Yogyakarta",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.bethesda.or.id/",
+          "title": "Home (contact)",
+          "publisher": "RS Bethesda Yogyakarta",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/2601722/2969f316a31aa3a2353c4fd4264c0d8b/aersteliste-indonesien-data.pdf",
+          "title": "Ärzteliste Indonesien (July 2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff and all specialties per the UK FCDO medical facilities list. Psychiatry (Kesehatan Jiwa) and adult psychology clinics are also listed.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-jih-hospital",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "RS JIH (Jogja International Hospital)"
+      },
+      "organization": "RS JIH",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Sleman",
+        "area": "Condongcatur",
+        "district": "Depok",
+        "address": {
+          "en": "Jl. Ring Road Utara No. 160, Perumnas Condong Catur, Condongcatur, Depok, Sleman, DIY 55283"
+        },
+        "postcode": "55283",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 274 4463535",
+          "+62 811 2823 535 (WhatsApp call centre)",
+          "+62 811 2683 535 (WhatsApp consultation booking)"
+        ],
+        "line": null,
+        "website": "https://rs-jih.co.id/",
+        "email": "info@rs-jih.co.id",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "The Alodokter directory lists an endocrine-metabolic-diabetes consultant internist (Sp.PD-KEMD) at RS JIH Jogja (consultation about Rp200,000 in Nov 2026). The hospital's featured services include mother and child care; children's diabetes care isn't stated. Four psychiatrists are also listed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.alodokter.com/cari-dokter/dokter-endokrin/rumah-sakit-jih/yogyakarta",
+          "title": "Dokter endokrin di RS JIH Yogyakarta",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/Wisatamedis/detail/28",
+          "title": "Wisata Medis: RS JIH",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://health-tourism.rs-jih.co.id/",
+          "title": "Health Tourism",
+          "publisher": "RS JIH",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff and all specialties per the UK FCDO medical facilities list. Runs a health-tourism service with personal assistance from airport pickup.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jog-rsa-ugm-endocrine-clinic",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jog",
+      "name": {
+        "en": "Rumah Sakit Akademik UGM (RSA UGM) — Endocrine Clinic"
+      },
+      "organization": "Rumah Sakit Akademik Universitas Gadjah Mada",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "Special Region of Yogyakarta",
+        "city": "Sleman",
+        "area": "Kronggahan, Trihanggo",
+        "district": "Gamping",
+        "address": {
+          "en": "Jl. Kabupaten (Lingkar Utara), Kronggahan, Trihanggo, Gamping, Sleman, Yogyakarta 55291"
+        },
+        "postcode": "55291",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 811 2548 118 (emergency)",
+          "+62 811 2846 042 (emergency, WhatsApp chat only)",
+          "+62 811 2856 210 (information, WhatsApp chat only)"
+        ],
+        "line": null,
+        "website": "https://rsa.ugm.ac.id/",
+        "email": "rsa@ugm.ac.id",
+        "booking": null
+      },
+      "hours": "Endocrine clinic Mon, Wed, Fri 08:00–12:00 (Poliklinik BIMA 2), as announced in October 2022.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "Endocrine clinic opened 1 October 2022 with an endocrine-metabolic-diabetes consultant (Sp.PD-KEMD) treating diabetes, thyroid and other hormone disorders; check the current schedule. The hospital's community team set up a diabetes education house (Rumah Edukasi DM, Sumbersari) in 2018, and the endocrinologist writes on diabetes support and points patients to PERSADIA peer groups. Internal medicine and nutrition clinics are also listed."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://rsa.ugm.ac.id/?p=8814",
+          "title": "Layanan baru Klinik Endokrin RSA UGM (6 Oct 2022)",
+          "publisher": "RSA UGM",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsa.ugm.ac.id/?p=17637",
+          "title": "Pendampingan bagi pasien diabetes melitus (22 Apr 2025)",
+          "publisher": "RSA UGM",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsa.ugm.ac.id/?p=3349",
+          "title": "Peresmian Rumah Edukasi Diabetes Melitus Sumbersari (2018)",
+          "publisher": "RSA UGM",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

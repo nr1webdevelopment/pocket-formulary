@@ -9,9 +9,10 @@
   "googleTagId": "GTM-N9HSS427",
   "counts": {
     "medicines": 124,
-    "providers": 496,
+    "providers": 561,
     "providersByCity": {
       "ayt": 3,
+      "bdo": 16,
       "bkk": 49,
       "bom": 16,
       "can": 15,
@@ -24,6 +25,8 @@
       "hkg": 24,
       "hkt": 8,
       "ist": 17,
+      "jkt": 22,
+      "jog": 17,
       "kul": 24,
       "lax": 24,
       "lis": 12,
@@ -39,17 +42,18 @@
       "sgn": 22,
       "sha": 11,
       "sin": 9,
+      "sub": 10,
       "szx": 19,
       "tpe": 6,
       "tyo": 34
     },
     "providersByCondition": {
-      "adhd": 101,
-      "diabetes": 125,
-      "hiv": 308
+      "adhd": 119,
+      "diabetes": 148,
+      "hiv": 341
     },
     "providersByVerification": {
-      "unverified": 496
+      "unverified": 561
     }
   },
   "files": {
@@ -65,48 +69,48 @@
     },
     "providers.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/providers.json",
-      "bytes": 1405251,
-      "sha256": "e1902207368522819358bae20dcff914dd8ae15f7a4ec6bd3b381aacf5c5448a"
+      "bytes": 1633362,
+      "sha256": "26051d9f17478f43eb7159b077fdc213ba9044619a7aceb9f817be1f2c7c99e4"
     },
     "providers.csv": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/providers.csv",
-      "bytes": 489624,
-      "sha256": "70ed927dcd43e531b138a22706cb9770f1d7b2e925986d929b40ba1c479994cf"
+      "bytes": 580376,
+      "sha256": "e7c1a0b79ac4404b17331335d2424b820f8d6b7fda9f7b416ddf3e96d7dc1f16"
     },
     "cities.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/cities.json",
-      "bytes": 78168,
-      "sha256": "69cab03e612bb0a64b5b026e592c4753b07c59ae36513f8fef9b6ea2e8dc92d3"
+      "bytes": 101155,
+      "sha256": "5febeb03863446c27781844d3ce74d8bcc5691ef9e364c7e772d164c0dd87a7f"
     },
     "cities.csv": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/cities.csv",
-      "bytes": 63714,
-      "sha256": "462bb4713362ac6ed86978432614986183e23e4563ebb05366d351d1372e74df"
+      "bytes": 84829,
+      "sha256": "39e34fee3fecf9f669c1b168c34dd620cc34f8c8dda709584b4a4c7144d2a736"
     },
     "i18n/content.es.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.es.json",
-      "bytes": 123240,
-      "sha256": "ff00ce6535956d94e5ca5a8cdbf8992b857b352e65a722e7ccb9147bc28070ba"
+      "bytes": 123340,
+      "sha256": "00d35eaf56ffffc9da5561d0fa580ebcf6d3671d28519cfc94b6b1323f6adbe4"
     },
     "i18n/content.pt.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.pt.json",
-      "bytes": 122524,
-      "sha256": "d090f1a9cdcfeecb5bfd4b60c6947faa45202dd31b976042e5f7aef8d268e1a4"
+      "bytes": 122624,
+      "sha256": "2bb4bd779ac40ef1fa7a18a52641ed5574f0aa7d5008dbc0c9051ba32b59f686"
     },
     "i18n/content.th.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.th.json",
-      "bytes": 181072,
-      "sha256": "6e2e596dab9436257709b40fbe0fe8b78853f93c19bc68b70b97ddbd9da7c12b"
+      "bytes": 181236,
+      "sha256": "6e1544c76b081dca1fd8a6d1adb70d000fb6e9fbfe48ac3ac025c84b40380a0f"
     },
     "i18n/content.zh-Hans.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.zh-Hans.json",
-      "bytes": 112440,
-      "sha256": "580c5ab77cc5a8a9db184f9bc4cc22621a55982f2e623651d4f06882df000844"
+      "bytes": 112535,
+      "sha256": "f670c77fd2cfa616b8f6724b07e71d31a0d00d947fa1f2b5b09a9c20204fe35e"
     },
     "i18n/content.zh-Hant.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.zh-Hant.json",
-      "bytes": 112971,
-      "sha256": "23acebf0d290927ab1ee1f83fb930c4a2fe797329b8b755853ab31c99fdf7ec5"
+      "bytes": 113066,
+      "sha256": "5cc563a7af0060f6ec5525375ebe05a2f542de396d167c40b0ebb2d8a97ef87f"
     },
     "i18n/ui.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/ui.json",

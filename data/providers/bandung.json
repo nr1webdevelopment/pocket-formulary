@@ -1,0 +1,1459 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "bdo",
+  "providers": [
+    {
+      "id": "id-bdo-rshs-teratai-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RSUP Dr. Hasan Sadikin — Klinik Teratai (HIV clinic)"
+      },
+      "organization": "RSUP Dr. Hasan Sadikin (Ministry of Health central general hospital; teaching hospital of Universitas Padjadjaran)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Sukajadi",
+        "district": null,
+        "address": {
+          "en": "Jl. Pasteur No. 38, Bandung, West Java 40161"
+        },
+        "postcode": "40161",
+        "locationNote": "Class A Ministry of Health referral hospital for West Java. Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.8996,
+        "lng": 107.5983
+      },
+      "contact": {
+        "phone": [
+          "+62 22 2551111 (main, per UK FCDO list)",
+          "+62 22 2034953 / 2034954 (per Ministry of Health registry)"
+        ],
+        "line": null,
+        "website": "http://web.rshs.or.id/",
+        "email": "tatausaharshs2@gmail.com",
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours; Klinik Teratai hours not published online.",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "amfAR/TREAT Asia (Sept 2021) describes Klinik Teratai as the HIV clinic of Hasan Sadikin Hospital, the primary HIV referral centre in West Java, caring for more than 100 children and adolescents and about 2,000 adults living with HIV; it has run since 2004 and the hospital's HIV programme since 1992. The Ministry of Health reported the hospital's World AIDS Day 2025 event with a Klinik Teratai booth, HIV counsellors, free HIV/hepatitis B/syphilis tests by Unpad's RC3ID and a post-exposure (PEP) information and reporting booth from the hospital's infection-prevention committee. Routine walk-in testing, PrEP and PEP for the public aren't stated online; for PEP out of hours go to the 24-hour emergency department (IGD)."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.amfar.org/news/new-pediatric-hiv-site-in-indonesia-joins-treat-asia-research-network/",
+          "title": "New Pediatric HIV Site in Indonesia Joins TREAT Asia Research Network (28 Sept 2021)",
+          "publisher": "amfAR, The Foundation for AIDS Research",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/read/3224/hari-aids-sedunia-2025-rshs-merangkul-dengan-empati",
+          "title": "Hari AIDS Sedunia 2025: RSHS Merangkul dengan Empati (9 Dec 2025)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09",
+          "title": "Profil Rumah Sakit: RS Umum Pusat Dr. Hasan Sadikin",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. 24-hour general emergency department (per the Ministry of Health registry).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-klinik-mawar-pkbi",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Klinik Mawar PKBI"
+      },
+      "organization": "PKBI (Perkumpulan Keluarga Berencana Indonesia)",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Address not published in the sources found; ask the Bandung AIDS Commission (KPA Kota Bandung) or PKBI for the current location.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "A 2013 study in Jurnal Kesehatan Reproduksi assessed the VCT (HIV counselling and testing) service at Klinik Mawar PKBI as one of six VCT clinics in Bandung. A Universitas Padjadjaran study (record dated July 2023) of 359 PrEP users, almost all men who have sex with men, was carried out at Klinik Mawar and Puskesmas Garuda, so the clinic has provided daily and event-driven PrEP. Indonesia's government PrEP programme is for citizens. Current hours, fees and whether non-Indonesians are seen aren't stated; contact before visiting."
+      },
+      "populationFocus": [
+        "msm"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://repository.unpad.ac.id/handle/kandaga/130110200138",
+          "title": "Identifying Factors of Pre-exposure Prophylaxis (PrEP) Drug Regimen in Bandung: A Cross-sectional (2023)",
+          "publisher": "Universitas Padjadjaran repository",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://media.neliti.com/media/publications/106860-ID-gambaran-pelaksanaan-layanan-voluntary-c.pdf",
+          "title": "Gambaran pelaksanaan layanan VCT di Kota Bandung (Jurnal Kesehatan Reproduksi, Dec 2013)",
+          "publisher": "Jurnal Kesehatan Reproduksi (via Neliti)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Information is from research papers, not from the clinic; status should be confirmed by phone.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-puskesmas-garuda",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "UPT Puskesmas Garuda"
+      },
+      "organization": "Dinas Kesehatan Kota Bandung (Bandung City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": null,
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Address not given in the sources found; it is a three-storey flagship puskesmas in Bandung.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Emergency and childbirth services 24 hours (from January 2026, per detikHealth).",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "A Universitas Padjadjaran study (record dated July 2023) of 359 PrEP users was carried out at Klinik Mawar and Puskesmas Garuda, so this puskesmas has provided PrEP (mainly to men who have sex with men). Government PrEP is for Indonesian citizens only. HIV testing and ART here aren't separately stated; Bandung's city government says ARV treatment is given at hospitals and several puskesmas. Since January 2026 it is one of two Bandung puskesmas with 24-hour emergency services."
+      },
+      "populationFocus": [
+        "general",
+        "msm"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://repository.unpad.ac.id/handle/kandaga/130110200138",
+          "title": "Identifying Factors of Pre-exposure Prophylaxis (PrEP) Drug Regimen in Bandung: A Cross-sectional (2023)",
+          "publisher": "Universitas Padjadjaran repository",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://health.detik.com/fotohealth/d-8308743/kabar-baik-warga-bandung-puskesmas-kini-layani-darurat-24-jam",
+          "title": "Kabar Baik Warga Bandung, Puskesmas Kini Layani Darurat 24 Jam (15 Jan 2026)",
+          "publisher": "detikHealth",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://kemkes.go.id/id/puskesmas-garuda-jadi-percontohan-kota-bandung",
+          "title": "Puskesmas Garuda Jadi Percontohan Kota Bandung (Dec 2017)",
+          "publisher": "Ministry of Health",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.bandung.go.id/news/read/6891/pengidap-hiv-bisa-sehat-dan-produktif-jika-lakukan-ini?lang=en",
+          "title": "People with HIV can be healthy and productive (26 Aug 2022)",
+          "publisher": "Bandung City Government",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-puskesmas-kopo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "UPT Puskesmas Kopo"
+      },
+      "organization": "Dinas Kesehatan Kota Bandung (Bandung City Health Office)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Kebon Lega",
+        "district": null,
+        "address": {
+          "en": "Jl. Raya Kopo No. 367, Kb. Lega, Kec. Bojongloa Kidul, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Bojongloa Kidul district.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 811 2223 846"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "A 2013 study listed Puskesmas Kopo among six VCT (HIV counselling and testing) clinics in Bandung. Bandung's city government says HIV testing is available at puskesmas and ARV treatment at hospitals and several puskesmas, but doesn't name them; ask whether this puskesmas provides ART or PrEP. Services are mainly for residents; ask about fees for non-residents."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://media.neliti.com/media/publications/106860-ID-gambaran-pelaksanaan-layanan-voluntary-c.pdf",
+          "title": "Gambaran pelaksanaan layanan VCT di Kota Bandung (Jurnal Kesehatan Reproduksi, Dec 2013)",
+          "publisher": "Jurnal Kesehatan Reproduksi (via Neliti)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.detik.com/jabar/berita/d-6903166/40-puskesmas-di-kota-bandung-beserta-alamat-dan-nomor-telepon",
+          "title": "40 Puskesmas di Kota Bandung Beserta Alamat dan Nomor Telepon (31 Aug 2023)",
+          "publisher": "detikJabar",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.bandung.go.id/news/read/6891/pengidap-hiv-bisa-sehat-dan-produktif-jika-lakukan-ini?lang=en",
+          "title": "People with HIV can be healthy and productive (26 Aug 2022)",
+          "publisher": "Bandung City Government",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rsud-kota-bandung",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RSUD Kota Bandung"
+      },
+      "organization": "Bandung City Government (regional general hospital)",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Pakemitan",
+        "district": null,
+        "address": {
+          "en": "Jalan Rumah Sakit No. 22, Pakemitan, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Eastern Bandung. Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.9158488,
+        "lng": 107.6990345
+      },
+      "contact": {
+        "phone": [
+          "+62 22 7811794"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days (per Ministry of Health registry); Hello Sehat gives outpatient opening 08:00–23:00 daily.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "A 2013 study assessed the hospital's VCT (HIV counselling and testing) clinic as one of six in Bandung. Bandung's city government says ARV therapy is provided in hospitals, but current HIV treatment, PrEP and PEP here aren't stated online; for PEP go to the emergency department and ask. The Ministry of Health registry (Class B city hospital) lists venereology (STI care), psychiatry, psychology and 24-hour emergency care."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://media.neliti.com/media/publications/106860-ID-gambaran-pelaksanaan-layanan-voluntary-c.pdf",
+          "title": "Gambaran pelaksanaan layanan VCT di Kota Bandung (Jurnal Kesehatan Reproduksi, Dec 2013)",
+          "publisher": "Jurnal Kesehatan Reproduksi (via Neliti)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/YmJIYmdtQ2dKaE1zVk5yek1XR3Nsdz09",
+          "title": "Profil Rumah Sakit: RS Umum Daerah Kota Bandung",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/care/rumah-sakit/rsud-kota-bandung-2898/",
+          "title": "RSUD Kota Bandung",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.bandung.go.id/news/read/6891/pengidap-hiv-bisa-sehat-dan-produktif-jika-lakukan-ini?lang=en",
+          "title": "People with HIV can be healthy and productive (26 Aug 2022)",
+          "publisher": "Bandung City Government",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rs-al-islam",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RS Al-Islam Bandung"
+      },
+      "organization": "RS Al-Islam Bandung (private Islamic hospital)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": "Jalan Soekarno Hatta No. 644, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.93970796483808,
+        "lng": 107.66904142274113
+      },
+      "contact": {
+        "phone": [
+          "+62 22 7562046"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days (per Ministry of Health registry).",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "HIV: a 2013 study listed its VCT (HIV counselling and testing) clinic among six in Bandung; current HIV services aren't stated online. Diabetes: the Ministry of Health registry lists endocrinology and nutrition/metabolism services; children's diabetes care isn't stated. The registry also lists psychiatry and a child and adolescent growth and development service, and Hello Sehat (2022) says its child clinic assesses child development and cares for children with autism (ADHD not mentioned)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/U1R4WVRUK05iNEVucW1wQlZnbS8wdz09",
+          "title": "Profil Rumah Sakit: RS Umum Al-Islam Bandung",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://media.neliti.com/media/publications/106860-ID-gambaran-pelaksanaan-layanan-voluntary-c.pdf",
+          "title": "Gambaran pelaksanaan layanan VCT di Kota Bandung (Jurnal Kesehatan Reproduksi, Dec 2013)",
+          "publisher": "Jurnal Kesehatan Reproduksi (via Neliti)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/klinik-tumbuh-kembang-anak/",
+          "title": "Klinik tumbuh kembang anak (Sept 2022)",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-hermina-arcamanik",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RS Hermina Arcamanik"
+      },
+      "organization": "Hermina Hospitals Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Antapani",
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": "Arcamanik/Antapani area, eastern Bandung.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Hello Sehat (Oct 2022) names it as one place in Bandung to get an anti-HIV (antibody) test. Paid private hospital; ask about HIV treatment, PrEP and PEP. Alodokter lists three psychiatrists (Sp.KJ) practising here."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/tes-hiv-jakarta-bandung-semarang/",
+          "title": "Tempat tes HIV di Jakarta, Bandung dan Semarang (Oct 2022)",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.alodokter.com/cari-dokter/dokter-jiwa/bandung",
+          "title": "Dokter jiwa di Bandung",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rshs-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RSUP Dr. Hasan Sadikin — Endocrinology and Metabolism Services"
+      },
+      "organization": "RSUP Dr. Hasan Sadikin (Ministry of Health central general hospital; teaching hospital of Universitas Padjadjaran)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Sukajadi",
+        "district": null,
+        "address": {
+          "en": "Jl. Pasteur No. 38, Bandung, West Java 40161"
+        },
+        "postcode": "40161",
+        "locationNote": "Class A Ministry of Health referral hospital for West Java. Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.8996,
+        "lng": 107.5983
+      },
+      "contact": {
+        "phone": [
+          "+62 22 2551111 (main, per UK FCDO list)",
+          "+62 22 2034953 / 2034954 (per Ministry of Health registry)"
+        ],
+        "line": null,
+        "website": "http://web.rshs.or.id/",
+        "email": "tatausaharshs2@gmail.com",
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours (per Ministry of Health registry).",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "The Ministry of Health registry lists endocrinology, endocrine-metabolic and nutrition/metabolism services and child health services at this Class A referral hospital, plus 24-hour emergency care. A named diabetes clinic, children's diabetes care, pumps and CGM aren't listed; ask. Ask about referral requirements and fees for general (umum) patients."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09",
+          "title": "Profil Rumah Sakit: RS Umum Pusat Dr. Hasan Sadikin",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. 24-hour general emergency department (per the Ministry of Health registry).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rs-santo-borromeus",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Rumah Sakit Santo Borromeus"
+      },
+      "organization": "RS Santo Borromeus (Catholic private hospital)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Dago",
+        "district": null,
+        "address": {
+          "en": "Jl. Ir. H. Juanda No. 100, Bandung, West Java"
+        },
+        "postcode": null,
+        "locationNote": "Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.894103,
+        "lng": 107.613299
+      },
+      "contact": {
+        "phone": [
+          "+62 22 2552000 (call centre)",
+          "+62 22 82558000 (customer care / outpatient registration 06:30–14:00)",
+          "+62 22 82558020 (outpatient registration 14:00–19:00)",
+          "+62 22 2552080 / 2552081 (emergency)"
+        ],
+        "line": null,
+        "website": "https://www.rsborromeus.com",
+        "email": "sekretariat@rsborromeus.com",
+        "booking": null
+      },
+      "hours": "Outpatient clinics Mon–Fri 06:30–19:00, Sat 06:30–18:00. Emergency department (UGD) listed; the registry lists 24-hour, 7-day general emergency care.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Diabetes: the hospital lists an Endocrine clinic (Klinik Endokrin), a paediatric endocrinology subspecialty clinic (Klinik Spesialis Anak Subspesialis Endokrinologi) and a nutrition clinic; children's diabetes care isn't named, so ask the paediatric endocrinology clinic. ADHD: it lists a psychiatric clinic (Klinik Jiwa), psychology and child psychology clinics and a paediatric growth-and-development subspecialty clinic (Klinik Spesialis Anak Subspesialis Tumbuh Kembang); ADHD assessment and prescribing aren't mentioned, so ask when booking."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.rsborromeus.com",
+          "title": "RS Santo Borromeus — home (clinics, contacts)",
+          "publisher": "RS Santo Borromeus",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/Y24wRUxIREoybEpxaVJ1S2NZZVZPUT09",
+          "title": "Profil Rumah Sakit: RS Umum Santo Borromeus",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-santosa-hospital-bandung-central",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Santosa Hospital Bandung Central"
+      },
+      "organization": "Santosa Hospital (private)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Kebon Jeruk",
+        "district": null,
+        "address": {
+          "en": "Jl. Kebon Jati No. 38, Bandung 40181"
+        },
+        "postcode": "40181",
+        "locationNote": "Near Bandung railway station. Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.915595,
+        "lng": 107.600411
+      },
+      "contact": {
+        "phone": [
+          "+62 22 4248555 (emergency / IGD)",
+          "+62 22 4248333 (main)",
+          "+62 811 2005 7701 (WhatsApp, referrals)"
+        ],
+        "line": null,
+        "website": "https://santosa-hospital.com/en/hospital/SHBC",
+        "email": "humas@santosa-hospital.com",
+        "booking": null
+      },
+      "hours": "Emergency department (IGD) 24 hours, 7 days (per Ministry of Health registry).",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "Class A private hospital. The Ministry of Health registry lists endocrinology, cardiometabolic and nutrition/metabolism services and child health; its own site lists a nutrition (Gizi) service, pharmacy and 24-hour emergency department but doesn't name a diabetes clinic. Children's diabetes care isn't stated. The registry also lists psychiatry and psychology services (ADHD not mentioned)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://santosa-hospital.com/en/hospital/SHBC",
+          "title": "Santosa Hospital Bandung Central",
+          "publisher": "Santosa Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/cVl5SjVTaGN3VjJjU3FlWXBBeUZlUT09",
+          "title": "Profil Rumah Sakit: RS Umum Santosa Hospital Bandung Central",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-mayapada-hospital-bandung",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Mayapada Hospital Bandung"
+      },
+      "organization": "Mayapada Hospital (private)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Buah Batu",
+        "district": null,
+        "address": {
+          "en": "Jl. Terusan Buah Batu No. 5, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.947852906246531,
+        "lng": 107.63764776498078
+      },
+      "contact": {
+        "phone": [
+          "150770"
+        ],
+        "line": null,
+        "website": "https://mayapadahospital.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days; pediatric emergency 24/7.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "Diabetes: the hospital's doctor directory lists an internal medicine consultant in endocrinology, metabolism and diabetes (dr. Hoo Yumilia, SpPD-KEMD; Mon–Fri 15:00–17:00), and the Ministry of Health registry lists endocrine, cardiometabolic and nutrition/metabolism services. ADHD: a Child Development Clinic and Neurobehavior Clinic opened in its Pediatric Center on 29 Nov 2025; Popmama reports ADHD among the reasons for neurobehaviour evaluation, with psychological tests, occupational/speech/sensory therapy and parent counselling. Whether ADHD medicine is prescribed isn't stated. Alodokter lists a psychiatrist (Sp.KJ) practising here for adults."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://mayapadahospital.com/find-doctor/detail/dr-hoo-yumilia-sppd-kemd-finasim",
+          "title": "dr. Hoo Yumilia, SpPD-KEMD, FINASIM",
+          "publisher": "Mayapada Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/S01OQlBSMlhGVmVNQ3grRmdaOTlhZz09",
+          "title": "Profil Rumah Sakit: RS Umum Mayapada Hospital Bandung",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.popmama.com/kid/1-3-years-old/klinik-tumbuh-kembang-neurobehavior-untuk-dukung-masa-emas-anak-00-sdwkg-hd3j2w",
+          "title": "Klinik Tumbuh Kembang & Neurobehavior (2 Dec 2025)",
+          "publisher": "Popmama",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.cnnindonesia.com/gaya-hidup/20260727104856-260-1385214/hari-anak-mayapada-hospital-bandung-kenalkan-inovasi-pediatric-center",
+          "title": "Hari Anak, Mayapada Hospital Bandung Kenalkan Inovasi Pediatric Center",
+          "publisher": "CNN Indonesia",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.alodokter.com/cari-dokter/dokter-jiwa/bandung",
+          "title": "Dokter jiwa di Bandung",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rs-advent-bandung",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Rumah Sakit Advent Bandung"
+      },
+      "organization": "RS Advent Bandung (Seventh-day Adventist, social organisation)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Cihampelas",
+        "district": null,
+        "address": {
+          "en": "Jalan Cihampelas 161, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.891938,
+        "lng": 107.603301
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days (per Ministry of Health registry).",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "The Ministry of Health registry lists endocrinology and endocrine-metabolic services, child health and paediatric intensive care; children's diabetes care isn't stated. It also lists adult and elderly mental health, psychology and psychotherapy, and child and adolescent growth-and-development services; ADHD assessment and prescribing aren't mentioned, so ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/YXZQcE9iejBBSlNFSnFGdEdyOGREdz09",
+          "title": "Profil Rumah Sakit: RS Umum Advent Bandung",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rs-immanuel",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Rumah Sakit Immanuel Bandung"
+      },
+      "organization": "RS Immanuel (Protestant organisation)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Kopo",
+        "district": null,
+        "address": {
+          "en": "Jl. Kopo 161, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.9358163646896225,
+        "lng": 107.59647818331361
+      },
+      "contact": {
+        "phone": [
+          "+62 22 5201656"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days (per Ministry of Health registry).",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "The Ministry of Health registry lists endocrinology and endocrine-metabolic services, child health, paediatric emergency and intensive care, psychiatry and a growth-and-development service; Alodokter also lists endocrinology and psychiatry. A named diabetes clinic and children's diabetes care aren't stated."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/RFU5QXBGK2pna0xGTktTMkNwa09kdz09",
+          "title": "Profil Rumah Sakit: RS Umum Immanuel Bandung",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.alodokter.com/cari-rumah-sakit/rumah-sakit-immanuel",
+          "title": "Rumah Sakit Immanuel",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Registry phone is given as 022-5201656-72 (a range of lines).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rshs-child-adolescent-psychiatry",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RSUP Dr. Hasan Sadikin — Psychiatry (child and adolescent psychiatry)"
+      },
+      "organization": "RSUP Dr. Hasan Sadikin (Ministry of Health central general hospital; teaching hospital of Universitas Padjadjaran)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Sukajadi",
+        "district": null,
+        "address": {
+          "en": "Jl. Pasteur No. 38, Bandung, West Java 40161"
+        },
+        "postcode": "40161",
+        "locationNote": "Class A Ministry of Health referral hospital for West Java. Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.8996,
+        "lng": 107.5983
+      },
+      "contact": {
+        "phone": [
+          "+62 22 2551111 (main, per UK FCDO list)",
+          "+62 22 2034953 / 2034954 (per Ministry of Health registry)"
+        ],
+        "line": null,
+        "website": "http://web.rshs.or.id/",
+        "email": "tatausaharshs2@gmail.com",
+        "booking": null
+      },
+      "hours": "A child and adolescent psychiatrist practises Mon–Fri 16:00–18:00 (per Medicastore). Emergency department 24 hours.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "The Ministry of Health registry lists psychiatry and a child growth-and-development (Tumbuh Kembang dan Pediatri Sosial) service at this teaching hospital. Medicastore lists a child and adolescent psychiatry consultant (Dr. dr. Veranita Pandia, Sp.KJ, Subsp.AR(K)) practising here Mon–Fri 16:00–18:00 and lists ADHD among the conditions she treats in children and adolescents. Adult ADHD assessment and methylphenidate prescribing aren't stated. Ask about referral requirements, waiting times and paid (umum) appointments."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://medicastore.com/dokter/detail/55626/veranita-pandia",
+          "title": "Dr. dr. Veranita Pandia, Sp.KJ, Subsp.AR(K), M.Kes",
+          "publisher": "Medicastore",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09",
+          "title": "Profil Rumah Sakit: RS Umum Pusat Dr. Hasan Sadikin",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. 24-hour general emergency department (per the Ministry of Health registry).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-hermina-pasteur",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "RS Hermina Pasteur"
+      },
+      "organization": "Hermina Hospitals Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Bandung",
+        "area": "Cicendo",
+        "district": null,
+        "address": {
+          "en": "Jl. Dr. Djunjunan No. 107, Bandung"
+        },
+        "postcode": null,
+        "locationNote": "Medicastore gives No. 117, Cicendo, Bandung 40173. Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.895872,
+        "lng": 107.588835
+      },
+      "contact": {
+        "phone": [
+          "+62 22 6072525"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days (per Ministry of Health registry). Child and adolescent psychiatrist Tue and Thu 16:00–18:00 (per Medicastore).",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "ADHD: Medicastore lists a child and adolescent psychiatry consultant (Dr. dr. Veranita Pandia, Sp.KJ, Subsp.AR(K)) practising here Tue and Thu 16:00–18:00 and lists ADHD among the conditions she treats; the Ministry of Health registry also lists psychiatry, psychology and child and adolescent growth-and-development services. Prescribing and adult assessment aren't stated. Diabetes: the registry lists endocrinology and nutrition/metabolism services; children's diabetes care isn't stated."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://medicastore.com/dokter/detail/55626/veranita-pandia",
+          "title": "Dr. dr. Veranita Pandia, Sp.KJ, Subsp.AR(K), M.Kes",
+          "publisher": "Medicastore",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/c2E4bUNBeUFyUE9DdlFTTVdRL3RzQT09",
+          "title": "Profil Rumah Sakit: RS Umum Hermina Pasteur",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-bdo-rsj-provinsi-jawa-barat",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "bdo",
+      "name": {
+        "en": "Rumah Sakit Jiwa Provinsi Jawa Barat (West Java Provincial Mental Hospital)"
+      },
+      "organization": "West Java Provincial Government",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "West Java",
+        "city": "Cisarua (West Bandung regency)",
+        "area": "Cisarua",
+        "district": null,
+        "address": {
+          "en": "Jl. Kolonel Masturi KM 7, Kabupaten Bandung Barat, West Java"
+        },
+        "postcode": null,
+        "locationNote": "In West Bandung regency, north of Bandung city (Hello Sehat gives Jambudipa). Coordinates from the Ministry of Health hospital registry.",
+        "nearestTransit": null,
+        "lat": -6.809097689116698,
+        "lng": 107.56410594619067
+      },
+      "contact": {
+        "phone": [
+          "+62 22 2700260"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "General emergency department 24 hours, 7 days (per Ministry of Health registry).",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "West Java's Class A public psychiatric hospital. The Ministry of Health registry lists psychiatry/addiction (NAPZA), child and adolescent growth-and-development services, psychology and psychometric testing, counselling and psychotherapy, and 24-hour emergency care. ADHD services and waiting times aren't stated online; call before travelling."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/cDdPRG1vOUJnRU9PQmM5Vy9MbEEwZz09",
+          "title": "Profil Rumah Sakit: RS Jiwa Provinsi Jawa Barat",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/rs-jiwa-provinsi-jawa-barat/",
+          "title": "RS Jiwa Provinsi Jawa Barat (Oct 2023)",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

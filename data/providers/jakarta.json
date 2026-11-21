@@ -1,0 +1,2071 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "jkt",
+  "providers": [
+    {
+      "id": "id-jkt-angsamerah-clinic-menteng",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Angsamerah Clinic Menteng"
+      },
+      "organization": "Angsamerah Institution",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "Central Jakarta",
+        "area": "Kebon Sirih",
+        "district": "Menteng",
+        "address": {
+          "en": "Jl. Johar 6A Kebon Sirih, Menteng, Jakarta Pusat 10340"
+        },
+        "postcode": "10340",
+        "locationNote": "Coordinates from the map link on the clinic's website.",
+        "nearestTransit": null,
+        "lat": -6.187185,
+        "lng": 106.832152
+      },
+      "contact": {
+        "phone": [
+          "+62 821 1942 9443",
+          "+62 811 1368 364 (WhatsApp / phone during clinic hours)"
+        ],
+        "line": null,
+        "website": "https://angsamerah.com/",
+        "email": "clinic.menteng@angsamerah.com",
+        "booking": "https://angsamerah.com/booking-form?location=AMM"
+      },
+      "hours": "Mon–Sat 10:00–18:00 (by appointment)",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "Angsamerah describes itself as a clinic specialising in reproductive and sexual health. Its site lists rapid HIV tests (3rd and 4th generation), HIV viral load and CD4 tests, HIV self-test kits, PrEP, PEP and antiretroviral therapy (ART), plus syphilis, chlamydia/gonorrhoea, hepatitis B/C and herpes testing; the list is for Angsamerah as a whole, not per branch. PrEP is prescribed after a doctor's consultation (in person or online) with an HIV test, kidney check and hepatitis/STI screening, with follow-up every 3 months. Subsidised PrEP is only at Angsamerah clinics and requires an Indonesian ID card (KTP), so visitors should expect to pay the full price; prices aren't published on the site. A January 2025 expat guide quoted about Rp300,000 for an HIV test including the doctor's appointment. Works by appointment; book online or by WhatsApp. For PEP, call first and go to a hospital emergency department if the clinic is closed (PEP must start within 72 hours)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://angsamerah.com/",
+          "title": "Angsamerah Clinic: locations and services",
+          "publisher": "Angsamerah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://blog.angsamerah.com/prep-di-angsamerah/",
+          "title": "PrEP di Angsamerah",
+          "publisher": "Angsamerah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://alodokter.com/cari-rumah-sakit/klinik-angsamerah-menteng",
+          "title": "Klinik Angsamerah Menteng",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.jakarta100bars.com/hiv-std-check-jakarta",
+          "title": "HIV & STD check in Jakarta (10 Jan 2025)",
+          "publisher": "Jakarta100bars",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Alodokter says the clinic's doctors are multilingual.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-angsamerah-clinic-fatmawati",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Angsamerah Clinic Fatmawati"
+      },
+      "organization": "Angsamerah Institution",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Fatmawati",
+        "district": "Kebayoran Baru",
+        "address": {
+          "en": "Jl. RS. Fatmawati Raya 6K Blok A, Kebayoran Baru, Jakarta Selatan 12140"
+        },
+        "postcode": "12140",
+        "locationNote": "Coordinates from the map link on the clinic's website.",
+        "nearestTransit": null,
+        "lat": -6.2575717,
+        "lng": 106.797123
+      },
+      "contact": {
+        "phone": [
+          "+62 812 9056 4940",
+          "+62 811 1368 364 (WhatsApp / phone during clinic hours)"
+        ],
+        "line": null,
+        "website": "https://angsamerah.com/",
+        "email": "clinic.fatmawati@angsamerah.com",
+        "booking": "https://angsamerah.com/booking-form?location=AMF"
+      },
+      "hours": "Mon–Sat 10:00–18:00 (by appointment)",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "Angsamerah describes itself as a clinic specialising in reproductive and sexual health. Its site lists rapid HIV tests (3rd and 4th generation), HIV viral load and CD4 tests, HIV self-test kits, PrEP, PEP and antiretroviral therapy (ART), plus syphilis, chlamydia/gonorrhoea, hepatitis B/C and herpes testing; the list is for Angsamerah as a whole, not per branch. PrEP is prescribed after a doctor's consultation (in person or online) with an HIV test, kidney check and hepatitis/STI screening, with follow-up every 3 months. Subsidised PrEP is only at Angsamerah clinics and requires an Indonesian ID card (KTP), so visitors should expect to pay the full price; prices aren't published on the site. A January 2025 expat guide quoted about Rp300,000 for an HIV test including the doctor's appointment. Works by appointment; book online or by WhatsApp. For PEP, call first and go to a hospital emergency department if the clinic is closed (PEP must start within 72 hours)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://angsamerah.com/",
+          "title": "Angsamerah Clinic: locations and services",
+          "publisher": "Angsamerah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://blog.angsamerah.com/prep-di-angsamerah/",
+          "title": "PrEP di Angsamerah",
+          "publisher": "Angsamerah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.jakarta100bars.com/hiv-std-check-jakarta",
+          "title": "HIV & STD check in Jakarta (10 Jan 2025)",
+          "publisher": "Jakarta100bars",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Sister clinic of Angsamerah Clinic Menteng.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-ahf-wellness-center-globalindo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "AHF Wellness Center Globalindo (Klinik Globalindo / YKG Clinic)"
+      },
+      "organization": "AIDS Healthcare Foundation Indonesia",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": "AIDS Healthcare Foundation",
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Guntur",
+        "district": "Setiabudi",
+        "address": {
+          "en": "YKG Clinic, Jl. Guntur No.44 8, Guntur, Kecamatan Setiabudi, South Jakarta 12980"
+        },
+        "postcode": "12980",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 2298 3654"
+        ],
+        "line": null,
+        "website": "https://www.aidshealth.org/global/Indonesia/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Sat 09:00–20:00",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "AHF lists chlamydia, gonorrhoea and syphilis testing and free condoms at this wellness center. HIV testing isn't listed for this site on AHF's page (it is listed at AHF's Melania center), and PrEP, PEP and HIV treatment aren't mentioned; call to ask. An ILO Indonesia publication names Klinik Globalindo on Jalan Guntur as a private clinic in Jakarta with services similar to an HIV-friendly one-stop clinic and says it pays close attention to confidentiality."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.aidshealth.org/global/Indonesia/",
+          "title": "AHF Indonesia: wellness centers",
+          "publisher": "AIDS Healthcare Foundation",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.ilo.org/wcmsp5/groups/public/---asia/---ro-bangkok/---ilo-jakarta/documents/publication/wcms_738161.pdf",
+          "title": "Kini mudah mengakses perlindungan sosial",
+          "publisher": "ILO Jakarta",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-ahf-wellness-center-melania",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "AHF Wellness Center Melania"
+      },
+      "organization": "AIDS Healthcare Foundation Indonesia",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": "AIDS Healthcare Foundation",
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "North Jakarta",
+        "area": "Pademangan Timur",
+        "district": "Pademangan",
+        "address": {
+          "en": "Jl. Pademangan II Gg. 8 No.32–34, Pademangan Timur, Kecamatan Pademangan, North Jakarta 14410"
+        },
+        "postcode": "14410",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 6455 881",
+          "+62 8521 8315 522 (WhatsApp)"
+        ],
+        "line": null,
+        "website": "https://www.aidshealth.org/global/Indonesia/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Sat 09:00–20:00",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "AHF lists HIV testing, chlamydia, gonorrhoea and syphilis testing, TB testing, STI management and free condoms here. It doesn't say whether HIV testing is free, and PrEP, PEP and HIV treatment aren't listed; ask where to go for treatment if you test positive."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.aidshealth.org/global/Indonesia/",
+          "title": "AHF Indonesia: wellness centers",
+          "publisher": "AIDS Healthcare Foundation",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rscm-integrated-hiv-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RSUPN Dr. Cipto Mangunkusumo (RSCM) — Integrated HIV Clinic (Pokdisus / Unit Pelayanan Terpadu HIV)"
+      },
+      "organization": "RSUPN Dr. Cipto Mangunkusumo (Ministry of Health national general hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "Central Jakarta",
+        "area": "Kenari",
+        "district": "Senen",
+        "address": {
+          "en": "Jl. Diponegoro No. 71, Kenari, Senen, Jakarta Pusat 10430"
+        },
+        "postcode": "10430",
+        "locationNote": "Indonesia's national referral hospital, linked to the University of Indonesia medical faculty.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 135",
+          "+62 811 9935 135 (WhatsApp only)",
+          "+62 813 8860 9392 (emergency, SPGDT)"
+        ],
+        "line": null,
+        "website": "https://www.rscm.co.id/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "HIV clinic: weekday mornings (per a 2025 expat guide). Emergency department 24 hours.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Hello Sehat describes RSCM's integrated HIV clinic (poli unit terpadu HIV) as offering HIV treatment and tests including Western blot, CD4 count and viral load. A January 2025 expat guide lists the Pokdisus HIV/AIDS unit for HIV testing (same-day results) and antiretroviral treatment, weekday mornings, at about Rp120,000 for the consultation plus Rp120,000 for the test, and says its VCT programme is for Indonesians. PrEP and PEP aren't mentioned; for PEP go to the 24-hour emergency department."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/tes-hiv-jakarta-bandung-semarang/",
+          "title": "Tempat tes HIV di Jakarta, Bandung, Semarang",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.jakarta100bars.com/hiv-std-check-jakarta",
+          "title": "HIV & STD check in Jakarta (10 Jan 2025)",
+          "publisher": "Jakarta100bars",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.orami.co.id/magazine/tempat-pemeriksaan-hiv",
+          "title": "Tempat pemeriksaan HIV (May 2022)",
+          "publisher": "Orami",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rscm.co.id/",
+          "title": "RSCM home (contact, Kencana executive service)",
+          "publisher": "RSUPN Dr. Cipto Mangunkusumo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/uptkami/detail/1",
+          "title": "RSUPN dr. Cipto Mangunkusumo Jakarta (UPT profile)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "RSCM also runs Kencana, a paid executive outpatient service.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rs-st-carolus-ruang-carlo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RS St. Carolus — Ruang Carlo HIV clinic"
+      },
+      "organization": "Rumah Sakit St. Carolus (with Yayasan Kasih Suwitno)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "Central Jakarta",
+        "area": "Paseban",
+        "district": "Senen",
+        "address": {
+          "en": "Jl. Salemba Raya No. 41, Paseban, Senen, Jakarta Pusat 10440"
+        },
+        "postcode": "10440",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 3904 441"
+        ],
+        "line": null,
+        "website": "http://rscarolus.or.id/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 08:00–20:00 (per a 2025 expat guide); reservation advised.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "Ruang Carlo is the hospital's HIV service, run since 2009; in 2024 the head of its HIV working group said it sees about 100–150 people a month for HIV testing. Indonesia Expat describes Yayasan Kasih Suwitno's service at the Ruang Carlo community centre as free HIV testing and free government-supplied antiretroviral treatment with case management. A January 2025 expat guide says free HIV and STI screening (gonorrhoea and syphilis) is offered to Indonesians and expats, with results within an hour, and chlamydia tests are usually paid. PrEP and PEP aren't mentioned."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://investortrust.id/national/20416/kasus-hiv-terus-meningkat-ini-kata-dokter-rs-st-carolus",
+          "title": "Kasus HIV terus meningkat, ini kata dokter RS St. Carolus (28 Feb 2024)",
+          "publisher": "InvestorTrust",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://indonesiaexpat.id/?p=15094",
+          "title": "Yayasan Kasih Suwitno at Ruang Carlo Community Centre",
+          "publisher": "Indonesia Expat",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.jakarta100bars.com/hiv-std-check-jakarta",
+          "title": "HIV & STD check in Jakarta (10 Jan 2025)",
+          "publisher": "Jakarta100bars",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/tes-hiv-jakarta-bandung-semarang/",
+          "title": "Tempat tes HIV di Jakarta, Bandung, Semarang",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.orami.co.id/magazine/tempat-pemeriksaan-hiv",
+          "title": "Tempat pemeriksaan HIV (May 2022)",
+          "publisher": "Orami",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/1891060/75559d8f18cec2fd55a5634fed20d473/aerzteliste-jakarta-data.pdf",
+          "title": "Ärzteliste Jakarta (Stand 02/2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The German Embassy list also gives St. Carolus as the practice of a psychiatrist.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rspi-sulianti-saroso-hiv-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RSPI Prof. Dr. Sulianti Saroso — HIV/AIDS clinic (Pokja HIV/AIDS)"
+      },
+      "organization": "RS Penyakit Infeksi Prof. Dr. Sulianti Saroso (Ministry of Health infectious diseases hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "North Jakarta",
+        "area": "Sunter",
+        "district": "Tanjung Priok",
+        "address": {
+          "en": "Jl. Baru Sunter Permai Raya, Jakarta Utara"
+        },
+        "postcode": null,
+        "locationNote": "Indonesia's national infectious diseases hospital.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 6506 559"
+        ],
+        "line": null,
+        "website": "https://rspisuliantisaroso.co.id/id/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "The Ministry of Health describes the hospital as its centre of excellence for infectious diseases. A 2018 study in the Pharmaceutical Journal of Indonesia looked at 124 patients receiving antiretroviral therapy at the hospital's Pokja HIV/AIDS clinic in 2016. Testing, PrEP and PEP aren't described in the sources; call to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/uptkami/detail/33",
+          "title": "RS Penyakit Infeksi Prof. Dr. Sulianti Saroso Jakarta (UPT profile)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://media.neliti.com/media/publications/269030-karakteristik-sosiodemografi-klinis-dan-b137b3d1.pdf",
+          "title": "Karakteristik sosiodemografi, klinis, dan pola terapi antiretroviral pasien HIV/AIDS di RSPI Prof. Dr. Sulianti Saroso (2018)",
+          "publisher": "PHARMACY: Jurnal Farmasi Indonesia",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-puskesmas-kecamatan-koja",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Puskesmas Kecamatan Koja"
+      },
+      "organization": "Jakarta Provincial Health Office (Dinas Kesehatan DKI Jakarta)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "North Jakarta",
+        "area": null,
+        "district": "Koja",
+        "address": {
+          "en": "Jalan Mahoni Nomor 9, Jakarta Utara"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "site",
+        "note": "District community health centre. Berita Jakarta reported in 2016 that it was one of three North Jakarta puskesmas focusing on HIV/AIDS services, with antiretroviral (ARV) medicine free of charge. Indonesia AIDS Coalition (2022) describes its HIV counselling and testing (VCT), including outreach testing, and ARV treatment, with help for people who have dropped out of care and links to BPJS health insurance. PrEP and PEP aren't mentioned. Public services are aimed at residents; visitors should ask about fees."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://iac.or.id/en/learn-from-puskesmas-koja",
+          "title": "Learn from Puskesmas Koja (20 Jul 2022)",
+          "publisher": "Indonesia AIDS Coalition",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://m.beritajakarta.id/en/read/18119/three-puskesmas-in-n-jakarta-to-focus-on-hivaids-service",
+          "title": "Three puskesmas in N. Jakarta to focus on HIV/AIDS service (14 Oct 2016)",
+          "publisher": "Berita Jakarta (Jakarta Provincial Government)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://help.unhcr.org/indonesia/wp-content/uploads/sites/42/2024/02/List-of-Puskesmas-in-Jakarta-and-Surrounding-Area.pdf",
+          "title": "List of Puskesmas in Jakarta and surrounding area",
+          "publisher": "UNHCR Indonesia",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-puskesmas-kecamatan-tanjung-priok",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Puskesmas Kecamatan Tanjung Priok"
+      },
+      "organization": "Jakarta Provincial Health Office (Dinas Kesehatan DKI Jakarta)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "North Jakarta",
+        "area": "Papanggo",
+        "district": "Tanjung Priok",
+        "address": {
+          "en": "Jl. Papanggo II B No 69, Kel Papanggo, Kec Tanjung Priok"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "site",
+        "note": "District community health centre named by the Jakarta Health Office in 2015 as one of the puskesmas providing HIV treatment independently, and in 2016 as one of three North Jakarta puskesmas focusing on HIV/AIDS services with free ARV medicine. Jakarta's health office says all district puskesmas offer HIV counselling and testing. PrEP and PEP aren't mentioned. These reports are several years old; call or visit to confirm."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://m.beritajakarta.id/en/read/10098/18-puskesmas-in-jakarta-serve-hiv-medication",
+          "title": "18 puskesmas in Jakarta serve HIV medication (29 Nov 2015)",
+          "publisher": "Berita Jakarta (Jakarta Provincial Government)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://m.beritajakarta.id/en/read/18119/three-puskesmas-in-n-jakarta-to-focus-on-hivaids-service",
+          "title": "Three puskesmas in N. Jakarta to focus on HIV/AIDS service (14 Oct 2016)",
+          "publisher": "Berita Jakarta (Jakarta Provincial Government)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.iapac.org/files/2023/10/REV12.30FTC2023_PHCSlideDeck3.pdf",
+          "title": "Jakarta primary health care and HIV (Fast-Track Cities 2023, Jakarta Provincial Health Office)",
+          "publisher": "IAPAC / Jakarta Provincial Health Office",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://help.unhcr.org/indonesia/wp-content/uploads/sites/42/2024/02/List-of-Puskesmas-in-Jakarta-and-Surrounding-Area.pdf",
+          "title": "List of Puskesmas in Jakarta and surrounding area",
+          "publisher": "UNHCR Indonesia",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-sos-medika-klinik-cipete",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "SOS Medika Klinik Cipete (Klinik Utama Medika SOS)"
+      },
+      "organization": "International SOS (SOS Medika)",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": "International SOS",
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Cipete",
+        "district": "Cilandak",
+        "address": {
+          "en": "Jl. Puri Sakti No. 10, Cipete, South Jakarta 12410"
+        },
+        "postcode": "12410",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 750 5980",
+          "+62 811 1912 1951 (WhatsApp)"
+        ],
+        "line": null,
+        "website": "https://www.sosmedika.id",
+        "email": "cipete.pro@sosmedika.id",
+        "booking": null
+      },
+      "hours": "24/7 including public holidays; specialist consultations by appointment.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "third_party",
+        "note": "International SOS clinic with 24-hour emergency care, primary and specialist medicine, in-house pharmacy, laboratory and radiology. A January 2025 expat guide lists HIV testing (about Rp550,000, results in 5–7 days) and STI tests, with a GP consultation of about Rp368,000 plus an admin fee. PrEP, PEP and HIV treatment aren't listed; because it's open around the clock, it is an option to ask about PEP out of hours."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "Indonesian",
+          "English",
+          "Mandarin",
+          "Japanese"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.internationalsos.com/locations/indonesia/sos-medika-cipete",
+          "title": "SOS Medika Cipete",
+          "publisher": "International SOS",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (Jakarta section)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/1891060/75559d8f18cec2fd55a5634fed20d473/aerzteliste-jakarta-data.pdf",
+          "title": "Ärzteliste Jakarta (Stand 02/2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.jakarta100bars.com/hiv-std-check-jakarta",
+          "title": "HIV & STD check in Jakarta (10 Jan 2025)",
+          "publisher": "Jakarta100bars",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Listed by the UK FCDO as having English-speaking staff (all specialisations). The Kuningan branch (Menara Prima, Mega Kuningan; +62 21 5794 8600) is open weekdays 08:00–17:00 and Saturday 08:00–14:00.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-mayapada-hospital-jakarta-selatan",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Mayapada Hospital Jakarta Selatan"
+      },
+      "organization": "Mayapada Healthcare Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Mayapada Hospital",
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Lebak Bulus",
+        "district": "Cilandak",
+        "address": {
+          "en": "Jl. Lebak Bulus I Kav. 29, Cilandak Barat, Kec. Cilandak, Jakarta Selatan 12430"
+        },
+        "postcode": "12430",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 2921 7777",
+          "150990 (24-hour emergency)",
+          "150770 (call centre)",
+          "+62 817 1715 0770 (WhatsApp)"
+        ],
+        "line": null,
+        "website": "https://www.mayapadahospital.com/hospital/mayapada-hospital-jakarta-selatan",
+        "email": "patientrelation.mhjs@mayapadahospital.com",
+        "booking": null
+      },
+      "hours": "Accident and emergency centre 24 hours.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "Hello Sehat and Orami list HIV antibody screening here. PrEP, PEP and HIV treatment aren't listed; the 24-hour emergency department is a place to ask for PEP within 72 hours of exposure."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.mayapadahospital.com/hospital/mayapada-hospital-jakarta-selatan",
+          "title": "Mayapada Hospital Jakarta Selatan",
+          "publisher": "Mayapada Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/tes-hiv-jakarta-bandung-semarang/",
+          "title": "Tempat tes HIV di Jakarta, Bandung, Semarang",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.orami.co.id/magazine/tempat-pemeriksaan-hiv",
+          "title": "Tempat pemeriksaan HIV (May 2022)",
+          "publisher": "Orami",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/1891060/75559d8f18cec2fd55a5634fed20d473/aerzteliste-jakarta-data.pdf",
+          "title": "Ärzteliste Jakarta (Stand 02/2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rscm-child-adolescent-psychiatry",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RSUPN Dr. Cipto Mangunkusumo (RSCM) — Child and Adolescent Psychiatry"
+      },
+      "organization": "RSUPN Dr. Cipto Mangunkusumo (Ministry of Health national general hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "Central Jakarta",
+        "area": "Kenari",
+        "district": "Senen",
+        "address": {
+          "en": "Jl. Pangeran Diponegoro No. 71, Kenari, Senen, Jakarta Pusat 10430"
+        },
+        "postcode": "10430",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 135",
+          "+62 811 9935 135 (WhatsApp only)"
+        ],
+        "line": null,
+        "website": "https://www.rscm.co.id/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Dr. Tjhin Wiguna's listed clinic times: Mon 14:00–15:00, Tue 10:00–15:00, Wed 10:00–15:00, Thu 14:00–15:00, Fri 10:00–15:00.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "Medicastore lists child and adolescent psychiatrist Dr. Tjhin Wiguna, SpKJ(K), at RSCM and says ADHD is among the children's and teenagers' conditions treated. Adult ADHD assessment and which medicines are prescribed aren't stated. Public (BPJS) patients normally need a referral; RSCM's Kencana executive service is a paid alternative. Expect waiting times at this national referral hospital."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://medicastore.com/dokter/detail/15158/tjhin-wiguna-2",
+          "title": "Profil dokter: dr. Tjhin Wiguna, SpKJ(K)",
+          "publisher": "Medicastore",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rscm.co.id/",
+          "title": "RSCM home (contact, Kencana executive service)",
+          "publisher": "RSUPN Dr. Cipto Mangunkusumo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/uptkami/detail/1",
+          "title": "RSUPN dr. Cipto Mangunkusumo Jakarta (UPT profile)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rs-soeharto-heerdjan",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RS Jiwa Dr. Soeharto Heerdjan (RSSH)"
+      },
+      "organization": "RS Jiwa Dr. Soeharto Heerdjan (Ministry of Health psychiatric hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "West Jakarta",
+        "area": "Grogol",
+        "district": "Grogol Petamburan",
+        "address": {
+          "en": "Jl. Prof. Dr. Latumeten No. 1, Jakarta Barat"
+        },
+        "postcode": null,
+        "locationNote": "Jakarta's public psychiatric hospital, often called RSJ Grogol.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 568 2841"
+        ],
+        "line": null,
+        "website": "https://rsjsh.co.id/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "The Ministry of Health lists child and adolescent psychiatry (Psikiatri Anak Remaja) as one of the hospital's five flagship services, alongside psychogeriatrics and psychosocial rehabilitation. A September 2026 ministry report describes its outpatient child and adolescent psychiatry clinic (Poli Psikiatri Anak dan Remaja) and its KUAS BIRU psychosocial programme for children and teenagers with autism, ADHD, learning difficulties and intellectual disability. Adult ADHD assessment and medicines prescribed aren't described; ask the adult psychiatry clinic."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/uptkami/detail/26",
+          "title": "RSJ Dr Soeharto Heerdjan Jakarta (UPT profile)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/read/4309/rs-soeharto-heerdjan-tingkatkan-layanan-psikiatri-anak-dan-remaja-melalui-fgd-dan-pengembangan-intervensi-psikososial",
+          "title": "RS Soeharto Heerdjan tingkatkan layanan psikiatri anak dan remaja (16 Sep 2026)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rs-pondok-indah-pondok-indah",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RS Pondok Indah – Pondok Indah"
+      },
+      "organization": "RS Pondok Indah Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Pondok Indah",
+        "district": "Kebayoran Lama",
+        "address": {
+          "en": "Jl. Metro Duta Kav. UE, Pondok Indah, Jakarta Selatan 12310"
+        },
+        "postcode": "12310",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 765 7525 (24-hour call centre, ext. 2)"
+        ],
+        "line": null,
+        "website": "https://www.rspondokindah.co.id/en",
+        "email": "cr.pondokindah@rspondokindah.co.id",
+        "booking": null
+      },
+      "hours": "24-hour call centre; clinic times by appointment.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": true,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "ADHD: the Child Development and Integrated Education Clinic (this hospital only) lists ADHD, with a team including a child and adolescent psychiatrist and child psychologists, and mentions behavioural and medication therapy. The psychiatry clinic says it has psychiatrists and consultant child and adolescent psychiatrists, treats hyperactivity and concentration-deficit disorders and can help people 'regardless of the age'; adult ADHD isn't named, so ask. Diabetes: the internal medicine clinic lists diabetes mellitus and metabolic disorders; the paediatric clinic includes endocrinology for hormonal disorders in children, and Medicastore lists paediatric endocrinologist Prof. Aman Bhakti Pulungan here (Wed, Thu, Fri). Children's diabetes care, pumps, CGM and diabetes education aren't named on the pages."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/tumbuh-kembang---edukasi-terpadu",
+          "title": "Child Development and Integrated Education Clinic",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/psikiatri-kesehatan-jiwa",
+          "title": "Psychiatry/Mental Health",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/penyakit-dalam",
+          "title": "Internal Medicine Clinic",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/klinik-anak",
+          "title": "Pediatric Clinic",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://medicastore.com/dokter/detail/97/aman-bhakti-pulungan-3",
+          "title": "Profil dokter: Prof. Aman Bhakti Pulungan, SpA(K)",
+          "publisher": "Medicastore",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (Jakarta section)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/1891060/75559d8f18cec2fd55a5634fed20d473/aerzteliste-jakarta-data.pdf",
+          "title": "Ärzteliste Jakarta (Stand 02/2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Listed by the UK FCDO as having English-speaking staff (all specialisations; KARS and JCI accredited).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rs-pondok-indah-puri-indah",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RS Pondok Indah – Puri Indah"
+      },
+      "organization": "RS Pondok Indah Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "West Jakarta",
+        "area": "Puri Indah",
+        "district": "Kembangan",
+        "address": {
+          "en": "Jalan Puri Indah Raya, Jakarta Barat"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 2569 5200 (24-hour call centre, ext. 2)"
+        ],
+        "line": null,
+        "website": "https://www.rspondokindah.co.id/en",
+        "email": "cr.puriindah@rspondokindah.co.id",
+        "booking": null
+      },
+      "hours": "24-hour call centre; clinic times by appointment.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": null,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "network",
+        "note": "The internal medicine clinic (2nd floor) lists diabetes mellitus and metabolic disorders; the paediatric clinic offers growth-hormone (endocrine) screening here. Endocrinologists, children's diabetes care, education, pumps and CGM aren't named on the pages; ask when booking."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/psikiatri-kesehatan-jiwa",
+          "title": "Psychiatry/Mental Health",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/penyakit-dalam",
+          "title": "Internal Medicine Clinic",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspondokindah.co.id/en/medical-specialties/klinik-anak",
+          "title": "Pediatric Clinic",
+          "publisher": "RS Pondok Indah",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The group's psychiatry clinic also sees patients here (doctor consultation and treatment therapy) and says it has consultant child and adolescent psychiatrists and treats hyperactivity and concentration-deficit disorders, but doesn't say which psychiatrists work at this branch; the dedicated child development clinic (which lists ADHD) is at RS Pondok Indah – Pondok Indah.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rsia-bunda-jakarta-child-development-clinic",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RSIA Bunda Jakarta — Child Development Clinic (Klinik Tumbuh Kembang Anak)"
+      },
+      "organization": "RS Bunda Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "Central Jakarta",
+        "area": "Gondangdia",
+        "district": "Menteng",
+        "address": {
+          "en": "RSIA Bunda 3rd floor, Jl. Teuku Cik Ditiro No. 28, Gondangdia, Menteng, Jakarta Pusat"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 799 (call centre)",
+          "+62 21 3192 2005"
+        ],
+        "line": null,
+        "website": "https://bunda.co.id/our-hospitals/rsia-bunda-jakarta/klinik-tumbuh-kembang-anak",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Multidisciplinary child development clinic that lists 'children with attention deficit disorder and hyperactivity' among the conditions it handles, with assessments by its development team (growth specialist, rehabilitation specialist, paediatric neurologist, psychologist and therapists). No psychiatrist is listed, so ask whether ADHD medicine can be prescribed here or a referral is needed. Children's hospital: not for adults."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://bunda.co.id/our-hospitals/rsia-bunda-jakarta/klinik-tumbuh-kembang-anak",
+          "title": "Klinik Tumbuh Kembang Anak, RSIA Bunda Jakarta",
+          "publisher": "RS Bunda Group",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://kumparan.com/kumparanmom/6-klinik-tumbuh-kembang-anak-di-jakarta-dengan-layanan-lengkap-23ikkgMN1bd",
+          "title": "6 klinik tumbuh kembang anak di Jakarta (16 Oct 2024)",
+          "publisher": "kumparanMOM",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-siloam-hospitals-kebon-jeruk",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Siloam Hospitals Kebon Jeruk"
+      },
+      "organization": "Siloam Hospitals Group",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Siloam Hospitals",
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "West Jakarta",
+        "area": null,
+        "district": "Kebon Jeruk",
+        "address": {
+          "en": "Jl. Raya Perjuangan Kav. 8, Kebon Jeruk, Jakarta Barat 11530"
+        },
+        "postcode": "11530",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 2567 7888",
+          "1-500-181 (Siloam customer care)"
+        ],
+        "line": null,
+        "website": "https://www.siloamhospitals.com/rumah-sakit/siloam-hospitals-kebon-jeruk/layanan-dan-fasilitas",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Outpatient Mon–Sat 08:00–20:00, Sun 09:00–15:00 (per Hello Sehat).",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "Hello Sehat lists psychiatry among the hospital's specialties. Medicastore lists child and adolescent psychiatrist Dr. Tjhin Wiguna, SpKJ(K), here on Saturdays (08:00–12:00 and 13:00–14:00) and says ADHD is among the conditions treated. Adult ADHD assessment and medicines aren't stated."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://medicastore.com/dokter/detail/15158/tjhin-wiguna-2",
+          "title": "Profil dokter: dr. Tjhin Wiguna, SpKJ(K)",
+          "publisher": "Medicastore",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/care/rumah-sakit/siloam-hospitals-kebon-jeruk-5120",
+          "title": "Siloam Hospitals Kebon Jeruk",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/1891060/75559d8f18cec2fd55a5634fed20d473/aerzteliste-jakarta-data.pdf",
+          "title": "Ärzteliste Jakarta (Stand 02/2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://diabisa.siloamhospitals.com",
+          "title": "DiaBISA (Siloam customer care number)",
+          "publisher": "Siloam Hospitals",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-pantai-indah-kapuk-hospital",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Pantai Indah Kapuk Hospital (RS PIK)"
+      },
+      "organization": "RS Pantai Indah Kapuk",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "North Jakarta",
+        "area": "Kapuk Muara",
+        "district": "Penjaringan",
+        "address": {
+          "en": "Jl. Pantai Indah Utara III, Kapuk Muara, Penjaringan, Jakarta Utara 14460"
+        },
+        "postcode": "14460",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 588 0911 (call centre)",
+          "+62 21 588 5100 (emergency)"
+        ],
+        "line": null,
+        "website": "https://pikhospital.co.id/en/fasilities/layanan-unggulan/integrated-diabetes-clinic",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "Diabetes: the hospital's Integrated Diabetes Clinic is run by internal medicine specialists and endocrine-metabolic-diabetes consultants, supported by rehabilitation and wound-care doctors, nutritionists/dietitians and a diabetes exercise programme. Children's care, foot care, CGM and pumps aren't described. ADHD: Medicastore lists child and adolescent psychiatrist Dr. Tjhin Wiguna, SpKJ(K), here Mon–Thu 16:00–18:00 and says ADHD is among the conditions treated (third-party listing)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://pikhospital.co.id/en/fasilities/layanan-unggulan/integrated-diabetes-clinic",
+          "title": "Integrated Diabetes Clinic",
+          "publisher": "Pantai Indah Kapuk Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://medicastore.com/dokter/detail/15158/tjhin-wiguna-2",
+          "title": "Profil dokter: dr. Tjhin Wiguna, SpKJ(K)",
+          "publisher": "Medicastore",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rscm-diabetes-clinic",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RSUPN Dr. Cipto Mangunkusumo (RSCM) — Diabetes Clinic"
+      },
+      "organization": "RSUPN Dr. Cipto Mangunkusumo (Ministry of Health national general hospital)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "Central Jakarta",
+        "area": "Kenari",
+        "district": "Senen",
+        "address": {
+          "en": "Jl. Diponegoro No. 71, Kenari, Senen, Jakarta Pusat 10430"
+        },
+        "postcode": "10430",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1500 135",
+          "+62 811 9935 135 (WhatsApp only)",
+          "+62 813 8860 9392 (emergency, SPGDT)"
+        ],
+        "line": null,
+        "website": "https://www.rscm.co.id/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "third_party",
+        "note": "The Ministry of Health names RSCM the national referral centre (pengampu) for diabetes mellitus, and in 2023 it began a collaboration with the US Joslin Diabetes Center. The International Diabetes Federation's network page describes the RSCM Diabetes Clinic (Advanced Diabetes Center plus the endocrine outpatient clinic) as a one-stop service with personalised and community-based education, individual diabetic foot interventions and structured logbooks for self-monitoring. Children's diabetes, pumps and CGM aren't described. Public (BPJS) patients normally need a referral; the Kencana executive service is a paid option."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://idf.org/our-network/centres-of-excellence/dr-cipto-mangunkusumo-national-general-hospital-rscm-diabetes-clinic/",
+          "title": "Dr Cipto Mangunkusumo National General Hospital (RSCM) Diabetes Clinic",
+          "publisher": "International Diabetes Federation",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/uptkami/detail/1",
+          "title": "RSUPN dr. Cipto Mangunkusumo Jakarta (UPT profile)",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.kemkes.go.id/eng/%20rscm-dan-joslin-diabetes-center-amerika-jalin-kerja-sama-pengampuan-layanan-diabetes",
+          "title": "RSCM dan Joslin Diabetes Center Amerika jalin kerja sama pengampuan layanan diabetes (14 Jul 2023)",
+          "publisher": "Ministry of Health",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rscm.co.id/",
+          "title": "RSCM home (contact, Kencana executive service)",
+          "publisher": "RSUPN Dr. Cipto Mangunkusumo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rs-premier-jatinegara",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "RS Premier Jatinegara"
+      },
+      "organization": "RS Premier Jatinegara",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "East Jakarta",
+        "area": null,
+        "district": "Jatinegara",
+        "address": {
+          "en": "Jl. Raya Jatinegara Timur No. 85–87, Jakarta 13310"
+        },
+        "postcode": "13310",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1 500 908 (careline)",
+          "1 500 907 (emergency & ambulance)",
+          "+62 8122 2309 911 (WhatsApp appointments)"
+        ],
+        "line": null,
+        "website": "https://www.rspremierjatinegara.com/en",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "The hospital lists an internal medicine consultant in endocrinology, metabolism and diabetes (Dr. dr. Suharko Soebardi, Sp.PD-KEMD) and has internal medicine, clinical nutrition, paediatrics and psychiatry specialties and an emergency and ambulance line. A dedicated diabetes centre, children's diabetes care, education and foot care aren't described."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.rspremierjatinegara.com/en/rspj/dr-suharko-soebardi-sp-pd-kemd",
+          "title": "Dr. dr. Suharko Soebardi, Sp.PD-KEMD",
+          "publisher": "RS Premier Jatinegara",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspremierjatinegara.com/rspj/our-specialities",
+          "title": "Our specialities",
+          "publisher": "RS Premier Jatinegara",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspremierjatinegara.com/centre-of-excellence",
+          "title": "Centre of excellence",
+          "publisher": "RS Premier Jatinegara",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-rs-medistra",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "Medistra Hospital (RS Medistra)"
+      },
+      "organization": "RS Medistra",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Kuningan",
+        "district": "Setiabudi",
+        "address": {
+          "en": "Jl. Jend. Gatot Subroto Kav. 59, Jakarta 12950"
+        },
+        "postcode": "12950",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 21 5210 200",
+          "+62 21 5210 201 (emergencies)",
+          "+62 817 5210 200 (WhatsApp)"
+        ],
+        "line": null,
+        "website": "https://www.medistra.com",
+        "email": "customercare@medistra.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "RS Premier Jatinegara's doctor page says its endocrine, metabolic and diabetes consultant Dr. dr. Suharko Soebardi, Sp.PD-KEMD, also practises at RS Medistra. The UK FCDO lists Medistra as covering all specialisations with English-speaking staff, and the German Embassy list gives a separate emergency number. A dedicated diabetes clinic, education, foot care and children's care aren't described; call to book."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (Jakarta section)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/1891060/75559d8f18cec2fd55a5634fed20d473/aerzteliste-jakarta-data.pdf",
+          "title": "Ärzteliste Jakarta (Stand 02/2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.rspremierjatinegara.com/en/rspj/dr-suharko-soebardi-sp-pd-kemd",
+          "title": "Dr. dr. Suharko Soebardi, Sp.PD-KEMD",
+          "publisher": "RS Premier Jatinegara",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.medistra.com",
+          "title": "Medistra Hospital home",
+          "publisher": "RS Medistra",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Listed by the UK FCDO as having English-speaking staff (KARS accredited).",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-jkt-ap-and-ap-pediatric-growth-diabetes-center",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "jkt",
+      "name": {
+        "en": "AP & AP Pediatric, Growth and Diabetes Center"
+      },
+      "organization": "AP & AP Pediatric, Growth and Diabetes Center",
+      "type": "private_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "DKI Jakarta",
+        "city": "South Jakarta",
+        "area": "Mega Kuningan",
+        "district": "Setiabudi",
+        "address": {
+          "en": "The Bellagio Mansion, Lingkar Mega Kuningan, Kecamatan Setiabudi, Jakarta Selatan"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": null,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "Hello Sehat lists this as a paediatric growth and diabetes centre offering screening, consultations with doctors and nutritionists, and education on diabetes, insulin injection and blood-sugar control. No contact details are published in the source; search the centre's name for current details before going."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/klinik-diabetes-jabodetabek/",
+          "title": "Klinik diabetes di Jabodetabek (Feb 2024)",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

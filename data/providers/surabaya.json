@@ -1,0 +1,1028 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "sub",
+  "providers": [
+    {
+      "id": "id-sub-rsud-dr-soetomo-upipi",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "RSUD Dr. Soetomo — UPIPI HIV Outpatient Clinic"
+      },
+      "organization": "RSUD Dr. Soetomo (East Java provincial government general hospital)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Gubeng",
+        "district": null,
+        "address": {
+          "en": "Jl. Mayjen Prof. Dr. Moestopo No. 6-8, Airlangga, Gubeng, Surabaya 60286"
+        },
+        "postcode": "60286",
+        "locationNote": "East Java's main public referral (class A) hospital, owned by the East Java provincial government.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 5501078 (main)",
+          "+62 31 5501001",
+          "+62 31 5501488 (regular outpatient)",
+          "+62 31 5022911 (Graha Amerta specialist clinics)",
+          "+62 31 5501299 (emergency department)"
+        ],
+        "line": null,
+        "website": "https://rsudrsoetomo.jatimprov.go.id/",
+        "email": "kontak@rsudrsoetomo.jatimprov.go.id",
+        "booking": null
+      },
+      "hours": "Regular outpatient clinics Mon–Fri 08:00–14:00 WIB, closed weekends and national holidays; Graha Amerta (paid executive) clinics Mon–Fri 08:00–14:00, weekends by appointment. Emergency department (IGD) 24 hours.",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "UPIPI is the hospital's HIV outpatient unit, where people with HIV collect antiretroviral treatment (ART). A 2017 Universitas Airlangga study of ART patients there reports 1,137 new HIV patients registered in 2014 and 1,038 in 2015; a 2015 Suara Surabaya report says about 1,780 patients from across East Java were in regular care, ARVs were given free each month, and about 50 new HIV cases a month were being found. Testing, PrEP and PEP aren't described in these sources; for PEP out of hours go to the 24-hour emergency department (IGD). The hospital's service standard lists general (self-pay) fees of Rp95,000 for an outpatient visit; BPJS (national insurance) patients are free with a referral."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://repository.unair.ac.id/68597/",
+          "title": "Profil pasien HIV rawat jalan di UPIPI RSUD Dr Soetomo Surabaya (2017)",
+          "publisher": "Universitas Airlangga Repository",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.suarasurabaya.net/?p=276649",
+          "title": "RSUD Dr Soetomo temukan 50 penderita HIV per bulan (2 Dec 2015)",
+          "publisher": "Suara Surabaya",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsudrsoetomo.jatimprov.go.id/2023/files/profil/tentangKami/standarPelayananRsds.pdf",
+          "title": "Standar Pelayanan RSUD Dr. Soetomo (service standards: clinics, hours, fees, registration)",
+          "publisher": "RSUD Dr. Soetomo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/dElla2MxcGVEdGNTK1ZrRndFK3RwUT09",
+          "title": "Profil Rumah Sakit: RSUD Dr. Soetomo",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list. The emergency department accepts a passport as ID at registration. Opening hours and fees come from the hospital's published service standard; check before visiting.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-rsud-dr-soetomo-child-psychiatry",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "RSUD Dr. Soetomo — Child and Adolescent Psychiatry Outpatient Unit"
+      },
+      "organization": "RSUD Dr. Soetomo (East Java provincial government general hospital)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Gubeng",
+        "district": null,
+        "address": {
+          "en": "Jl. Mayjen Prof. Dr. Moestopo No. 6-8, Airlangga, Gubeng, Surabaya 60286"
+        },
+        "postcode": "60286",
+        "locationNote": "East Java's main public referral (class A) hospital, owned by the East Java provincial government.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 5501078 (main)",
+          "+62 31 5501001",
+          "+62 31 5501488 (regular outpatient)",
+          "+62 31 5022911 (Graha Amerta specialist clinics)",
+          "+62 31 5501299 (emergency department)"
+        ],
+        "line": null,
+        "website": "https://rsudrsoetomo.jatimprov.go.id/",
+        "email": "kontak@rsudrsoetomo.jatimprov.go.id",
+        "booking": null
+      },
+      "hours": "Regular outpatient clinics Mon–Fri 08:00–14:00 WIB, closed weekends and national holidays; Graha Amerta (paid executive) clinics Mon–Fri 08:00–14:00, weekends by appointment. Emergency department (IGD) 24 hours.",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "A 2015 Universitas Airlangga study recruited children with ADHD from the hospital's child and adolescent psychiatry outpatient unit (Unit Rawat Jalan Psikiatri Anak dan Remaja), and a 2012 study describes children with ADHD in therapy at its psychiatric clinic. The hospital's service standard lists psychiatry clinics (Poliklinik Psikiatri, regular and Graha Amerta) and a child growth and development clinic (Poliklinik Tumbuh Kembang, Graha Amerta); Hello Sehat lists the growth and development clinic on Mon, Wed and Fri. The Ministry of Health registry lists adult psychiatry services, but adult ADHD assessment and whether methylphenidate is prescribed aren't stated; ask. BPJS patients need a referral from a puskesmas or other first-level facility; general (self-pay) patients pay a ticket and consultation fee (Rp95,000 regular outpatient in the published standard)."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://repository.unair.ac.id/32932/2/2.%20ABSTRAK.pdf",
+          "title": "Edukasi terstruktur pada pengasuh utama anak ADHD di Unit Rawat Jalan Psikiatri Anak RSUD dr Soetomo (2015)",
+          "publisher": "Universitas Airlangga Repository",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://journal.unair.ac.id/PJS@understanding-and-parents-behavior-of-children-with-attention-deficit-hyperactivity-disorder-(adhd)-in-psychiatric-clinic-dr.-soetomo-hospital-surabaya-article-3963-media-69-category-3.html",
+          "title": "Understanding and parents' behavior of children with ADHD in psychiatric clinic Dr. Soetomo Hospital (2012)",
+          "publisher": "Jurnal Psikiatri Surabaya (Universitas Airlangga)",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsudrsoetomo.jatimprov.go.id/2023/files/profil/tentangKami/standarPelayananRsds.pdf",
+          "title": "Standar Pelayanan RSUD Dr. Soetomo (service standards: clinics, hours, fees, registration)",
+          "publisher": "RSUD Dr. Soetomo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/dElla2MxcGVEdGNTK1ZrRndFK3RwUT09",
+          "title": "Profil Rumah Sakit: RSUD Dr. Soetomo",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/klinik-tumbuh-kembang-anak-di-surabaya/",
+          "title": "Klinik tumbuh kembang anak di Surabaya (Dec 2023)",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-rsud-dr-soetomo-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "RSUD Dr. Soetomo — Endocrinology and Diabetes (adult and paediatric)"
+      },
+      "organization": "RSUD Dr. Soetomo (East Java provincial government general hospital)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Gubeng",
+        "district": null,
+        "address": {
+          "en": "Jl. Mayjen Prof. Dr. Moestopo No. 6-8, Airlangga, Gubeng, Surabaya 60286"
+        },
+        "postcode": "60286",
+        "locationNote": "East Java's main public referral (class A) hospital, owned by the East Java provincial government.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 5501078 (main)",
+          "+62 31 5501001",
+          "+62 31 5501488 (regular outpatient)",
+          "+62 31 5022911 (Graha Amerta specialist clinics)",
+          "+62 31 5501299 (emergency department)"
+        ],
+        "line": null,
+        "website": "https://rsudrsoetomo.jatimprov.go.id/",
+        "email": "kontak@rsudrsoetomo.jatimprov.go.id",
+        "booking": null
+      },
+      "hours": "Regular outpatient clinics Mon–Fri 08:00–14:00 WIB, closed weekends and national holidays; Graha Amerta (paid executive) clinics Mon–Fri 08:00–14:00, weekends by appointment. Emergency department (IGD) 24 hours.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "third_party",
+        "note": "The Ministry of Health registry lists endocrine and metabolic-endocrine services; Alodokter lists endocrine-metabolic-diabetes internists (Sp.PD-KEMD) practising here, including Dr. Hermawan Susanto, Dr. Sony Wibisono and Prof. Agung Pranoto (listed consultation fee Rp420,000). Children: UNAIR reports a study of 71 children with type 1 diabetes by the Endocrine Division of the hospital's Department of Child Health, and a paediatric endocrinologist there commented on teenagers with type 1 diabetes. The service standard also lists internal medicine, paediatric and nutrition (Gizi) clinics. Pumps, CGM, education and foot care aren't stated; ask. For very high or low blood sugar use the 24-hour emergency department."
+      },
+      "populationFocus": [
+        "general",
+        "children"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://keslan.kemkes.go.id/rumahsakit/profile/dElla2MxcGVEdGNTK1ZrRndFK3RwUT09",
+          "title": "Profil Rumah Sakit: RSUD Dr. Soetomo",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.alodokter.com/cari-dokter/dokter-endokrin/surabaya/gubeng",
+          "title": "Dokter endokrin di Gubeng, Surabaya",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://unair.ac.id/?p=331839",
+          "title": "Diabetes melitus tipe 1 pada anak (2 Dec 2024)",
+          "publisher": "Universitas Airlangga (UNAIR News)",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://unair.ac.id/tantangan-hidup-remaja-dengan-diabetes-tipe-1-di-daerah-terbatas/",
+          "title": "Tantangan hidup remaja dengan diabetes tipe 1 di daerah terbatas (16 Dec 2024)",
+          "publisher": "Universitas Airlangga (UNAIR News)",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsudrsoetomo.jatimprov.go.id/2023/files/profil/tentangKami/standarPelayananRsds.pdf",
+          "title": "Standar Pelayanan RSUD Dr. Soetomo (service standards: clinics, hours, fees, registration)",
+          "publisher": "RSUD Dr. Soetomo",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-rs-universitas-airlangga-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "Universitas Airlangga Hospital (RS UNAIR) — Endocrinology"
+      },
+      "organization": "Rumah Sakit Universitas Airlangga (university teaching hospital, type B)",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Mulyorejo",
+        "district": null,
+        "address": {
+          "en": "Jl. Dharmahusada Permai, Kampus C Universitas Airlangga, Mulyorejo, Surabaya 60115"
+        },
+        "postcode": "60115",
+        "locationNote": "On Universitas Airlangga's Campus C (MERR).",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 5916290",
+          "+62 811 3013 0000 (Helo RS UNAIR customer service, WhatsApp)",
+          "+62 811 3059 7777 (emergency referral WhatsApp hotline)"
+        ],
+        "line": null,
+        "website": "https://rumahsakit.unair.ac.id/",
+        "email": "sekretariat@rsua.unair.ac.id",
+        "booking": "https://wa.me/6281130130000"
+      },
+      "hours": "Emergency department (IGD) 24 hours. Endocrinologists in the VIP internal medicine clinic: Dr. Hermina Novida Mon, Wed, Fri 08:00–11:00; Dr. Jongky Hendro Prajitno Mon and Wed 14:00–15:00 (schedules change).",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "basis": "site",
+        "note": "The hospital's VIP clinic schedule lists two endocrine-metabolic-diabetes internists (Sp.PD-K-EMD) in the internal medicine clinic (Poli Penyakit Dalam), plus a paediatric clinic (Poli Anak). A children's diabetes clinic isn't named; ask. Register by WhatsApp with Helo RS UNAIR."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://rumahsakit.unair.ac.id/jadwal-dokter-vip/",
+          "title": "Jadwal Dokter Poli VIP",
+          "publisher": "RS Universitas Airlangga",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rumahsakit.unair.ac.id/",
+          "title": "Home (contact, services)",
+          "publisher": "RS Universitas Airlangga",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rumahsakit.unair.ac.id/igd-24-jam/",
+          "title": "IGD 24 Jam",
+          "publisher": "RS Universitas Airlangga",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/Wisatamedis/detail/34",
+          "title": "Wisata Medis: RS Universitas Airlangga",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://medicaltourism.surabaya.go.id/profil-rumah-sakit/rs-universitas-airlangga-surabaya",
+          "title": "Profil rumah sakit: RS Universitas Airlangga Surabaya",
+          "publisher": "Surabaya City Government (medical tourism portal)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The hospital also has a Centre for Infectious and Tropical Diseases with travel-health services, a Child Growth and Development Centre (Poli Tumbuh Kembang) and a psychiatry clinic (Poli Jiwa); its sources don't describe HIV or ADHD services, so ask Helo RS UNAIR.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-siloam-hospitals-surabaya",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "Siloam Hospitals Surabaya"
+      },
+      "organization": "Siloam Hospitals (private hospital group)",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": "Siloam Hospitals",
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Gubeng",
+        "district": null,
+        "address": {
+          "en": "Jl. Raya Gubeng No. 70, Surabaya 60281"
+        },
+        "postcode": "60281",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 9920 6900",
+          "1-500-911 (Siloam emergency line)"
+        ],
+        "line": null,
+        "website": "https://www.siloamhospitals.com/rumah-sakit/siloam-hospitals-surabaya",
+        "email": "cs.shsb@siloamhospitals.com",
+        "booking": null
+      },
+      "hours": "Emergency department 24 hours.",
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "insulinPump": null,
+        "cgm": null,
+        "diabetesEducation": null,
+        "diabeticFootCare": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "basis": "third_party",
+        "note": "Diabetes: Alodokter lists endocrine-metabolic-diabetes internists (Sp.PD-KEMD) Dr. Sri Murtiwi (Rp400,000) and Dr. Soebagijo Adi Soeslistijo (Rp500,000). ADHD: Alodokter lists psychiatrists here including Prof. Yunias Setiawati (Sp.KJ, Subsp.AR(K)), whom Universitas Airlangga describes as a child and adolescent psychiatrist who works on ADHD screening; Hello Sehat lists an ABCDe children's growth clinic at Siloam Surabaya for learning and concentration difficulties. No source states ADHD assessment or prescribing here, so ask when booking."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": [
+          "English"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+          "title": "List of medical facilities in Indonesia (updated 9 July 2026)",
+          "publisher": "Foreign, Commonwealth & Development Office (UK)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://medicaltourism.surabaya.go.id/profil-rumah-sakit/siloam-hospitals-surabaya",
+          "title": "Profil rumah sakit: Siloam Hospitals Surabaya",
+          "publisher": "Surabaya City Government (medical tourism portal)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://keslan.kemkes.go.id/Wisatamedis/detail/36",
+          "title": "Wisata Medis: RS Siloam Surabaya",
+          "publisher": "Ministry of Health (Ditjen Kesehatan Lanjutan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://jakarta.diplo.de/blob/2601722/2969f316a31aa3a2353c4fd4264c0d8b/aersteliste-indonesien-data.pdf",
+          "title": "Ärzteliste Indonesien (July 2024)",
+          "publisher": "German Embassy Jakarta",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.alodokter.com/cari-dokter/dokter-endokrin/siloam-hospitals-surabaya/surabaya",
+          "title": "Dokter endokrin di Siloam Hospitals Surabaya",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.alodokter.com/cari-dokter/dokter-jiwa/siloam-hospitals-surabaya/surabaya",
+          "title": "Dokter jiwa di Siloam Hospitals Surabaya",
+          "publisher": "Alodokter",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://unair.ac.id/pentingnya-deteksi-dini-pada-penderita-adhd/",
+          "title": "Pentingnya deteksi dini pada penderita ADHD (29 Jan 2026)",
+          "publisher": "Universitas Airlangga (UNAIR News)",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://hellosehat.com/sehat/rumah-sakit/klinik-tumbuh-kembang-anak-di-surabaya/",
+          "title": "Klinik tumbuh kembang anak di Surabaya (Dec 2023)",
+          "publisher": "Hello Sehat",
+          "type": "third_party_directory",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "English-speaking staff per the UK FCDO medical facilities list; also on the German Embassy's doctor list. Prof. Yunias Setiawati is also listed by Alodokter at Mitra Keluarga Kenjeran.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-rsj-menur",
+      "conditions": [
+        "adhd",
+        "hiv"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "Rumah Sakit Jiwa Menur (RSJ Menur), East Java Province"
+      },
+      "organization": "RSJ Menur (East Java provincial government mental hospital)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Gubeng",
+        "district": null,
+        "address": {
+          "en": "Jl. Raya Menur No. 120, Gubeng, Surabaya"
+        },
+        "postcode": null,
+        "locationNote": "East Java's provincial psychiatric hospital.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 5021635",
+          "+62 31 5021636",
+          "+62 31 502 3952 (emergency department)",
+          "+62 811 363 3120 (WhatsApp/SMS)"
+        ],
+        "line": null,
+        "website": "https://rsjmenur.jatimprov.go.id/",
+        "email": "rsj.menur@yahoo.com",
+        "booking": null
+      },
+      "hours": "Clinics Mon–Thu 08:00–14:00, Fri 08:00–13:00; registration Mon–Thu 08:00–13:00, Fri 08:00–10:00 (online registration opens 7 days ahead); closed weekends and holidays. Emergency department 24 hours.",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "site",
+        "note": "The hospital's service standard lists a child and adolescent mental health clinic (Poli Kesehatan Jiwa Anak dan Remaja), adult psychiatry, psychogeriatrics, a psychology clinic (IQ, aptitude and MMPI testing), a dermatology and venereology clinic and a VCT (HIV counselling and testing) clinic. A provincial innovation report says a Learning Disorders Clinic opened in June 2023, and Suara Surabaya reported 4,765 child and adolescent patients in 2023. ADHD isn't named in these sources, so ask the child and adolescent clinic whether it assesses ADHD and prescribes methylphenidate. The VCT clinic offers HIV counselling and blood tests and prepares people for ARV treatment; PrEP and PEP aren't mentioned. BPJS patients need a referral from a first-level facility; general patients pay the registration fee and bring an ID copy."
+      },
+      "populationFocus": [
+        "general",
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://rsjmenur.jatimprov.go.id/ZI/wp-content/uploads/2022/05/Standar-pelayanan-publik-revisi-April-2022.pdf",
+          "title": "Standar pelayanan publik (revised April 2022)",
+          "publisher": "RSJ Menur",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsjmenur.jatimprov.go.id/?p=14388",
+          "title": "Poliklinik VCT",
+          "publisher": "RSJ Menur",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://rsjmenur.jatimprov.go.id/?p=13475",
+          "title": "Poliklinik Psikologi",
+          "publisher": "RSJ Menur",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.jipp.jatimprov.go.id/rumahinovasi/storage/innovations_files/srikandi-jawara-proposal-kovablik-2023-6572cc95ed7ef.pdf",
+          "title": "Srikandi Jawara: child and adolescent mental health early detection (2023)",
+          "publisher": "East Java Provincial Government (innovation portal)",
+          "type": "government_announcement",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.suarasurabaya.net/kelanakota/2023/rsj-menur-catat-pasien-jiwa-anak-remaja-meningkat-4-765-orang-selama-2023",
+          "title": "RSJ Menur catat pasien jiwa anak remaja meningkat 4.765 orang selama 2023 (4 Dec 2023)",
+          "publisher": "Suara Surabaya",
+          "type": "news",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://www.detik.com/jatim/berita/d-7930109/daftar-faskes-penyedia-layanan-kesehatan-mental-di-kota-surabaya",
+          "title": "Daftar faskes penyedia layanan kesehatan mental di Kota Surabaya (24 May 2025)",
+          "publisher": "detikJatim",
+          "type": "news",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Hours and fees come from the 2021–22 service standard; check before visiting.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-rsud-bhakti-dharma-husada-vct",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "RSUD Bhakti Dharma Husada — VCT Clinic"
+      },
+      "organization": "RSUD Bhakti Dharma Husada (Surabaya city government hospital, type B)",
+      "type": "public_hospital",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Benowo",
+        "district": "Benowo",
+        "address": {
+          "en": "Jl. Raya Kendung No. 115-117, Sememi, Benowo, Surabaya"
+        },
+        "postcode": null,
+        "locationNote": "West Surabaya.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 7409135",
+          "+62 31 7415512"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "third_party",
+        "note": "The city's 2025 gender profile lists VCT among the hospital's services and records about 4,000 VCT clinic visits in 2023; HIV disease (ICD B24) was among its ten most common outpatient diagnoses (4,012 cases), which suggests ongoing HIV care, but ART, PrEP and PEP aren't named. The hospital also has a psychiatry clinic and HbA1c testing."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://dp3appkb.surabaya.go.id/sigas/upload/file_profile_gender/profile_gender_1754396608331.pdf",
+          "title": "Profil gender (RSUD Bhakti Dharma Husada, 2023 data)",
+          "publisher": "Surabaya City Government (DP3APPKB)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://opendata.surabaya.go.id/dataset/resource/1700-5333-157/9bf736eb-6565-442e-b1bb-1b642db1057f",
+          "title": "Jumlah rumah sakit milik pemerintah Kota Surabaya",
+          "publisher": "Surabaya City Government (Open Data, Dinas Kesehatan)",
+          "type": "government_registry",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from the city open-data hospital list; no official website was found.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-puskesmas-tambakrejo",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "Puskesmas Tambakrejo"
+      },
+      "organization": "UPTD Puskesmas Tambakrejo (Dinas Kesehatan Kota Surabaya)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": "Jl. Ngaglik 87-A, Surabaya 60142"
+        },
+        "postcode": "60142",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 3715539",
+          "+62 822 1329 1447 (complaints)"
+        ],
+        "line": null,
+        "website": null,
+        "email": "pkmtambakrejo@gmail.com",
+        "booking": "https://ehealth.surabaya.go.id/pendaftaran"
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "The puskesmas's 2025 service standard lists 'examination and treatment of STIs and HIV' (Pelayanan Pemeriksaan dan Pengobatan IMS dan HIV) in its own room; consultation Rp20,000. Take a queue number online (Poli Umum or KIA) at ehealth.surabaya.go.id; new patients bring a family card or KTP (and BPJS card if registered here). PrEP and PEP aren't mentioned."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://dinkes.surabaya.go.id/portal_dinkes/storage/app/dokumen/20251011_SP%20STANDART%20PELAYANAN%20PKM%20TAMBAKREJO%20TAHUN%202025.pdf",
+          "title": "Standar pelayanan UPTD Puskesmas Tambakrejo 2025",
+          "publisher": "Dinas Kesehatan Kota Surabaya",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        },
+        {
+          "url": "https://dinkes.surabaya.go.id/portal_dinkes/storage/app/dokumen/20251011_SP%20STANDAR%20PELAYANAN%20PUBLIK%202024.pdf",
+          "title": "Standar pelayanan publik Puskesmas Tambakrejo 2024",
+          "publisher": "Dinas Kesehatan Kota Surabaya",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Instagram @puskesmastambakrejo.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-puskesmas-kalijudan",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "Puskesmas Kalijudan"
+      },
+      "organization": "Puskesmas Kalijudan (Dinas Kesehatan Kota Surabaya)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Kalijudan",
+        "district": null,
+        "address": {},
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 3824566 (hotline)",
+          "+62 813 5867 7232",
+          "+62 813 3100 6705"
+        ],
+        "line": null,
+        "website": null,
+        "email": "pkmkalijudan@gmail.com",
+        "booking": null
+      },
+      "hours": "HIV care clinic (Poli PDP) every day except Wednesday.",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "The 2026 service standard lists VCT counselling (Rp20,000), HIV rapid tests (Rp35,000), confirmatory HIV testing (Rp70,000), syphilis/gonorrhoea lab tests (VDRL/GO/TPHA, Rp35,000 per item) and a PDP clinic (perawatan, dukungan dan pengobatan: Indonesia's HIV care, support and treatment service); doctors refer people with a reactive test to the PDP clinic. PrEP and PEP aren't mentioned. Take a queue number online; new patients bring a family card or KTP."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://dinkes.surabaya.go.id/portal_dinkes/storage/app/dokumen/20260624_1.%20STANDAR%20PELAYANAN%202026.pdf",
+          "title": "Standar pelayanan Puskesmas Kalijudan 2026",
+          "publisher": "Dinas Kesehatan Kota Surabaya",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The street address isn't given in the source; Instagram @puskesmaskalijudan.",
+      "updated": "2026-11-21"
+    },
+    {
+      "id": "id-sub-puskesmas-dupak",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sub",
+      "name": {
+        "en": "Puskesmas Dupak"
+      },
+      "organization": "Puskesmas Dupak (Dinas Kesehatan Kota Surabaya)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ID",
+        "province": "East Java",
+        "city": "Surabaya",
+        "area": "Dupak",
+        "district": "Krembangan",
+        "address": {
+          "en": "Jl. Dupak Bangunrejo Gg. Poliklinik No. 6, Surabaya 60179"
+        },
+        "postcode": "60179",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+62 31 3531009"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "stiTesting": null,
+        "basis": "site",
+        "note": "The puskesmas's 2025 profile reports HIV tests for 533 people in 2024 and HIV prevention talks in schools. Treatment, PrEP and PEP aren't described. It also has a psychologist and runs diabetes early-detection checks."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null
+      },
+      "sources": [
+        {
+          "url": "https://dinkes.surabaya.go.id/portal_dinkes/storage/app/dokumen/20251010_PROFIL%20PKM%20DUPAK%202025.pdf",
+          "title": "Profil Puskesmas Dupak 2025",
+          "publisher": "Dinas Kesehatan Kota Surabaya",
+          "type": "official_provider_site",
+          "accessed": "2026-11-21"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-11-21",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-11-21"
+    }
+  ]
+}

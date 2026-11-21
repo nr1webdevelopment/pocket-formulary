@@ -895,6 +895,170 @@
         "diabetes": "https://vietnamembassy.org.au/en/bring-medication-viet-nam",
         "diabetes-umc": "https://bvdaihoc.com.vn/en/specialties/endocrinology-department"
       }
+    },
+    {
+      "code": "bdo",
+      "file": "bandung.json",
+      "name": {
+        "en": "Bandung"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. RSUP Dr. Hasan Sadikin (Jl. Pasteur 38) is a Class A Ministry of Health hospital; the UK government lists it and Rumah Sakit Santo Borromeus (Jl. Ir. H. Juanda 100) as having English-speaking staff.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. Bandung's city government says HIV testing is offered at puskesmas (community health centres) and ARV treatment at hospitals and several puskesmas. Hasan Sadikin Hospital runs Klinik Teratai, its HIV clinic.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Bandung, the Ministry of Health hospital registry lists psychiatry and child growth-and-development services at Hasan Sadikin and several private hospitals; the West Java Provincial Mental Hospital (RSJ Provinsi Jawa Barat) is in West Bandung regency, north of the city.",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Bandung for a prescription. The Ministry of Health hospital registry lists endocrinology services and a 24-hour emergency department at Hasan Sadikin Hospital, and at private hospitals including Santo Borromeus, Santosa Hospital Bandung Central, Mayapada, Advent and Immanuel."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "hiv-bandung": "https://www.bandung.go.id/news/read/6891/pengidap-hiv-bisa-sehat-dan-produktif-jika-lakukan-ini?lang=en",
+        "hiv-rshs": "https://keslan.kemkes.go.id/read/3224/hari-aids-sedunia-2025-rshs-merangkul-dengan-empati",
+        "adhd-bandung": "https://keslan.kemkes.go.id/rumahsakit/profile/cDdPRG1vOUJnRU9PQmM5Vy9MbEEwZz09",
+        "diabetes-bandung": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09",
+        "general-rshs": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09"
+      }
+    },
+    {
+      "code": "jkt",
+      "file": "jakarta.json",
+      "name": {
+        "en": "Jakarta"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. In Jakarta, RSCM (Jl. Diponegoro 71, Central Jakarta) is the national referral hospital. The UK government lists SOS Medika Klinik Cipete, Medistra Hospital and RS Pondok Indah as having English-speaking staff; SOS Medika Cipete (International SOS) is open 24/7, including public holidays.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. RSCM, Mayapada Hospital Jakarta Selatan and SOS Medika Klinik Cipete have 24-hour emergency care. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. In Jakarta, the private Angsamerah clinics (Menteng and Fatmawati) list PrEP, PEP and HIV treatment and prescribe PrEP after a doctor's consultation, but their subsidised PrEP needs an Indonesian ID card (KTP), so visitors should expect to pay. Jakarta's health office says all 44 district puskesmas (community health centres) offer HIV counselling and testing and HIV care and treatment; RSCM's integrated HIV clinic and RS St. Carolus's Ruang Carlo are long-established HIV treatment centres.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Jakarta, the Ministry of Health lists child and adolescent psychiatry as a flagship service of RS Soeharto Heerdjan, the public psychiatric hospital in Grogol (West Jakarta), and RSCM, the national referral hospital, has child and adolescent psychiatrists; private hospitals such as RS Pondok Indah also have child psychiatry. At public hospitals BPJS (national insurance) patients need a referral; self-paying patients pay fees. Adult ADHD services aren't publicly listed, so ask a psychiatrist (Sp.KJ).",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Jakarta for a prescription. RSCM is the Ministry of Health's national referral centre for diabetes, with a diabetes clinic offering education and diabetic foot care. Private hospitals with endocrinologists (Sp.PD-KEMD) include RS Premier Jatinegara, Medistra and Pantai Indah Kapuk Hospital; the UK government lists Medistra and RS Pondok Indah as having English-speaking staff."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "general-rscm": "https://keslan.kemkes.go.id/uptkami/detail/1",
+        "general-sos": "https://www.internationalsos.com/locations/indonesia/sos-medika-cipete",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "hiv-prep-private": "https://blog.angsamerah.com/prep-di-angsamerah/",
+        "hiv-puskesmas": "https://www.iapac.org/files/2023/10/REV12.30FTC2023_PHCSlideDeck3.pdf",
+        "hiv-emergency": "https://www.mayapadahospital.com/hospital/mayapada-hospital-jakarta-selatan",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "adhd-jakarta": "https://keslan.kemkes.go.id/uptkami/detail/26",
+        "adhd-jakarta-private": "https://www.rspondokindah.co.id/en/medical-specialties/tumbuh-kembang---edukasi-terpadu",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "diabetes-rscm": "https://www.kemkes.go.id/eng/%20rscm-dan-joslin-diabetes-center-amerika-jalin-kerja-sama-pengampuan-layanan-diabetes",
+        "diabetes-rscm-clinic": "https://idf.org/our-network/centres-of-excellence/dr-cipto-mangunkusumo-national-general-hospital-rscm-diabetes-clinic/",
+        "diabetes-private": "https://pikhospital.co.id/en/fasilities/layanan-unggulan/integrated-diabetes-clinic",
+        "diabetes-private-endocrinologist": "https://www.rspremierjatinegara.com/en/rspj/dr-suharko-soebardi-sp-pd-kemd"
+      }
+    },
+    {
+      "code": "jog",
+      "file": "yogyakarta.json",
+      "name": {
+        "en": "Yogyakarta"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. RSUP Dr. Sardjito, just north of the city centre in Sleman, is the main public referral and university teaching hospital, with a 24-hour emergency department; its outpatient clinics open Monday to Saturday and are closed on Sundays and public holidays. The UK government lists Sardjito, RS Bethesda and RS JIH (Jogja International Hospital) in Yogyakarta as having English-speaking staff.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. In Yogyakarta, HIV care is available at Sardjito Hospital's Edelweis clinic and RSUD Kota Yogyakarta's Klinik Melati (HIV/AIDS clinic); RS Panti Rapih's Klinik Carlo offers evening HIV counselling and testing for a fee (Rp197,500 including the lab test in 2025) as well as ARV treatment.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Yogyakarta, Grhasia, the provincial mental hospital in Pakem, runs child and adolescent psychiatry and adult psychiatry clinics; its mental health outpatients need a referral letter, while self-paying patients register with ID.",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Yogyakarta for a prescription. Sardjito Hospital has internal medicine and endocrine clinics (the endocrine clinic includes foot care) and a 24-hour emergency department; RS Panti Rapih runs a free online diabetes telenursing service."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-sardjito": "https://sardjito.go.id/rawat-jalan/",
+        "hiv-testing-fees": "https://pantirapih.or.id/rspr/klinik-carlo-rs-panti-rapih-bagi-pasien-hiv-aids/",
+        "adhd-local": "https://grhasia.jogjaprov.go.id/layanan_detail/index?id_page=667&kategori=310",
+        "diabetes-local": "https://sardjito.go.id/rawat-jalan/",
+        "diabetes-telenursing": "https://pantirapih.or.id/rspr/telenursing-manajemen-diabetes/"
+      }
+    },
+    {
+      "code": "sub",
+      "file": "surabaya.json",
+      "name": {
+        "en": "Surabaya"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. In Surabaya, RSUD Dr. Soetomo is East Java's main public referral hospital; the UK government lists it and Siloam Hospitals Surabaya (Gubeng) as having English-speaking staff. Since November 2023 all 63 of the city's puskesmas (community health centres) offer general examination, treatment and emergency care around the clock (the 40 outpatient-only ones on weekdays), open to all patients.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. RSUD Dr. Soetomo, Universitas Airlangga Hospital and Siloam Hospitals Surabaya have 24-hour emergency departments. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. Surabaya's health office (Dinas Kesehatan) said in December 2025 that HIV testing is offered at 126 sites (63 puskesmas, 62 hospitals and a clinic) and that puskesmas are the main places people with HIV get antiretroviral treatment. In 2022 it said testing was free and open to people from outside Surabaya, but the mayor said in 2025 that free HIV treatment at city facilities is guaranteed for holders of a Surabaya ID card (KTP), so visitors should expect to pay. Some puskesmas publish fees, e.g. Puskesmas Kalijudan: HIV rapid test Rp35,000 in 2026. RSUD Dr. Soetomo's UPIPI clinic is a long-established HIV treatment centre for patients from across East Java.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Surabaya, children with ADHD are seen at RSUD Dr. Soetomo's child and adolescent psychiatry outpatient unit, and RSJ Menur, the provincial mental hospital, has a child and adolescent mental health clinic. At public hospitals BPJS (national insurance) patients need a referral; self-paying patients register with ID and pay fees. Adult ADHD services aren't publicly listed, so ask a psychiatrist (Sp.KJ).",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Surabaya for a prescription. RSUD Dr. Soetomo and Universitas Airlangga Hospital have endocrinologists (Sp.PD-KEMD), and Dr. Soetomo's paediatric endocrine division treats children with type 1 diabetes. Siloam Hospitals Surabaya lists endocrinologists and a 24-hour emergency department."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "general-puskesmas": "https://www.detik.com/jatim/berita/d-7020762/63-puskesmas-di-surabaya-kini-buka-24-jam",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "hiv-testing-sites": "https://jatimtimes.com/baca/350576/20251202/092500/privacy",
+        "hiv-free-testing": "https://jatimtimes.com/baca/258694/20220120/174500/privacy",
+        "hiv-treatment-eligibility": "https://www.metrotvnews.com/read/NrWCoPaB-pemkot-surabaya-pastikan-layanan-hivaids-gratis-tak-terdampak-efisiensi",
+        "hiv-testing-fees": "https://dinkes.surabaya.go.id/portal_dinkes/storage/app/dokumen/20260624_1.%20STANDAR%20PELAYANAN%202026.pdf",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "adhd-surabaya": "https://repository.unair.ac.id/32932/2/2.%20ABSTRAK.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "diabetes-surabaya": "https://keslan.kemkes.go.id/rumahsakit/profile/dElla2MxcGVEdGNTK1ZrRndFK3RwUT09"
+      }
     }
   ]
 }
