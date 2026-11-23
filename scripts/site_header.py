@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, "scripts")
 
 LANGS = [["en", "English"], ["zh-Hans", "简体中文"], ["zh-Hant", "繁體中文"], ["es", "Español"], ["pt", "Português"], ["th", "ไทย"]]
-LABEL_KEYS = ["navMedicines", "navProviders", "navOtc", "language", "textSize", "tsDefault", "tsLarge", "tsLarger"]
+LABEL_KEYS = ["navMedicines", "navProviders", "navOtc", "navLearn", "language", "textSize", "tsDefault", "tsLarge", "tsLarger"]
 PLACEHOLDER = "<!--__SITE_HEADER__-->"
 
 

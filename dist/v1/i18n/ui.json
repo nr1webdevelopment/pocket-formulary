@@ -2182,5 +2182,13 @@
   "es": "Clínicas por ciudad",
   "pt": "Clínicas por cidade",
   "th": "คลินิกแยกตามเมือง"
+ },
+ "navLearn": {
+  "en": "Learn",
+  "zh-Hans": "了解",
+  "zh-Hant": "了解",
+  "es": "Aprende",
+  "pt": "Aprender",
+  "th": "เรียนรู้"
  }
 }

@@ -163,3 +163,137 @@ about = report_form.inject(about)
 about = analytics.inject(about, TAG)
 open(os.path.join(ROOT, "about.html"), "w", encoding="utf-8").write(about)
 print(f"wrote about.html ({len(about.encode())//1024} KB)")
+
+# Learn page (nomadceuticals.com/learn.html): basics and FAQs for HIV, ADHD and diabetes, all six languages.
+# Text and sources live in scripts/learn_content.py.
+import learn_content as LC
+LL = LC.LANGS
+
+
+def _lt(tup):  # (en, zh-Hans, ...) -> {lang: text} for the translation table
+    return {lang: tup[i] for i, lang in enumerate(LL)}
+
+
+learn_i18n = {lang: {} for lang in LL[1:]}
+def _reg(tup):
+    for i, lang in enumerate(LL[1:], 1):
+        learn_i18n[lang][tup[0]] = tup[i]
+    return f'data-t>{html_esc(tup[0])}'
+
+
+def html_esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+U = LC.UI
+for v in U.values():
+    _reg(v)
+sections_html, faq_ld = [], []
+for sid, head, basics, qas, links in LC.SECTIONS:
+    items = []
+    for q, a, srcs in qas:
+        src_html = " · ".join(f'<a href="{html_esc(LC.SRC[k][1])}" rel="noopener">{html_esc(LC.SRC[k][0])}</a>' for k in srcs)
+        items.append(f'<details class="qa"><summary><span {_reg(q)}</span></summary><div class="ans"><p {_reg(a)}</p>'
+                     f'<p class="src"><span {_reg(U["sources"])}</span>: {src_html}</p></div></details>')
+        faq_ld.append({"@type": "Question", "name": q[0], "acceptedAnswer": {"@type": "Answer", "text": a[0]}})
+    link_html = "".join(f'<a class="btn" href="{href}" {_reg(U[k])}</a>' for k, href in links)
+    sections_html.append(f'<section id="{sid}" class="cond {sid}"><h2 {_reg(head)}</h2><p class="basics" {_reg(basics)}</p>'
+                         f'{"".join(items)}<div class="links">{link_html}</div></section>')
+jump = " · ".join(f'<a href="#{sid}" {_reg(head)}</a>' for sid, head, *_ in LC.SECTIONS)
+learn = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html_esc(U["doc_title"][0])} · NomadCeuticals</title>
+<meta name="description" content="Plain answers about HIV (testing, PrEP, PEP, U=U), ADHD (diagnosis, treatment, travelling with medicine) and diabetes (low and high blood sugar, packing insulin), each linked to its official source.">
+<link rel="canonical" href="{SITE}learn.html">
+<meta property="og:title" content="{html_esc(U["doc_title"][0])}"><meta property="og:image" content="{SITE}assets/og-image.png">
+<link rel="icon" type="image/svg+xml" href="{favicon}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<script type="application/ld+json">{js({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_ld})}</script>
+<style>
+:root{{--ts:1;--bg:#F3F5F7;--surface:#FFFFFF;--soft:#E9EDF1;--ink:#15202B;--ink-2:#5A6774;--line:#DAE0E6;--accent:#92171A;--accent-ink:#FFFFFF;--link:#00707F;
+--hiv:#C8102E;--adhd:#B45309;--diabetes:#1D5FD1;
+--display:"Source Serif 4",Georgia,serif;--body:"Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#0E141A;--surface:#151D25;--soft:#1C2630;--ink:#E5EBF0;--ink-2:#AEB9C4;--line:#27323D;--accent:#FF8086;--accent-ink:#0E141A;--link:#5CC8D8;
+--hiv:#FF8A99;--adhd:#F2B36B;--diabetes:#8DB6FF;color-scheme:dark}}}}
+*{{box-sizing:border-box}}html,body{{margin:0}}html{{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){{html{{scroll-behavior:auto}}}}
+body{{background:var(--bg);color:var(--ink);font:calc(17px * var(--ts))/1.6 var(--body);-webkit-font-smoothing:antialiased}}
+a{{color:var(--link)}}:focus-visible{{outline:2px solid var(--link);outline-offset:2px}}
+h1,h2{{font-family:var(--display);font-weight:600;line-height:1.15}}
+:lang(zh-Hans),:lang(zh-Hant),:lang(th){{--display:var(--body)}}
+.wrap{{max-width:860px;margin:0 auto;padding:24px 16px 64px}}
+.hero{{background:var(--surface);padding:72px 40px 28px;position:relative}}
+.tagline{{position:absolute;top:0;left:0;background:var(--accent);color:var(--accent-ink);padding:9px 18px;font-size:calc(13px * var(--ts));font-weight:700;letter-spacing:.1em;text-transform:uppercase}}
+.hero h1{{font-size:calc(clamp(30px,5vw,44px) * var(--ts));margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--ink)}}
+.lede{{margin:0 0 14px;max-width:68ch}}
+.jump{{font-weight:600}}.jump a{{color:var(--ink)}}
+.cond{{background:var(--surface);margin-top:16px;padding:26px 40px 26px;border-top:6px solid var(--c);scroll-margin-top:12px}}
+.cond.hiv{{--c:var(--hiv)}}.cond.adhd{{--c:var(--adhd)}}.cond.diabetes{{--c:var(--diabetes)}}
+.cond h2{{font-size:calc(30px * var(--ts));margin:0 0 10px}}
+.basics{{margin:0 0 16px;max-width:72ch;font-size:calc(18px * var(--ts))}}
+.qa{{border-top:1px solid var(--line)}}.qa:last-of-type{{border-bottom:1px solid var(--line)}}
+.qa summary{{cursor:pointer;list-style:none;padding:14px 36px 14px 0;font-weight:700;position:relative;min-height:44px}}
+.qa summary::-webkit-details-marker{{display:none}}
+.qa summary::after{{content:"+";position:absolute;right:6px;top:10px;font:600 26px/1 var(--body);color:var(--c)}}
+.qa[open] summary::after{{content:"–"}}
+.ans{{padding:0 0 16px}}.ans p{{margin:0 0 10px;max-width:72ch}}
+.src{{font-size:calc(14.5px * var(--ts));color:var(--ink-2)}}
+.links{{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}}
+.btn{{display:inline-block;padding:10px 16px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;min-height:44px}}
+footer{{margin-top:28px;font-size:calc(15px * var(--ts));color:var(--ink-2)}}footer p{{margin:0 0 8px}}
+@media (max-width:640px){{.hero{{padding:64px 20px 22px}}.cond{{padding:20px}}body{{font-size:calc(16px * var(--ts))}}}}
+</style>
+</head>
+<body>
+<!--__SITE_HEADER__-->
+<main class="wrap">
+  <header class="hero">
+    <span class="tagline" {_reg(U["tag"])}</span>
+    <h1 {_reg(U["h1"])}</h1>
+    <p class="lede" {_reg(U["lede"])}</p>
+    <p class="jump"><span {_reg(U["jump"])}</span>: {jump}</p>
+  </header>
+  {"".join(sections_html)}
+  <footer>
+    <p id="mt-note" hidden><em {_reg(U["mt"])}</em></p>
+    <p {_reg(U["checked"])}</p>
+    <p>NomadCeuticals · <a href="#" onclick="return ncReport({{about: 'Learn page'}})" {_reg(U["report"])}</a> · <a href="about.html">About</a></p>
+  </footer>
+</main>
+<script>
+/* Translations come from scripts/learn_content.py (English text -> translation). Missing text falls back to English. */
+const LEARN_I18N = {js(learn_i18n)};
+let LANG = NCHeader.pickLang();
+const tr = s => (s == null || LANG === "en") ? s : ((LEARN_I18N[LANG] || {{}})[s] ?? s);
+const unesc = s => {{ const d = document.createElement("textarea"); d.innerHTML = s; return d.value; }};
+function applyStatic() {{
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-t]").forEach(el => {{
+    if (el.dataset.en == null) el.dataset.en = el.textContent.trim();
+    el.textContent = tr(el.dataset.en);
+  }});
+  document.title = tr({js(U["doc_title"][0])}) + " · NomadCeuticals";
+  document.getElementById("mt-note").hidden = LANG === "en";
+}}
+function setLang(l) {{
+  LANG = l; NCHeader.store.set("pf-lang", l);
+  const u = new URL(location.href); u.searchParams.set("lang", l);
+  history.replaceState(null, "", u.pathname + u.search + u.hash);
+  renderAll();
+}}
+function renderAll() {{ NCHeader.render({{ lang: LANG, onLang: setLang }}); applyStatic(); }}
+renderAll();
+</script>
+</body>
+</html>
+"""
+learn = site_header.inject(learn, base="./", active="learn")
+assert not re.findall(r"__[A-Z_]+__", learn), "unfilled placeholder in learn.html"
+learn = analytics.inject(report_form.inject(learn), TAG)
+open(os.path.join(ROOT, "learn.html"), "w", encoding="utf-8").write(learn)
+print(f"wrote learn.html ({len(learn.encode())//1024} KB): {sum(len(s[3]) for s in LC.SECTIONS)} questions, "
+      f"{len(learn_i18n['th'])} strings per language")

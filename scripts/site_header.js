@@ -4,7 +4,7 @@
 
    NCHeader.render({ base, active, lang, t, onLang })
      base   where the home page is, relative to this page: "" (the home page itself), "./", "../" or "/"
-     active which item is current: "med", "prov" or "otc"
+     active which item is current: "med", "prov", "otc" or "learn"
      lang   interface language; t(key) translates (defaults to the labels built in from i18n/ui.json)
      onLang called when the visitor picks a language (the home page re-renders itself; other pages just relabel the bar) */
 const NCHeader = (() => {
@@ -13,6 +13,7 @@ const NCHeader = (() => {
     { id: "med", key: "navMedicines", hash: "#medicines", count: C.counts.medicines },
     { id: "prov", key: "navProviders", hash: "#providers", count: C.counts.providers },
     { id: "otc", key: "navOtc", page: "otc-finder.html" },
+    { id: "learn", key: "navLearn", page: "learn.html" },
   ];
   const TS = [["tsDefault", 1], ["tsLarge", 1.15], ["tsLarger", 1.3]];
   const ICON_TS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M7.6 12.6 10.5 7.4l2.9 5.2M8.5 11h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';

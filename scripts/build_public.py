@@ -82,6 +82,7 @@ def main():
     shutil.copy2(os.path.join(ROOT, "index.html"), OUT)
     shutil.copy2(os.path.join(ROOT, "otc-finder.html"), OUT)
     shutil.copy2(os.path.join(ROOT, "about.html"), OUT)
+    shutil.copy2(os.path.join(ROOT, "learn.html"), OUT)
     shutil.copy2(os.path.join(ROOT, "LICENSE.md"), OUT)
     for d in ("api", "dist", "schema"):
         shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d), ignore=shutil.ignore_patterns(".DS_Store"))
@@ -97,7 +98,7 @@ def main():
     site = json.load(open(os.path.join(ROOT, "data", "release.json"), encoding="utf-8")).get("siteUrl", "https://nomadceuticals.com/")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {site}sitemap.xml\n")
     today = time.strftime("%Y-%m-%d")
-    urls = [(site, today, "1.0"), (site + "otc-finder.html", today, "0.8"), (site + "about.html", today, "0.6"), (site + "api/", today, "0.5")]
+    urls = [(site, today, "1.0"), (site + "otc-finder.html", today, "0.8"), (site + "learn.html", today, "0.7"), (site + "about.html", today, "0.6"), (site + "api/", today, "0.5")]
     # Real pages per city, condition and clinic (scripts/build_pages.py), so search engines can find them
     import build_pages
     urls += [(u, lastmod, "0.7" if "/cities/" in u else "0.6") for u, lastmod in build_pages.main(OUT)]
