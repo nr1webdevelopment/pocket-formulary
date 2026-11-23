@@ -233,6 +233,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 .citylabel { display: block; font-family: var(--mono); font-size: calc(13px * var(--ts)); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 8px; }
 .citysel { width: 100%; max-width: 420px; min-height: 48px; font-weight: 600; }
 .cityall { margin-top: 12px; }
+.jumpbtn { display: block; margin: 0 0 16px; padding: 10px 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; font-size: calc(15.5px * var(--ts)); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
 .cityall > summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: calc(15px * var(--ts)); padding: 8px 0; width: fit-content; }
 .cityall[open] > summary { margin-bottom: 8px; }
 .cityregion { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 8px; }
@@ -720,6 +721,7 @@ function providerShell() {
       </details>
     </nav>
     <div class="tabs tabs3" role="group" style="grid-template-columns: repeat(3, minmax(0, 1fr))">${Object.keys(PCOND).map(ptab).join("")}</div>
+    ${list.length ? `<button type="button" class="jumpbtn" id="jump-list">${esc(t("jumpToList", { n: list.length, cond: condName(c) }))}<span aria-hidden="true"> ↓</span></button>` : ""}
     ${jn ? `<div class="jnote" role="note"><strong>${t("jurisdictionTitle")}</strong><p>${esc(tc(jn.text))}</p></div>` : ""}
     ${c === "hiv" ? `<div class="alert" role="note"><strong>${t("pepTitle")}</strong><p>${t("pepBody")}</p>
       <button class="btn" id="show-pep" style="--c: var(--alert)">${t("pepButton")}</button></div>` : ""}
@@ -747,6 +749,8 @@ function providerShell() {
     b.setAttribute("aria-pressed", pstate.svc.has(k));
     renderProviders();
   }));
+  const jump = document.getElementById("jump-list");
+  if (jump) jump.addEventListener("click", () => document.querySelector(".tools").scrollIntoView({ behavior: "smooth", block: "start" }));
   const pep = document.getElementById("show-pep");
   if (pep) pep.addEventListener("click", () => {
     pstate.svc = new Set(["pep"]);
@@ -906,12 +910,13 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const onList = document.getElementById("list") || document.getElementById("plist");
   if (onList) scrollMem[document.getElementById("plist") ? "prov" : "med"] = window.scrollY;
-  document.title = t("siteTitle");
+  document.title = t("pageTitleHome");
   if (h.startsWith("provider/") && PBY[h.slice(9)]) {
     const p = PBY[h.slice(9)];
     pstate.city = p.city;
     if (!p.conditions.includes(pstate.cond)) pstate.cond = p.conditions[0];
     providerProfile(p);
+    document.title = `${pname(p)} · NomadCeuticals`;
   } else if (h === "providers" || h.startsWith("providers/")) {
     const segs = h.split("/").slice(1);
     let city = pstate.city, cond = pstate.cond, svc = null;
@@ -924,6 +929,7 @@ function route() {
     if (city !== pstate.city) pstate.q = "";
     pstate.city = city; pstate.cond = cond; store.set("pf-city", city);
     providerShell();
+    document.title = t("pageTitleCity", { cond: condName(cond), city: cityName(city) });
     window.scrollTo(0, scrollMem.prov);
   } else if (h.startsWith("ingredient/") && LIBBY[h.slice(11)]) {
     ingredientPage(LIBBY[h.slice(11)]);

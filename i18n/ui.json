@@ -2150,5 +2150,29 @@
   "es": "Ver las {n} ciudades",
   "pt": "Ver as {n} cidades",
   "th": "ดูเมืองทั้งหมด {n} เมือง"
+ },
+ "pageTitleHome": {
+  "en": "NomadCeuticals: medicines and care for travellers",
+  "zh-Hans": "NomadCeuticals：旅行者的药物与医疗指南",
+  "zh-Hant": "NomadCeuticals：旅行者的藥物與醫療指南",
+  "es": "NomadCeuticals: medicamentos y atención médica para viajeros",
+  "pt": "NomadCeuticals: medicamentos e cuidados de saúde para viajantes",
+  "th": "NomadCeuticals: ยาและการรักษาสำหรับนักเดินทาง"
+ },
+ "pageTitleCity": {
+  "en": "{cond} care in {city} · NomadCeuticals",
+  "zh-Hans": "{city}的{cond}医疗服务 · NomadCeuticals",
+  "zh-Hant": "{city}的{cond}醫療服務 · NomadCeuticals",
+  "es": "Atención de {cond} en {city} · NomadCeuticals",
+  "pt": "Cuidados de {cond} em {city} · NomadCeuticals",
+  "th": "สถานพยาบาลด้าน{cond}ใน{city} · NomadCeuticals"
+ },
+ "jumpToList": {
+  "en": "Jump to the {n} places",
+  "zh-Hans": "跳到 {n} 个服务点",
+  "zh-Hant": "跳到 {n} 個服務點",
+  "es": "Ir a los {n} centros",
+  "pt": "Ir para os {n} locais",
+  "th": "ไปที่รายชื่อ {n} แห่ง"
  }
 }

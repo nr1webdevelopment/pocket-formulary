@@ -73,14 +73,14 @@ footer { color: var(--muted); font-size: calc(15px * var(--ts)); max-width: 1040
     <p>Every endpoint is a static JSON file. Send a plain <code>GET</code> request: no sign-up, no API key and no special headers. Requests from browsers are allowed from any website (CORS).</p>
     <div class="base"><strong>Base URL</strong> __BASE__</div>
     <h3>JavaScript</h3>
-<pre>const res = await fetch("__BASE__/medicines/biktarvy.json");
+<pre tabindex="0">const res = await fetch("__BASE__/medicines/biktarvy.json");
 const { data } = await res.json();
 console.log(data.brandName, "-", data.genericName);
 // Biktarvy - bictegravir, emtricitabine, and tenofovir alafenamide</pre>
     <h3>Command line</h3>
-<pre>curl __BASE__/conditions/adhd.json</pre>
+<pre tabindex="0">curl __BASE__/conditions/adhd.json</pre>
     <h3>Python</h3>
-<pre>import requests
+<pre tabindex="0">import requests
 meds = requests.get("__BASE__/medicines.json").json()["data"]
 insulins = [m for m in meds if "insulin" in m["drugClass"].lower()]</pre>
   </section>
@@ -117,13 +117,13 @@ insulins = [m for m in meds if "insulin" in m["drugClass"].lower()]</pre>
       <input id="path" value="medicines/biktarvy.json" aria-label="Path after the base URL" spellcheck="false">
       <button id="go" type="button">Send GET</button>
     </div>
-<pre id="out" aria-live="polite">Choose an example or type a path, then press Send GET.</pre>
+<pre id="out" tabindex="0" aria-live="polite">Choose an example or type a path, then press Send GET.</pre>
   </section>
 
   <section>
     <h2>Response format</h2>
     <p>Every response has the same wrapper. Lists include <code>count</code>; the records are always in <code>data</code>.</p>
-<pre>{
+<pre tabindex="0">{
   "api": "NomadCeuticals Medicines API",
   "apiVersion": "v1",
   "dataVersion": "__DATA_VERSION__",
