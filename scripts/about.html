@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About NomadCeuticals: sources, checks and privacy</title>
+<meta name="description" content="Who runs NomadCeuticals, how clinic listings and country rules are sourced and checked, and what data the site collects.">
+<link rel="canonical" href="https://nomadceuticals.com/about.html">
+<link rel="icon" type="image/svg+xml" href="__FAVICON__">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* NomadCeuticals About page: same look as the OTC finder (black top bar, square cards, serif headings, red accent). */
+:root{
+  --ts:1;
+  --bg:#F3F5F7; --surface:#FFFFFF; --ink:#15202B; --ink-2:#5A6774; --line:#DAE0E6; --accent:#92171A; --accent-ink:#FFFFFF; --link:#00788A;
+  --display:"Source Serif 4",Georgia,serif; --body:"Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#0E141A; --surface:#151D25; --ink:#E5EBF0; --ink-2:#AEB9C4; --line:#27323D; --accent:#FF8086; --accent-ink:#0E141A; --link:#5CC8D8; color-scheme:dark; }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:calc(17px * var(--ts))/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1,h2{font-family:var(--display);font-weight:600;line-height:1.15}
+:lang(zh-Hans),:lang(zh-Hant),:lang(th){--display:var(--body)}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+.hero{background:var(--surface);padding:72px 40px 32px;position:relative}
+.tagline{position:absolute;top:0;left:0;background:var(--accent);color:var(--accent-ink);padding:9px 18px;font-size:calc(13px * var(--ts));font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero h1{font-size:calc(clamp(32px,5vw,46px) * var(--ts));margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--ink)}
+.lede{margin:0;font-size:calc(19px * var(--ts));max-width:68ch}
+section{background:var(--surface);margin-top:16px;padding:26px 40px 22px;scroll-margin-top:16px}
+section h2{font-size:calc(26px * var(--ts));margin:0 0 12px}
+section p{margin:0 0 12px;max-width:72ch}
+section ul{margin:0 0 12px;padding-left:20px;max-width:72ch}
+section li{margin-bottom:10px}
+.muted{color:var(--ink-2);font-size:calc(15px * var(--ts))}
+footer{margin-top:28px;font-size:calc(15px * var(--ts));color:var(--ink-2)}
+footer p{margin:0 0 8px}
+@media (max-width:640px){ .hero{padding:64px 20px 24px} section{padding:20px} body{font-size:calc(16px * var(--ts))} }
+</style>
+</head>
+<body>
+<!--__SITE_HEADER__-->
+<main class="wrap">
+  <header class="hero">
+    <span class="tagline" data-t>About</span>
+    <h1 data-t>About NomadCeuticals</h1>
+    <p class="lede" data-t>NomadCeuticals helps people who travel or live abroad find their medicines and the care they need: what a medicine is called in other countries, the rules for bringing it with you, and clinics for HIV, ADHD and diabetes in {cities} cities. The data is free to use, download and build on.</p>
+  </header>
+  <section id="who">
+    <h2 data-t>Who runs it</h2>
+    <p data-t>NomadCeuticals is an independent project. It isn't run by a drug company, a clinic or a government, it has no ads, and nobody pays to be listed or to appear higher up.</p>
+  </section>
+  <section id="methodology">
+    <h2 data-t>How listings are found and checked</h2>
+    <ul>
+      <li data-t><b>Sources first.</b> Every clinic and every rule comes from pages we actually opened: the clinic's own website first, then government and health-service directories, then trusted health charities. Each listing links to its sources and shows the date they were checked.</li>
+      <li data-t><b>Only what a source says.</b> A service is marked as offered only when a source says so, and as not offered only when a source says that. Anything else is shown as unknown, never guessed.</li>
+      <li data-t><b>“Not yet confirmed” and “Verified”.</b> Most listings are “Not yet confirmed”: the details come from the sources above, but nobody has checked them directly with the clinic yet. “Verified” means someone confirmed them with the clinic by phone, email or a visit on the date shown. Checked listings are due for another check after 90 days.</li>
+      <li data-t><b>Research tools.</b> We use AI research tools to search and read official sources faster. They don't decide anything on their own: every fact has to trace back to a linked source, and the rules above apply.</li>
+      <li data-t><b>Country rules</b> about bringing medicines in, PrEP and PEP come from government, embassy and regulator pages, linked under each note. <b>Medicine</b> details come from official labels and regulators such as the US FDA (DailyMed) and NIH.</li>
+    </ul>
+    <p data-t>Clinics move, change their hours or stop a service, so <b>always call before you go</b>. If something is wrong or out of date, use “Report a problem” on that page and we'll fix it.</p>
+  </section>
+  <section id="advice">
+    <h2 data-t>Not medical advice</h2>
+    <p data-t>NomadCeuticals is general information to help you find care, not medical advice. Talk to a doctor or pharmacist about your own treatment. In an emergency, call the local emergency number or go to the nearest emergency department.</p>
+  </section>
+  <section id="privacy">
+    <h2 data-t>Privacy</h2>
+    <p data-t>We collect as little as we can. You don't need an account, and there are no ads.</p>
+    <ul>
+      <li data-t><b>Analytics.</b> We use Google Analytics to count visits only if you tap “Allow” on the banner. Until then no analytics cookies are set, and advertising features are always off. You can change your choice any time with “Privacy choices” at the bottom of the main page.</li>
+      <li data-t><b>Report a problem.</b> When you send a report we keep what you write, the type of problem, the page you were on and your language, plus your email address if you give one. Reports are stored in a private database on our web host and emailed to the site owner. Your email is used only to reply to you. Please don't include details about your own health. To have a report deleted, send another report asking for it.</li>
+      <li data-t><b>Spam protection.</b> To limit repeated reports we keep a scrambled, one-way code made from your internet address for up to 24 hours. The address itself is never stored.</li>
+      <li data-t><b>Saved in your browser.</b> Your language, text size, last city and analytics choice are saved on your own device so the site remembers them. They aren't sent to us.</li>
+      <li data-t><b>Other services.</b> Pages load fonts from Google Fonts, so your browser connects to Google to fetch them. Our web host, Hostinger, keeps standard server logs.</li>
+      <li data-t><b>Open data.</b> The downloadable data and the API contain no information about visitors.</li>
+    </ul>
+    <p data-t>Questions about privacy? Use “Report a problem” below and choose “Something else”.</p>
+    <p class="muted" data-t>Last updated November 2026</p>
+  </section>
+  <footer>
+    <p id="mt-note" hidden><em data-t>This page was translated from English; the English text is the reference.</em></p>
+    <p>NomadCeuticals · <a href="#" onclick="return ncReport({about: 'About page'})" data-t>Report a problem</a></p>
+  </footer>
+</main>
+<script>
+/* Translations: i18n/about/<lang>.json (English text -> translation), inlined by scripts/build_site.py. Missing text falls back to English. */
+const ABOUT_I18N = __ABOUT_I18N__;
+const COUNTS = __ABOUT_COUNTS__;
+let LANG = NCHeader.pickLang();
+const tr = s => (s == null || LANG === "en") ? s : ((ABOUT_I18N[LANG] || {})[s] ?? s);
+function applyStatic(){
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-t]").forEach(el => {
+    if (el.dataset.en == null) el.dataset.en = el.innerHTML.trim();
+    el.innerHTML = Object.entries(COUNTS).reduce((a, [k, v]) => a.split("{" + k + "}").join(v), tr(el.dataset.en));
+  });
+  document.title = tr("About NomadCeuticals") + " · NomadCeuticals";
+  document.getElementById("mt-note").hidden = LANG === "en";
+}
+function setLang(l){
+  LANG = l;
+  NCHeader.store.set("pf-lang", l);
+  const u = new URL(location.href); u.searchParams.set("lang", l);
+  history.replaceState(null, "", u.pathname + u.search + u.hash);
+  renderAll();
+}
+function renderAll(){ NCHeader.render({ lang: LANG, onLang: setLang }); applyStatic(); }
+renderAll();
+</script>
+</body>
+</html>

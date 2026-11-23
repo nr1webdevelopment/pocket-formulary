@@ -1000,12 +1000,12 @@
   "th": "ใช้เป็นข้อมูลอ้างอิงทั่วไปเท่านั้น ไม่ใช่คำแนะนำทางการแพทย์ การมีจำหน่ายและฉลากยาเปลี่ยนแปลงได้ ควรตรวจสอบฉลากล่าสุดและปรึกษาแพทย์หรือเภสัชกร ข้อมูลเอชไอวีจาก NIH HIVinfo ปีที่อนุมัติยาสมาธิสั้นและเบาหวานจากบันทึกของ FDA ข้อมูลสถานพยาบาลเปลี่ยนบ่อย ควรโทรก่อนไป"
  },
  "releaseLine": {
-  "en": "Data v{v}, released {date}.",
-  "zh-Hans": "数据版本 v{v}，发布于 {date}。",
-  "zh-Hant": "資料版本 v{v}，發布於 {date}。",
-  "es": "Datos v{v}, publicados el {date}.",
-  "pt": "Dados v{v}, publicados a {date}.",
-  "th": "ข้อมูลเวอร์ชัน {v} เผยแพร่เมื่อ {date}"
+  "en": "Data v{v}, updated {date}.",
+  "zh-Hans": "数据版本 v{v}，更新于 {date}。",
+  "zh-Hant": "資料版本 v{v}，更新於 {date}。",
+  "es": "Datos v{v}, actualizados el {date}.",
+  "pt": "Dados v{v}, atualizados a {date}.",
+  "th": "ข้อมูลเวอร์ชัน {v} อัปเดตเมื่อ {date}"
  },
  "downloadData": {
   "en": "Download the data",
@@ -2126,5 +2126,29 @@
   "es": "Informar de un problema",
   "pt": "Comunicar um problema",
   "th": "แจ้งปัญหา"
+ },
+ "aboutLink": {
+  "en": "About",
+  "zh-Hans": "关于我们",
+  "zh-Hant": "關於我們",
+  "es": "Acerca de",
+  "pt": "Sobre",
+  "th": "เกี่ยวกับเรา"
+ },
+ "privacyLink": {
+  "en": "Privacy",
+  "zh-Hans": "隐私",
+  "zh-Hant": "隱私",
+  "es": "Privacidad",
+  "pt": "Privacidade",
+  "th": "ความเป็นส่วนตัว"
+ },
+ "allCities": {
+  "en": "Browse all {n} cities",
+  "zh-Hans": "浏览全部 {n} 个城市",
+  "zh-Hant": "瀏覽全部 {n} 個城市",
+  "es": "Ver las {n} ciudades",
+  "pt": "Ver as {n} cidades",
+  "th": "ดูเมืองทั้งหมด {n} เมือง"
  }
 }

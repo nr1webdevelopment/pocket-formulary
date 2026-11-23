@@ -90,6 +90,15 @@ def library_compact():
     }
 
 
+def data_updated():
+    """Newest date in the data (provider updates, library reviews) or the release date, whichever is later.
+    Shown in the footer, so it moves forward every time listings or medicines change."""
+    dates = [release["released"]] + [p.get("updated") or "" for p in providers]
+    for path in glob.glob(os.path.join(ROOT, "data", "library", "ingredients", "*.json")):
+        dates.append((json.load(open(path, encoding="utf-8")).get("review") or {}).get("checked") or "")
+    return max(d for d in dates if re.match(r"\d{4}-\d{2}-\d{2}$", d))
+
+
 slides_css, slides = hero_slides()
 SITE = release.get("siteUrl", "https://nomadceuticals.com/")
 gsv = release.get("googleSiteVerification")  # optional: Google Search Console meta-tag verification
@@ -106,7 +115,7 @@ page = (t.replace("/*__SITE_HEADER_CSS__*/", site_header.css()).replace("/*__SIT
          .replace("__DATA__", js(drugs))
          .replace("__PROVIDERS__", js(providers))
          .replace("__CITIES__", js({"cities": cities_doc["data"], "jurisdictionNotes": cities_doc.get("jurisdictionNotes", {})}))
-         .replace("__RELEASE__", js({"version": release["version"], "released": release["released"]}))
+         .replace("__RELEASE__", js({"version": release["version"], "released": data_updated()}))
          .replace("__I18N__", js(i18n)))
 head = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n')
@@ -136,3 +145,20 @@ otc = analytics.inject(otc, TAG)
 open(os.path.join(ROOT, "otc-finder.html"), "w", encoding="utf-8").write(otc)
 print(f"wrote otc-finder.html ({len(otc.encode())//1024} KB): languages en + {', '.join(sorted(otc_i18n))} "
       f"({min(len(d) for d in otc_i18n.values())} strings each)")
+
+# About page (nomadceuticals.com/about.html): who runs the site, how listings are sourced and checked, privacy.
+# scripts/about.html -> about.html, translations in i18n/about/<lang>.json (English text -> translation)
+about = open(os.path.join(ROOT, "scripts", "about.html"), encoding="utf-8").read()
+about_i18n = {}
+for lang in sorted(i18n["content"]):
+    path = os.path.join(ROOT, "i18n", "about", lang + ".json")
+    assert os.path.exists(path), f"missing About page translation: i18n/about/{lang}.json"
+    about_i18n[lang] = json.load(open(path, encoding="utf-8"))
+about = (about.replace("__ABOUT_I18N__", js(about_i18n))
+              .replace("__ABOUT_COUNTS__", js({"cities": len(cities_doc["data"]), "listings": len(providers)})))
+about = site_header.inject(about.replace("__FAVICON__", favicon), base="./")
+assert not re.findall(r"__[A-Z_]+__", about), "unfilled placeholder in about.html"
+about = report_form.inject(about)
+about = analytics.inject(about, TAG)
+open(os.path.join(ROOT, "about.html"), "w", encoding="utf-8").write(about)
+print(f"wrote about.html ({len(about.encode())//1024} KB)")

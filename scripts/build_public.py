@@ -37,6 +37,15 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
+  # HTTPS only for a year (browsers remember it, so nobody gets sent to http:// on a hostile Wi-Fi)
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)"
+  <FilesMatch "\.html$">
+    # No other site may show these pages inside a frame (clickjacking); plugins and <base> tricks are off
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Content-Security-Policy "frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+  </FilesMatch>
   # Public API and data files: any website may fetch them (CORS), cache for an hour
   <FilesMatch "\.(json|csv)$">
     Header always set Access-Control-Allow-Origin "*"
@@ -72,6 +81,7 @@ def main():
     os.makedirs(os.path.join(OUT, "assets"))
     shutil.copy2(os.path.join(ROOT, "index.html"), OUT)
     shutil.copy2(os.path.join(ROOT, "otc-finder.html"), OUT)
+    shutil.copy2(os.path.join(ROOT, "about.html"), OUT)
     shutil.copy2(os.path.join(ROOT, "LICENSE.md"), OUT)
     for d in ("api", "dist", "schema"):
         shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d), ignore=shutil.ignore_patterns(".DS_Store"))
@@ -87,7 +97,7 @@ def main():
     site = json.load(open(os.path.join(ROOT, "data", "release.json"), encoding="utf-8")).get("siteUrl", "https://nomadceuticals.com/")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {site}sitemap.xml\n")
     today = time.strftime("%Y-%m-%d")
-    urls = [(site, "1.0"), (site + "otc-finder.html", "0.8"), (site + "api/", "0.5")]
+    urls = [(site, "1.0"), (site + "otc-finder.html", "0.8"), (site + "about.html", "0.6"), (site + "api/", "0.5")]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls)

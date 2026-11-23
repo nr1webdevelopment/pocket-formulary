@@ -65,7 +65,7 @@ h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
 .slide.on { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .slide { transition: none; } }
 .slide-ctl { position: absolute; right: 0; bottom: 0; display: flex; align-items: center; gap: 2px; padding: 4px 6px; background: rgb(0 0 0 / .62); }
-.slide-ctl button { width: 28px; height: 28px; padding: 0; border: 0; background: none; color: #fff; cursor: pointer; display: grid; place-items: center; }
+.slide-ctl button { width: 36px; height: 36px; padding: 0; border: 0; background: none; color: #fff; cursor: pointer; display: grid; place-items: center; }
 .slide-ctl .dot::before { content: ""; width: 10px; height: 10px; border: 1.5px solid #fff; box-sizing: border-box; }
 .slide-ctl .dot[aria-current="true"]::before { background: #fff; }
 .slide-ctl .pp svg { width: 14px; height: 14px; }
@@ -89,6 +89,11 @@ h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
   .hero:not(.noimg) .hero-txt { padding-top: 18px; }
   .hero-txt { min-height: 0; padding: 24px 20px 24px; }
   .hero.noimg .hero-txt { padding-top: 64px; }
+  /* phones: the slide texts share one box sized to the tallest, so pin them to the top (no empty gap above the text) */
+  .hslide { justify-content: flex-start; }
+  /* providers view on phones: no photo, only the providers text, so the city picker and clinics come sooner */
+  .mast.prov .hero-media { display: none; }
+  .mast.prov .hslide:not(.here) { display: none; }
 }
 
 
@@ -129,7 +134,7 @@ h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
 .pill { font-family: var(--mono); font-size: calc(12px * var(--ts)); letter-spacing: .06em; text-transform: uppercase; padding: 2px 7px;
   border-radius: 99px; border: 1px solid currentColor; white-space: nowrap; }
 .pill.disc { color: var(--warn); background: var(--warn-bg); border-color: transparent; }
-.pill.new { color: var(--c); }
+.pill.new { color: color-mix(in srgb, var(--c) 80%, #000); }
 .empty { padding: 40px 0; color: var(--muted); text-align: center; }
 
 /* profile */
@@ -225,7 +230,11 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
   --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", "PingFang SC", "PingFang TC", "Microsoft YaHei", "Noto Sans Thai", "Thonburi", system-ui, sans-serif; }
 .sr, .mast h1.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .citybar { margin: 0 0 16px; padding: 0; border: 0; }
-.citylabel { font-family: var(--mono); font-size: calc(13px * var(--ts)); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 8px; }
+.citylabel { display: block; font-family: var(--mono); font-size: calc(13px * var(--ts)); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 8px; }
+.citysel { width: 100%; max-width: 420px; min-height: 48px; font-weight: 600; }
+.cityall { margin-top: 12px; }
+.cityall > summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: calc(15px * var(--ts)); padding: 8px 0; width: fit-content; }
+.cityall[open] > summary { margin-bottom: 8px; }
 .cityregion { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 8px; }
 .cityregion .rlabel { flex: 0 0 auto; min-width: 84px; font-size: calc(14.5px * var(--ts)); color: var(--muted); }
 .citychip { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 600; font-size: calc(15.5px * var(--ts)); line-height: 1.2; }
@@ -243,7 +252,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 :lang(zh-Hans) .mast .rx, :lang(zh-Hant) .mast .rx, :lang(th) .mast .rx, :lang(zh-Hans) .fact dt, :lang(zh-Hant) .fact dt, :lang(th) .fact dt { letter-spacing: .04em; }
 
 /* ===== Editorial theme: black site bar, square white cards on grey, serif headings, solid icon squares ===== */
-:root { --accent: #92171A; --band: #3F2D4A; --link: #00788A;
+:root { --accent: #92171A; --band: #3F2D4A; --link: #00707F;
   --display: "Source Serif 4", Georgia, "Times New Roman", serif;
   --body: "Source Sans 3", "Helvetica Neue", Arial, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Microsoft YaHei", "Microsoft JhengHei", "Noto Sans CJK SC", "Noto Sans Thai", "Leelawadee UI", "Thonburi", system-ui, sans-serif;
   --mono: var(--body); }
@@ -412,6 +421,7 @@ function heroMedia() {
   </div>`;
 }
 function hero(page) {
+  if (page === "prov") { const h = SLIDES.findIndex(x => x.link === "#providers"); if (h >= 0) slide.i = h; }
   const intro = page === "med" ? t("medIntro") : t("provIntro");
   const rx = page === "med" ? t("medRx") : t("provRx", { n: CITYDOC.cities.length });
   if (!SLIDES.length || !SLIDES.every(s => s.text)) {
@@ -424,14 +434,14 @@ function hero(page) {
     const k = "hero_" + s.text + "_", on = i === slide.i;
     const here = (page === "med" && s.link === "#medicines") || (page === "prov" && s.link === "#providers");
     const href = s.link === "repo" ? `${REPO}#download-the-latest-data` : s.link;
-    return `<div class="hslide${on ? " on" : ""}"${on ? "" : ' aria-hidden="true" inert'}>
+    return `<div class="hslide${on ? " on" : ""}${here ? " here" : ""}"${on ? "" : ' aria-hidden="true" inert'}>
       <span class="rx tag">${esc(tags[s.text] || t(k + "tag", vars))}</span>
       <h2>${esc(t(k + "title", vars))}</h2>
       <p>${esc(t(k + "text", vars))}</p>
       ${s.link && !here ? `<a class="hcta" href="${esc(href)}">${esc(t(k + "cta", vars))}<span aria-hidden="true"> →</span></a>` : ""}
     </div>`;
   };
-  return `<header class="mast hero">
+  return `<header class="mast hero${page === "prov" ? " prov" : ""}">
     <h1 class="sr">${esc(t("siteTitle"))}: ${esc(t(page === "med" ? "navMedicines" : "navProviders"))}</h1>
     <div class="hero-txt hero-stack">${SLIDES.map(slideText).join("")}</div>
     ${heroMedia()}
@@ -448,7 +458,7 @@ function showSlide(i) {
   });
 }
 if (SLIDES.length > 1) {
-  setInterval(() => { if (!slide.paused && !slide.hover && !document.hidden && document.querySelector(".hero-media")) showSlide(slide.i + 1); }, 6000);
+  setInterval(() => { const m = document.querySelector(".hero-media"); if (!slide.paused && !slide.hover && !document.hidden && m && m.offsetParent) showSlide(slide.i + 1); }, 6000);
   document.addEventListener("click", e => {
     const d = e.target.closest("[data-slide]"), pp = e.target.closest("[data-slide-pp]");
     if (d) showSlide(+d.dataset.slide);
@@ -464,7 +474,7 @@ function topbar(active) {
 function renderFooter() {
   const f = document.getElementById("footer");
   f.innerHTML = `${esc(t("footer"))}${LANG !== "en" ? `<br><em>${esc(t("machineNote"))}</em>` : ""}
-    <br>${esc(t("releaseLine", { v: RELEASE.version, date: fmtDate(RELEASE.released) }))} <a href="${REPO}#download-the-latest-data">${esc(t("downloadData"))}</a> · <a href="api/index.html">${esc(t("apiLink"))}</a> · <a href="#" onclick="return ncReport()">${esc(t("reportProblem"))}</a>${window.gtag ? ` · <a href="#" onclick="window.NCConsent && NCConsent.open(); return false;">${esc(t("privacyChoices"))}</a>` : ""}.${SLIDES.some(s => s.credit) ? `<br>${esc(t("photoCredit", { names: SLIDES.map(s => s.credit).filter(Boolean).join(", ") }))}` : ""}`;
+    <br>${esc(t("releaseLine", { v: RELEASE.version, date: fmtDate(RELEASE.released) }))} <a href="${REPO}#download-the-latest-data">${esc(t("downloadData"))}</a> · <a href="api/index.html">${esc(t("apiLink"))}</a> · <a href="#" onclick="return ncReport()">${esc(t("reportProblem"))}</a> · <a href="about.html">${esc(t("aboutLink"))}</a> · <a href="about.html#privacy">${esc(t("privacyLink"))}</a>${window.gtag ? ` · <a href="#" onclick="window.NCConsent && NCConsent.open(); return false;">${esc(t("privacyChoices"))}</a>` : ""}.${SLIDES.some(s => s.credit) ? `<br>${esc(t("photoCredit", { names: SLIDES.map(s => s.credit).filter(Boolean).join(", ") }))}` : ""}`;
 }
 
 /* ---------------- medicines ---------------- */
@@ -701,9 +711,13 @@ function providerShell() {
     ${topbar("prov")}
     ${hero("prov")}
     <nav class="citybar" aria-label="${esc(t("cityLabel"))}">
-      <div class="citylabel">${t("cityLabel")}</div>
+      <label class="citylabel" for="citysel">${t("cityLabel")}</label>
+      <select id="citysel" class="select citysel">${REGIONS.map(([rk, codes]) => `<optgroup label="${esc(t(rk))}">${codes.filter(x => CITIES[x]).sort((a, b) => cityName(a).localeCompare(cityName(b), LANG)).map(x =>
+        `<option value="${x}"${x === pstate.city ? " selected" : ""}>${esc(cityName(x))} (${PROVIDERS.filter(p => p.city === x).length})</option>`).join("")}</optgroup>`).join("")}</select>
+      <details class="cityall"${matchMedia("(min-width: 900px)").matches ? " open" : ""}><summary>${esc(t("allCities", { n: CITYDOC.cities.length }))}</summary>
       ${REGIONS.map(([rk, codes]) => `<div class="cityregion"><span class="rlabel">${esc(t(rk))}</span>${codes.filter(x => CITIES[x]).sort((a, b) => cityName(a).localeCompare(cityName(b), LANG)).map(x =>
         `<a class="citychip" href="#providers/${x}/${pstate.cond}" ${x === pstate.city ? 'aria-current="page"' : ""} title="${esc(tc(CITIES[x].countryName))}">${esc(cityName(x))}<span class="n">${PROVIDERS.filter(p => p.city === x).length}</span></a>`).join("")}</div>`).join("")}
+      </details>
     </nav>
     <div class="tabs tabs3" role="group" style="grid-template-columns: repeat(3, minmax(0, 1fr))">${Object.keys(PCOND).map(ptab).join("")}</div>
     ${jn ? `<div class="jnote" role="note"><strong>${t("jurisdictionTitle")}</strong><p>${esc(tc(jn.text))}</p></div>` : ""}
@@ -923,5 +937,6 @@ function route() {
   renderFooter();
 }
 window.addEventListener("hashchange", route);
+document.addEventListener("change", e => { if (e.target.id === "citysel") location.hash = `providers/${e.target.value}/${pstate.cond}`; });
 route();
 </script>
