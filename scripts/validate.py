@@ -166,8 +166,32 @@ def check_dist():
                 err(f"dist/v1/{name}.json {rec.get('id')}", f"{'/'.join(map(str, e.path)) or '(root)'}: {e.message}")
 
 
+def check_crisis_lines(cities):
+    """data/crisis-lines.json: schema, and every city's country (and any city code) must exist."""
+    path = os.path.join(ROOT, "data", "crisis-lines.json")
+    doc = json.load(open(path, encoding="utf-8"))
+    schema = json.load(open(os.path.join(ROOT, "schema", "crisis-lines.schema.json"), encoding="utf-8"))
+    try:
+        import jsonschema
+        for e in jsonschema.Draft202012Validator(schema).iter_errors(doc):
+            err("data/crisis-lines.json " + "/".join(map(str, e.path)), e.message)
+    except (ImportError, AttributeError):
+        print("(jsonschema >= 4 not installed — skipping schema check of data/crisis-lines.json; CI runs it)")
+    countries = doc.get("countries", {})
+    for code, c in cities.items():
+        if c["country"] not in countries:
+            warn("data/crisis-lines.json", f"no crisis lines for {c['country']} ({code})")
+    for cc, v in countries.items():
+        for code in (v.get("cityLines") or {}):
+            if code not in cities:
+                err(f"data/crisis-lines.json {cc}.cityLines", f"unknown city code {code}")
+            elif cities[code]["country"] != cc:
+                err(f"data/crisis-lines.json {cc}.cityLines", f"{code} is in {cities[code]['country']}, not {cc}")
+
+
 if __name__ == "__main__":
     cities = load_cities()
+    check_crisis_lines(cities)
     n_p, n_m = check_providers(cities), check_medicines()
     check_dist()
     # v2 medicine library (details: python3 scripts/validate_library.py)

@@ -1,0 +1,1889 @@
+{
+  "dataset": "pocket-formulary/crisis-lines",
+  "description": "Mental health crisis and emotional-support lines and emergency numbers for each country (and some cities) on the site. 'note' is shown to visitors; 'check' is the researcher's note for maintainers.",
+  "checked": "2026-11-23",
+  "countries": {
+    "AE": {
+      "emergency": [
+        {
+          "number": "999",
+          "for": "police; also call if there is immediate risk to life",
+          "source": {
+            "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-united-arab-emirates",
+            "title": "Mental health support for British nationals in United Arab Emirates",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "998",
+          "for": "ambulance",
+          "source": {
+            "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-united-arab-emirates",
+            "title": "Mental health support for British nationals in United Arab Emirates",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [],
+      "cityLines": {
+        "dxb": [
+          {
+            "name": "Itma'en Mental Wellbeing Hotline",
+            "phone": "800506",
+            "intl": null,
+            "hours": "Every day 09:00–midnight",
+            "languages": [
+              "ar",
+              "en"
+            ],
+            "free": true,
+            "who": "citizens, residents and visitors of all ages",
+            "web": "https://dubaihealth.ae",
+            "text": null,
+            "source": {
+              "url": "https://dubaihealth.ae/w/dubai-health-community-development-authority-and-dubai-health-authority-introduce-the-itma-en-service-to-support-mental-wellbeing-and-quality-of-life-in-dubai",
+              "title": "Dubai Health, CDA and DHA introduce the Itma'en service",
+              "publisher": "Dubai Health",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Run by Dubai Health, the Community Development Authority and the Dubai Health Authority (launched March 2026). Confidential support from specialised counsellors. Toll-free UAE number. Not 24/7: outside hours call 999 or 998, or go to a hospital emergency department.",
+            "note": "Dubai government line with trained counsellors, Arabic and English. Free from UAE numbers. Outside opening hours call 999 or 998."
+          }
+        ]
+      }
+    },
+    "AR": {
+      "emergency": [
+        {
+          "number": "911",
+          "for": "police (101 also listed)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/argentina/getting-help",
+            "title": "Argentina travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "107",
+          "for": "ambulance",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/argentina/getting-help",
+            "title": "Argentina travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "100",
+          "for": "fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/argentina/getting-help",
+            "title": "Argentina travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Línea nacional de salud mental (Dispositivo 0800)",
+          "phone": "0800 999 0091",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "people in a mental health emergency, their family and friends, institutions and health teams",
+          "web": "https://www.argentina.gob.ar/dispositivo-0800",
+          "text": null,
+          "source": {
+            "url": "https://www.argentina.gob.ar/dispositivo-0800",
+            "title": "Dispositivo 0800",
+            "publisher": "Gobierno de Argentina (argentina.gob.ar)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "National government line for guidance and support in mental health emergencies, including suicide risk. Page last updated September 2026. 0800 numbers are generally not reachable from abroad.",
+          "note": "Government line for mental health emergencies, including suicide risk. Free. 0800 numbers usually only work from Argentine phones."
+        },
+        {
+          "name": "Centro de Asistencia al Suicida (CAS)",
+          "phone": "0800 345 1435",
+          "intl": "+541152751135",
+          "hours": "Daily 08:00–02:00 (00:00–02:00 and 08:00–24:00; closed 02:00–08:00)",
+          "languages": null,
+          "free": null,
+          "who": "people in crisis",
+          "web": "https://www.asistenciaalsuicida.org.ar",
+          "text": null,
+          "source": {
+            "url": "https://www.asistenciaalsuicida.org.ar/",
+            "title": "Centro de Asistencia al Suicida",
+            "publisher": "Centro de Asistencia al Suicida",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Long-running NGO line (Befrienders Worldwide member). Nationwide numbers: 0800 345 1435 or (011) 5275-1135. In Buenos Aires city and Greater Buenos Aires dial 135 (free). Hours are from the Befrienders Worldwide listing.",
+          "note": "Suicide prevention charity. Also (011) 5275-1135. In Buenos Aires dial 135."
+        }
+      ],
+      "cityLines": {
+        "bue": [
+          {
+            "name": "Centro de Asistencia al Suicida – Línea 135",
+            "phone": "135",
+            "intl": null,
+            "hours": "Daily 08:00–02:00 (00:00–02:00 and 08:00–24:00; closed 02:00–08:00)",
+            "languages": null,
+            "free": true,
+            "who": "people in crisis in Buenos Aires city and Greater Buenos Aires",
+            "web": "https://www.asistenciaalsuicida.org.ar",
+            "text": null,
+            "source": {
+              "url": "https://www.asistenciaalsuicida.org.ar/_files/ugd/cddc7e_53e4f026cef54effa3ecb8c577a78b7c.pdf",
+              "title": "Centro de Asistencia al Suicida – material informativo",
+              "publisher": "Centro de Asistencia al Suicida",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Free short code from Buenos Aires city and Greater Buenos Aires. From elsewhere use (011) 5275-1135 or 0800 345 1435. Hours are from the Befrienders Worldwide listing.",
+            "note": "Free short code from Buenos Aires city and Greater Buenos Aires."
+          }
+        ]
+      }
+    },
+    "CN": {
+      "emergency": [
+        {
+          "number": "110",
+          "for": "police",
+          "source": {
+            "url": "https://english.shanghai.gov.cn/en-EmergencyNumbers/20241210/cbc5280b9f96440a93234bfc5e0c1023.html",
+            "title": "What to do in an emergency",
+            "publisher": "Shanghai Municipal People's Government"
+          }
+        },
+        {
+          "number": "120",
+          "for": "ambulance",
+          "source": {
+            "url": "https://english.shanghai.gov.cn/en-EmergencyNumbers/20241210/cbc5280b9f96440a93234bfc5e0c1023.html",
+            "title": "What to do in an emergency",
+            "publisher": "Shanghai Municipal People's Government"
+          }
+        },
+        {
+          "number": "119",
+          "for": "fire",
+          "source": {
+            "url": "https://english.shanghai.gov.cn/en-EmergencyNumbers/20241210/cbc5280b9f96440a93234bfc5e0c1023.html",
+            "title": "What to do in an emergency",
+            "publisher": "Shanghai Municipal People's Government"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "12356 National Psychological Assistance Hotline",
+          "phone": "12356",
+          "intl": null,
+          "hours": "24 hours",
+          "languages": [
+            "zh"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12739166.html",
+            "title": "Shenzhen 12356 psychological assistance hotline (16 Apr 2026)",
+            "publisher": "Shenzhen Municipal People's Government",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Unified national number since 1 May 2025 (National Health Commission); routes to provincial/city hotlines run by mental health hospitals. Lines can be busy. Short code, dial locally.",
+          "note": "National number that connects you to your city's psychological support line. Mandarin. Dial from a Chinese phone number. Lines can be busy."
+        },
+        {
+          "name": "Lifeline China",
+          "phone": "400 821 1215",
+          "intl": null,
+          "hours": "10:00-22:00, every day",
+          "languages": [
+            "en"
+          ],
+          "free": true,
+          "who": "English-speaking community across China",
+          "web": "https://www.lifelinechina.org",
+          "text": "WeChat: LifelineConnect",
+          "source": {
+            "url": "https://www.lifelinechina.org/",
+            "title": "Lifeline China",
+            "publisher": "Lifeline China",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "English-language emotional support line, free and anonymous. 400 numbers generally only work from Chinese phone numbers.",
+          "note": "Free, anonymous support in English. 400 numbers usually only work from Chinese phone numbers. Also on WeChat: LifelineConnect."
+        }
+      ],
+      "cityLines": {
+        "can": [
+          {
+            "name": "Guangzhou Psychological Assistance Hotline",
+            "phone": "020-81899120",
+            "intl": "+862081899120",
+            "hours": null,
+            "languages": [
+              "zh"
+            ],
+            "free": null,
+            "who": "anyone",
+            "web": null,
+            "text": null,
+            "source": {
+              "url": "https://m.thepaper.cn/newsDetail_forward_29820691",
+              "title": "Guangdong 12356 routed to Guangzhou hotline",
+              "publisher": "The Paper (澎湃新闻)",
+              "accessed": "2026-11-23",
+              "sourceType": "directory"
+            },
+            "check": "Run by the Guangzhou Psychological Crisis Intervention Center; 12356 in Guangdong routes here. Old number runs in parallel with 12356. Hours not stated in source.",
+            "note": "Guangzhou's crisis intervention centre (12356 in Guangdong connects here too)."
+          }
+        ]
+      }
+    },
+    "CO": {
+      "emergency": [
+        {
+          "number": "123",
+          "for": "ambulance, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/colombia/getting-help",
+            "title": "Colombia travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "119",
+          "for": "fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/colombia/getting-help",
+            "title": "Colombia travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Línea 106 – Línea nacional de teleorientación en salud mental",
+          "phone": "106",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": null,
+          "who": "anyone; staffed by mental health professionals (listening, psychological first aid, crisis intervention, referral)",
+          "web": "https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx",
+          "text": "Video calls (per MinSalud directory)",
+          "source": {
+            "url": "https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx",
+            "title": "Línea 106",
+            "publisher": "Ministerio de Salud y Protección Social de Colombia",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Ministry of Health line, callable from landlines and mobiles. In Bogotá and Medellín, 106 is also the local health secretariat's line (see city entries). Short code: dial within Colombia. The older 192 option 4 route is not listed in MinSalud's 2026 directory, so it is not included here.",
+          "note": "Ministry of Health line for psychological support. Short code, dial within Colombia."
+        }
+      ],
+      "cityLines": {
+        "bog": [
+          {
+            "name": "Línea 106 Bogotá (Secretaría Distrital de Salud)",
+            "phone": "106",
+            "intl": null,
+            "hours": "24 hours, every day",
+            "languages": null,
+            "free": true,
+            "who": "anyone in Bogotá",
+            "web": "https://bogota.gov.co/mi-ciudad/salud/linea-106-en-bogota-apoyo-psicologico-y-escucha-las-24-horas",
+            "text": "WhatsApp chat 300 754 8933 (per MinSalud directory, June 2026); email linea106@saludcapital.gov.co",
+            "source": {
+              "url": "https://bogota.gov.co/mi-ciudad/salud/linea-106-en-bogota-apoyo-psicologico-y-escucha-las-24-horas",
+              "title": "Línea 106 en Bogotá: apoyo psicológico y escucha las 24 horas",
+              "publisher": "Alcaldía de Bogotá",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Emotional support and psychological guidance from Bogotá's health secretariat. Dial 106 from any phone. For a mental health emergency, call 123.",
+            "note": "Bogotá health department's emotional support line. In an emergency call 123."
+          }
+        ],
+        "mde": [
+          {
+            "name": "Línea Amiga Saludable (Medellín)",
+            "phone": "604 444 44 48",
+            "intl": "+576044444448",
+            "hours": "24 hours, every day",
+            "languages": null,
+            "free": true,
+            "who": "anyone in Medellín",
+            "web": "https://www.medellin.gov.co/es/secretaria-de-salud/linea-amiga/",
+            "text": "WhatsApp FLOR 301 604 4444, choose «Salud»",
+            "source": {
+              "url": "https://www.medellin.gov.co/es/secretaria-de-salud/linea-amiga/",
+              "title": "Línea Amiga",
+              "publisher": "Alcaldía de Medellín",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Free psychological guidance from the Medellín health secretariat. Also reachable by dialling 106 in Medellín.",
+            "note": "Free psychological support from Medellín's health department. You can also dial 106."
+          }
+        ]
+      }
+    },
+    "CZ": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/czech-republic/getting-help",
+            "title": "Czech Republic travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Linka první psychické pomoci (Mental Health First Aid line)",
+          "phone": "116 123",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "adults (18+) in crisis",
+          "web": "https://www.linkapsychickepomoci.cz",
+          "text": "Online chat offered; current chat hours not confirmed",
+          "source": {
+            "url": "https://cestazkrize.net/",
+            "title": "Cesta z krize",
+            "publisher": "Cesta z krize, z.ú.",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Run by Cesta z krize. Anonymous. English availability not stated; assume Czech. Under-26s: Linka bezpečí 116 111.",
+          "note": "National and anonymous. Likely Czech only. Under 26: Linka bezpečí 116 111."
+        }
+      ],
+      "cityLines": {
+        "prg": [
+          {
+            "name": "Pražská linka důvěry (Prague Helpline)",
+            "phone": "222 580 697",
+            "intl": "+420222580697",
+            "hours": "24 hours, every day",
+            "languages": [
+              "cs"
+            ],
+            "free": null,
+            "who": "anyone",
+            "web": "https://www.csspraha.cz",
+            "text": "Chat and email counselling (chat-pomoc.cz)",
+            "source": {
+              "url": "https://prahart.praha.eu/documents/d/praha/centra-pomoci-praha",
+              "title": "Centra pomoci Praha",
+              "publisher": "City of Prague (praha.eu)",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "City of Prague social services crisis line. Callers need to be able to communicate in Czech (per Find A Helpline).",
+            "note": "Prague city crisis line. Czech only."
+          },
+          {
+            "name": "Centrum krizové intervence, Psychiatrická nemocnice Bohnice",
+            "phone": "284 016 110",
+            "intl": "+420284016110",
+            "hours": "Continuous (nonstop) crisis care",
+            "languages": null,
+            "free": null,
+            "who": "adults 18+",
+            "web": null,
+            "text": null,
+            "source": {
+              "url": "https://prahart.praha.eu/documents/d/praha/centra-pomoci-praha",
+              "title": "Centra pomoci Praha",
+              "publisher": "City of Prague (praha.eu)",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Walk-in/outpatient crisis intervention centre at Bohnice psychiatric hospital, with short stays (up to 7 days) possible. A crisis centre, not a helpline.",
+            "note": "Walk-in crisis centre at Bohnice psychiatric hospital, open around the clock. Not a helpline."
+          }
+        ]
+      }
+    },
+    "FR": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+            "title": "France travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "15",
+          "for": "ambulance (SAMU)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+            "title": "France travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "17",
+          "for": "police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+            "title": "France travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "18",
+          "for": "fire service",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+            "title": "France travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "114",
+          "for": "deaf and hard of hearing emergency (SMS, chat, video, fax)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+            "title": "France travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "3114 – Numéro national de prévention du suicide",
+          "phone": "3114",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "people with suicidal thoughts, worried friends and family, people bereaved by suicide, health professionals",
+          "web": "https://3114.fr",
+          "text": null,
+          "source": {
+            "url": "https://www.sante.fr/trouver-aide-sante-mentale/selon-votre-profil/lignes-ecoute",
+            "title": "Santé mentale : les lignes d'écoute",
+            "publisher": "Sante.fr (French Ministry of Health)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Government line (Ministry of Health), answered by health professionals trained in suicide prevention. Short code: dial from within France. Sources do not state English availability.",
+          "note": "National suicide prevention line, answered by health professionals. Dial within France."
+        },
+        {
+          "name": "SOS Amitié",
+          "phone": "09 72 39 40 50",
+          "intl": "+33972394050",
+          "hours": "24 hours, every day",
+          "languages": [
+            "fr"
+          ],
+          "free": true,
+          "who": "anyone in distress",
+          "web": "https://www.sos-amitie.com",
+          "text": "Chat every day 13:00–03:00",
+          "source": {
+            "url": "https://www.sante.fr/trouver-aide-sante-mentale/selon-votre-profil/lignes-ecoute",
+            "title": "Santé mentale : les lignes d'écoute",
+            "publisher": "Sante.fr (French Ministry of Health)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "French-language phone line. Anonymous volunteers.",
+          "note": "French-language listening line. Chat every day 13:00–03:00."
+        },
+        {
+          "name": "SOS Help (English-language helpline)",
+          "phone": "01 46 21 46 46",
+          "intl": "+33146214646",
+          "hours": "Every day 15:00–23:00",
+          "languages": [
+            "en"
+          ],
+          "free": false,
+          "who": "English speakers in France",
+          "web": "https://soshelpline.org",
+          "text": null,
+          "source": {
+            "url": "https://soshelpline.org/",
+            "title": "SOS Help – English-language emotional support helpline in France",
+            "publisher": "SOS Help",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "English-language emotional support, member of the SOS Amitié federation. Sante.fr lists it as free; SOS Help's own site says calls are charged at a standard local rate. Not open overnight: use 3114 or 112 outside hours.",
+          "note": "English-language emotional support in France. Not overnight: outside these hours call 3114 or 112."
+        }
+      ],
+      "cityLines": {}
+    },
+    "GB": {
+      "emergency": [
+        {
+          "number": "999",
+          "for": "ambulance, police, fire; call if a life is at risk (e.g. serious self-harm or overdose)",
+          "source": {
+            "url": "https://www.nhs.uk/nhs-services/mental-health-services/get-urgent-help-for-mental-health",
+            "title": "Get urgent help for mental health",
+            "publisher": "NHS"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Samaritans",
+          "phone": "116 123",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": "https://www.samaritans.org",
+          "text": null,
+          "source": {
+            "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+            "title": "Contact a Samaritan",
+            "publisher": "Samaritans",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Free from any UK phone including pay-as-you-go mobiles; does not show on the bill. Welsh-language line: 0808 164 0123. Relay UK: 18001 116 123. Web chat not generally available; UK email service has closed.",
+          "note": "Free from any UK phone and doesn't show on your bill."
+        },
+        {
+          "name": "NHS 111 – mental health option",
+          "phone": "111",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "free": null,
+          "who": "anyone of any age in England, for themselves or someone else",
+          "web": "https://111.nhs.uk",
+          "text": null,
+          "source": {
+            "url": "https://www.nelft.nhs.uk/news-events/call-nhs-111-option-2-for-urgent-mental-health-support-16156",
+            "title": "Call NHS 111 option 2 for urgent mental health support",
+            "publisher": "NELFT NHS Foundation Trust",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Call 111 and select the mental health option (option 2) to reach a mental health professional. England only; Wales and Scotland run their own 111 services.",
+          "note": "Call 111 and choose the mental health option to speak to a mental health professional. England."
+        },
+        {
+          "name": "Shout",
+          "phone": "85258",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "free": true,
+          "who": "anyone in the UK who is struggling to cope",
+          "web": "https://giveusashout.org",
+          "text": "Text-only service: text SHOUT to 85258",
+          "source": {
+            "url": "https://giveusashout.org/get-help/how-shout-works/",
+            "title": "How Shout works",
+            "publisher": "Shout (Mental Health Innovations)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Text, not a voice line. Messages do not appear on the phone bill.",
+          "note": "Text, not a voice line: text SHOUT to 85258."
+        }
+      ],
+      "cityLines": {}
+    },
+    "HK": {
+      "emergency": [
+        {
+          "number": "999",
+          "for": "ambulance, fire, police (999 Hotline)",
+          "source": {
+            "url": "https://www.hkfsd.gov.hk/eng/source/safety/uambu.htm",
+            "title": "How to call an ambulance",
+            "publisher": "Hong Kong Fire Services Department"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "18111 Mental Health Support Hotline",
+          "phone": "18111",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "zh",
+            "en",
+            "hi",
+            "ne",
+            "ur",
+            "pa",
+            "id",
+            "tl",
+            "vi",
+            "bn",
+            "th"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": null,
+          "text": "WhatsApp messaging available (number not stated in the source); scheduled call-back service",
+          "source": {
+            "url": "https://www.info.gov.hk/gia/general/202511/04/P2025110400499.htm",
+            "title": "Mental Health Support Hotline enhanced (press release, 4 Nov 2025)",
+            "publisher": "Hong Kong SAR Government",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Hong Kong Government line. Cantonese, Mandarin and English, plus 9 more languages added 4 Nov 2025. Short code, dial locally.",
+          "note": "Hong Kong government line in Cantonese, Mandarin, English and 9 other languages. Dial locally."
+        },
+        {
+          "name": "The Samaritans Hong Kong (multilingual)",
+          "phone": "2896 0000",
+          "intl": "+85228960000",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": "https://samaritans.org.hk",
+          "text": "Email: jo@samaritans.org.hk",
+          "source": {
+            "url": "https://samaritans.org.hk/?lang=en",
+            "title": "The Samaritans Hong Kong",
+            "publisher": "The Samaritans Hong Kong",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Calls answered in English; most volunteers also speak Cantonese or Mandarin. If busy, try again.",
+          "note": "Answered in English; most volunteers also speak Cantonese or Mandarin."
+        },
+        {
+          "name": "Samaritan Befrienders Hong Kong 24-Hour Emotional Support Hotline",
+          "phone": "2389 2222",
+          "intl": "+85223892222",
+          "hours": "24 hours",
+          "languages": [
+            "zh"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": "https://sbhk.org.hk",
+          "text": "ChatPoint online chat; email touch@sbhk.org.hk",
+          "source": {
+            "url": "https://sbhk.org.hk/?p=33200",
+            "title": "Hotline Centre",
+            "publisher": "The Samaritan Befrienders Hong Kong",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Main line is Cantonese (per Mind HK). Separate English line 2389 2223 runs Mon-Fri 18:30-22:00 per Mind HK.",
+          "note": "Cantonese. English line 2389 2223, Mon–Fri 18:30–22:00."
+        }
+      ],
+      "cityLines": {}
+    },
+    "ID": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "single emergency number (fire, health, public safety, accidents, disasters)",
+          "source": {
+            "url": "https://jdih.komdigi.go.id/produk_hukum/view/id/539/t/peraturan+menteri+komunikasi+dan+informatika+nomor+10+tahun+2016+tanggal+15+juli+2016",
+            "title": "Permenkominfo No. 10/2016 tentang Layanan Nomor Tunggal Panggilan Darurat",
+            "publisher": "Kementerian Komunikasi dan Digital (JDIH)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Healing119 (Ministry of Health)",
+          "phone": "119 ext 8",
+          "intl": null,
+          "hours": "24 hours",
+          "languages": [
+            "id"
+          ],
+          "free": true,
+          "who": "Indonesian citizens",
+          "web": "https://www.healing119.id",
+          "text": "WhatsApp via healing119.id; VoIP call from the website",
+          "source": {
+            "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+            "title": "FAQ Cegah Bunuh Diri, Dukung Kesehatan Jiwa: Kenali Layanan Healing119.id",
+            "publisher": "Kementerian Kesehatan RI",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Call 119 then choose extension 8. Queue can be full. The FAQ describes the service for Indonesian citizens (WNI); languages not stated. Confirmed active Nov 2026 (about 600 calls/day).",
+          "note": "Call 119, then extension 8. Indonesian, and set up for Indonesian citizens; lines can be busy."
+        }
+      ],
+      "cityLines": {
+        "jkt": [
+          {
+            "name": "JakCare (Jakarta Provincial Government)",
+            "phone": "0800-1500-119",
+            "intl": null,
+            "hours": "24 hours (three shifts)",
+            "languages": [
+              "id"
+            ],
+            "free": true,
+            "who": "anyone",
+            "web": null,
+            "text": "Also via the JAKI app",
+            "source": {
+              "url": "https://www.cna.id/indonesia/jakcare-kesehatan-mental-panggilan-dki-49056",
+              "title": "JakCare (22 Jul 2026)",
+              "publisher": "CNA Indonesia",
+              "accessed": "2026-11-23",
+              "sourceType": "directory"
+            },
+            "check": "Free tele-counselling with clinical psychologists, handles suicide-risk calls. Toll-free domestic number. Source is a news report.",
+            "note": "Free counselling with clinical psychologists, including for suicide risk. Indonesian. Free from Indonesian phones."
+          }
+        ],
+        "dps": [
+          {
+            "name": "LISA Helpline (Love Inside Suicide Awareness), English",
+            "phone": "0811-3815-472",
+            "intl": "+628113815472",
+            "hours": "24 hours",
+            "languages": [
+              "en"
+            ],
+            "free": true,
+            "who": "anyone",
+            "web": "https://www.lisahelpline.org",
+            "text": "WhatsApp; Indonesian-language line +62 811-3855-472",
+            "source": {
+              "url": "https://www.detik.com/jatim/berita/d-8105399/nomor-darurat-untuk-pencegahan-bunuh-diri-di-jawa-timur",
+              "title": "Nomor Darurat untuk Pencegahan Bunuh Diri di Jawa Timur (11 Sep 2025)",
+              "publisher": "detikJatim",
+              "accessed": "2026-11-23",
+              "sourceType": "directory"
+            },
+            "check": "Bali-based suicide prevention helpline. Could not open lisahelpline.org to confirm; numbers from 2022 and Sept 2025 secondary sources.",
+            "note": "Bali-based suicide prevention helpline in English (WhatsApp or call)."
+          }
+        ]
+      }
+    },
+    "IN": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "police, fire and rescue, ambulance (integrates 100, 101, 108)",
+          "source": {
+            "url": "https://112.gov.in/about",
+            "title": "About ERSS 112",
+            "publisher": "Emergency Response Support System, Government of India"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Tele-MANAS (Ministry of Health and Family Welfare)",
+          "phone": "14416",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "en",
+            "hi"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": "https://telemanas.mohfw.gov.in",
+          "text": null,
+          "source": {
+            "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+            "title": "National Mental Health Programme",
+            "publisher": "Directorate General of Health Services, MoHFW",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Also 1-800-891-4416 (toll-free). English plus 20 regional languages per Find A Helpline. Numbers are Indian short code/toll-free, dial locally.",
+          "note": "Government line in English, Hindi and 20 regional languages. Also 1-800-891-4416. Dial within India."
+        }
+      ],
+      "cityLines": {
+        "bom": [
+          {
+            "name": "AASRA",
+            "phone": "022 2754 6669",
+            "intl": "+912227546669",
+            "hours": "24 hours, every day",
+            "languages": [
+              "en",
+              "hi"
+            ],
+            "free": true,
+            "who": "anyone",
+            "web": "https://aasra.info",
+            "text": "Email aasrahelpline@yahoo.com",
+            "source": {
+              "url": "https://aasra.info/helpline.html",
+              "title": "Helpline Numbers",
+              "publisher": "AASRA",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Suicide prevention helpline. Note: other directories list +91 98204 66726; the AASRA site lists 022 2754 6669.",
+            "note": "Suicide prevention helpline, English and Hindi."
+          }
+        ],
+        "del": [
+          {
+            "name": "Sumaitri",
+            "phone": "011-46018404",
+            "intl": "+911146018404",
+            "hours": "12:30-17:00, every day",
+            "languages": null,
+            "free": null,
+            "who": "anyone",
+            "web": "http://www.sumaitri.net",
+            "text": "Email feelingsuicidal@sumaitri.net",
+            "source": {
+              "url": "http://www.sumaitri.net/about/",
+              "title": "About",
+              "publisher": "Sumaitri",
+              "accessed": "2026-11-23",
+              "sourceType": "official"
+            },
+            "check": "Also +91 93157 67849 per the Sumaitri site. Befrienders Worldwide lists a different number and longer hours; site is undated, so verify before publishing. Languages not stated.",
+            "note": "Delhi crisis line. Also +91 93157 67849."
+          }
+        ]
+      }
+    },
+    "IT": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "police (GOV.UK lists 112 for police)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/italy/getting-help",
+            "title": "Italy travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "118",
+          "for": "ambulance",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/italy/getting-help",
+            "title": "Italy travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "115",
+          "for": "fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/italy/getting-help",
+            "title": "Italy travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Telefono Amico Italia",
+          "phone": "02 2327 2327",
+          "intl": "+390223272327",
+          "hours": "24 hours, every day (since 1 September 2026)",
+          "languages": null,
+          "free": null,
+          "who": "anyone",
+          "web": "https://www.telefonoamico.it",
+          "text": "WhatsApp 324 011 72 52, every day 18:00–21:00; written messages via the mail@mica form on the website",
+          "source": {
+            "url": "https://www.telefonoamico.it/",
+            "title": "Telefono Amico Italia",
+            "publisher": "Telefono Amico Italia",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Volunteer listening service, described as completely free, but the call itself may be charged at a normal national landline rate. Round-the-clock phone hours are new (from September 2026); earlier hours were shorter. Language support not stated.",
+          "note": "Volunteer listening line. WhatsApp 324 011 72 52, every day 18:00–21:00. Normal call charges may apply."
+        }
+      ],
+      "cityLines": {
+        "rom": [
+          {
+            "name": "Samaritans Onlus",
+            "phone": "06 77208977",
+            "intl": "+390677208977",
+            "hours": "Every day 13:00–22:00",
+            "languages": null,
+            "free": null,
+            "who": "anyone",
+            "web": "https://www.samaritansonlus.org",
+            "text": null,
+            "source": {
+              "url": "https://findahelpline.com/it-IT/countries/it/topics/suicidal-thoughts",
+              "title": "Find A Helpline – Italia, pensieri suicidi",
+              "publisher": "Find A Helpline",
+              "accessed": "2026-11-23",
+              "sourceType": "directory"
+            },
+            "check": "Rome-based volunteer line (Samaritans OdV/Onlus), callable from anywhere in Italy at normal call rates. English-language support is NOT confirmed by any source reached; the organisation's website could not be opened.",
+            "note": "Rome volunteer line, normal call charges. English not confirmed."
+          }
+        ]
+      }
+    },
+    "JP": {
+      "emergency": [
+        {
+          "number": "110",
+          "for": "police",
+          "source": {
+            "url": "https://www.japan.travel/en/plan/hotline/",
+            "title": "Emergency and Visitor Hotline",
+            "publisher": "Japan National Tourism Organization"
+          }
+        },
+        {
+          "number": "119",
+          "for": "fire, ambulance",
+          "source": {
+            "url": "https://www.japan.travel/en/plan/hotline/",
+            "title": "Emergency and Visitor Hotline",
+            "publisher": "Japan National Tourism Organization"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "TELL Lifeline",
+          "phone": "03-5774-0992",
+          "intl": "+81357740992",
+          "hours": "Varies by day: see telljp.com/tell-hours",
+          "languages": [
+            "en"
+          ],
+          "free": true,
+          "who": "anyone in Japan who speaks English",
+          "web": "https://telljp.com/lifeline/",
+          "text": "Online chat via telljp.com (age 13+), from 16:00 daily",
+          "source": {
+            "url": "https://telljp.com/lifeline/",
+            "title": "TELL Lifeline",
+            "publisher": "TELL (Tokyo English Life Line)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Toll-free in Japan: 0800-300-8355. TELL's own hours pages are inconsistent; verify schedule.",
+          "note": "English-language support. Toll-free in Japan: 0800-300-8355. Hours vary by day: check telljp.com. Online chat from 16:00 daily."
+        },
+        {
+          "name": "Yorisoi Hotline (よりそいホットライン)",
+          "phone": "0120-279-338",
+          "intl": null,
+          "hours": "24 hours",
+          "languages": [
+            "ja"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html",
+            "title": "電話相談窓口 (まもろうよ こころ)",
+            "publisher": "Ministry of Health, Labour and Welfare",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Listed by the Ministry of Health, Labour and Welfare. Voice guidance offers specialist options including foreign languages (languages not specified). 0120 free-dial, domestic only.",
+          "note": "Free 24-hour line listed by the Ministry of Health; the voice menu has a foreign-language option. Dial from a Japanese number."
+        },
+        {
+          "name": "Inochi no Denwa (いのちの電話) free-dial",
+          "phone": "0120-783-556",
+          "intl": null,
+          "hours": "16:00-21:00 daily; on the 10th of each month 08:00 to 08:00 next day",
+          "languages": [
+            "ja"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html",
+            "title": "電話相談窓口 (まもろうよ こころ)",
+            "publisher": "Ministry of Health, Labour and Welfare",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Paid navi-dial 0570-783-556 runs 10:00-22:00. Japanese only (no foreign language stated). Domestic only.",
+          "note": "Japanese only. Free from Japanese numbers."
+        }
+      ],
+      "cityLines": {}
+    },
+    "MO": {
+      "emergency": [
+        {
+          "number": "999",
+          "for": "police, ambulance and other emergency assistance",
+          "source": {
+            "url": "https://www.gov.mo/en/?p=36370",
+            "title": "Emergency hotline information",
+            "publisher": "Macao SAR Government Portal"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Sunny Mood Hotline (Health Bureau)",
+          "phone": "2871 2356",
+          "intl": "+85328712356",
+          "hours": "24 hours",
+          "languages": [
+            "zh",
+            "en"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://macaonews.org/news/city/sunny-mood-hotline-mental-health-macau/",
+            "title": "Sunny Mood hotline launched (8 Dec 2025)",
+            "publisher": "Macao News",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "Launched Dec 2025 by the Health Bureau with the Macao Youth Development Service Centre. Source is a news report; not yet confirmed on an SSM page.",
+          "note": "Macau government line, Chinese and English."
+        },
+        {
+          "name": "Caritas Macau Life Hope Hotline (Chinese)",
+          "phone": "2852 5222",
+          "intl": "+85328525222",
+          "hours": "24 hours, every day",
+          "languages": [
+            "zh"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": "https://www.caritas.org.mo",
+          "text": null,
+          "source": {
+            "url": "https://macaonews.org/?p=93486",
+            "title": "Mental health support in Macao (23 May 2025)",
+            "publisher": "Macao News",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "Chinese-language line. Source is a news report (May 2025).",
+          "note": "Chinese-language line."
+        },
+        {
+          "name": "Caritas Macau Life Hope Hotline (English and Portuguese)",
+          "phone": "2852 5777",
+          "intl": "+85328525777",
+          "hours": "Sun-Tue 14:00-23:00; Thu-Sat 09:00-18:00; closed Wednesdays and public holidays",
+          "languages": [
+            "en",
+            "pt"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": null,
+          "text": "WhatsApp/Telegram 6684 0519 (per Find A Helpline)",
+          "source": {
+            "url": "https://macaonews.org/?p=93486",
+            "title": "Mental health support in Macao (23 May 2025)",
+            "publisher": "Macao News",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "Hours conflict: Find A Helpline lists this number as 24/7; hours shown are from a May 2025 news report. Verify before publishing.",
+          "note": "English and Portuguese. Closed Wednesdays and public holidays."
+        }
+      ],
+      "cityLines": {}
+    },
+    "MX": {
+      "emergency": [
+        {
+          "number": "911",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/mexico/getting-help",
+            "title": "Mexico travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Línea de la Vida",
+          "phone": "800 911 2000",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "anyone, including people calling about a relative or friend",
+          "web": "https://www.gob.mx/conasama",
+          "text": null,
+          "source": {
+            "url": "https://www.gob.mx/cms/uploads/attachment/file/757863/09sept_infografi_a2_instagram.pdf",
+            "title": "Línea de la Vida – infografía (Día Mundial para la Prevención del Suicidio)",
+            "publisher": "Gobierno de México (gob.mx)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "National Ministry of Health line (CONASAMA). Number from a gob.mx infographic; 24-hour hours from UAM's 2026 psychological support directory. Toll-free 800 number, generally not reachable from abroad. English not stated.",
+          "note": "National Ministry of Health line. Free; 800 numbers usually only work from Mexican phones."
+        }
+      ],
+      "cityLines": {
+        "mex": [
+          {
+            "name": "Consejo Ciudadano – Línea de Seguridad y Chat de Confianza",
+            "phone": "55 5533 5533",
+            "intl": "+525555335533",
+            "hours": "24 hours, every day",
+            "languages": null,
+            "free": true,
+            "who": "anyone; free psychological first aid and suicide-prevention support",
+            "web": "https://consejociudadanomx.org",
+            "text": "\"Chat de Confianza\" chat service (channel details not confirmed)",
+            "source": {
+              "url": "https://www.cronica.com.mx/metropoli/2026/09/02/consejo-ciudadano-prevencion-de-suicidio-reporta-45-mil-799-atenciones-para-prevenir-el-suicidio/",
+              "title": "Consejo Ciudadano reporta 45 mil 799 atenciones para prevenir el suicidio",
+              "publisher": "La Crónica de Hoy",
+              "accessed": "2026-11-23",
+              "sourceType": "directory"
+            },
+            "check": "Mexico City citizens' council line, which also takes calls from abroad. Language support not stated.",
+            "note": "Mexico City citizens' council line, also takes calls from abroad."
+          },
+          {
+            "name": "SAPTEL (Sistema Nacional de Apoyo, Consejo Psicológico e Intervención en Crisis por Teléfono)",
+            "phone": "55 5259 8121",
+            "intl": "+525552598121",
+            "hours": "24 hours, every day",
+            "languages": null,
+            "free": null,
+            "who": "anyone",
+            "web": null,
+            "text": null,
+            "source": {
+              "url": "https://defensoria.uam.mx/wp-content/uploads/Directorio-apoyo-psicologico-2026.pdf",
+              "title": "Directorio de apoyo psicológico 2026",
+              "publisher": "Universidad Autónoma Metropolitana (Defensoría)",
+              "accessed": "2026-11-23",
+              "sourceType": "directory"
+            },
+            "check": "Listed in UAM's 2026 directory of free or low-cost psychological support. Cost and languages not stated.",
+            "note": "Crisis counselling by phone, based in Mexico City."
+          }
+        ]
+      }
+    },
+    "MY": {
+      "emergency": [
+        {
+          "number": "999",
+          "for": "police, fire and rescue, medical (hospital), civil defence, maritime",
+          "source": {
+            "url": "https://999.gov.my/mers-999/apa-itu-mers-999/",
+            "title": "Apa Itu MERS 999?",
+            "publisher": "Malaysian Emergency Response Services 999"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Talian HEAL 15555 (Ministry of Health)",
+          "phone": "15555",
+          "intl": null,
+          "hours": "8:00-24:00, every day",
+          "languages": [
+            "en",
+            "ms",
+            "ta"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://www.thestar.com.my/news/nation/2026/10/22/experts-good-call-to-run-helpline-round-the-clock",
+            "title": "Experts: Good call to run helpline round-the-clock (22 Oct 2026)",
+            "publisher": "The Star",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "MOH plans to make it 24 hours (Oct 2026) but no date given. Call charges may apply. Languages from Find A Helpline. Short code, dial locally.",
+          "note": "Ministry of Health line in English, Malay and Tamil. Dial locally; call charges may apply."
+        },
+        {
+          "name": "Befrienders Kuala Lumpur",
+          "phone": "03-7627 2929",
+          "intl": "+60376272929",
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "anyone",
+          "web": "https://befrienders.org.my",
+          "text": null,
+          "source": {
+            "url": "https://befrienders.org.my/?p=156",
+            "title": "I Need Help Right Now",
+            "publisher": "Befrienders Kuala Lumpur",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Free and confidential. Languages not stated on the page.",
+          "note": "Free and confidential."
+        }
+      ],
+      "cityLines": {}
+    },
+    "PE": {
+      "emergency": [
+        {
+          "number": "105",
+          "for": "police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/peru/getting-help",
+            "title": "Peru travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "106",
+          "for": "ambulance (SAMU)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/peru/getting-help",
+            "title": "Peru travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "116",
+          "for": "fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/peru/getting-help",
+            "title": "Peru travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Línea 113 Salud – opción 5 (salud mental), MINSA",
+          "phone": "113",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "anyone, Peruvian or foreign",
+          "web": "https://www.gob.pe/555",
+          "text": "WhatsApp/Telegram 955 557 000 or 952 842 623 (per directory; not confirmed on an official page)",
+          "source": {
+            "url": "https://andina.pe/agencia/noticia-linea-113-recibio-mas-135000-llamadas-relacionadas-orientacion-salud-mental-1013087.aspx",
+            "title": "Línea 113 recibió más de 135,000 llamadas relacionadas con orientación en salud mental",
+            "publisher": "Andina – Agencia Peruana de Noticias (state news agency)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Dial 113 and choose option 5 for mental health. Ministry of Health line, free from any landline or mobile nationwide. Short code: dial within Peru. English not stated.",
+          "note": "Dial 113, then option 5 for mental health. Free from any phone in Peru."
+        }
+      ],
+      "cityLines": {}
+    },
+    "PT": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/portugal/getting-help",
+            "title": "Portugal travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "1411 – Linha Nacional de Prevenção do Suicídio e Apoio Psicológico",
+          "phone": "1411",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "people at risk of suicide or in psychological distress",
+          "web": "https://www.sns24.gov.pt",
+          "text": null,
+          "source": {
+            "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/nova-linha-de-prevencao-do-suicidio-entra-em-funcionamento",
+            "title": "Nova linha de prevenção do suicídio entra em funcionamento",
+            "publisher": "Government of Portugal",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Government line launched 10 September 2025, part of SNS 24, answered by psychologists and mental health nurses. Hours and free-of-charge from RTP (20 Dec 2025) and DECO PROteste. Short code: dial within Portugal. The line is meant to work with foreign-language interpreters, but English is not confirmed.",
+          "note": "National suicide prevention and psychological support line, answered by psychologists and mental health nurses. Free. Dial within Portugal."
+        },
+        {
+          "name": "SNS 24 – Aconselhamento Psicológico (psychological counselling)",
+          "phone": "808 24 24 24",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "pt",
+            "en"
+          ],
+          "free": false,
+          "who": "anyone",
+          "web": "https://www.sns24.gov.pt",
+          "text": null,
+          "source": {
+            "url": "https://www.gov.pt/noticias/linha-de-aconselhamento-psicologico-do-sns-24-disponivel-em-ingles",
+            "title": "Linha de Aconselhamento Psicológico do SNS 24 disponível em inglês",
+            "publisher": "gov.pt (Government of Portugal)",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Choose the psychological counselling option (option 4 per a directory; not confirmed on an official page). Available in English since 2022. Charged as a national landline call (per directory). Suicide-risk calls are passed to INEM or 1411. 24/7 hours confirmed by Observador and RTP (April 2026).",
+          "note": "Choose the psychological counselling option. Available in English. Charged as a national call."
+        },
+        {
+          "name": "SOS Voz Amiga",
+          "phone": "213 544 545",
+          "intl": "+351213544545",
+          "hours": "Every day 15:30–00:30",
+          "languages": null,
+          "free": false,
+          "who": "anyone",
+          "web": "https://www.sosvozamiga.org",
+          "text": null,
+          "source": {
+            "url": "https://www.sosvozamiga.org/en/contactos",
+            "title": "Contactos",
+            "publisher": "SOS Voz Amiga",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Lisbon-based volunteer line serving all of Portugal. Mobile alternatives: 912 802 669, 963 524 660. Charged at standard national rates. Phone-line languages not stated.",
+          "note": "Volunteer listening line. Also 912 802 669 or 963 524 660. Standard call charges."
+        }
+      ],
+      "cityLines": {}
+    },
+    "SA": {
+      "emergency": [
+        {
+          "number": "911",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/getting-help",
+            "title": "Saudi Arabia travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "112",
+          "for": "emergencies if you do not have a Saudi SIM card",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/getting-help",
+            "title": "Saudi Arabia travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Ministry of Health 937 Service Center",
+          "phone": "937",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "ar",
+            "en",
+            "id",
+            "tr",
+            "fr",
+            "fa",
+            "ur"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": "https://www.moh.gov.sa/en/937/",
+          "text": null,
+          "source": {
+            "url": "https://www.moh.gov.sa/en/937/pages/default.aspx",
+            "title": "937 Services",
+            "publisher": "Ministry of Health, Saudi Arabia",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "General health line giving medical consultations by doctors. It is not described as a mental health crisis line. The seven languages are from the MOH's 2026 Hajj report. Short code: dial within Saudi Arabia.",
+          "note": "General health advice line with doctors (not a mental health crisis line). Arabic, English and 5 more languages."
+        },
+        {
+          "name": "Psychological Consultation Line (National Center for Mental Health Promotion)",
+          "phone": "920033360",
+          "intl": null,
+          "hours": "08:00–20:00; Saturdays 13:00–20:00",
+          "languages": null,
+          "free": null,
+          "who": "callers from anywhere in the Kingdom",
+          "web": "https://ncmh.org.sa",
+          "text": null,
+          "source": {
+            "url": "https://www.moh.gov.sa/en/ministry/information-and-services/pages/psychiatry.aspx",
+            "title": "(MOH) and Psychiatric Patient",
+            "publisher": "Ministry of Health, Saudi Arabia",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Psychological consultation, not 24/7. A directory says the Arabic and English MOH pages give different hours, so confirm locally. Language support not stated. Unified 9200 number, probably not reachable from foreign numbers.",
+          "note": "Psychological consultation by phone. Not 24 hours."
+        }
+      ],
+      "cityLines": {}
+    },
+    "SG": {
+      "emergency": [
+        {
+          "number": "999",
+          "for": "police",
+          "source": {
+            "url": "https://www.gov.sg/contact-us/",
+            "title": "Contact Us",
+            "publisher": "Government of Singapore (gov.sg)"
+          }
+        },
+        {
+          "number": "995",
+          "for": "ambulance, fire (SCDF)",
+          "source": {
+            "url": "https://www.gov.sg/contact-us/",
+            "title": "Contact Us",
+            "publisher": "Government of Singapore (gov.sg)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Samaritans of Singapore (SOS)",
+          "phone": "1767",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "anyone in crisis or affected by suicide",
+          "web": "https://www.sos.org.sg",
+          "text": "CareText on WhatsApp: 9151 1767 (24 hours)",
+          "source": {
+            "url": "https://sos.org.sg",
+            "title": "Samaritans of Singapore",
+            "publisher": "Samaritans of Singapore",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Short code, dial from a Singapore number. Languages not stated on the SOS site.",
+          "note": "Also on WhatsApp (CareText): 9151 1767, 24 hours. Dial from a Singapore number."
+        },
+        {
+          "name": "National mindline 1771 (Ministry of Health)",
+          "phone": "1771",
+          "intl": null,
+          "hours": "24 hours",
+          "languages": null,
+          "free": null,
+          "who": "anyone",
+          "web": "https://www.mindline.sg/fsmh",
+          "text": "WhatsApp +65 6669 1771; webchat at mindline.sg/fsmh",
+          "source": {
+            "url": "https://www.moh.gov.sg/newsroom/national-mindline-1771-to-provide--round-the-clock-support-for-mental-health/",
+            "title": "National mindline 1771 to provide round-the-clock support for mental health",
+            "publisher": "Ministry of Health Singapore",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Launched 18 June 2025; replaced the IMH Mental Health Helpline 6389 2222 (do not list the old number). Confidential, can be anonymous. Languages not stated.",
+          "note": "National mental health line. Also WhatsApp +65 6669 1771 and webchat at mindline.sg."
+        }
+      ],
+      "cityLines": {}
+    },
+    "TH": {
+      "emergency": [
+        {
+          "number": "191",
+          "for": "general emergency / police",
+          "source": {
+            "url": "https://mfa.go.th/en/content/seqeng2",
+            "title": "Emergency contact numbers",
+            "publisher": "Ministry of Foreign Affairs of Thailand"
+          }
+        },
+        {
+          "number": "1669",
+          "for": "ambulance (emergency medical services)",
+          "source": {
+            "url": "https://mfa.go.th/en/content/seqeng2",
+            "title": "Emergency contact numbers",
+            "publisher": "Ministry of Foreign Affairs of Thailand"
+          }
+        },
+        {
+          "number": "199",
+          "for": "fire and rescue",
+          "source": {
+            "url": "https://mfa.go.th/en/content/seqeng2",
+            "title": "Emergency contact numbers",
+            "publisher": "Ministry of Foreign Affairs of Thailand"
+          }
+        },
+        {
+          "number": "1155",
+          "for": "tourist police",
+          "source": {
+            "url": "https://mfa.go.th/en/content/seqeng2",
+            "title": "Emergency contact numbers",
+            "publisher": "Ministry of Foreign Affairs of Thailand"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Department of Mental Health Hotline 1323",
+          "phone": "1323",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "th"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": null,
+          "text": "Online chat listed by Find A Helpline; not confirmed on an official page",
+          "source": {
+            "url": "https://www.thailand.go.th/event-detail/--3---24-",
+            "title": "Concern for Tourists and Citizens! Mental Health Hotlines Expanded 3x, 24/7 Support",
+            "publisher": "Government Public Relations Department, Thailand",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Short code, dial from a Thai number. A Thai government notice (April 2025) says English-language service is available for foreign nationals after the hotline expansion, but does not say which line or hours; English availability not confirmed.",
+          "note": "Government mental health line. Dial from a Thai number."
+        },
+        {
+          "name": "Samaritans of Thailand (Bangkok Centre)",
+          "phone": "02 113 6789",
+          "intl": "+6621136789",
+          "hours": "12:00-22:00, every day",
+          "languages": [
+            "en",
+            "th"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": "https://www.facebook.com/Samaritans.Thailand",
+          "text": null,
+          "source": {
+            "url": "https://befrienders.org/find-support-now/samaritans-of-thailand-bangkok-centre/?lang=en-US",
+            "title": "Samaritans of Thailand (Bangkok Centre)",
+            "publisher": "Befrienders Worldwide",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "Volunteer listening line. Could not reach an official Samaritans of Thailand website; details from Befrienders Worldwide listing.",
+          "note": "Volunteer listening line in Thai and English."
+        }
+      ],
+      "cityLines": {}
+    },
+    "TR": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "ambulance, fire, police (single national emergency number)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/turkey/getting-help",
+            "title": "Turkey travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "ALO 183 Sosyal Destek Hattı (Social Support Line)",
+          "phone": "183",
+          "intl": "+903122539200",
+          "hours": "24 hours, every day",
+          "languages": [
+            "tr",
+            "ku",
+            "ar"
+          ],
+          "free": true,
+          "who": "families, women, children, people with disabilities, older people; reports of violence, abuse or neglect",
+          "web": "https://www.aile.gov.tr/alo-183",
+          "text": "Free SMS and sign-language video calls available for deaf and speech-impaired users",
+          "source": {
+            "url": "https://www.aile.gov.tr/alo-183/alo183pages/hakkinda/",
+            "title": "Alo 183 Çağrı Merkezi – Hakkında",
+            "publisher": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Ministry of Family and Social Services line giving guidance and counselling and escalating urgent cases to emergency teams or police. NOT a dedicated suicide or mental health crisis line; Türkiye has none. English not offered. Calls within Türkiye are free; +90 312 253 92 00 is the number for calling from abroad. In a mental health emergency call 112.",
+          "note": "Government social support line in Turkish, Kurdish and Arabic; Türkiye has no dedicated crisis line. In an emergency call 112."
+        }
+      ],
+      "cityLines": {}
+    },
+    "TW": {
+      "emergency": [
+        {
+          "number": "110",
+          "for": "police",
+          "source": {
+            "url": "https://travel.taipei/en/information/emergency",
+            "title": "Emergency",
+            "publisher": "Taipei City Government Department of Information and Tourism"
+          }
+        },
+        {
+          "number": "119",
+          "for": "fire, ambulance",
+          "source": {
+            "url": "https://travel.taipei/en/information/emergency",
+            "title": "Emergency",
+            "publisher": "Taipei City Government Department of Information and Tourism"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "1925 Peace of Mind Line (Ministry of Health and Welfare)",
+          "phone": "1925",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "zh"
+          ],
+          "free": true,
+          "who": "anyone",
+          "web": "https://www.mohw.gov.tw",
+          "text": null,
+          "source": {
+            "url": "https://mohw.gov.tw/cp-16-50587-1.html",
+            "title": "安心專線 1925",
+            "publisher": "Ministry of Health and Welfare, Taiwan",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Short code, free from landlines and mobiles in Taiwan. Find A Helpline lists English as supported, not confirmed on the MOHW page.",
+          "note": "Government line, free from any phone in Taiwan. Mandarin."
+        },
+        {
+          "name": "Lifeline Taiwan 1995",
+          "phone": "1995",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": null,
+          "free": true,
+          "who": "anyone",
+          "web": "http://www.life1995.org.tw/",
+          "text": null,
+          "source": {
+            "url": "https://lifeline-international.com/member/taiwan/",
+            "title": "Taiwan member",
+            "publisher": "LifeLine International",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "Toll-free short code. Languages not stated (assume Mandarin).",
+          "note": "Free short code. Mandarin."
+        },
+        {
+          "name": "Teacher Chang 1980 (張老師專線)",
+          "phone": "1980",
+          "intl": null,
+          "hours": "Mon-Sat 09:00-12:00, 14:00-17:00, 18:00-21:30; Sun 09:00-12:00, 14:00-17:00",
+          "languages": null,
+          "free": null,
+          "who": "anyone",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://counseling.sinica.edu.tw/pages/2747",
+            "title": "Hotlines list",
+            "publisher": "Academia Sinica Counseling Center",
+            "accessed": "2026-11-23",
+            "sourceType": "directory"
+          },
+          "check": "Counselling line, not 24 hours. Languages not stated.",
+          "note": "Counselling line, not 24 hours. Mandarin."
+        }
+      ],
+      "cityLines": {}
+    },
+    "US": {
+      "emergency": [
+        {
+          "number": "911",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/usa/getting-help",
+            "title": "USA travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "988 Suicide & Crisis Lifeline",
+          "phone": "988",
+          "intl": "+18002738255",
+          "hours": "24 hours, every day",
+          "languages": [
+            "en",
+            "es"
+          ],
+          "free": true,
+          "who": "anyone in suicidal crisis or emotional distress, or worried about someone",
+          "web": "https://988lifeline.org",
+          "text": "Text 988 (text \"Ayuda\" for Spanish); chat at chat.988lifeline.org (Spanish chat available)",
+          "source": {
+            "url": "https://988lifeline.org/current-events/the-lifeline-and-988/",
+            "title": "The Lifeline and 988",
+            "publisher": "988 Suicide & Crisis Lifeline",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Press 2 for a Spanish-speaking counselor. Interpreters in 240+ other languages by voice call only (ask in English for your language). The old number 1-800-273-8255 still routes to 988, which may help if the 988 short code does not connect on a roaming phone.",
+          "note": "Call or text 988. Press 2 for Spanish; interpreters for 240+ languages on calls. If 988 doesn't connect on a roaming phone, try +1 800 273 8255."
+        }
+      ],
+      "cityLines": {}
+    },
+    "VN": {
+      "emergency": [
+        {
+          "number": "113",
+          "for": "police",
+          "source": {
+            "url": "https://mfat.govt.nz/en/countries-and-regions/asia/viet-nam/new-zealand-embassy/essential-numbers",
+            "title": "Essential numbers (Viet Nam)",
+            "publisher": "New Zealand Ministry of Foreign Affairs and Trade"
+          }
+        },
+        {
+          "number": "114",
+          "for": "fire",
+          "source": {
+            "url": "https://mfat.govt.nz/en/countries-and-regions/asia/viet-nam/new-zealand-embassy/essential-numbers",
+            "title": "Essential numbers (Viet Nam)",
+            "publisher": "New Zealand Ministry of Foreign Affairs and Trade"
+          }
+        },
+        {
+          "number": "115",
+          "for": "ambulance (Vietnamese speakers only)",
+          "source": {
+            "url": "https://mfat.govt.nz/en/countries-and-regions/asia/viet-nam/new-zealand-embassy/essential-numbers",
+            "title": "Essential numbers (Viet Nam)",
+            "publisher": "New Zealand Ministry of Foreign Affairs and Trade"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "HOPE Suicide Prevention Hotline (Hy vọng sống)",
+          "phone": "086 50 444 00",
+          "intl": "+84865044400",
+          "hours": "12:00-24:00, every day",
+          "languages": [
+            "vi",
+            "en"
+          ],
+          "free": null,
+          "who": "anyone",
+          "web": "https://hyvongsong.com",
+          "text": "Zalo and Facebook Messenger",
+          "source": {
+            "url": "https://hyvongsong.com",
+            "title": "HOPE - Hy vọng sống",
+            "publisher": "HOPE Vietnam",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Non-profit. English listed by Find A Helpline; the HOPE site doesn't state languages.",
+          "note": "Non-profit suicide prevention line, Vietnamese and English. Also on Zalo and Messenger."
+        },
+        {
+          "name": "Ngày Mai Hotline",
+          "phone": "096 306 1414",
+          "intl": "+84963061414",
+          "hours": "Wed-Sun 13:00-20:30",
+          "languages": [
+            "vi",
+            "en"
+          ],
+          "free": true,
+          "who": "anyone, especially young people with depression",
+          "web": "https://duongdaynongngaymai.vn",
+          "text": null,
+          "source": {
+            "url": "https://duongdaynongngaymai.vn",
+            "title": "Đường dây nóng Ngày Mai",
+            "publisher": "Ngày Mai",
+            "accessed": "2026-11-23",
+            "sourceType": "official"
+          },
+          "check": "Volunteer psychological first aid by phone, based in Hanoi. English per Befrienders Worldwide; the Ngày Mai site was last updated 2023.",
+          "note": "Volunteer psychological first aid by phone (based in Hanoi), Vietnamese and English."
+        }
+      ],
+      "cityLines": {}
+    }
+  }
+}

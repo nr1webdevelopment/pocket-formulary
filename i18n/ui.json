@@ -2190,5 +2190,29 @@
   "es": "Aprende",
   "pt": "Aprender",
   "th": "เรียนรู้"
+ },
+ "crisisSummary": {
+  "en": "If you're struggling: crisis support in {city}",
+  "zh-Hans": "如果你感到难以承受：{city}的心理危机支持",
+  "zh-Hant": "如果你感到難以承受：{city}的心理危機支援",
+  "es": "Si lo estás pasando mal: apoyo en crisis en {city}",
+  "pt": "Se estiver a passar um mau momento: apoio em crise em {city}",
+  "th": "ถ้ากำลังรู้สึกแย่: ความช่วยเหลือยามวิกฤตใน{city}"
+ },
+ "crisisEmergency": {
+  "en": "Emergency",
+  "zh-Hans": "急救",
+  "zh-Hant": "緊急電話",
+  "es": "Emergencias",
+  "pt": "Emergência",
+  "th": "เหตุฉุกเฉิน"
+ },
+ "crisisLearn": {
+  "en": "Mental health basics and self-help",
+  "zh-Hans": "心理健康基础知识与自助",
+  "zh-Hant": "心理健康基本知識與自助",
+  "es": "Salud mental: lo básico y autoayuda",
+  "pt": "Saúde mental: o essencial e autoajuda",
+  "th": "ความรู้พื้นฐานสุขภาพจิตและการช่วยเหลือตัวเอง"
  }
 }

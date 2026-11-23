@@ -233,6 +233,11 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 .citylabel { display: block; font-family: var(--mono); font-size: calc(13px * var(--ts)); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 8px; }
 .citysel { width: 100%; max-width: 420px; min-height: 48px; font-weight: 600; }
 .cityall { margin-top: 12px; }
+.crisis { background: var(--surface); border-left: 6px solid #6B3FA0; padding: 0 16px; margin: 0 0 14px; }
+.crisis > summary { cursor: pointer; padding: 12px 0; font-weight: 600; min-height: 44px; }
+.crisis p, .crisis ul { margin: 0 0 10px; }
+.crisis ul { padding-left: 18px; } .crisis li { margin-bottom: 8px; }
+.crisis small { color: var(--muted); }
 .jumpbtn { display: block; margin: 0 0 16px; padding: 10px 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; font-size: calc(15.5px * var(--ts)); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
 .cityall > summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: calc(15px * var(--ts)); padding: 8px 0; width: fit-content; }
 .cityall[open] > summary { margin-bottom: 8px; }
@@ -657,6 +662,21 @@ const REGIONS = Object.entries(REGION_OF).map(([rk, cc]) => [rk, CITYDOC.cities.
   .concat([["regionOther", CITYDOC.cities.filter(c => !Object.values(REGION_OF).join(" ").split(" ").includes(c.country)).map(c => c.code)]])
   .filter(([, codes]) => codes.length);
 const JNOTES = CITYDOC.jurisdictionNotes || {};
+const CRISIS = __CRISIS__;  // data/crisis-lines.json (display fields only)
+function crisisBox(code) {
+  const d = CRISIS[CITIES[code].country];
+  if (!d) return "";
+  const lines = [...((d.cityLines || {})[code] || []), ...(d.lines || [])];
+  const dial = l => (l.intl || l.phone).replace(/ext.*$/i, "").replace(/[^\d+]/g, "");
+  let langName = c => c;
+  try { const dn = new Intl.DisplayNames([LANG], { type: "language" }); langName = c => dn.of(c); } catch (e) {}
+  return `<details class="crisis">
+    <summary>${esc(t("crisisSummary", { city: cityName(code) }))}</summary>
+    <p><strong>${esc(t("crisisEmergency"))}:</strong> ${d.emergency.map(e => `<a href="tel:${esc(e.number)}">${esc(e.number)}</a> <span class="muted">(${esc(e.for)})</span>`).join(" · ")}</p>
+    ${lines.length ? `<ul>${lines.map(l => `<li><b>${esc(l.name)}</b> · <a href="tel:${esc(dial(l))}">${esc(l.phone)}</a>${l.hours ? ` · ${esc(l.hours)}` : ""}${(l.languages || []).length ? ` · ${esc(l.languages.map(langName).join(", "))}` : ""}<br><small>${esc(l.note)} <a href="${esc(l.src)}" target="_blank" rel="noopener">${esc(t("sourceLabel").replace(/[:：]$/, ""))}</a></small></li>`).join("")}</ul>` : ""}
+    <p><a href="learn.html#mental-health">${esc(t("crisisLearn"))}</a></p>
+  </details>`;
+}
 const PBY = Object.fromEntries(PROVIDERS.map(p => [p.id, p]));
 const SVC = {
   hivTesting: "hiv", prep: "hiv", pep: "hiv", art: "hiv", stiTesting: "hiv", genderAffirmingHormones: "hiv",
@@ -727,6 +747,7 @@ function providerShell() {
       <button class="btn" id="show-pep" style="--c: var(--alert)">${t("pepButton")}</button></div>` : ""}
     ${note ? `<div class="notice" style="background:var(--soft)"><strong>${esc(t("cityNoteTitle", { cond: condName(c), city: cityName(pstate.city) }))}</strong>
       <p style="margin:4px 0 0">${esc(tc(note))}${noteSrc ? ` <a href="${esc(noteSrc)}" target="_blank" rel="noopener">${t("sourceLabel").replace(/[:：]$/, "")}</a>` : ""}</p></div>` : ""}
+    ${crisisBox(pstate.city)}
     ${list.length ? `<p class="notice">${nVer === 0
       ? `<strong>${t("noneVerified", { n: list.length })}</strong> ${t("noneVerifiedBody")}`
       : `<strong>${t("someVerified", { v: nVer, n: list.length })}</strong> ${t("someVerifiedBody")}`}</p>` : ""}

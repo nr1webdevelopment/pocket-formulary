@@ -95,6 +95,8 @@ python3 scripts/build_dist.py && python3 scripts/build_site.py && python3 script
 - **Automatic (recommended):** on every push to `main`, `.github/workflows/deploy.yml` checks the data and publishes `public/` to the `public` branch. In Hostinger hPanel → Websites → Advanced → Git, connect this repository with branch `public` and an empty install path, turn on auto-deployment, and add the webhook URL it shows under GitHub → Settings → Webhooks.
 - **By hand:** upload the *contents* of `public/` to `public_html` in Hostinger's File Manager, including the hidden `.htaccess`.
 
+Mental health crisis lines and emergency numbers for every country on the site are in `data/crisis-lines.json` (schema: `schema/crisis-lines.schema.json`). They appear under "If you're struggling" on the providers view and the city pages. Each line has a visitor-facing `note` and a `check` note for maintainers saying what still needs confirming. Re-check the numbers at least every 6 months.
+
 The build also writes plain pages for search engines and sharing (`scripts/build_pages.py`): `/cities/`, one page per city, one per city and condition (e.g. `/cities/bangkok/hiv/`) and one per clinic (`/clinics/<id>/`), all listed in `sitemap.xml`. They're generated into `public/` only, not committed.
 
 The build also copies the PHP backend from `server/`. That's `/report.php` for the "Report a problem" form, and `/admin/` for the admin dashboard: an inbox of reports and an editor for the provider listings that saves to GitHub. Setup and use: [docs/ADMIN.md](docs/ADMIN.md). Because the admin commits to `main`, and GitHub Actions commits rebuilt files after every push, **run `git pull` before you work on your Mac.**

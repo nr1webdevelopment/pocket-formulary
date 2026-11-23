@@ -100,6 +100,16 @@ def data_updated():
     return max(d for d in dates if re.match(r"\d{4}-\d{2}-\d{2}$", d))
 
 
+def crisis_compact():
+    """data/crisis-lines.json without the research notes: what the providers view shows."""
+    doc = load("data", "crisis-lines.json")["countries"]
+    keep = lambda l: {"name": l["name"], "phone": l["phone"], "intl": l.get("intl"), "hours": l.get("hours"),
+                      "languages": l.get("languages") or [], "note": l["note"], "src": l["source"]["url"]}
+    return {cc: {"emergency": [{"number": e["number"], "for": e["for"]} for e in v["emergency"]],
+                 "lines": [keep(l) for l in v["lines"]],
+                 "cityLines": {c: [keep(l) for l in ls] for c, ls in (v.get("cityLines") or {}).items()}} for cc, v in doc.items()}
+
+
 slides_css, slides = hero_slides()
 SITE = release.get("siteUrl", "https://nomadceuticals.com/")
 gsv = release.get("googleSiteVerification")  # optional: Google Search Console meta-tag verification
@@ -115,6 +125,7 @@ page = (t.replace("/*__SITE_HEADER_CSS__*/", site_header.css()).replace("/*__SIT
          .replace("__LIBRARY__", js(library_compact()))
          .replace("__DATA__", js(drugs))
          .replace("__PROVIDERS__", js(providers))
+         .replace("__CRISIS__", js(crisis_compact()))
          .replace("__CITIES__", js({"cities": cities_doc["data"], "jurisdictionNotes": cities_doc.get("jurisdictionNotes", {})}))
          .replace("__RELEASE__", js({"version": release["version"], "released": data_updated()}))
          .replace("__I18N__", js(i18n)))
@@ -196,8 +207,9 @@ for sid, head, basics, qas, links in LC.SECTIONS:
         items.append(f'<details class="qa"><summary><span {_reg(q)}</span></summary><div class="ans"><p {_reg(a)}</p>'
                      f'<p class="src"><span {_reg(U["sources"])}</span>: {src_html}</p></div></details>')
         faq_ld.append({"@type": "Question", "name": q[0], "acceptedAnswer": {"@type": "Answer", "text": a[0]}})
-    link_html = "".join(f'<a class="btn" href="{href}" {_reg(U[k])}</a>' for k, href in links)
-    sections_html.append(f'<section id="{sid}" class="cond {sid}"><h2 {_reg(head)}</h2><p class="basics" {_reg(basics)}</p>'
+    link_html = "".join(f'<a class="btn" href="{href}"{" rel=\"noopener\"" if href.startswith("http") else ""} {_reg(U[k])}</a>' for k, href in links)
+    crisis = f'<p class="crisis" role="note" {_reg(U["mh_crisis"])}</p>' if sid == "mental-health" else ""
+    sections_html.append(f'<section id="{sid}" class="cond {sid}"><h2 {_reg(head)}</h2>{crisis}<p class="basics" {_reg(basics)}</p>'
                          f'{"".join(items)}<div class="links">{link_html}</div></section>')
 jump = " · ".join(f'<a href="#{sid}" {_reg(head)}</a>' for sid, head, *_ in LC.SECTIONS)
 learn = f"""<!doctype html>
@@ -206,7 +218,7 @@ learn = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html_esc(U["doc_title"][0])} · NomadCeuticals</title>
-<meta name="description" content="Plain answers about HIV (testing, PrEP, PEP, U=U), ADHD (diagnosis, treatment, travelling with medicine) and diabetes (low and high blood sugar, packing insulin), each linked to its official source.">
+<meta name="description" content="Plain answers about HIV (testing, PrEP, PEP, U=U), ADHD (diagnosis, treatment, travelling with medicine), diabetes (low and high blood sugar, packing insulin) and mental health on the road (CBT self-help, medicines abroad, crisis help), each linked to its official source.">
 <link rel="canonical" href="{SITE}learn.html">
 <meta property="og:title" content="{html_esc(U["doc_title"][0])}"><meta property="og:image" content="{SITE}assets/og-image.png">
 <link rel="icon" type="image/svg+xml" href="{favicon}">
@@ -215,10 +227,10 @@ learn = f"""<!doctype html>
 <script type="application/ld+json">{js({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_ld})}</script>
 <style>
 :root{{--ts:1;--bg:#F3F5F7;--surface:#FFFFFF;--soft:#E9EDF1;--ink:#15202B;--ink-2:#5A6774;--line:#DAE0E6;--accent:#92171A;--accent-ink:#FFFFFF;--link:#00707F;
---hiv:#C8102E;--adhd:#B45309;--diabetes:#1D5FD1;
+--hiv:#C8102E;--adhd:#B45309;--diabetes:#1D5FD1;--mh:#6B3FA0;--alert:#A3122A;--alert-bg:#FDE8EB;
 --display:"Source Serif 4",Georgia,serif;--body:"Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}}
 @media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#0E141A;--surface:#151D25;--soft:#1C2630;--ink:#E5EBF0;--ink-2:#AEB9C4;--line:#27323D;--accent:#FF8086;--accent-ink:#0E141A;--link:#5CC8D8;
---hiv:#FF8A99;--adhd:#F2B36B;--diabetes:#8DB6FF;color-scheme:dark}}}}
+--hiv:#FF8A99;--adhd:#F2B36B;--diabetes:#8DB6FF;--mh:#C9A8F2;--alert:#FF8A99;--alert-bg:#3A1520;color-scheme:dark}}}}
 *{{box-sizing:border-box}}html,body{{margin:0}}html{{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){{html{{scroll-behavior:auto}}}}
 body{{background:var(--bg);color:var(--ink);font:calc(17px * var(--ts))/1.6 var(--body);-webkit-font-smoothing:antialiased}}
@@ -232,7 +244,8 @@ h1,h2{{font-family:var(--display);font-weight:600;line-height:1.15}}
 .lede{{margin:0 0 14px;max-width:68ch}}
 .jump{{font-weight:600}}.jump a{{color:var(--ink)}}
 .cond{{background:var(--surface);margin-top:16px;padding:26px 40px 26px;border-top:6px solid var(--c);scroll-margin-top:12px}}
-.cond.hiv{{--c:var(--hiv)}}.cond.adhd{{--c:var(--adhd)}}.cond.diabetes{{--c:var(--diabetes)}}
+.cond.hiv{{--c:var(--hiv)}}.cond.adhd{{--c:var(--adhd)}}.cond.diabetes{{--c:var(--diabetes)}}.cond.mental-health{{--c:var(--mh)}}
+.crisis{{background:var(--alert-bg);border-left:6px solid var(--alert);padding:12px 16px;margin:0 0 16px;font-weight:600;max-width:none}}
 .cond h2{{font-size:calc(30px * var(--ts));margin:0 0 10px}}
 .basics{{margin:0 0 16px;max-width:72ch;font-size:calc(18px * var(--ts))}}
 .qa{{border-top:1px solid var(--line)}}.qa:last-of-type{{border-bottom:1px solid var(--line)}}

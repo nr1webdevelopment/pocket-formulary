@@ -34,6 +34,11 @@ TAG = RELEASE.get("googleTagId")
 CITYDOC = load("data", "cities.json")
 CITIES = {c["code"]: c for c in CITYDOC["cities"]}
 PROVIDERS = load("dist", "v1", "providers.json")["data"]
+CRISIS = load("data", "crisis-lines.json")["countries"]
+LANG_NAME = {"en": "English", "es": "Spanish", "pt": "Portuguese", "fr": "French", "it": "Italian", "cs": "Czech", "zh": "Chinese",
+             "th": "Thai", "ja": "Japanese", "id": "Indonesian", "ms": "Malay", "ta": "Tamil", "hi": "Hindi", "vi": "Vietnamese",
+             "tr": "Turkish", "ku": "Kurdish", "ar": "Arabic", "fa": "Persian", "ur": "Urdu", "ne": "Nepali", "pa": "Punjabi",
+             "tl": "Tagalog", "bn": "Bengali"}
 COND_ORDER = ["hiv", "adhd", "diabetes"]
 COND_NAME = {"hiv": "HIV", "adhd": "ADHD", "diabetes": "Diabetes"}
 SVC_OF = {
@@ -142,6 +147,27 @@ def note_src(city, key):
     return " ".join(f'<a href="{esc(u)}" rel="noopener">Source</a>' for u in urls)
 
 
+def crisis_html(code, collapsed):
+    """Emergency number and mental health crisis lines for a city (data/crisis-lines.json)."""
+    d = CRISIS.get(CITIES[code]["country"])
+    if not d:
+        return ""
+    lines = (d.get("cityLines") or {}).get(code, []) + d["lines"]
+    dial = lambda l: re.sub(r"[^\d+]", "", re.sub(r"ext.*$", "", l.get("intl") or l["phone"], flags=re.I))
+    em = " · ".join(f'<a href="tel:{esc(e["number"])}">{esc(e["number"])}</a> ({esc(e["for"])})' for e in d["emergency"])
+    items = "".join(
+        f'<li><b>{esc(l["name"])}</b> · <a href="tel:{esc(dial(l))}">{esc(l["phone"])}</a>'
+        + (f' · {esc(l["hours"])}' if l.get("hours") else "")
+        + (f' · {esc(", ".join(LANG_NAME.get(x, x) for x in l["languages"]))}' if l.get("languages") else "")
+        + f'<br><small>{esc(l["note"])} <a href="{esc(l["source"]["url"])}" rel="noopener">Source</a></small></li>' for l in lines)
+    title = f"If you're struggling: crisis support in {cname(code)}"
+    inner = (f'<p><strong>Emergency:</strong> {em}</p>' + (f'<ul class="crisislist">{items}</ul>' if items else "")
+             + '<p><a href="/learn.html#mental-health">Mental health basics and self-help</a></p>')
+    if collapsed:
+        return f'<details class="crisis"><summary>{esc(title)}</summary>{inner}</details>'
+    return f'<section class="box crisis" id="crisis"><h2>{esc(title)}</h2>{inner}</section>'
+
+
 def region_of(country):
     for rk, cc in REGION_OF.items():
         if country in cc.split():
@@ -199,6 +225,9 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.15}
 .citylist a{display:inline-block;background:var(--surface);border:1px solid var(--line);padding:9px 14px;color:var(--ink);text-decoration:none;font-weight:600}
 .citylist a span{font-family:var(--mono);font-weight:500;color:var(--ink-2);margin-left:6px;font-size:calc(13px * var(--ts))}
 .srcs{padding-left:20px;margin:0}.srcs li{margin-bottom:6px}
+.crisis{border-left:6px solid #6B3FA0}details.crisis{background:var(--surface);padding:0 18px;margin-top:16px}
+details.crisis>summary{cursor:pointer;padding:12px 0;font-weight:600;min-height:44px}
+.crisislist{padding-left:18px;margin:0 0 10px}.crisislist li{margin-bottom:8px}.crisislist small{color:var(--ink-2)}
 footer{margin-top:28px;font-size:calc(15px * var(--ts));color:var(--ink-2);max-width:80ch}footer p{margin:0 0 8px}
 @media (max-width:640px){.head,.box{padding:20px}body{font-size:calc(16px * var(--ts))}}
 """
@@ -399,6 +428,7 @@ def city_cond_page(code, cond, plist):
 {f'<div class="note"><strong>Good to know in {esc(cname(code))}</strong>{esc(note)} {note_src(city, cond)}</div>' if note else ""}
 {f'<div class="note"><strong>{esc(t("jurisdictionTitle"))}</strong>{esc(jnote(code))}</div>' if jnote(code) else ""}
 <div class="note"><strong>{esc(t("noneVerified", n=len(plist)) if not any(p["verification"]["status"] == "verified" for p in plist) else "Check before you go")}</strong>{esc(t("noneVerifiedBody"))}</div>
+{crisis_html(code, True)}
 <ul class="cards">{"".join(card(p, cond) for p in plist)}</ul>
 {f'<section class="box"><h2>Other care in {esc(cname(code))}</h2><p>' + " · ".join(f'<a href="/cities/{slug(code)}/{c}/">{esc(TITLES[c][0].format(city=cname(code)))}</a>' for c in others) + "</p></section>" if others else ""}
 """
@@ -431,6 +461,7 @@ def city_page(code, by_cond):
 {f'<div class="note"><strong>Before you go</strong>{esc(gen)} {note_src(city, "general")}</div>' if gen else ""}
 {f'<div class="note"><strong>{esc(t("jurisdictionTitle"))}</strong>{esc(jnote(code))}</div>' if jnote(code) else ""}
 {notes}
+{crisis_html(code, False)}
 <p class="actions"><a class="btn" href="/#providers/{code}/hiv">Open {esc(cname(code))} in the interactive finder</a></p>
 """
     desc = f"HIV, ADHD and diabetes care in {cname(code)}: {total} clinics and hospitals, plus rules for bringing medicines into {city['countryName']}."
