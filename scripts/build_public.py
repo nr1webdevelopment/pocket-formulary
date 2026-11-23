@@ -52,7 +52,7 @@ ErrorDocument 404 /404.html
     Header always set Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
-  <FilesMatch "\.(svg|webp|png|jpg)$">
+  <FilesMatch "\.(svg|webp|png|jpg|css|js)$">
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
   <FilesMatch "\.html$">
@@ -97,10 +97,14 @@ def main():
     site = json.load(open(os.path.join(ROOT, "data", "release.json"), encoding="utf-8")).get("siteUrl", "https://nomadceuticals.com/")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {site}sitemap.xml\n")
     today = time.strftime("%Y-%m-%d")
-    urls = [(site, "1.0"), (site + "otc-finder.html", "0.8"), (site + "about.html", "0.6"), (site + "api/", "0.5")]
+    urls = [(site, today, "1.0"), (site + "otc-finder.html", today, "0.8"), (site + "about.html", today, "0.6"), (site + "api/", today, "0.5")]
+    # Real pages per city, condition and clinic (scripts/build_pages.py), so search engines can find them
+    import build_pages
+    urls += [(u, lastmod, "0.7" if "/cities/" in u else "0.6") for u, lastmod in build_pages.main(OUT)]
+    from xml.sax.saxutils import escape
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls)
+        + "".join(f"  <url><loc>{escape(u)}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n" for u, lm, pr in urls)
         + "</urlset>\n")
     shutil.copy2(os.path.join(ROOT, "assets", "og-image.png"), os.path.join(OUT, "assets"))
     # PHP backend: /report.php (report form) and /admin/ (inbox + listing editor). Secrets live outside the website (nc-private/).

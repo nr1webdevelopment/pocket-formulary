@@ -2174,5 +2174,13 @@
   "es": "Ir a los {n} centros",
   "pt": "Ir para os {n} locais",
   "th": "ไปที่รายชื่อ {n} แห่ง"
+ },
+ "cityPagesLink": {
+  "en": "Clinics by city",
+  "zh-Hans": "按城市查看诊所",
+  "zh-Hant": "依城市查看診所",
+  "es": "Clínicas por ciudad",
+  "pt": "Clínicas por cidade",
+  "th": "คลินิกแยกตามเมือง"
  }
 }

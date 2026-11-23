@@ -32,6 +32,7 @@ def _js(x):
 
 def logo_svg():
     svg = re.sub(r"<title>.*?</title>", "", _read("assets", "logo-bar.svg").strip())
+    svg = re.sub(r"<metadata>.*?</metadata>", "", svg, flags=re.S)  # embedded file metadata isn't needed in the page
     return svg.replace('role="img"', 'aria-hidden="true" focusable="false"')
 
 

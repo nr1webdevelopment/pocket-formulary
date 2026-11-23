@@ -64,6 +64,7 @@ def js(x):
 
 def svg_asset(name):
     svg = open(os.path.join(ROOT, "assets", name), encoding="utf-8").read().strip()
+    svg = re.sub(r"<metadata>.*?</metadata>", "", svg, flags=re.S)  # embedded file metadata isn't needed in the page
     return re.sub(r"<title>.*?</title>", "", svg)
 
 
