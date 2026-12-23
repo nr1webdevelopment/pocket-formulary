@@ -178,16 +178,19 @@ scripts/
   build_library.py        data/library/ -> dist/v2/ + api/v2/
   validate_library.py     checks the library (schemas, references, consistency with v1)
   enrich_library.py       looks up RxNorm / openFDA IDs (runs in GitHub Actions)
-  migrate_to_library.py   one-off migration that created data/library/ (2026-11-12)
   validate.py             checks sources + dist/ (CI runs this)
   mark_verified.py        record a phone/email verification
-  build_hiv_db.py  site_data.py  build_site.py  template.html   website build
+  site_data.py  build_site.py  template.html   website build (index.html, otc-finder.html, about.html, learn.html)
+  learn_content.py        text and sources for the Learn page, in all six languages
+  build_public.py         assembles public/ (what goes online) and runs build_pages.py
+  build_pages.py          plain pages per city, condition and clinic for search engines
   otc_finder.html         OTC finder page source -> otc-finder.html (built by build_site.py)
   site_header.css/.js/.py the shared top bar, inlined into every page by the builds
 server/                   PHP backend copied into the site root: report.php (report form), admin/ (inbox + listing editor)
 docs/                     verification protocol notes, leads, ADMIN.md (admin dashboard setup)
 index.html                the reference website (open in a browser)
 otc-finder.html           OTC finder subpage (generated)
+about.html, learn.html    About/Privacy and Learn pages (generated)
 ```
 
 ## Updating the data

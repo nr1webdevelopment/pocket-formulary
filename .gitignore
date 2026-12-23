@@ -2,14 +2,8 @@
 __pycache__/
 *.pyc
 
-# Design references (third-party images, not ours to publish)
-assets/stanford medicine website.png
-assets/About-LKSC.jpg
-assets/images.jpg
-
-# Research copies of third-party pages (not ours to publish)
+# Research copies and design references of third-party pages (never publish)
 research/
-stanford-dl-test.txt
 
 # Built website for upload (scripts/build_public.py)
 public/
