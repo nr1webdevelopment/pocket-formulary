@@ -113,13 +113,27 @@ def crisis_compact():
 slides_css, slides = hero_slides()
 SITE = release.get("siteUrl", "https://nomadceuticals.com/")
 gsv = release.get("googleSiteVerification")  # optional: Google Search Console meta-tag verification
+# alternateName: other ways people type the name, so Google connects "Nomad Ceuticals" (two words) with the site.
+NAMES = ["Nomad Ceuticals", "Nomadceuticals", "nomadceuticals.com"]
 JSONLD = [
-    {"@context": "https://schema.org", "@type": "WebSite", "name": "NomadCeuticals", "url": SITE, "inLanguage": ["en", "zh-Hans", "zh-Hant", "es", "pt", "th"]},
-    {"@context": "https://schema.org", "@type": "Organization", "name": "NomadCeuticals", "url": SITE, "logo": SITE + "assets/og-image.png",
+    {"@context": "https://schema.org", "@type": "WebSite", "name": "NomadCeuticals", "alternateName": NAMES, "url": SITE,
+     "inLanguage": ["en", "zh-Hans", "zh-Hant", "es", "pt", "th"]},
+    {"@context": "https://schema.org", "@type": "Organization", "name": "NomadCeuticals", "alternateName": NAMES, "url": SITE,
+     "logo": SITE + "assets/og-image.png",
+     "description": "Free, independent guide to medicines and care for people who travel or live abroad.",
      "sameAs": ["https://github.com/nr1webdevelopment/pocket-formulary"]},
 ]
 t = (t.replace("__SITE__", SITE).replace("__JSONLD__", js(JSONLD))
       .replace("__GSV__", f'<meta name="google-site-verification" content="{gsv}">\n' if gsv else ""))
+n_cities = len(cities_doc["data"])
+STATIC_MAIN = (f'<main id="app"><div style="max-width:760px;margin:0 auto;padding:96px 20px 40px">'
+               f'<h1>NomadCeuticals</h1><p>NomadCeuticals (Nomad Ceuticals) is a free, independent guide to medicines and care '
+               f'for people who travel or live abroad: what your medicine is called in other countries, the rules for bringing '
+               f'it with you, and clinics and hospitals for HIV, ADHD, diabetes and mental health in {n_cities} cities.</p>'
+               f'<p><a href="/cities/">Clinics by city</a> · <a href="/learn.html">Learn</a> · <a href="/otc-finder.html">OTC finder</a>'
+               f' · <a href="/about.html">About</a> · <a href="/api/">Free API</a></p></div></main>')
+assert t.count('<main id="app"></main>') == 1
+t = t.replace('<main id="app"></main>', STATIC_MAIN)
 page = (t.replace("/*__SITE_HEADER_CSS__*/", site_header.css()).replace("/*__SITE_HEADER_JS__*/", site_header.js())
          .replace("__FAVICON__", favicon).replace("/*__SLIDES_CSS__*/", slides_css).replace("__SLIDES__", js(slides))
          .replace("__LIBRARY__", js(library_compact()))

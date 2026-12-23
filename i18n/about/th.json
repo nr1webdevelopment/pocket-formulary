@@ -22,7 +22,9 @@
  "<b>Other services.</b> Pages load fonts from Google Fonts, so your browser connects to Google to fetch them. Our web host, Hostinger, keeps standard server logs.": "<b>บริการอื่น ๆ</b> หน้าเว็บโหลดฟอนต์จาก Google Fonts เบราว์เซอร์ของคุณจึงเชื่อมต่อกับ Google เพื่อดาวน์โหลดฟอนต์ ผู้ให้บริการโฮสต์ของเราคือ Hostinger เก็บบันทึกเซิร์ฟเวอร์ตามปกติ",
  "<b>Open data.</b> The downloadable data and the API contain no information about visitors.": "<b>ข้อมูลเปิด</b> ข้อมูลที่ดาวน์โหลดได้และ API ไม่มีข้อมูลใด ๆ เกี่ยวกับผู้เข้าชม",
  "Questions about privacy? Use “Report a problem” below and choose “Something else”.": "มีคำถามเรื่องความเป็นส่วนตัว? ใช้ “แจ้งปัญหา” ด้านล่าง แล้วเลือก “อื่น ๆ”",
- "Last updated November 2026": "อัปเดตล่าสุด พฤศจิกายน 2026",
+ "Last updated December 2026": "อัปเดตล่าสุด ธันวาคม 2026",
  "Report a problem": "แจ้งปัญหา",
- "This page was translated from English; the English text is the reference.": "หน้านี้แปลจากภาษาอังกฤษ ให้ยึดข้อความภาษาอังกฤษเป็นหลัก"
+ "This page was translated from English; the English text is the reference.": "หน้านี้แปลจากภาษาอังกฤษ ให้ยึดข้อความภาษาอังกฤษเป็นหลัก",
+ "About the name": "ที่มาของชื่อ",
+ "NomadCeuticals, sometimes written Nomad Ceuticals, joins two words: nomad, for people who travel or live abroad, and -ceuticals, as in pharmaceuticals. It's a place to find your medicines wherever you are.": "NomadCeuticals (บางครั้งเขียนว่า Nomad Ceuticals) มาจากสองคำ: nomad หมายถึงคนที่เดินทางหรืออาศัยอยู่ต่างประเทศ และ -ceuticals จากคำว่า pharmaceuticals (ยา) เป็นที่สำหรับค้นหายาของคุณไม่ว่าคุณจะอยู่ที่ไหน"
 }
