@@ -4,18 +4,21 @@
 
    NCHeader.render({ base, active, lang, t, onLang })
      base   where the home page is, relative to this page: "" (the home page itself), "./", "../" or "/"
-     active which item is current: "med", "prov", "otc" or "learn"
+     active which item is current: "prov", "med", "otc", "learn", "help" or "" (home)
      lang   interface language; t(key) translates (defaults to the labels built in from i18n/ui.json)
      onLang called when the visitor picks a language (the home page re-renders itself; other pages just relabel the bar) */
 const NCHeader = (() => {
   const C = __SITE_HEADER_CFG__;
   const NAV = [
-    { id: "med", key: "navMedicines", hash: "#medicines", count: C.counts.medicines },
-    { id: "prov", key: "navProviders", hash: "#providers", count: C.counts.providers },
-    { id: "otc", key: "navOtc", page: "otc-finder.html" },
-    { id: "learn", key: "navLearn", page: "learn.html" },
+    { id: "prov", key: "navProviders", hash: "#providers", icon: "stethoscope" },
+    { id: "med", key: "navMedicines", hash: "#medicines", icon: "pill" },
+    { id: "otc", key: "navOtc", page: "otc-finder.html", icon: "store" },
+    { id: "learn", key: "navLearn", page: "learn.html", icon: "book-open" },
   ];
+  const HELP = { id: "help", key: "navHelp", hash: "#help", icon: "life-buoy" };
+  const icon = n => `<svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${C.icons[n] || ""}</svg>`;
   const TS = [["tsDefault", 1], ["tsLarge", 1.15], ["tsLarger", 1.3]];
+  const SHORT = { en: "EN", "zh-Hans": "简", "zh-Hant": "繁", es: "ES", pt: "PT", th: "TH" };  // compact language button on phones
   const ICON_TS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M7.6 12.6 10.5 7.4l2.9 5.2M8.5 11h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const ICON_GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
@@ -52,16 +55,17 @@ const NCHeader = (() => {
     if (!el) return "";
     const cur = getComputedStyle(document.documentElement).getPropertyValue("--ts").trim() || "1";
     el.innerHTML = `<div class="topbar">
-    <a class="brand" href="${opts.base === "" ? "#medicines" : opts.base}" aria-label="NomadCeuticals">${C.logo}</a>
+    <a class="brand" href="${opts.base === "" ? "#" : opts.base}" aria-label="NomadCeuticals: ${esc(t("navHome"))}">${C.logo}</a>
     <div class="topbar-end">
     <nav class="nav" aria-label="Sections">
-      ${NAV.map(i => `<a href="${href(i)}"${opts.active === i.id ? ' aria-current="page"' : ""}>${esc(t(i.key))}${i.count != null ? `<span>${i.count}</span>` : ""}</a>`).join("\n      ")}
+      ${NAV.map(i => `<a href="${href(i)}"${opts.active === i.id ? ' aria-current="page"' : ""}>${icon(i.icon)}<span>${esc(t(i.key))}</span></a>`).join("\n      ")}
     </nav>
+    <a class="helpbtn" href="${href(HELP)}"${opts.active === "help" ? ' aria-current="page"' : ""}>${icon(HELP.icon)}<span>${esc(t(HELP.key))}</span></a>
     <div class="tsel"><button type="button" class="tsbtn" id="tsbtn" aria-haspopup="true" aria-expanded="false" aria-controls="tsmenu" aria-label="${esc(t("textSize"))}" title="${esc(t("textSize"))}">${ICON_TS}</button>
       <div class="tsmenu" id="tsmenu" role="group" aria-label="${esc(t("textSize"))}" hidden>
         ${TS.map(([k, v], i) => `<button type="button" data-ts="${v}" aria-pressed="${String(v) === cur}"><span class="tsA" style="font-size:${16 + i * 4}px" aria-hidden="true">A</span>${esc(t(k))}</button>`).join("")}
       </div></div>
-    <label class="langsel"><span class="sr">${esc(t("language"))}</span>${ICON_GLOBE}
+    <label class="langsel"><span class="sr">${esc(t("language"))}</span>${ICON_GLOBE}<span class="lcode" aria-hidden="true">${esc(SHORT[opts.lang] || opts.lang)}</span>
       <select id="lang" aria-label="${esc(t("language"))}">${C.langs.map(([c, n]) => `<option value="${c}" ${c === opts.lang ? "selected" : ""}>${n}</option>`).join("")}</select>
     </label>
     </div>

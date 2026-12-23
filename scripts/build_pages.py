@@ -176,7 +176,7 @@ def region_of(country):
 
 
 CSS = """
-:root{--ts:1;--bg:#F3F5F7;--surface:#FFFFFF;--soft:#E9EDF1;--ink:#15202B;--ink-2:#5A6774;--line:#DAE0E6;--accent:#92171A;--accent-ink:#FFFFFF;--link:#00707F;
+:root{--ts:1;--bg:#F5F3EE;--surface:#FFFFFF;--soft:#E9EDF1;--ink:#15202B;--ink-2:#5A6774;--line:#DAE0E6;--accent:#92171A;--accent-ink:#FFFFFF;--link:#00707F;
 --ok:#1F7A35;--ok-bg:#E2F3E6;--warn:#8A5A00;--warn-bg:#FFF2D6;--alert:#A3122A;--alert-bg:#FDE8EB;
 --display:"Source Serif 4",Georgia,serif;--body:"Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E141A;--surface:#151D25;--soft:#1C2630;--ink:#E5EBF0;--ink-2:#AEB9C4;--line:#27323D;--accent:#FF8086;--accent-ink:#0E141A;--link:#5CC8D8;
@@ -290,7 +290,7 @@ def page(path, title, desc, crumbs, body, jsonld=None, report=None):
 {body}
 <footer>
 <p>General information to help you find care, not medical advice. Clinic details change often: call before you go. In an emergency, call the local emergency number.</p>
-<p><a href="/cities/">All cities</a> · <a href="/">Medicines and the interactive finder</a> · <a href="/about.html">About and how we check listings</a> · <a href="/about.html#privacy">Privacy</a> · <a href="#" onclick="return ncReport({rep})">Report a problem</a></p>
+<p><a href="/cities/">All cities</a> · <a href="/">Home</a> · <a href="/#medicines">Medicines</a> · <a href="/#help">Help now</a> · <a href="/about.html">About and how we check listings</a> · <a href="/about.html#privacy">Privacy</a> · <a href="#" onclick="return ncReport({rep})">Report a problem</a></p>
 </footer>
 </main>
 </body>
@@ -462,7 +462,7 @@ def city_page(code, by_cond):
 {f'<div class="note"><strong>{esc(t("jurisdictionTitle"))}</strong>{esc(jnote(code))}</div>' if jnote(code) else ""}
 {notes}
 {crisis_html(code, False)}
-<p class="actions"><a class="btn" href="/#providers/{code}/hiv">Open {esc(cname(code))} in the interactive finder</a></p>
+<p class="actions"><a class="btn" href="/#city/{code}">Open the {esc(cname(code))} city guide (6 languages)</a></p>
 """
     desc = f"HIV, ADHD and diabetes care in {cname(code)}: {total} clinics and hospitals, plus rules for bringing medicines into {city['countryName']}."
     crumbs = [("Home", "/"), ("Cities", "/cities/"), (cname(code), None)]

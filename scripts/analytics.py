@@ -40,7 +40,7 @@ gtag('js', new Date());
 
 def banner():
     return """<style>
-#nc-consent{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:#000;color:#fff;font:16px/1.5 "Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;box-shadow:0 -4px 16px rgb(0 0 0 / .25)}
+#nc-consent{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:#0F2A3D;color:#fff;font:16px/1.5 "Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;box-shadow:0 -4px 16px rgb(0 0 0 / .25)}
 #nc-consent[hidden]{display:none}
 #nc-consent .in{max-width:1040px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
 #nc-consent p{margin:0;flex:1 1 420px}

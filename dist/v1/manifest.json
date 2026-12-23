@@ -128,8 +128,8 @@
     },
     "i18n/ui.json": {
       "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/ui.json",
-      "bytes": 85444,
-      "sha256": "15fb1c83c614a4202325a7a77f421a7d9925302fe62c36c850d27d3901eeae60"
+      "bytes": 103518,
+      "sha256": "6bfb9cca7eed0fb63cbd0e784af0785190e1378d98aa775b5b97aedfcd75e12e"
     }
   }
 }

@@ -3,7 +3,7 @@ release info and translations (i18n/) into scripts/template.html.
 
 Run scripts/site_data.py and scripts/build_dist.py first if the data changed.
 """
-import base64, glob, io, json, os, re, urllib.parse
+import glob, json, os, re, urllib.parse
 import site_header  # the shared top bar (scripts/site_header.*)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))
@@ -19,43 +19,17 @@ for path in sorted(glob.glob(os.path.join(ROOT, "i18n", "content.*.json"))):
     i18n["content"][lang] = json.load(open(path, encoding="utf-8"))
 
 
-def encode_image(path, max_w=1400):
-    import hashlib
-    cache = os.path.join(ROOT, "images", ".cache")
-    key = hashlib.sha256(open(path, "rb").read() + f"|{max_w}|q70|m6".encode()).hexdigest()[:20]
-    cached = os.path.join(cache, key + ".webp")
-    if os.path.exists(cached):
-        data = open(cached, "rb").read()
-        print(f"  {os.path.basename(path)} -> cached WebP, {len(data)//1024} KB")
-        return 'url("data:image/webp;base64,' + base64.b64encode(data).decode() + '")'
-    from PIL import Image, ImageOps
-    im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
-    im.thumbnail((max_w, max_w))
-    buf = io.BytesIO()
-    im.save(buf, "WEBP", quality=70, method=6)
-    os.makedirs(cache, exist_ok=True)
-    open(cached, "wb").write(buf.getvalue())
-    print(f"  {os.path.basename(path)} -> {im.size[0]}x{im.size[1]} WebP, {len(buf.getvalue())//1024} KB")
-    return 'url("data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode() + '")'
+def map_data():
+    """Home page coverage map: land dots and city pins (images/world-dots.json)."""
+    m = load("images", "world-dots.json")
+    pins = {code: m["cities"][code] for code in (c["code"] for c in cities_doc["data"]) if code in m["cities"]}
+    missing = [c["code"] for c in cities_doc["data"] if c["code"] not in m["cities"]]
+    if missing:
+        print(f"note: no map coordinates for {missing} (add them to images/world-dots.json)")
+    return {"lng0": m["lng0"], "lat0": m["lat0"], "w": m["lng1"] - m["lng0"], "h": m["lat0"] - m["lat1"], "d": m["d"], "pins": pins}
 
 
-def hero_slides():
-    """Header slideshow. Order and focal points come from images/slides.json; without it, every image in
-    images/ is used alphabetically, then assets/hero.* as a single image. Returns (css, metadata)."""
-    exts = (".jpg", ".jpeg", ".png", ".webp")
-    cfg_path = os.path.join(ROOT, "images", "slides.json")
-    if os.path.exists(cfg_path):
-        items = json.load(open(cfg_path, encoding="utf-8"))["slides"]
-        items = [dict(s, path=os.path.join(ROOT, "images", s["file"])) for s in items]
-    else:
-        items = [{"path": p} for p in sorted(glob.glob(os.path.join(ROOT, "images", "*"))) if p.lower().endswith(exts)]
-        if not items:
-            items = [{"path": os.path.join(ROOT, "assets", "hero" + e)} for e in exts if os.path.exists(os.path.join(ROOT, "assets", "hero" + e))][:1]
-    items = [s for s in items if os.path.exists(s["path"])]
-    print(f"header slideshow: {len(items)} image(s)")
-    css = "\n".join(f".slide-{i} {{ background-image: {encode_image(s['path'])}; }}" for i, s in enumerate(items))
-    meta = [{"position": s.get("position", "50% 50%"), "credit": s.get("credit", ""), "text": s.get("text"), "link": s.get("link")} for s in items]
-    return css, meta
+ICONS = {k: v for k, v in load("scripts", "icons.json").items() if not k.startswith("_")}  # Lucide, ISC licence
 
 
 def js(x):
@@ -110,7 +84,6 @@ def crisis_compact():
                  "cityLines": {c: [keep(l) for l in ls] for c, ls in (v.get("cityLines") or {}).items()}} for cc, v in doc.items()}
 
 
-slides_css, slides = hero_slides()
 SITE = release.get("siteUrl", "https://nomadceuticals.com/")
 gsv = release.get("googleSiteVerification")  # optional: Google Search Console meta-tag verification
 # alternateName: other ways people type the name, so Google connects "Nomad Ceuticals" (two words) with the site.
@@ -130,12 +103,12 @@ STATIC_MAIN = (f'<main id="app"><div style="max-width:760px;margin:0 auto;paddin
                f'<h1>NomadCeuticals</h1><p>NomadCeuticals (Nomad Ceuticals) is a free, independent guide to medicines and care '
                f'for people who travel or live abroad: what your medicine is called in other countries, the rules for bringing '
                f'it with you, and clinics and hospitals for HIV, ADHD, diabetes and mental health in {n_cities} cities.</p>'
-               f'<p><a href="/cities/">Clinics by city</a> · <a href="/learn.html">Learn</a> · <a href="/otc-finder.html">OTC finder</a>'
+               f'<p><a href="/cities/">Clinics by city</a> · <a href="/learn.html">Learn</a> · <a href="/otc-finder.html">Pharmacy basics</a>'
                f' · <a href="/about.html">About</a> · <a href="/api/">Free API</a></p></div></main>')
 assert t.count('<main id="app"></main>') == 1
 t = t.replace('<main id="app"></main>', STATIC_MAIN)
 page = (t.replace("/*__SITE_HEADER_CSS__*/", site_header.css()).replace("/*__SITE_HEADER_JS__*/", site_header.js())
-         .replace("__FAVICON__", favicon).replace("/*__SLIDES_CSS__*/", slides_css).replace("__SLIDES__", js(slides))
+         .replace("__FAVICON__", favicon).replace("__ICONS__", js(ICONS)).replace("__MAP__", js(map_data()))
          .replace("__LIBRARY__", js(library_compact()))
          .replace("__DATA__", js(drugs))
          .replace("__PROVIDERS__", js(providers))
@@ -240,7 +213,7 @@ learn = f"""<!doctype html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <script type="application/ld+json">{js({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_ld})}</script>
 <style>
-:root{{--ts:1;--bg:#F3F5F7;--surface:#FFFFFF;--soft:#E9EDF1;--ink:#15202B;--ink-2:#5A6774;--line:#DAE0E6;--accent:#92171A;--accent-ink:#FFFFFF;--link:#00707F;
+:root{{--ts:1;--bg:#F5F3EE;--surface:#FFFFFF;--soft:#E9EDF1;--ink:#15202B;--ink-2:#5A6774;--line:#DAE0E6;--accent:#92171A;--accent-ink:#FFFFFF;--link:#00707F;
 --hiv:#C8102E;--adhd:#B45309;--diabetes:#1D5FD1;--mh:#6B3FA0;--alert:#A3122A;--alert-bg:#FDE8EB;
 --display:"Source Serif 4",Georgia,serif;--body:"Source Sans 3","Helvetica Neue",Arial,"Noto Sans Thai","PingFang SC","Microsoft YaHei",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}}
 @media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#0E141A;--surface:#151D25;--soft:#1C2630;--ink:#E5EBF0;--ink-2:#AEB9C4;--line:#27323D;--accent:#FF8086;--accent-ink:#0E141A;--link:#5CC8D8;

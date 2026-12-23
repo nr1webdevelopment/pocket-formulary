@@ -24,28 +24,20 @@
   "th": "ยา"
  },
  "navProviders": {
-  "en": "Providers",
-  "zh-Hans": "医疗服务",
-  "zh-Hant": "醫療服務",
-  "es": "Dónde atenderse",
-  "pt": "Onde ser atendido",
-  "th": "สถานพยาบาล"
+  "en": "Clinics",
+  "zh-Hans": "诊所",
+  "zh-Hant": "診所",
+  "es": "Clínicas",
+  "pt": "Clínicas",
+  "th": "คลินิก"
  },
  "navOtc": {
-  "en": "OTC finder",
-  "zh-Hans": "非处方药",
-  "zh-Hant": "非處方藥",
-  "es": "Sin receta",
-  "pt": "Sem receita",
-  "th": "ยาไม่ต้องใช้ใบสั่ง"
- },
- "medRx": {
-  "en": "Rx · FDA-approved · US",
-  "zh-Hans": "处方药 · 美国 FDA 批准",
-  "zh-Hant": "處方藥 · 美國 FDA 核准",
-  "es": "Rx · Aprobados por la FDA · EE. UU.",
-  "pt": "Rx · Aprovados pela FDA · EUA",
-  "th": "ยาตามใบสั่งแพทย์ · ได้รับอนุมัติจาก FDA สหรัฐฯ"
+  "en": "Pharmacy",
+  "zh-Hans": "药店常用药",
+  "zh-Hant": "藥局常用藥",
+  "es": "Farmacia",
+  "pt": "Farmácia",
+  "th": "ร้านขายยา"
  },
  "medIntro": {
   "en": "Brand and generic names, drug classes, approval dates and dosing basics for medicines used in HIV, ADHD and diabetes. Select any medicine to open its profile.",
@@ -382,14 +374,6 @@
   "es": "En Tailandia el metilfenidato es un medicamento controlado (categoría 2) y necesita receta de un médico de allí.",
   "pt": "Na Tailândia o metilfenidato é um medicamento controlado (categoria 2) e precisa de receita de um médico local.",
   "th": "เมทิลเฟนิเดตเป็นวัตถุออกฤทธิ์ควบคุม (ประเภท 2) ในประเทศไทย ต้องมีใบสั่งยาจากแพทย์ในประเทศไทย"
- },
- "provRx": {
-  "en": "Care providers · {n} cities",
-  "zh-Hans": "医疗服务 · {n} 个城市",
-  "zh-Hant": "醫療服務 · {n} 個城市",
-  "es": "Dónde atenderse · {n} ciudades",
-  "pt": "Onde ser atendido · {n} cidades",
-  "th": "สถานพยาบาล · {n} เมือง"
  },
  "provIntro": {
   "en": "Clinics and hospitals for HIV, ADHD and diabetes care. Choose a city and a condition, then select a provider for its address, phone, hours and sources.",
@@ -1511,126 +1495,6 @@
   "pt": "registo oficial",
   "th": "ทะเบียนทางการ"
  },
- "slidesLabel": {
-  "en": "Photos",
-  "zh-Hans": "照片",
-  "zh-Hant": "照片",
-  "es": "Fotos",
-  "pt": "Fotos",
-  "th": "ภาพถ่าย"
- },
- "slideN": {
-  "en": "Show photo {n} of {total}",
-  "zh-Hans": "显示第 {n} 张照片（共 {total} 张）",
-  "zh-Hant": "顯示第 {n} 張照片（共 {total} 張）",
-  "es": "Mostrar foto {n} de {total}",
-  "pt": "Mostrar foto {n} de {total}",
-  "th": "แสดงภาพที่ {n} จาก {total}"
- },
- "slidePause": {
-  "en": "Pause slideshow",
-  "zh-Hans": "暂停幻灯片",
-  "zh-Hant": "暫停幻燈片",
-  "es": "Pausar presentación",
-  "pt": "Pausar apresentação",
-  "th": "หยุดสไลด์โชว์ชั่วคราว"
- },
- "slidePlay": {
-  "en": "Play slideshow",
-  "zh-Hans": "播放幻灯片",
-  "zh-Hant": "播放幻燈片",
-  "es": "Reproducir presentación",
-  "pt": "Reproduzir apresentação",
-  "th": "เล่นสไลด์โชว์"
- },
- "photoCredit": {
-  "en": "Photos: {names} on Pexels.",
-  "zh-Hans": "照片：{names}（Pexels）。",
-  "zh-Hant": "照片：{names}（Pexels）。",
-  "es": "Fotos: {names} en Pexels.",
-  "pt": "Fotos: {names} no Pexels.",
-  "th": "ภาพ: {names} จาก Pexels"
- },
- "hero_travel_title": {
-  "en": "Care, wherever you land",
-  "zh-Hans": "无论身在何处，都能找到医疗服务",
-  "zh-Hant": "無論身在何處，都能找到醫療服務",
-  "es": "Atención médica, llegues donde llegues",
-  "pt": "Cuidados de saúde, onde quer que esteja",
-  "th": "การดูแลสุขภาพ ไม่ว่าคุณจะไปที่ไหน"
- },
- "hero_travel_text": {
-  "en": "Clinics and hospitals for HIV, ADHD and diabetes care in {n} cities around the world, with addresses, phone numbers, hours and sources.",
-  "zh-Hans": "全球 {n} 个城市的 HIV、ADHD 和糖尿病诊所与医院，附地址、电话、开放时间和信息来源。",
-  "zh-Hant": "全球 {n} 個城市的 HIV、ADHD 和糖尿病診所與醫院，附地址、電話、開放時間和資料來源。",
-  "es": "Clínicas y hospitales para el VIH, el TDAH y la diabetes en {n} ciudades de todo el mundo, con dirección, teléfono, horario y fuentes.",
-  "pt": "Clínicas e hospitais para HIV, PHDA e diabetes em {n} cidades de todo o mundo, com morada, telefone, horário e fontes.",
-  "th": "คลินิกและโรงพยาบาลด้านเอชไอวี สมาธิสั้น และเบาหวาน ใน {n} เมืองทั่วโลก พร้อมที่อยู่ เบอร์โทร เวลาทำการ และแหล่งข้อมูล"
- },
- "hero_travel_cta": {
-  "en": "Find a provider",
-  "zh-Hans": "查找服务点",
-  "zh-Hant": "查找服務點",
-  "es": "Buscar dónde atenderse",
-  "pt": "Encontrar onde ser atendido",
-  "th": "ค้นหาสถานพยาบาล"
- },
- "hero_medicines_title": {
-  "en": "Know your medicines",
-  "zh-Hans": "了解你的药物",
-  "zh-Hant": "了解你的藥物",
-  "es": "Conoce tus medicamentos",
-  "pt": "Conheça os seus medicamentos",
-  "th": "รู้จักยาของคุณ"
- },
- "hero_medicines_text": {
-  "en": "Brand and generic names, drug classes, approval dates and dosing basics for {m} FDA-approved HIV, ADHD and diabetes medicines.",
-  "zh-Hans": "{m} 种经美国 FDA 批准的 HIV、ADHD 和糖尿病药物：品牌名与通用名、药物类别、批准日期和基本用法。",
-  "zh-Hant": "{m} 種經美國 FDA 核准的 HIV、ADHD 和糖尿病藥物：品牌名與通用名、藥物類別、核准日期和基本用法。",
-  "es": "Nombres comerciales y genéricos, clases, fechas de aprobación y pautas básicas de {m} medicamentos para el VIH, el TDAH y la diabetes aprobados por la FDA.",
-  "pt": "Nomes comerciais e genéricos, classes, datas de aprovação e posologia básica de {m} medicamentos para HIV, PHDA e diabetes aprovados pela FDA.",
-  "th": "ชื่อการค้า ชื่อสามัญ กลุ่มยา วันที่อนุมัติ และวิธีใช้เบื้องต้นของยาเอชไอวี สมาธิสั้น และเบาหวาน {m} รายการที่ FDA สหรัฐฯ อนุมัติ"
- },
- "hero_medicines_cta": {
-  "en": "Browse medicines",
-  "zh-Hans": "浏览药物",
-  "zh-Hant": "瀏覽藥物",
-  "es": "Ver medicamentos",
-  "pt": "Ver medicamentos",
-  "th": "ดูรายการยา"
- },
- "hero_data_tag": {
-  "en": "Open data · CC BY 4.0",
-  "zh-Hans": "开放数据 · CC BY 4.0",
-  "zh-Hant": "開放資料 · CC BY 4.0",
-  "es": "Datos abiertos · CC BY 4.0",
-  "pt": "Dados abertos · CC BY 4.0",
-  "th": "ข้อมูลเปิด · CC BY 4.0"
- },
- "hero_data_title": {
-  "en": "Open data, every source cited",
-  "zh-Hans": "开放数据，每条都注明来源",
-  "zh-Hant": "開放資料，每筆都註明來源",
-  "es": "Datos abiertos, con cada fuente citada",
-  "pt": "Dados abertos, com todas as fontes citadas",
-  "th": "ข้อมูลเปิด อ้างอิงแหล่งที่มาทุกรายการ"
- },
- "hero_data_text": {
-  "en": "Every provider lists its sources and whether it has been confirmed. Download the full dataset free as JSON or CSV.",
-  "zh-Hans": "每个服务点都列出信息来源及是否已核实。可免费下载完整数据集（JSON 或 CSV）。",
-  "zh-Hant": "每個服務點都列出資料來源及是否已核實。可免費下載完整資料集（JSON 或 CSV）。",
-  "es": "Cada centro indica sus fuentes y si se ha confirmado. Descarga gratis el conjunto de datos completo en JSON o CSV.",
-  "pt": "Cada local indica as suas fontes e se já foi confirmado. Descarregue gratuitamente o conjunto de dados completo em JSON ou CSV.",
-  "th": "สถานพยาบาลทุกแห่งระบุแหล่งที่มาและสถานะการยืนยัน ดาวน์โหลดชุดข้อมูลทั้งหมดได้ฟรีในรูปแบบ JSON หรือ CSV"
- },
- "hero_data_cta": {
-  "en": "Download the data",
-  "zh-Hans": "下载数据",
-  "zh-Hant": "下載資料",
-  "es": "Descargar los datos",
-  "pt": "Descarregar os dados",
-  "th": "ดาวน์โหลดข้อมูล"
- },
  "textSize": {
   "en": "Text size",
   "zh-Hans": "字号",
@@ -2167,14 +2031,6 @@
   "pt": "Cuidados de {cond} em {city} · NomadCeuticals",
   "th": "สถานพยาบาลด้าน{cond}ใน{city} · NomadCeuticals"
  },
- "jumpToList": {
-  "en": "Jump to the {n} places",
-  "zh-Hans": "跳到 {n} 个服务点",
-  "zh-Hant": "跳到 {n} 個服務點",
-  "es": "Ir a los {n} centros",
-  "pt": "Ir para os {n} locais",
-  "th": "ไปที่รายชื่อ {n} แห่ง"
- },
  "cityPagesLink": {
   "en": "Clinics by city",
   "zh-Hans": "按城市查看诊所",
@@ -2214,5 +2070,517 @@
   "es": "Salud mental: lo básico y autoayuda",
   "pt": "Saúde mental: o essencial e autoajuda",
   "th": "ความรู้พื้นฐานสุขภาพจิตและการช่วยเหลือตัวเอง"
+ },
+ "navHome": {
+  "en": "Home",
+  "zh-Hans": "首页",
+  "zh-Hant": "首頁",
+  "es": "Inicio",
+  "pt": "Início",
+  "th": "หน้าแรก"
+ },
+ "navHelp": {
+  "en": "Help now",
+  "zh-Hans": "紧急求助",
+  "zh-Hant": "緊急求助",
+  "es": "Ayuda urgente",
+  "pt": "Ajuda urgente",
+  "th": "ขอความช่วยเหลือ"
+ },
+ "homeEyebrow": {
+  "en": "Free · Independent · No ads",
+  "zh-Hans": "免费 · 独立 · 无广告",
+  "zh-Hant": "免費 · 獨立 · 無廣告",
+  "es": "Gratis · Independiente · Sin anuncios",
+  "pt": "Grátis · Independente · Sem anúncios",
+  "th": "ฟรี · อิสระ · ไม่มีโฆษณา"
+ },
+ "homeTitle": {
+  "en": "Your medicines and care, wherever you travel",
+  "zh-Hans": "无论去哪里，都能找到你的药物和医疗服务",
+  "zh-Hant": "無論去哪裡，都能找到你的藥物和醫療服務",
+  "es": "Tus medicamentos y tu atención médica, viajes adonde viajes",
+  "pt": "Os seus medicamentos e cuidados de saúde, para onde quer que viaje",
+  "th": "ยาและการรักษาของคุณ ไม่ว่าจะเดินทางไปที่ไหน"
+ },
+ "homeLede": {
+  "en": "Clinics, medicine names and local rules for {n} cities, with every detail linked to its source.",
+  "zh-Hans": "涵盖 {n} 个城市的诊所、药物名称和当地规定，每条信息都附有来源链接。",
+  "zh-Hant": "涵蓋 {n} 個城市的診所、藥物名稱和當地規定，每筆資料都附有來源連結。",
+  "es": "Clínicas, nombres de medicamentos y normas locales de {n} ciudades, con la fuente de cada dato.",
+  "pt": "Clínicas, nomes de medicamentos e regras locais de {n} cidades, com a fonte de cada informação.",
+  "th": "คลินิก ชื่อยา และกฎท้องถิ่นใน {n} เมือง พร้อมลิงก์แหล่งที่มาของทุกข้อมูล"
+ },
+ "finderLabel": {
+  "en": "Where are you going?",
+  "zh-Hans": "你要去哪里？",
+  "zh-Hant": "你要去哪裡？",
+  "es": "¿Adónde vas?",
+  "pt": "Para onde vai?",
+  "th": "คุณจะไปที่ไหน?"
+ },
+ "finderChoose": {
+  "en": "Choose a city",
+  "zh-Hans": "选择城市",
+  "zh-Hant": "選擇城市",
+  "es": "Elige una ciudad",
+  "pt": "Escolha uma cidade",
+  "th": "เลือกเมือง"
+ },
+ "finderGo": {
+  "en": "Open city guide",
+  "zh-Hans": "查看城市指南",
+  "zh-Hant": "查看城市指南",
+  "es": "Ver guía de la ciudad",
+  "pt": "Ver guia da cidade",
+  "th": "ดูคู่มือเมือง"
+ },
+ "finderOr": {
+  "en": "Or go straight to",
+  "zh-Hans": "或直接前往",
+  "zh-Hant": "或直接前往",
+  "es": "O ve directamente a",
+  "pt": "Ou vá diretamente para",
+  "th": "หรือไปที่"
+ },
+ "mapCaption": {
+  "en": "{n} cities · {m} clinics and hospitals",
+  "zh-Hans": "{n} 个城市 · {m} 家诊所和医院",
+  "zh-Hant": "{n} 個城市 · {m} 家診所和醫院",
+  "es": "{n} ciudades · {m} clínicas y hospitales",
+  "pt": "{n} cidades · {m} clínicas e hospitais",
+  "th": "{n} เมือง · คลินิกและโรงพยาบาล {m} แห่ง"
+ },
+ "mapPin": {
+  "en": "{city}: {n} places",
+  "zh-Hans": "{city}：{n} 个服务点",
+  "zh-Hant": "{city}：{n} 個服務點",
+  "es": "{city}: {n} centros",
+  "pt": "{city}: {n} locais",
+  "th": "{city}: {n} แห่ง"
+ },
+ "doorsTitle": {
+  "en": "What do you need?",
+  "zh-Hans": "你需要什么？",
+  "zh-Hant": "你需要什麼？",
+  "es": "¿Qué necesitas?",
+  "pt": "De que precisa?",
+  "th": "คุณต้องการอะไร?"
+ },
+ "doorClinicTitle": {
+  "en": "Find a clinic",
+  "zh-Hans": "找诊所",
+  "zh-Hant": "找診所",
+  "es": "Encontrar una clínica",
+  "pt": "Encontrar uma clínica",
+  "th": "ค้นหาคลินิก"
+ },
+ "doorClinicText": {
+  "en": "HIV, ADHD and diabetes care in {n} cities, with addresses, hours and phone numbers.",
+  "zh-Hans": "{n} 个城市的 HIV、ADHD 和糖尿病医疗服务，附地址、时间和电话。",
+  "zh-Hant": "{n} 個城市的 HIV、ADHD 和糖尿病醫療服務，附地址、時間和電話。",
+  "es": "Atención para el VIH, el TDAH y la diabetes en {n} ciudades, con dirección, horario y teléfono.",
+  "pt": "Cuidados de HIV, PHDA e diabetes em {n} cidades, com morada, horário e telefone.",
+  "th": "บริการด้านเอชไอวี สมาธิสั้น และเบาหวานใน {n} เมือง พร้อมที่อยู่ เวลา และเบอร์โทร"
+ },
+ "doorMedTitle": {
+  "en": "Look up a medicine",
+  "zh-Hans": "查药物",
+  "zh-Hant": "查藥物",
+  "es": "Buscar un medicamento",
+  "pt": "Procurar um medicamento",
+  "th": "ค้นหายา"
+ },
+ "doorMedText": {
+  "en": "{m} medicines: brand and generic names, drug classes and approval dates.",
+  "zh-Hans": "{m} 种药物：商品名、通用名、药物类别和批准日期。",
+  "zh-Hant": "{m} 種藥物：商品名、學名、藥物類別和核准日期。",
+  "es": "{m} medicamentos: nombre comercial y genérico, clase y fecha de aprobación.",
+  "pt": "{m} medicamentos: nome comercial e genérico, classe e data de aprovação.",
+  "th": "ยา {m} รายการ: ชื่อการค้า ชื่อสามัญ กลุ่มยา และวันที่อนุมัติ"
+ },
+ "doorOtcTitle": {
+  "en": "Pharmacy basics",
+  "zh-Hans": "药店常用药",
+  "zh-Hant": "藥局常用藥",
+  "es": "Lo básico de farmacia",
+  "pt": "O básico da farmácia",
+  "th": "ยาสามัญประจำบ้าน"
+ },
+ "doorOtcText": {
+  "en": "Everyday medicines you can usually buy without a prescription, and what to ask for abroad.",
+  "zh-Hans": "通常无需处方即可买到的日常药物，以及在国外该怎么买。",
+  "zh-Hant": "通常無需處方即可買到的日常藥物，以及在國外該怎麼買。",
+  "es": "Medicamentos de uso diario que sueles poder comprar sin receta, y qué pedir en el extranjero.",
+  "pt": "Medicamentos do dia a dia que normalmente pode comprar sem receita, e o que pedir no estrangeiro.",
+  "th": "ยาใช้ประจำวันที่มักซื้อได้โดยไม่ต้องมีใบสั่งแพทย์ และควรขออะไรเมื่ออยู่ต่างประเทศ"
+ },
+ "doorLearnTitle": {
+  "en": "Learn the basics",
+  "zh-Hans": "了解基础知识",
+  "zh-Hant": "了解基礎知識",
+  "es": "Lo básico",
+  "pt": "O essencial",
+  "th": "ความรู้พื้นฐาน"
+ },
+ "doorLearnText": {
+  "en": "Plain answers about HIV, ADHD, diabetes and mental health, with official sources.",
+  "zh-Hans": "关于 HIV、ADHD、糖尿病和心理健康的简明解答，附官方来源。",
+  "zh-Hant": "關於 HIV、ADHD、糖尿病和心理健康的簡明解答，附官方來源。",
+  "es": "Respuestas claras sobre el VIH, el TDAH, la diabetes y la salud mental, con fuentes oficiales.",
+  "pt": "Respostas simples sobre HIV, PHDA, diabetes e saúde mental, com fontes oficiais.",
+  "th": "คำตอบที่เข้าใจง่ายเรื่องเอชไอวี สมาธิสั้น เบาหวาน และสุขภาพจิต พร้อมแหล่งข้อมูลทางการ"
+ },
+ "helpBandTitle": {
+  "en": "Need help now?",
+  "zh-Hans": "需要紧急帮助？",
+  "zh-Hant": "需要緊急協助？",
+  "es": "¿Necesitas ayuda ahora?",
+  "pt": "Precisa de ajuda agora?",
+  "th": "ต้องการความช่วยเหลือตอนนี้?"
+ },
+ "helpBandText": {
+  "en": "Emergency numbers, possible HIV exposure (PEP), crisis lines, and what to do if you lose your medicines.",
+  "zh-Hans": "急救电话、可能接触 HIV（PEP）、心理危机热线，以及药物丢失时该怎么办。",
+  "zh-Hant": "緊急電話、可能接觸 HIV（PEP）、心理危機專線，以及藥物遺失時該怎麼辦。",
+  "es": "Números de emergencia, posible exposición al VIH (PEP), líneas de crisis y qué hacer si pierdes tus medicamentos.",
+  "pt": "Números de emergência, possível exposição ao HIV (PEP), linhas de crise e o que fazer se perder os medicamentos.",
+  "th": "เบอร์ฉุกเฉิน การสัมผัสเชื้อเอชไอวี (PEP) สายด่วนช่วยเหลือยามวิกฤต และสิ่งที่ต้องทำเมื่อยาหาย"
+ },
+ "helpBandCta": {
+  "en": "Get help",
+  "zh-Hans": "获取帮助",
+  "zh-Hant": "取得協助",
+  "es": "Obtener ayuda",
+  "pt": "Obter ajuda",
+  "th": "ขอความช่วยเหลือ"
+ },
+ "trustTitle": {
+  "en": "Why you can rely on it",
+  "zh-Hans": "为什么值得信赖",
+  "zh-Hant": "為什麼值得信賴",
+  "es": "Por qué puedes confiar",
+  "pt": "Porque pode confiar",
+  "th": "ทำไมเชื่อถือได้"
+ },
+ "trust1T": {
+  "en": "Every detail sourced",
+  "zh-Hans": "每条信息都有来源",
+  "zh-Hant": "每筆資料都有來源",
+  "es": "Cada dato con su fuente",
+  "pt": "Cada informação com fonte",
+  "th": "ทุกข้อมูลมีแหล่งที่มา"
+ },
+ "trust1": {
+  "en": "Each clinic and rule links to the official page it came from.",
+  "zh-Hans": "每家诊所和每条规定都链接到其官方来源页面。",
+  "zh-Hant": "每家診所和每條規定都連結到其官方來源頁面。",
+  "es": "Cada clínica y cada norma enlaza a la página oficial de la que procede.",
+  "pt": "Cada clínica e cada regra liga à página oficial de onde veio.",
+  "th": "ทุกคลินิกและกฎมีลิงก์ไปยังหน้าทางการที่เป็นต้นทาง"
+ },
+ "trust2T": {
+  "en": "Independent",
+  "zh-Hans": "独立运营",
+  "zh-Hant": "獨立營運",
+  "es": "Independiente",
+  "pt": "Independente",
+  "th": "เป็นอิสระ"
+ },
+ "trust2": {
+  "en": "No ads, no drug-company money, and nobody pays to be listed.",
+  "zh-Hans": "没有广告，不收药企资金，也没有付费上榜。",
+  "zh-Hant": "沒有廣告，不收藥廠資金，也沒有付費上榜。",
+  "es": "Sin anuncios, sin dinero de farmacéuticas y nadie paga por aparecer.",
+  "pt": "Sem anúncios, sem dinheiro de farmacêuticas e ninguém paga para aparecer.",
+  "th": "ไม่มีโฆษณา ไม่รับเงินจากบริษัทยา และไม่มีใครจ่ายเงินเพื่อให้ถูกลงรายการ"
+ },
+ "trust3T": {
+  "en": "Six languages",
+  "zh-Hans": "六种语言",
+  "zh-Hant": "六種語言",
+  "es": "Seis idiomas",
+  "pt": "Seis idiomas",
+  "th": "หกภาษา"
+ },
+ "trust3": {
+  "en": "English, Simplified and Traditional Chinese, Spanish, Portuguese and Thai.",
+  "zh-Hans": "英语、简体中文、繁体中文、西班牙语、葡萄牙语和泰语。",
+  "zh-Hant": "英語、簡體中文、繁體中文、西班牙語、葡萄牙語和泰語。",
+  "es": "Inglés, chino simplificado y tradicional, español, portugués y tailandés.",
+  "pt": "Inglês, chinês simplificado e tradicional, espanhol, português e tailandês.",
+  "th": "อังกฤษ จีนตัวย่อ จีนตัวเต็ม สเปน โปรตุเกส และไทย"
+ },
+ "trust4T": {
+  "en": "Honest about gaps",
+  "zh-Hans": "坦诚说明不足",
+  "zh-Hant": "坦誠說明不足",
+  "es": "Claros sobre lo que falta",
+  "pt": "Claros sobre o que falta",
+  "th": "บอกตรงๆ ว่ายังขาดอะไร"
+ },
+ "trust4": {
+  "en": "Listings haven't been confirmed by phone yet, and we say so. Call before you go.",
+  "zh-Hans": "服务点信息尚未经电话确认，我们会如实标明。前往前请先致电。",
+  "zh-Hant": "服務點資料尚未經電話確認，我們會如實標明。前往前請先致電。",
+  "es": "Los centros aún no se han confirmado por teléfono, y lo decimos. Llama antes de ir.",
+  "pt": "Os locais ainda não foram confirmados por telefone, e dizemo-lo. Ligue antes de ir.",
+  "th": "ข้อมูลสถานพยาบาลยังไม่ได้ยืนยันทางโทรศัพท์ และเราบอกไว้ชัดเจน โปรดโทรก่อนไป"
+ },
+ "trustMore": {
+  "en": "How listings are found and checked",
+  "zh-Hans": "信息如何收集和核实",
+  "zh-Hant": "資料如何收集和核實",
+  "es": "Cómo se encuentran y comprueban los centros",
+  "pt": "Como os locais são encontrados e verificados",
+  "th": "เราค้นหาและตรวจสอบข้อมูลอย่างไร"
+ },
+ "popularTitle": {
+  "en": "Popular cities",
+  "zh-Hans": "热门城市",
+  "zh-Hant": "熱門城市",
+  "es": "Ciudades populares",
+  "pt": "Cidades populares",
+  "th": "เมืองยอดนิยม"
+ },
+ "allCitiesLink": {
+  "en": "All {n} cities",
+  "zh-Hans": "全部 {n} 个城市",
+  "zh-Hant": "全部 {n} 個城市",
+  "es": "Las {n} ciudades",
+  "pt": "Todas as {n} cidades",
+  "th": "ทั้งหมด {n} เมือง"
+ },
+ "devTitle": {
+  "en": "Free data and API",
+  "zh-Hans": "免费数据和 API",
+  "zh-Hant": "免費資料和 API",
+  "es": "Datos y API gratuitos",
+  "pt": "Dados e API gratuitos",
+  "th": "ข้อมูลและ API ฟรี"
+ },
+ "devText": {
+  "en": "Use the medicine and clinic data in your own app or research. Every record cites its source.",
+  "zh-Hans": "可在你的应用或研究中使用药物和诊所数据，每条记录都注明来源。",
+  "zh-Hant": "可在你的應用程式或研究中使用藥物和診所資料，每筆紀錄都註明來源。",
+  "es": "Usa los datos de medicamentos y clínicas en tu app o investigación. Cada registro cita su fuente.",
+  "pt": "Use os dados de medicamentos e clínicas na sua app ou investigação. Cada registo cita a fonte.",
+  "th": "นำข้อมูลยาและคลินิกไปใช้ในแอปหรืองานวิจัยของคุณ ทุกรายการระบุแหล่งที่มา"
+ },
+ "devApi": {
+  "en": "API docs",
+  "zh-Hans": "API 文档",
+  "zh-Hant": "API 文件",
+  "es": "Documentación de la API",
+  "pt": "Documentação da API",
+  "th": "เอกสาร API"
+ },
+ "medPageTitle": {
+  "en": "Medicines",
+  "zh-Hans": "药物",
+  "zh-Hant": "藥物",
+  "es": "Medicamentos",
+  "pt": "Medicamentos",
+  "th": "ยา"
+ },
+ "provPageTitle": {
+  "en": "Clinics and hospitals",
+  "zh-Hans": "诊所和医院",
+  "zh-Hant": "診所和醫院",
+  "es": "Clínicas y hospitales",
+  "pt": "Clínicas e hospitais",
+  "th": "คลินิกและโรงพยาบาล"
+ },
+ "cityGuideLink": {
+  "en": "City guide: rules and tips for {city}",
+  "zh-Hans": "城市指南：{city}的规定和提示",
+  "zh-Hant": "城市指南：{city}的規定和提示",
+  "es": "Guía de la ciudad: normas y consejos para {city}",
+  "pt": "Guia da cidade: regras e dicas para {city}",
+  "th": "คู่มือเมือง: กฎและเคล็ดลับสำหรับ{city}"
+ },
+ "guideEyebrow": {
+  "en": "City guide",
+  "zh-Hans": "城市指南",
+  "zh-Hant": "城市指南",
+  "es": "Guía de la ciudad",
+  "pt": "Guia da cidade",
+  "th": "คู่มือเมือง"
+ },
+ "guideLede": {
+  "en": "What to know about your medicines and care in {city}, before you go and while you're there.",
+  "zh-Hans": "关于在{city}的药物和医疗服务，出发前和抵达后需要了解的事。",
+  "zh-Hant": "關於在{city}的藥物和醫療服務，出發前和抵達後需要了解的事。",
+  "es": "Lo que debes saber sobre tus medicamentos y tu atención médica en {city}, antes de ir y durante tu estancia.",
+  "pt": "O que precisa de saber sobre os seus medicamentos e cuidados em {city}, antes de ir e durante a estadia.",
+  "th": "สิ่งที่ควรรู้เกี่ยวกับยาและการรักษาใน{city} ทั้งก่อนเดินทางและระหว่างอยู่ที่นั่น"
+ },
+ "guideCondTitle": {
+  "en": "Your condition in {city}",
+  "zh-Hans": "你的病情在{city}",
+  "zh-Hant": "你的病況在{city}",
+  "es": "Tu condición en {city}",
+  "pt": "A sua condição em {city}",
+  "th": "โรคของคุณใน{city}"
+ },
+ "guideClinics": {
+  "en": "See {n} places",
+  "zh-Hans": "查看 {n} 个服务点",
+  "zh-Hant": "查看 {n} 個服務點",
+  "es": "Ver {n} centros",
+  "pt": "Ver {n} locais",
+  "th": "ดู {n} แห่ง"
+ },
+ "guideNoClinics": {
+  "en": "No places listed yet",
+  "zh-Hans": "暂无服务点",
+  "zh-Hant": "暫無服務點",
+  "es": "Aún no hay centros",
+  "pt": "Ainda não há locais",
+  "th": "ยังไม่มีรายการ"
+ },
+ "guideSafetyTitle": {
+  "en": "If something goes wrong",
+  "zh-Hans": "如果出现紧急情况",
+  "zh-Hant": "如果出現緊急情況",
+  "es": "Si algo sale mal",
+  "pt": "Se algo correr mal",
+  "th": "หากเกิดเหตุไม่คาดฝัน"
+ },
+ "guideChange": {
+  "en": "Change city",
+  "zh-Hans": "切换城市",
+  "zh-Hant": "切換城市",
+  "es": "Cambiar de ciudad",
+  "pt": "Mudar de cidade",
+  "th": "เปลี่ยนเมือง"
+ },
+ "helpTitle": {
+  "en": "Need help now?",
+  "zh-Hans": "需要紧急帮助？",
+  "zh-Hant": "需要緊急協助？",
+  "es": "¿Necesitas ayuda ahora?",
+  "pt": "Precisa de ajuda agora?",
+  "th": "ต้องการความช่วยเหลือตอนนี้?"
+ },
+ "helpLede": {
+  "en": "Choose where you are. If it's urgent, call the emergency number or go to the nearest hospital emergency department.",
+  "zh-Hans": "选择你所在的城市。情况紧急时，请拨打急救电话或前往最近的医院急诊部。",
+  "zh-Hant": "選擇你所在的城市。情況緊急時，請撥打緊急電話或前往最近的醫院急診部。",
+  "es": "Elige dónde estás. Si es urgente, llama al número de emergencias o ve a las urgencias del hospital más cercano.",
+  "pt": "Escolha onde está. Se for urgente, ligue para o número de emergência ou vá às urgências do hospital mais próximo.",
+  "th": "เลือกเมืองที่คุณอยู่ หากเร่งด่วน ให้โทรเบอร์ฉุกเฉินหรือไปห้องฉุกเฉินของโรงพยาบาลที่ใกล้ที่สุด"
+ },
+ "helpWhere": {
+  "en": "Where are you?",
+  "zh-Hans": "你在哪里？",
+  "zh-Hant": "你在哪裡？",
+  "es": "¿Dónde estás?",
+  "pt": "Onde está?",
+  "th": "คุณอยู่ที่ไหน?"
+ },
+ "helpEmergencyTitle": {
+  "en": "Emergency numbers",
+  "zh-Hans": "急救电话",
+  "zh-Hant": "緊急電話",
+  "es": "Números de emergencia",
+  "pt": "Números de emergência",
+  "th": "เบอร์ฉุกเฉิน"
+ },
+ "helpEmergencyNone": {
+  "en": "We don't have this country's emergency numbers yet. Ask your hotel or anyone nearby to call for help.",
+  "zh-Hans": "暂未收录该国家/地区的急救电话。请让酒店或身边的人帮你求助。",
+  "zh-Hant": "暫未收錄該國家／地區的緊急電話。請讓飯店或身邊的人幫你求助。",
+  "es": "Aún no tenemos los números de emergencia de este país. Pide al hotel o a alguien cercano que llame.",
+  "pt": "Ainda não temos os números de emergência deste país. Peça ao hotel ou a alguém por perto para ligar.",
+  "th": "เรายังไม่มีเบอร์ฉุกเฉินของประเทศนี้ ขอให้โรงแรมหรือคนใกล้ตัวช่วยโทรขอความช่วยเหลือ"
+ },
+ "helpPepBtn": {
+  "en": "Places that list PEP in {city} ({n})",
+  "zh-Hans": "{city}列有 PEP 的服务点（{n}）",
+  "zh-Hant": "{city}列有 PEP 的服務點（{n}）",
+  "es": "Centros con PEP en {city} ({n})",
+  "pt": "Locais com PEP em {city} ({n})",
+  "th": "สถานที่ที่ให้บริการ PEP ใน{city} ({n})"
+ },
+ "helpPepNone": {
+  "en": "No places in {city} list PEP yet. Go to a hospital emergency department.",
+  "zh-Hans": "{city}暂无列有 PEP 的服务点。请前往医院急诊部。",
+  "zh-Hant": "{city}暫無列有 PEP 的服務點。請前往醫院急診部。",
+  "es": "Ningún centro de {city} indica PEP todavía. Ve a las urgencias de un hospital.",
+  "pt": "Nenhum local em {city} indica PEP ainda. Vá às urgências de um hospital.",
+  "th": "ยังไม่มีสถานที่ใน{city}ที่ระบุว่าให้บริการ PEP ให้ไปห้องฉุกเฉินของโรงพยาบาล"
+ },
+ "helpCrisisTitle": {
+  "en": "Struggling, or need someone to talk to?",
+  "zh-Hans": "感到难以承受，或需要找人倾诉？",
+  "zh-Hant": "感到難以承受，或需要找人傾訴？",
+  "es": "¿Lo estás pasando mal o necesitas hablar con alguien?",
+  "pt": "Está a passar um mau momento ou precisa de falar com alguém?",
+  "th": "รู้สึกแย่ หรืออยากมีคนคุยด้วย?"
+ },
+ "helpCrisisNone": {
+  "en": "We don't have crisis lines for this country yet. In an emergency, call the emergency number.",
+  "zh-Hans": "暂未收录该国家/地区的心理危机热线。紧急情况请拨打急救电话。",
+  "zh-Hant": "暫未收錄該國家／地區的心理危機專線。緊急情況請撥打緊急電話。",
+  "es": "Aún no tenemos líneas de crisis para este país. En una emergencia, llama al número de emergencias.",
+  "pt": "Ainda não temos linhas de crise para este país. Numa emergência, ligue para o número de emergência.",
+  "th": "เรายังไม่มีสายด่วนช่วยเหลือยามวิกฤตของประเทศนี้ ในกรณีฉุกเฉินให้โทรเบอร์ฉุกเฉิน"
+ },
+ "helpLostTitle": {
+  "en": "Lost or run out of your medicine?",
+  "zh-Hans": "药物丢失或用完了？",
+  "zh-Hant": "藥物遺失或用完了？",
+  "es": "¿Has perdido tu medicamento o se te ha acabado?",
+  "pt": "Perdeu o medicamento ou ficou sem ele?",
+  "th": "ยาหายหรือยาหมด?"
+ },
+ "helpLost1": {
+  "en": "Look up its generic name. That's the name pharmacies and doctors abroad will recognise.",
+  "zh-Hans": "查一下它的通用名，国外的药房和医生认得的是这个名字。",
+  "zh-Hant": "查一下它的學名，國外的藥局和醫生認得的是這個名字。",
+  "es": "Busca su nombre genérico: es el que reconocerán las farmacias y los médicos en el extranjero.",
+  "pt": "Procure o nome genérico: é o nome que farmácias e médicos no estrangeiro vão reconhecer.",
+  "th": "ค้นหาชื่อสามัญของยา เพราะร้านขายยาและแพทย์ในต่างประเทศจะรู้จักชื่อนี้"
+ },
+ "helpLost2": {
+  "en": "See a doctor for a new prescription. Most prescription medicines can't be bought without one.",
+  "zh-Hans": "看医生开新处方。大多数处方药没有处方是买不到的。",
+  "zh-Hant": "看醫生開新處方。大多數處方藥沒有處方是買不到的。",
+  "es": "Ve a un médico para una receta nueva. La mayoría de los medicamentos con receta no se pueden comprar sin ella.",
+  "pt": "Consulte um médico para uma nova receita. A maioria dos medicamentos sujeitos a receita não se compra sem ela.",
+  "th": "พบแพทย์เพื่อขอใบสั่งยาใหม่ ยาที่ต้องสั่งโดยแพทย์ส่วนใหญ่ซื้อไม่ได้หากไม่มีใบสั่ง"
+ },
+ "helpLost3": {
+  "en": "For everyday medicines, see what you can usually buy without a prescription.",
+  "zh-Hans": "如果是日常用药，看看哪些通常无需处方就能买到。",
+  "zh-Hant": "如果是日常用藥，看看哪些通常無需處方就能買到。",
+  "es": "Para medicamentos de uso diario, mira cuáles sueles poder comprar sin receta.",
+  "pt": "Para medicamentos do dia a dia, veja quais costuma poder comprar sem receita.",
+  "th": "สำหรับยาใช้ประจำวัน ดูว่ายาอะไรมักซื้อได้โดยไม่ต้องมีใบสั่งแพทย์"
+ },
+ "footColSite": {
+  "en": "About the site",
+  "zh-Hans": "关于本站",
+  "zh-Hant": "關於本站",
+  "es": "Sobre el sitio",
+  "pt": "Sobre o site",
+  "th": "เกี่ยวกับเว็บไซต์"
+ },
+ "footColData": {
+  "en": "Data",
+  "zh-Hans": "数据",
+  "zh-Hant": "資料",
+  "es": "Datos",
+  "pt": "Dados",
+  "th": "ข้อมูล"
+ },
+ "footColHelp": {
+  "en": "Get around",
+  "zh-Hans": "快速入口",
+  "zh-Hant": "快速入口",
+  "es": "Accesos",
+  "pt": "Acessos",
+  "th": "ทางลัด"
  }
 }

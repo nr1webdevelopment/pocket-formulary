@@ -18,8 +18,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, "scripts")
 
 LANGS = [["en", "English"], ["zh-Hans", "简体中文"], ["zh-Hant", "繁體中文"], ["es", "Español"], ["pt", "Português"], ["th", "ไทย"]]
-LABEL_KEYS = ["navMedicines", "navProviders", "navOtc", "navLearn", "language", "textSize", "tsDefault", "tsLarge", "tsLarger"]
+LABEL_KEYS = ["navHome", "navMedicines", "navProviders", "navOtc", "navLearn", "navHelp", "language", "textSize", "tsDefault", "tsLarge", "tsLarger"]
 PLACEHOLDER = "<!--__SITE_HEADER__-->"
+HEADER_ICONS = ["stethoscope", "pill", "store", "book-open", "life-buoy"]  # from scripts/icons.json (Lucide, ISC licence)
 
 
 def _read(*p):
@@ -44,7 +45,9 @@ def config():
         "medicines": len(json.load(open(os.path.join(ROOT, "data", "drugs.json"), encoding="utf-8"))),
         "providers": len(json.load(open(os.path.join(ROOT, "dist", "v1", "providers.json"), encoding="utf-8"))["data"]),
     }
-    return {"logo": logo_svg(), "counts": counts, "langs": LANGS, "labels": {k: ui[k] for k in LABEL_KEYS}}
+    icons = json.load(open(os.path.join(HERE, "icons.json"), encoding="utf-8"))
+    return {"logo": logo_svg(), "counts": counts, "langs": LANGS, "labels": {k: ui[k] for k in LABEL_KEYS},
+            "icons": {k: icons[k] for k in HEADER_ICONS}}
 
 
 def css():

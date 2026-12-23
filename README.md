@@ -173,7 +173,7 @@ i18n/
 schema/                   JSON Schemas for medicine, provider and city records (v2/: ingredient, product, condition)
 dist/v1/                  PUBLISHED DATA: generated, don't edit by hand
 assets/                   logo (SVG)
-images/                   header slideshow photos + slides.json
+images/                   world-dots.json: the home page coverage map (land dots + city coordinates)
 scripts/
   build_dist.py           data/ -> dist/v1/ (JSON, CSV, manifest), then runs build_api.py
   build_api.py            dist/v1/medicines.json -> api/v1/ (static API) + api/index.html (docs)
@@ -219,7 +219,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to verify a provider and how to a
 
 **One header on every page:** the black top bar (logo, Medicines, Providers, OTC finder, text size, language) is defined once in `scripts/site_header.css` + `scripts/site_header.js`; `scripts/site_header.py` inlines it into the home page, `otc-finder.html`, `api/index.html` and `404.html` at build time. To add or rename a menu item, edit `NAV` in `site_header.js` (label in `i18n/ui.json`) and rebuild. Text size and language choices carry across pages; on the API docs and 404 page (English only) the language choice relabels the bar.
 
-**Logo and header slideshow:** the logo is in `assets/`: `logo.svg` (full lockup with tagline), `logo-mark.svg` (compass mark with N/E/S/W), `logo-icon.svg` (mark without letters, used as the favicon) and `logo-bar.svg` (icon + wordmark, used in the top bar). All are vector, with text converted to outlines, redrawn from `logo_nomadceuticals.jpg`. The header photos are in `images/`. `images/slides.json` sets their order, focal point, photographer credit (shown in the footer), and which text goes with each photo: `text` picks the `hero_<text>_title`, `_text` and `_cta` strings in `i18n/ui.json`, and `link` is where the button goes (`#providers`, `#medicines` or `repo`). Add or swap photos, update `slides.json`, then run `python3 scripts/build_site.py`. The build resizes each photo to a small WebP and embeds it in `index.html`, so the page stays a single file. The slideshow crossfades every 6 seconds, has indicator and pause buttons, and doesn't auto-play for people who have "reduce motion" turned on. Current photos are from Pexels (free to use, credit given).
+**Logo, icons and the home page map:** the logo is in `assets/`: `logo.svg` (full lockup with tagline), `logo-mark.svg` (compass mark with N/E/S/W), `logo-icon.svg` (mark without letters, used as the favicon) and `logo-bar.svg` (icon + wordmark, used in the top bar). All are vector, with text converted to outlines. Interface icons come from [Lucide](https://lucide.dev) (ISC licence): the ones the site uses are copied into `scripts/icons.json`; to add one, copy its inner SVG markup from the `lucide-static` package into that file under its Lucide name and use `ic("name")` in `scripts/template.html`. The home page map (`images/world-dots.json`) is a dot grid of the world's land (Natural Earth, public domain) plus a `cities` list of `[lat, lng]` for the pins: **when you add a city, add its coordinates there** (the build prints a note for any city without them, and that city just has no pin).
 
 Generic medicine names, brand names and providers' official names are left untranslated. All other translations were machine-produced and still need review by native speakers. Corrections to `i18n/` are welcome.
 
