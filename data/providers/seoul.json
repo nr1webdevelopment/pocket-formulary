@@ -1,0 +1,675 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "sel",
+  "providers": [
+    {
+      "id": "kr-sel-khap-itaewon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "KHAP HIV Prevention Support Center for Foreigners – Itaewon"
+      },
+      "organization": "Korea Association for AIDS Prevention (KHAP)",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": "Itaewon",
+        "district": "Yongsan-gu",
+        "address": {
+          "en": "3F, 33 Usadan-ro, Yongsan-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-749-1108",
+          "+82 2-927-4322",
+          "+82 10-2654-4322"
+        ],
+        "line": null,
+        "website": "https://www.khap.org/",
+        "email": "khap@kaids.or.kr",
+        "booking": null
+      },
+      "hours": "Testing days are posted monthly on khap.org (KDCA lists weekend rapid testing)",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Free and anonymous rapid HIV and STI screening for foreigners living in Korea, plus counselling. KHAP's site also explains PrEP and the government PrEP support scheme."
+      },
+      "populationFocus": [
+        "migrants"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.khap.org/",
+          "title": "KHAP",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.khap.org/sub/sub01_05.php",
+          "title": "Location",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-khap-gireum",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "KHAP HIV Prevention Support Center for Foreigners – Gireum"
+      },
+      "organization": "Korea Association for AIDS Prevention (KHAP)",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": "Gireum",
+        "district": "Seongbuk-gu",
+        "address": {
+          "en": "1F, 209 Dongsomun-ro, Seongbuk-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-927-4322",
+          "+82 2-927-4323"
+        ],
+        "line": null,
+        "website": "https://www.khap.org/",
+        "email": "khap@kaids.or.kr",
+        "booking": null
+      },
+      "hours": "Testing days are posted monthly on khap.org",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Free and anonymous rapid HIV and STI screening for foreigners living in Korea, plus counselling."
+      },
+      "populationFocus": [
+        "migrants"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.khap.org/",
+          "title": "KHAP",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.khap.org/sub/sub01_05.php",
+          "title": "Location",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-ishap-jongno",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "iSHAP Jongno Center (Gay AIDS Prevention Center)"
+      },
+      "organization": "Korea Federation for HIV/AIDS Prevention (iSHAP)",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": "Jongno-gu",
+        "address": {
+          "en": "5F, 17 Insadong-gil, Jongno-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-792-0083"
+        ],
+        "line": null,
+        "website": "https://www.ishap.org/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "basis": "site",
+        "note": "Community HIV prevention centre for gay and bisexual men and trans women: testing and counselling. iSHAP keeps a list of infectious-diseases clinics that prescribe PrEP."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ishap.org/content/infor_04",
+          "title": "감염내과 의료기관 현황",
+          "publisher": "iSHAP (Korea Federation for HIV/AIDS Prevention)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-ishap-itaewon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "iSHAP Itaewon Center (Gay AIDS Prevention Center)"
+      },
+      "organization": "Korea Federation for HIV/AIDS Prevention (iSHAP)",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": "Itaewon",
+        "district": "Yongsan-gu",
+        "address": {
+          "en": "3F, 33 Usadan-ro, Yongsan-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-749-1107"
+        ],
+        "line": null,
+        "website": "https://www.ishap.org/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "basis": "site",
+        "note": "Community HIV prevention centre for gay and bisexual men and trans women: testing and counselling. Same building as KHAP's Itaewon centre."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ishap.org/content/infor_04",
+          "title": "감염내과 의료기관 현황",
+          "publisher": "iSHAP (Korea Federation for HIV/AIDS Prevention)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-district-health-centres",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Seoul district public health centres (bogeonso)"
+      },
+      "organization": "Seoul Metropolitan Government",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Each of Seoul's 25 districts has a public health centre.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": false,
+        "pep": false,
+        "art": false,
+        "basis": "network",
+        "note": "Free, anonymous rapid HIV tests for anyone at all 25 district public health centres, with results in about 30 minutes; positive results are confirmed by the city's public health research institute. Staff mostly speak Korean."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/southkorea/health/20240501/seoul-city-provides-free-anonymous-hiv-testing-at-community-health-centers",
+          "title": "Seoul city provides free anonymous HIV testing at community health centers",
+          "publisher": "The Korea Times",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-red-ribbon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Korea Catholic Red Ribbon"
+      },
+      "organization": "Korea Catholic Red Ribbon",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-753-2037",
+          "+82 2-753-2038"
+        ],
+        "line": null,
+        "website": "http://www.redribbon.kr/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "basis": "site",
+        "note": "Government-listed support programme for vulnerable people living with HIV, including foreigners, homeless people and pregnant women; support includes help with medical costs. Not a clinic."
+      },
+      "populationFocus": [
+        "migrants"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://kdca.go.kr/eng/4466/subview.do",
+          "title": "Welfare support",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-snuh-ihc",
+      "conditions": [
+        "hiv",
+        "adhd",
+        "diabetes"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Seoul National University Hospital – International Healthcare Center"
+      },
+      "organization": "Seoul National University Hospital",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": "Jongno-gu",
+        "address": {
+          "en": "101 Daehak-ro, Jongno-gu, Seoul"
+        },
+        "postcode": "03080",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-2072-0505"
+        ],
+        "line": null,
+        "website": "https://snuh.org/global/en/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "International Healthcare Center Mon–Fri 09:00–17:30 (not holidays)",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "International clinic for foreign patients without Korean health insurance, with English, Chinese, Mongolian, Russian and Arabic support. The hospital has infectious diseases, endocrinology and metabolism, and psychiatry departments, and its Children's Hospital has child and adolescent psychiatry and paediatric endocrinology. The pages don't name HIV, ADHD or diabetes services specifically."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "zh",
+          "mn",
+          "ru",
+          "ar"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://snuh.org/global/en/patients/EN02002001.do",
+          "title": "International Healthcare Center",
+          "publisher": "Seoul National University Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-samsung-medical-center",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Samsung Medical Center – International Health Services"
+      },
+      "organization": "Samsung Medical Center",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": "Gangnam-gu",
+        "address": {
+          "en": "81 Irwon-ro, Gangnam-gu, Seoul"
+        },
+        "postcode": "06351",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-3410-0200"
+        ],
+        "line": null,
+        "website": "https://www.samsunghospital.com/gb/language/english/main/index.do",
+        "email": "ihs.smc@samsung.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Large hospital with an international patient centre. Departments include endocrinology and metabolism, paediatric endocrinology, psychiatry and infectious diseases. Diabetes and ADHD services aren't described specifically."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "zh",
+          "ru"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.samsunghospital.com/en/departments.do",
+          "title": "Departments",
+          "publisher": "Samsung Medical Center",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    }
+  ]
+}

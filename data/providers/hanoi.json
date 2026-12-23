@@ -1,0 +1,551 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "han",
+  "providers": [
+    {
+      "id": "vn-han-hmuh-shp-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Sexual Health Promotion Clinic, Hanoi Medical University Hospital"
+      },
+      "organization": "Hanoi Medical University Hospital",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": "Dong Da",
+        "address": {
+          "en": "1 Ton That Tung Street, Dong Da District, Hanoi"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+84 24 3574 7788"
+        ],
+        "line": null,
+        "website": null,
+        "email": "benhviendaihocyhanoi@hmuh.vn",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "MSM-friendly one-stop clinic in the hospital's Department of Tropical Medicine, running since 2019: PrEP (daily or event-driven), PEP, HIV and STI testing, and support for chemsex and mental health; people diagnosed with HIV are referred to ARV treatment at the hospital. By October 2023 it had started about 4,800 people on PrEP. The hospital has few English-speaking staff."
+      },
+      "populationFocus": [
+        "msm",
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://anrs.fr/wp-content/uploads/2023/11/3.5.anrs-sd-2023-shp-clinic-en.pdf",
+          "title": "The Sexual Health Promotion Clinic at HMU Hospital (2023)",
+          "publisher": "ANRS | MIE",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+          "title": "List of medical facilities in Vietnam (updated 24 June 2022)",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Hospital phone and email from the UK list (2022).",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-glink-hanoi",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Glink Hanoi"
+      },
+      "organization": "Glink",
+      "type": "key_population_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "basis": "site",
+        "note": "Clinic led and owned by MSM; Glink was the first private clinic in Vietnam allowed to give PrEP and PEP, and its Hanoi branch has given PrEP since 2020. HIV testing is fee-based."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.differentiatedservicedelivery.org/wp-content/uploads/Differentiated-PrEP-in-Practice-G-link-Vietnam_-FINAL-Jan-27-2.pdf",
+          "title": "Differentiated PrEP in practice: Glink Vietnam",
+          "publisher": "IAS – Differentiated Service Delivery",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No current Hanoi address found (glink.vn was unreachable); find the branch through Glink's website or social media.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-nhtd",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "han",
+      "name": {
+        "en": "National Hospital for Tropical Diseases"
+      },
+      "organization": "Ministry of Health of Vietnam",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "National infectious diseases hospital, listed among the public and private facilities that provide PrEP in Vietnam."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hellobacsi.com/suc-khoe-tinh-duc/hiv-aids/prep-la-gi/",
+          "title": "PrEP là gì?",
+          "publisher": "Hello Bacsi",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not in the source; the hospital has two Hanoi campuses.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-bach-mai-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Department of Endocrinology and Diabetes, Bach Mai Hospital"
+      },
+      "organization": "Bach Mai Hospital (Ministry of Health)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": "Dong Da",
+        "address": {
+          "en": "78 Giai Phong Street, Dong Da District, Hanoi"
+        },
+        "postcode": null,
+        "locationNote": "6th floor, Building P.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1900 888 866",
+          "+84 24 3869 3731"
+        ],
+        "line": null,
+        "website": "https://bachmai.gov.vn/en/department/khoa-noi-tiet-dai-thao-duong/c070ef4b-cc24-5425-fced-85425b2be8d9",
+        "email": "icd.bachmaihospital@gmail.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "National hospital's endocrinology and diabetes department, recognised as a centre of excellence for diabetes treatment. Some English-speaking staff."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://bachmai.gov.vn/en/department/khoa-noi-tiet-dai-thao-duong/c070ef4b-cc24-5425-fced-85425b2be8d9",
+          "title": "Department of Endocrinology and Diabetes",
+          "publisher": "Bach Mai Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+          "title": "List of medical facilities in Vietnam (updated 24 June 2022)",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-national-hospital-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "han",
+      "name": {
+        "en": "National Hospital of Endocrinology"
+      },
+      "organization": "Ministry of Health of Vietnam",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://benhviennoitiet.vn/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Vietnam's national hospital for endocrine and metabolic diseases, including diabetes. It opened a further treatment facility in Tu Hiep commune, Hanoi."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://en.vietnamplus.vn/new-national-endocrinology-hospital-facility-inaugurated-post78171.vnp",
+          "title": "New national endocrinology hospital facility inaugurated",
+          "publisher": "VietnamPlus",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The sources don't give the address of the main campus; check the hospital website.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-national-childrens-hospital",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Vietnam National Children's Hospital – Psychiatry"
+      },
+      "organization": "Ministry of Health of Vietnam",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "The national children's hospital's psychiatry (psychology) department diagnoses ADHD in children using DSM-5 criteria, with paediatric psychiatrists; its doctors advise bringing children with symptoms there early."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://vietnamnews.vn/society/1189405/experts-advise-more-attention-to-adhd-in-children.html",
+          "title": "Experts advise more attention to ADHD in children",
+          "publisher": "Viet Nam News",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not in the source.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-hanoi-french-hospital",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Hanoi French Hospital"
+      },
+      "organization": "Hanoi French Hospital",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": "Dong Da",
+        "address": {
+          "en": "1 Phuong Mai Street, Dong Da District, Hanoi"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+84 24 3577 1100"
+        ],
+        "line": null,
+        "website": "https://hfh.com.vn/",
+        "email": "contact@hfh.com.vn",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private international hospital with English-speaking staff. Its site lists an endocrinology section (a doctor with a special interest in diabetes) and a psychiatrist whose work includes child psychiatry and ADHD."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "fr"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+          "title": "List of medical facilities in Vietnam (updated 24 June 2022)",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://hfh.com.vn/en/node/182",
+          "title": "Medical specialties",
+          "publisher": "Hanoi French Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The hospital's specialty pages have moved since they were indexed; confirm services by phone.",
+      "updated": "2026-12-23"
+    }
+  ]
+}

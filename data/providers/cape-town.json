@@ -1,0 +1,512 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "cpt",
+  "providers": [
+    {
+      "id": "za-cpt-ivan-toms-centre",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Ivan Toms Centre for Men's Health (Health4Men)"
+      },
+      "organization": "Anova Health Institute",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Woodstock",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Entrance on a side road next to Woodstock Hospital.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "The first Health4Men clinic (2009): HIV testing and treatment, PrEP, PEP (if you test HIV-negative and start within 72 hours) and STI screening and treatment, for men who have sex with men. Bookings were reported through the Call4care WhatsApp line 060 633 2512."
+      },
+      "populationFocus": [
+        "msm"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://anovahealth.co.za/ivan-toms/",
+          "title": "Ivan Toms Centre for Men's Health",
+          "publisher": "Anova Health Institute",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://groundup.news/article/how-groundbreaking-clinic-helping-men-deal-hiv_2381/",
+          "title": "How a groundbreaking clinic is helping men deal with HIV",
+          "publisher": "GroundUp",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Its old website domain now redirects elsewhere; confirm hours and booking with Anova.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-spencer-road-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Spencer Road Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Salt River",
+        "address": {
+          "en": "13 Spencer Road, Salt River"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 444 6215",
+          "+27 21 444 6216"
+        ],
+        "line": null,
+        "website": null,
+        "email": "anelma.burgess@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-chapel-street-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Chapel Street Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Woodstock",
+        "address": {
+          "en": "Chapel Street, Woodstock"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 814 1540",
+          "+27 21 814 1550"
+        ],
+        "line": null,
+        "website": null,
+        "email": "babalwa.zigebe@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-maitland-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Maitland Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Maitland",
+        "address": {
+          "en": "Norfolk Road, Maitland"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 400 4333",
+          "+27 21 400 4341"
+        ],
+        "line": null,
+        "website": null,
+        "email": "nomfundiso.mavume@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-hout-bay-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Hout Bay Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Hout Bay",
+        "address": {
+          "en": "Main Road, Hout Bay"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 81 814 1856",
+          "+27 81 814 1860"
+        ],
+        "line": null,
+        "website": null,
+        "email": "landisiwe.mzukwa@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-red-cross-childrens-hospital",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Red Cross War Memorial Children's Hospital"
+      },
+      "organization": "Western Cape Government Health",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Rondebosch",
+        "address": {
+          "en": "Klipfontein Road, Rondebosch, Cape Town 7700"
+        },
+        "postcode": "7700",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 658 5111",
+          "+27 21 658 5035"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Open 24 hours",
+      "services": {
+        "diabetesCare": false,
+        "diabetesCareChildren": true,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Public children's hospital. Its diabetes clinic gives children and families education, support and regular follow-up (clinic line 021 658 5035, from a 2020 notice); Groote Schuur's paediatric services moved here. The University of Cape Town's child and adolescent psychiatry division sees under-18s here as outpatients; ADHD isn't named specifically."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://health.uct.ac.za/node/35645",
+          "title": "About the Hospital",
+          "publisher": "University of Cape Town, Faculty of Health Sciences",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://westerncape.gov.za/gc-news/70/54401",
+          "title": "Groote Schuur paediatric services moving to Red Cross War Memorial Children's Hospital",
+          "publisher": "Western Cape Government",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://health.uct.ac.za/home/psychiatry-and-mental-health",
+          "title": "Department of Psychiatry and Mental Health",
+          "publisher": "University of Cape Town",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    }
+  ]
+}

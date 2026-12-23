@@ -1,0 +1,1665 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "sao",
+  "providers": [
+    {
+      "id": "br-sao-estacao-prevencao-jorge-beloqui",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Estação Prevenção Jorge Beloqui (República metro station)",
+        "pt": "Estação Prevenção Jorge Beloqui"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "República",
+        "address": {
+          "pt": "Dentro da Estação República do Metrô (Linha 3-Vermelha), Centro",
+          "en": "Inside República metro station (Line 3-Red), Centro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": "República (Metrô Line 3-Red, Line 4-Yellow)",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Tue–Sat 17:00–23:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": false,
+        "basis": "site",
+        "note": "City prevention point inside the metro station, focused on PrEP and PEP. Open in the evening, when the CTAs and SAEs are closed. PEP has to start within 72 hours, preferably within 2 hours."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sprep-online",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SPrEP – online PrEP and PEP (e-saúdeSP app)",
+        "pt": "SPrEP – PrEP e PEP online (app e-saúdeSP)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Online consultations in the e-saúdeSP app. PrEP can also be collected from dispensing machines at Vila Sônia and Luz (Line 4), Santana (Line 1), Consolação and Brigadeiro (Line 2) and Brás (Line 3) stations.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Every day, including weekends and holidays, 18:00–22:00",
+      "services": {
+        "hivTesting": false,
+        "prep": true,
+        "pep": true,
+        "art": false,
+        "basis": "site",
+        "note": "City telehealth channel for starting PrEP and PEP, inside the e-saúdeSP app."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cta-henfil",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CTA Henfil (Henrique de Souza Filho)",
+        "pt": "CTA Henfil (Henrique de Souza Filho)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "Sé",
+        "address": {
+          "pt": "R. do Tesouro, 39 - Centro",
+          "en": "R. do Tesouro, 39 - Centro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5128-6186"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "City testing and counselling centre (CTA): HIV and STI testing, condoms and lubricant, PEP and PrEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-8964."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-campos-eliseos",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Campos Elíseos",
+        "pt": "SAE Campos Elíseos"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "Santa Cecília",
+        "address": {
+          "pt": "Al. Cleveland, 374 - Santa Cecília",
+          "en": "Al. Cleveland, 374 - Santa Cecília"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-7551",
+          "+55 11 5237-7552"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-5452."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-santana",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Santana (Marcos Lottenberg)",
+        "pt": "SAE Santana (Marcos Lottenberg)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Norte",
+        "district": "Mandaqui",
+        "address": {
+          "pt": "R. Dr. Luís Lustosa da Silva, 339 - Mandaqui",
+          "en": "R. Dr. Luís Lustosa da Silva, 339 - Mandaqui"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-7566",
+          "+55 11 5237-7565"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–20:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 95898-9122."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-santo-amaro",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Santo Amaro (Dra. Denize Dornelas de Oliveira)",
+        "pt": "SAE Santo Amaro (Dra. Denize Dornelas de Oliveira)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sul",
+        "district": "Santo Amaro",
+        "address": {
+          "pt": "R. Padre José de Anchieta, 640 - Santo Amaro",
+          "en": "R. Padre José de Anchieta, 640 - Santo Amaro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5283-8330"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-1580."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cta-santo-amaro",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CTA Santo Amaro (Paula Legno)",
+        "pt": "CTA Santo Amaro (Paula Legno)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sul",
+        "district": "Santo Amaro",
+        "address": {
+          "pt": "R. Mário Lopes Leão, 240 - Santo Amaro",
+          "en": "R. Mário Lopes Leão, 240 - Santo Amaro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5686-1475",
+          "+55 11 5686-9960"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "City testing and counselling centre (CTA): HIV and STI testing, condoms and lubricant, PEP and PrEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-5151."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-jabaquara",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Jabaquara (antigo SAE Ceci)",
+        "pt": "SAE Jabaquara (antigo SAE Ceci)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sul",
+        "district": "Jabaquara",
+        "address": {
+          "pt": "Rua dos Comerciários, 236 - Jabaquara",
+          "en": "Rua dos Comerciários, 236 - Jabaquara"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8845"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 95254-2431."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-ipiranga",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Ipiranga (José Francisco de Araújo)",
+        "pt": "SAE Ipiranga (José Francisco de Araújo)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sudeste",
+        "district": "Ipiranga",
+        "address": {
+          "pt": "R. Gonçalves Ledo, 606 - Ipiranga",
+          "en": "R. Gonçalves Ledo, 606 - Ipiranga"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8861",
+          "+55 11 5237-8860"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-5614."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cta-mooca",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CTA Mooca",
+        "pt": "CTA Mooca"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Leste",
+        "district": "Mooca",
+        "address": {
+          "pt": "R. Taquari, 549, salas 9 e 10 - Mooca",
+          "en": "R. Taquari, 549, salas 9 e 10 - Mooca"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8606"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "City testing and counselling centre (CTA): HIV and STI testing, condoms and lubricant, PEP and PrEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-8200."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-penha",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Penha",
+        "pt": "SAE Penha"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Leste",
+        "district": "Penha",
+        "address": {
+          "pt": "Pça. Nossa Senhora da Penha, 55 - Penha",
+          "en": "Pça. Nossa Senhora da Penha, 55 - Penha"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8881",
+          "+55 11 5237-8880"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-butanta",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Butantã",
+        "pt": "SAE Butantã"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Oeste",
+        "district": "Butantã",
+        "address": {
+          "pt": "Rua Dr. Bernardo Guertzenstein, 45 - Jardim Sarah",
+          "en": "Rua Dr. Bernardo Guertzenstein, 45 - Jardim Sarah"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5239-0228",
+          "+55 11 5239-0234"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-4984."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-lapa",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Lapa (Paulo César Bonfim)",
+        "pt": "SAE Lapa (Paulo César Bonfim)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Oeste",
+        "district": "Lapa",
+        "address": {
+          "pt": "Rua Tomé de Souza, 30 - Lapa",
+          "en": "Rua Tomé de Souza, 30 - Lapa"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3832-8618"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 95898-5432."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-crt-dst-aids",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CRT-DST/Aids-SP (State STD/AIDS Reference and Training Centre)",
+        "pt": "Centro de Referência e Treinamento DST/Aids-SP"
+      },
+      "organization": "Secretaria de Estado da Saúde de São Paulo",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Vila Mariana",
+        "address": {
+          "pt": "Rua Santa Cruz, 81 - Vila Mariana",
+          "en": "Rua Santa Cruz, 81 - Vila Mariana"
+        },
+        "postcode": "04121-000",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5087-9837",
+          "+55 11 5084-6143"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "The São Paulo state's HIV reference centre. Its AMTIGOS trans health clinic is at the same address. The sources found give the address and phones but don't list its patient services or PEP hours; call first."
+      },
+      "populationFocus": [
+        "general",
+        "transgender"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.saude.sp.gov.br/resources/crt/assistencia/servicos-de-saude-integral-para-populacao-trans-no-estado-de-sao-paulo/enderecoservicoatualizadottsp.pdf",
+          "title": "Serviços de saúde integral para a população trans no Estado de São Paulo",
+          "publisher": "Secretaria de Estado da Saúde de São Paulo (CRT-DST/Aids)",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from state documents of uncertain date.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-emilio-ribas",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Emílio Ribas Institute of Infectious Diseases",
+        "pt": "Instituto de Infectologia Emílio Ribas"
+      },
+      "organization": "Secretaria de Estado da Saúde de São Paulo",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Cerqueira César",
+        "address": {
+          "pt": "Av. Dr. Arnaldo, 165 - Pacaembu",
+          "en": "Av. Dr. Arnaldo, 165 - Pacaembu"
+        },
+        "postcode": "01246-900",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3896-1200"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "The state's infectious diseases hospital. The sources found confirm the address but not which HIV services it offers to walk-in patients; call before going."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/unidades-de-referencia/cries_imuno.pdf",
+          "title": "Unidades de referência (CRIE)",
+          "publisher": "Centro de Vigilância Epidemiológica, SES-SP",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.saude.sp.gov.br/resources/ses/perfil/cidadao/homepage-new/outros-destaques/26-01-22-edital_001-instituto_de_infectologia_emilio_ribas-retificacao.pdf",
+          "title": "Edital 001 – Instituto de Infectologia Emílio Ribas",
+          "publisher": "Secretaria de Estado da Saúde de São Paulo",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone from an undated state reference list; confirm before calling.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cr-trans-janaina-lima",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Janaína Lima Reference Centre for Trans and Travesti Health",
+        "pt": "Centro de Referência de Atenção à Saúde das Pessoas Transexuais e Travestis Janaína Lima"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo",
+      "type": "key_population_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "Bom Retiro",
+        "address": {
+          "pt": "R. Jaraguá, 866 - Bom Retiro",
+          "en": "R. Jaraguá, 866 - Bom Retiro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "genderAffirmingHormones": true,
+        "basis": "site",
+        "note": "Listed by the city among the hormone-therapy services that also give PrEP."
+      },
+      "populationFocus": [
+        "transgender"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-ipq-hc-fmusp-prodath",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Adult ADHD Clinic (PRODATH), Institute of Psychiatry, Hospital das Clínicas FMUSP",
+        "pt": "Ambulatório Déficit de Atenção e Hiperatividade no Adulto (PRODATH), IPq HC-FMUSP"
+      },
+      "organization": "Hospital das Clínicas da Faculdade de Medicina da USP",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Cerqueira César",
+        "address": {
+          "pt": "Rua Dr. Ovídio Pires de Campos, 785",
+          "en": "Rua Dr. Ovídio Pires de Campos, 785"
+        },
+        "postcode": "05403-903",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://ipqhc.org.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": true,
+        "basis": "site",
+        "note": "Specialist outpatient clinic for adults with ADHD (psychiatrists, psychologists, speech therapists), with medication and psychoeducation. A tertiary SUS hospital: first visits come only through the state's SIRESP referral system, and the institute says basic mental health care is at a local UBS or CAPS."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://ipqhc.org.br/saude/ambulatorios-e-servicos/ambulatorios/",
+          "title": "Ambulatórios",
+          "publisher": "Instituto de Psiquiatria do HC-FMUSP",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://ipqhc.org.br/saude/como-ser-atendido-no-ipq/",
+          "title": "Como ser atendido no IPq",
+          "publisher": "Instituto de Psiquiatria do HC-FMUSP",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sirio-libanes",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Hospital Sírio-Libanês (Bela Vista)",
+        "pt": "Hospital Sírio-Libanês"
+      },
+      "organization": "Hospital Sírio-Libanês",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Bela Vista",
+        "address": {
+          "pt": "Rua Dona Adma Jafet, 115 - Bela Vista",
+          "en": "Rua Dona Adma Jafet, 115 - Bela Vista"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3394-0200",
+          "+55 11 3394-5007"
+        ],
+        "line": null,
+        "website": "https://siriolibanes.org.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Psychiatry and diabetes clinics Mon–Fri 08:00–20:00, Sat 08:00–12:00",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "cgm": true,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "Private hospital. Its psychiatry centre has units for attention and impulsivity disorders and for child and adolescent psychiatry. Its Diabetes Centre treats type 1 and type 2, has a paediatric programme, a Diabetes Technology Centre for insulin pumps and glucose sensors, diabetic foot specialists and education groups. The diabetes page gives the address as Rua Dona Adma Jafet, 91."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://siriolibanes.org.br/especialidades-medicas/sao-paulo/psiquiatria",
+          "title": "Psiquiatria – São Paulo",
+          "publisher": "Hospital Sírio-Libanês",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://siriolibanes.org.br/especialidades-medicas/sao-paulo/diabetes",
+          "title": "Diabetes – São Paulo",
+          "publisher": "Hospital Sírio-Libanês",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-adj-diabetes-brasil",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "ADJ Diabetes Brasil",
+        "pt": "ADJ Diabetes Brasil (Associação de Diabetes Juvenil)"
+      },
+      "organization": "ADJ Diabetes Brasil",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Água Branca",
+        "address": {
+          "pt": "Rua Padre Antônio Tomás, 213 - Água Branca",
+          "en": "Rua Padre Antônio Tomás, 213 - Água Branca"
+        },
+        "postcode": "05003-010",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3675-3266",
+          "+55 11 97148-0465"
+        ],
+        "line": null,
+        "website": "https://adj.org.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "Patient association, not a clinic: free appointments with a nurse, nutritionist, podiatrist, psychologist and pharmacist, glucose tests, group education and a diabetes-in-schools programme. It doesn't prescribe."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://adj.org.br/",
+          "title": "ADJ Diabetes Brasil",
+          "publisher": "ADJ Diabetes Brasil",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-unifesp-centro-diabetes",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Diabetes and Endocrinology Centre, UNIFESP (Escola Paulista de Medicina)",
+        "pt": "Centro de Diabetes e Endocrinologia da UNIFESP"
+      },
+      "organization": "Universidade Federal de São Paulo (UNIFESP)",
+      "type": "public_clinic",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Vila Clementino",
+        "address": {
+          "pt": "Rua Estado de Israel, 639 - Vila Clementino",
+          "en": "Rua Estado de Israel, 639 - Vila Clementino"
+        },
+        "postcode": "04022-001",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "UNIFESP's endocrinology department runs its diabetes centre at this address. The sources found are university documents and don't describe how patients are referred or seen; ask by phone."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://ppg.unifesp.br/endocrino/images/Documentos/Edital_1Sem2023.pdf",
+          "title": "Edital – Programa de Pós-Graduação em Endocrinologia e Metabologia (2023)",
+          "publisher": "UNIFESP",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    }
+  ]
+}

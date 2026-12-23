@@ -1,0 +1,561 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "rio",
+  "providers": [
+    {
+      "id": "br-rio-cms-rocha-maia",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "CMS Rocha Maia (Botafogo)",
+        "pt": "Centro Municipal de Saúde Rocha Maia"
+      },
+      "organization": "Secretaria Municipal de Saúde do Rio de Janeiro",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Sul",
+        "district": "Botafogo",
+        "address": {
+          "pt": "Rua General Severiano, 91 - Botafogo",
+          "en": "Rua General Severiano, 91 - Botafogo"
+        },
+        "postcode": null,
+        "locationNote": "Next to the Super Centro Carioca de Vacinação.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Every day 07:00–22:00 (extended-hours PrEP service)",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "The city says this health centre runs a specialist PrEP service every day 07:00–22:00 without an appointment. During Carnival the vaccination centre next door also handed out PEP and PrEP."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.rio/saude/prefeitura-amplia-acesso-a-profilaxia-ao-hiv/",
+          "title": "Prefeitura amplia acesso à profilaxia ao HIV",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.rio/noticias/saude-oferece-prevencao-e-tratamento-contra-o-virus-hiv-durante-o-carnaval/",
+          "title": "Saúde oferece prevenção e tratamento contra o vírus HIV durante o Carnaval",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The city's web pages block automated access; details come from the search-indexed text of the pages.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-atencao-primaria-prep",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "City primary care clinics (Clínicas da Família and CMS)",
+        "pt": "Clínicas da Família e Centros Municipais de Saúde"
+      },
+      "organization": "Secretaria Municipal de Saúde do Rio de Janeiro",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Find the nearest unit at prefeitura.rio/ondeseratendido or by calling 1746.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1746"
+        ],
+        "line": null,
+        "website": "https://prefeitura.rio/ondeseratendido",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "Any city primary care unit can prescribe PrEP, and in 2023 166 units dispensed it (up from 3 in 2020). The city says HIV prevention methods are available in primary care."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.rio/saude/prefeitura-amplia-acesso-a-profilaxia-ao-hiv/",
+          "title": "Prefeitura amplia acesso à profilaxia ao HIV",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.rio/saude/dia-mundial-de-luta-contra-a-aids-doenca-ainda-impoe-desafios-para-a-saude-publica/",
+          "title": "Dia Mundial de Luta Contra a Aids",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-no-corre-da-prevencao",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "No Corre da Prevenção (Grupo Arco-Íris and INI/Fiocruz)",
+        "pt": "No Corre da Prevenção"
+      },
+      "organization": "Grupo Arco-Íris de Cidadania LGBTI+ with INI/Fiocruz",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Centro",
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "At the headquarters of Grupo Arco-Íris in central Rio.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Combined-prevention project (a research study) run with the National Institute of Infectious Diseases: counselling, STI testing, starting and following up PrEP and PEP, condoms, lubricant and HIV self-tests."
+      },
+      "populationFocus": [
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.rj.gov.br/saude/sites/default/files/arquivo_pagina_basica/INFO-IST-JANEIRO-2026.pdf",
+          "title": "Informe IST – janeiro de 2026",
+          "publisher": "Secretaria de Estado de Saúde do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No street address in the source; confirm the location with Grupo Arco-Íris.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-ini-fiocruz",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Evandro Chagas National Institute of Infectious Diseases (INI/Fiocruz)",
+        "pt": "Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz)"
+      },
+      "organization": "Fundação Oswaldo Cruz (Fiocruz)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Norte",
+        "district": "Manguinhos",
+        "address": {
+          "pt": "Av. Brasil, 4365 - Manguinhos",
+          "en": "Av. Brasil, 4365 - Manguinhos"
+        },
+        "postcode": "21040-360",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 21 3865-9128"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "Federal infectious diseases institute that runs HIV research and the No Corre da Prevenção PrEP/PEP project. Its special immunisation centre (CRIE) gives mpox vaccine to PrEP users Mon–Fri 08:00–17:00. Some PrEP access here may depend on joining a study; the phone listed is for the clinical trials building."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://diariodorio.com/saude/2026/11/17/rio-amplia-vacinacao-contra-mpox-para-quem-utiliza-prep.html",
+          "title": "Rio amplia vacinação contra mpox para quem utiliza PrEP",
+          "publisher": "Diário do Rio",
+          "type": "news",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.rj.gov.br/saude/sites/default/files/arquivo_pagina_basica/INFO-IST-JANEIRO-2026.pdf",
+          "title": "Informe IST – janeiro de 2026",
+          "publisher": "Secretaria de Estado de Saúde do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-ipub-ufrj-spia",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Child and Adolescent Psychiatry Service (SPIA), Institute of Psychiatry, UFRJ",
+        "pt": "SPIA – Serviço de Psiquiatria da Infância e Adolescência, IPUB/UFRJ"
+      },
+      "organization": "Instituto de Psiquiatria da UFRJ (IPUB)",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Sul",
+        "district": "Botafogo",
+        "address": {
+          "pt": "Av. Venceslau Brás, 71 (fundos), Campus Praia Vermelha",
+          "en": "Av. Venceslau Brás, 71 (rear), Praia Vermelha campus"
+        },
+        "postcode": "22290-140",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 21 3938-0500"
+        ],
+        "line": null,
+        "website": null,
+        "email": "spia.infantil@ipub.ufrj.br",
+        "booking": null
+      },
+      "hours": "Walk-in triage (PROPEN) Mon–Fri mornings from 08:00, three people per morning",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Public child and adolescent psychiatry service: under-18s brought by a parent or guardian can be seen at walk-in triage or with a referral, and psychiatric care is offered. Psychotherapy places are limited to residents of the AP2 Sul area. ADHD isn't named in its service list. Adults (18–60) are seen only through the city's SISREG referral system, with ID, SUS card and proof of address (extension 226)."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ipub.ufrj.br/wp-content/uploads/2026/02/Carta-cidadao-2026.pdf",
+          "title": "Carta de Serviços ao Cidadão 2026",
+          "publisher": "IPUB/UFRJ",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-iede",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Luiz Capriglione State Institute of Diabetes and Endocrinology (IEDE)",
+        "pt": "Instituto Estadual de Diabetes e Endocrinologia Luiz Capriglione (IEDE)"
+      },
+      "organization": "Secretaria de Estado de Saúde do Rio de Janeiro",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Centro",
+        "district": "Centro",
+        "address": {
+          "pt": "Rua Moncorvo Filho, 90 - Centro",
+          "en": "Rua Moncorvo Filho, 90 - Centro"
+        },
+        "postcode": "20230-194",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "State reference institute for diabetes, obesity and metabolic diseases, and the state's endocrinology clinic for gender-affirming care. Public (SUS); access is usually by referral through the regulation system."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.conass.org.br/?p=13943",
+          "title": "IEDE é referência no tratamento de obesidade e transtornos alimentares",
+          "publisher": "CONASS",
+          "type": "news",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://easo.org/com/instituto-estadual-de-diabetes-e-endocrinologia-luiz-capriglione-iede",
+          "title": "Instituto Estadual de Diabetes e Endocrinologia Luiz Capriglione (IEDE)",
+          "publisher": "European Association for the Study of Obesity",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The access route (referral) is not stated in the sources; confirm by phone.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-hupe-uerj-endocrinologia",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Endocrinology clinic, Pedro Ernesto University Hospital (HUPE/UERJ)",
+        "pt": "Ambulatório de Endocrinologia do Hospital Universitário Pedro Ernesto (HUPE/UERJ)"
+      },
+      "organization": "Universidade do Estado do Rio de Janeiro (UERJ)",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Norte",
+        "district": "Vila Isabel",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.hupe.uerj.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "University hospital endocrinology clinic; its own news page (2021) describes diabetes care for children and teenagers. Public (SUS), usually by referral."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.hupe.uerj.br/?m=202106",
+          "title": "Notícias – junho de 2021",
+          "publisher": "Hospital Universitário Pedro Ernesto (UERJ)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The source doesn't give the street address or how to book; check the hospital website.",
+      "updated": "2026-12-23"
+    }
+  ]
+}
