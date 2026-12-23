@@ -150,6 +150,61 @@
         ]
       }
     },
+    "BR": {
+      "emergency": [
+        {
+          "number": "192",
+          "for": "ambulance (SAMU)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/brazil/getting-help",
+            "title": "Brazil travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "190",
+          "for": "police (911 also works)",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/brazil/getting-help",
+            "title": "Brazil travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "193",
+          "for": "fire service",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/brazil/getting-help",
+            "title": "Brazil travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "CVV – Centro de Valorização da Vida",
+          "phone": "188",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "pt"
+          ],
+          "free": true,
+          "who": "anyone who needs emotional support or is thinking about suicide",
+          "web": "https://cvv.org.br/",
+          "text": "Chat and email at cvv.org.br",
+          "source": {
+            "url": "https://cvv.org.br/",
+            "title": "CVV",
+            "publisher": "Centro de Valorização da Vida",
+            "accessed": "2026-12-23",
+            "sourceType": "official"
+          },
+          "check": "Volunteer emotional support and suicide prevention line; 188 is free from any phone in Brazil. The site doesn't state languages other than Portuguese.",
+          "note": "Free emotional support and suicide prevention, 24 hours, in Portuguese. Chat at cvv.org.br."
+        }
+      ]
+    },
     "CN": {
       "emergency": [
         {
@@ -423,6 +478,89 @@
           }
         ]
       }
+    },
+    "DE": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "ambulance and fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/germany/getting-help",
+            "title": "Germany travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "110",
+          "for": "police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/germany/getting-help",
+            "title": "Germany travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "TelefonSeelsorge",
+          "phone": "0800 111 0 111",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "de"
+          ],
+          "free": true,
+          "who": "anyone in a crisis or a difficult situation, including suicidal thoughts",
+          "web": "https://www.telefonseelsorge.de/",
+          "text": "Chat and email at telefonseelsorge.de; also 0800 111 0 222 and 116 123",
+          "source": {
+            "url": "https://www.telefonseelsorge.de/",
+            "title": "TelefonSeelsorge",
+            "publisher": "TelefonSeelsorge Deutschland",
+            "accessed": "2026-12-23",
+            "sourceType": "official"
+          },
+          "check": "Free and anonymous; phone and online services around the clock. The site has an international help section; languages other than German not confirmed.",
+          "note": "Free, anonymous crisis support around the clock, mainly in German. Also 0800 111 0 222 or 116 123."
+        }
+      ]
+    },
+    "ES": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "ambulance, fire, police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/spain/getting-help",
+            "title": "Spain travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Línea 024 – Atención a la conducta suicida",
+          "phone": "024",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "es"
+          ],
+          "free": true,
+          "who": "people with suicidal thoughts, and their family and friends",
+          "web": "https://www.sanidad.gob.es/linea024/home.htm",
+          "text": "Chat run by Cruz Roja; video sign-language interpreting",
+          "source": {
+            "url": "https://www.sanidad.gob.es/linea024/home.htm",
+            "title": "Línea 024",
+            "publisher": "Ministerio de Sanidad",
+            "accessed": "2026-12-23",
+            "sourceType": "official"
+          },
+          "check": "National Ministry of Health line, free and confidential, 24/7. For immediate danger the page says call 112. Languages beyond Spanish not stated.",
+          "note": "National suicide prevention line, free and confidential, 24 hours. In immediate danger call 112."
+        }
+      ]
     },
     "FR": {
       "emergency": [
@@ -1056,6 +1194,74 @@
         }
       ],
       "cityLines": {}
+    },
+    "KR": {
+      "emergency": [
+        {
+          "number": "119",
+          "for": "ambulance and fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-korea/getting-help",
+            "title": "South Korea travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "112",
+          "for": "police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-korea/getting-help",
+            "title": "South Korea travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "Suicide prevention hotline 109",
+          "phone": "109",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "ko"
+          ],
+          "free": true,
+          "who": "anyone thinking about suicide, and worried family and friends",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://www.koreaherald.com/article/10759801",
+            "title": "Suicide prevention hotline 109",
+            "publisher": "The Korea Herald",
+            "accessed": "2026-12-23",
+            "sourceType": "directory"
+          },
+          "check": "Ministry of Health and Welfare line that replaced 1393 and other numbers from January 2024. In 2026 it was made reachable even when phone service is suspended. English availability not confirmed.",
+          "note": "Government suicide prevention line, 24 hours, free. Mostly Korean."
+        },
+        {
+          "name": "Danuri Call Centre (interpretation)",
+          "phone": "1577-1366",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "free": null,
+          "who": "foreigners who need an interpreter, including three-way calls",
+          "web": null,
+          "text": null,
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-korea/getting-help",
+            "title": "South Korea travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+            "accessed": "2026-12-23",
+            "sourceType": "official"
+          },
+          "check": "Interpretation service, not a crisis line; useful for calling 109 or 119 with an interpreter.",
+          "note": "24-hour interpreting for foreigners; can join you on a call to a Korean service."
+        }
+      ]
     },
     "MO": {
       "emergency": [
@@ -1884,6 +2090,61 @@
         }
       ],
       "cityLines": {}
+    },
+    "ZA": {
+      "emergency": [
+        {
+          "number": "112",
+          "for": "all emergencies from a mobile",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help",
+            "title": "South Africa travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "10177",
+          "for": "ambulance and fire",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help",
+            "title": "South Africa travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        },
+        {
+          "number": "10111",
+          "for": "police",
+          "source": {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help",
+            "title": "South Africa travel advice: Getting help",
+            "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+          }
+        }
+      ],
+      "lines": [
+        {
+          "name": "SADAG Suicide Crisis Helpline",
+          "phone": "0800 567 567",
+          "intl": null,
+          "hours": "24 hours, every day",
+          "languages": [
+            "en"
+          ],
+          "free": true,
+          "who": "anyone thinking about suicide or in crisis",
+          "web": "https://www.sadag.org/",
+          "text": null,
+          "source": {
+            "url": "https://www.citizen.co.za/business/mental-health-support-group-in-south-africa-spends-r150k-per-month-on-suicide-helpline/",
+            "title": "Mental health support group spends R150k per month on suicide helpline",
+            "publisher": "The Citizen",
+            "accessed": "2026-12-23",
+            "sourceType": "directory"
+          },
+          "check": "Run by the South African Depression and Anxiety Group; toll-free. sadag.org blocked automated access, so details come from news reports; an older report gave hours of 08:00–20:00.",
+          "note": "Toll-free suicide crisis line run by SADAG, listed as 24 hours."
+        }
+      ]
     }
   }
 }

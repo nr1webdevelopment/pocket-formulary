@@ -4,7 +4,7 @@
   "released": "2026-10-23",
   "license": "CC-BY-4.0",
   "schema": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/schema/provider.schema.json",
-  "count": 667,
+  "count": 725,
   "data": [
     {
       "id": "ae-dxb-al-amal-psychiatric-hospital",
@@ -3334,6 +3334,2220 @@
       },
       "notes": null,
       "updated": "2026-11-21"
+    },
+    {
+      "id": "br-rio-atencao-primaria-prep",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "City primary care clinics (Clínicas da Família and CMS)",
+        "pt": "Clínicas da Família e Centros Municipais de Saúde"
+      },
+      "organization": "Secretaria Municipal de Saúde do Rio de Janeiro",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Find the nearest unit at prefeitura.rio/ondeseratendido or by calling 1746.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1746"
+        ],
+        "line": null,
+        "website": "https://prefeitura.rio/ondeseratendido",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "Any city primary care unit can prescribe PrEP, and in 2023 166 units dispensed it (up from 3 in 2020). The city says HIV prevention methods are available in primary care."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.rio/saude/prefeitura-amplia-acesso-a-profilaxia-ao-hiv/",
+          "title": "Prefeitura amplia acesso à profilaxia ao HIV",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.rio/saude/dia-mundial-de-luta-contra-a-aids-doenca-ainda-impoe-desafios-para-a-saude-publica/",
+          "title": "Dia Mundial de Luta Contra a Aids",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-cms-rocha-maia",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "CMS Rocha Maia (Botafogo)",
+        "pt": "Centro Municipal de Saúde Rocha Maia"
+      },
+      "organization": "Secretaria Municipal de Saúde do Rio de Janeiro",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Sul",
+        "district": "Botafogo",
+        "address": {
+          "pt": "Rua General Severiano, 91 - Botafogo",
+          "en": "Rua General Severiano, 91 - Botafogo"
+        },
+        "postcode": null,
+        "locationNote": "Next to the Super Centro Carioca de Vacinação.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Every day 07:00–22:00 (extended-hours PrEP service)",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "The city says this health centre runs a specialist PrEP service every day 07:00–22:00 without an appointment. During Carnival the vaccination centre next door also handed out PEP and PrEP."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.rio/saude/prefeitura-amplia-acesso-a-profilaxia-ao-hiv/",
+          "title": "Prefeitura amplia acesso à profilaxia ao HIV",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.rio/noticias/saude-oferece-prevencao-e-tratamento-contra-o-virus-hiv-durante-o-carnaval/",
+          "title": "Saúde oferece prevenção e tratamento contra o vírus HIV durante o Carnaval",
+          "publisher": "Prefeitura da Cidade do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The city's web pages block automated access; details come from the search-indexed text of the pages.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-hupe-uerj-endocrinologia",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Endocrinology clinic, Pedro Ernesto University Hospital (HUPE/UERJ)",
+        "pt": "Ambulatório de Endocrinologia do Hospital Universitário Pedro Ernesto (HUPE/UERJ)"
+      },
+      "organization": "Universidade do Estado do Rio de Janeiro (UERJ)",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Norte",
+        "district": "Vila Isabel",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.hupe.uerj.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "University hospital endocrinology clinic; its own news page (2021) describes diabetes care for children and teenagers. Public (SUS), usually by referral."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.hupe.uerj.br/?m=202106",
+          "title": "Notícias – junho de 2021",
+          "publisher": "Hospital Universitário Pedro Ernesto (UERJ)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The source doesn't give the street address or how to book; check the hospital website.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-iede",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Luiz Capriglione State Institute of Diabetes and Endocrinology (IEDE)",
+        "pt": "Instituto Estadual de Diabetes e Endocrinologia Luiz Capriglione (IEDE)"
+      },
+      "organization": "Secretaria de Estado de Saúde do Rio de Janeiro",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Centro",
+        "district": "Centro",
+        "address": {
+          "pt": "Rua Moncorvo Filho, 90 - Centro",
+          "en": "Rua Moncorvo Filho, 90 - Centro"
+        },
+        "postcode": "20230-194",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "State reference institute for diabetes, obesity and metabolic diseases, and the state's endocrinology clinic for gender-affirming care. Public (SUS); access is usually by referral through the regulation system."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.conass.org.br/?p=13943",
+          "title": "IEDE é referência no tratamento de obesidade e transtornos alimentares",
+          "publisher": "CONASS",
+          "type": "news",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://easo.org/com/instituto-estadual-de-diabetes-e-endocrinologia-luiz-capriglione-iede",
+          "title": "Instituto Estadual de Diabetes e Endocrinologia Luiz Capriglione (IEDE)",
+          "publisher": "European Association for the Study of Obesity",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The access route (referral) is not stated in the sources; confirm by phone.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-ini-fiocruz",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Evandro Chagas National Institute of Infectious Diseases (INI/Fiocruz)",
+        "pt": "Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz)"
+      },
+      "organization": "Fundação Oswaldo Cruz (Fiocruz)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Norte",
+        "district": "Manguinhos",
+        "address": {
+          "pt": "Av. Brasil, 4365 - Manguinhos",
+          "en": "Av. Brasil, 4365 - Manguinhos"
+        },
+        "postcode": "21040-360",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 21 3865-9128"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "Federal infectious diseases institute that runs HIV research and the No Corre da Prevenção PrEP/PEP project. Its special immunisation centre (CRIE) gives mpox vaccine to PrEP users Mon–Fri 08:00–17:00. Some PrEP access here may depend on joining a study; the phone listed is for the clinical trials building."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://diariodorio.com/saude/2026/11/17/rio-amplia-vacinacao-contra-mpox-para-quem-utiliza-prep.html",
+          "title": "Rio amplia vacinação contra mpox para quem utiliza PrEP",
+          "publisher": "Diário do Rio",
+          "type": "news",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.rj.gov.br/saude/sites/default/files/arquivo_pagina_basica/INFO-IST-JANEIRO-2026.pdf",
+          "title": "Informe IST – janeiro de 2026",
+          "publisher": "Secretaria de Estado de Saúde do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-ipub-ufrj-spia",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "Child and Adolescent Psychiatry Service (SPIA), Institute of Psychiatry, UFRJ",
+        "pt": "SPIA – Serviço de Psiquiatria da Infância e Adolescência, IPUB/UFRJ"
+      },
+      "organization": "Instituto de Psiquiatria da UFRJ (IPUB)",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Zona Sul",
+        "district": "Botafogo",
+        "address": {
+          "pt": "Av. Venceslau Brás, 71 (fundos), Campus Praia Vermelha",
+          "en": "Av. Venceslau Brás, 71 (rear), Praia Vermelha campus"
+        },
+        "postcode": "22290-140",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 21 3938-0500"
+        ],
+        "line": null,
+        "website": null,
+        "email": "spia.infantil@ipub.ufrj.br",
+        "booking": null
+      },
+      "hours": "Walk-in triage (PROPEN) Mon–Fri mornings from 08:00, three people per morning",
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Public child and adolescent psychiatry service: under-18s brought by a parent or guardian can be seen at walk-in triage or with a referral, and psychiatric care is offered. Psychotherapy places are limited to residents of the AP2 Sul area. ADHD isn't named in its service list. Adults (18–60) are seen only through the city's SISREG referral system, with ID, SUS card and proof of address (extension 226)."
+      },
+      "populationFocus": [
+        "children",
+        "youth"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ipub.ufrj.br/wp-content/uploads/2026/02/Carta-cidadao-2026.pdf",
+          "title": "Carta de Serviços ao Cidadão 2026",
+          "publisher": "IPUB/UFRJ",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-rio-no-corre-da-prevencao",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "rio",
+      "name": {
+        "en": "No Corre da Prevenção (Grupo Arco-Íris and INI/Fiocruz)",
+        "pt": "No Corre da Prevenção"
+      },
+      "organization": "Grupo Arco-Íris de Cidadania LGBTI+ with INI/Fiocruz",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "area": "Centro",
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "At the headquarters of Grupo Arco-Íris in central Rio.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Combined-prevention project (a research study) run with the National Institute of Infectious Diseases: counselling, STI testing, starting and following up PrEP and PEP, condoms, lubricant and HIV self-tests."
+      },
+      "populationFocus": [
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.rj.gov.br/saude/sites/default/files/arquivo_pagina_basica/INFO-IST-JANEIRO-2026.pdf",
+          "title": "Informe IST – janeiro de 2026",
+          "publisher": "Secretaria de Estado de Saúde do Rio de Janeiro",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No street address in the source; confirm the location with Grupo Arco-Íris.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-adj-diabetes-brasil",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "ADJ Diabetes Brasil",
+        "pt": "ADJ Diabetes Brasil (Associação de Diabetes Juvenil)"
+      },
+      "organization": "ADJ Diabetes Brasil",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Água Branca",
+        "address": {
+          "pt": "Rua Padre Antônio Tomás, 213 - Água Branca",
+          "en": "Rua Padre Antônio Tomás, 213 - Água Branca"
+        },
+        "postcode": "05003-010",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3675-3266",
+          "+55 11 97148-0465"
+        ],
+        "line": null,
+        "website": "https://adj.org.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "Patient association, not a clinic: free appointments with a nurse, nutritionist, podiatrist, psychologist and pharmacist, glucose tests, group education and a diabetes-in-schools programme. It doesn't prescribe."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://adj.org.br/",
+          "title": "ADJ Diabetes Brasil",
+          "publisher": "ADJ Diabetes Brasil",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cr-trans-janaina-lima",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Janaína Lima Reference Centre for Trans and Travesti Health",
+        "pt": "Centro de Referência de Atenção à Saúde das Pessoas Transexuais e Travestis Janaína Lima"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo",
+      "type": "key_population_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "Bom Retiro",
+        "address": {
+          "pt": "R. Jaraguá, 866 - Bom Retiro",
+          "en": "R. Jaraguá, 866 - Bom Retiro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "genderAffirmingHormones": true,
+        "basis": "site",
+        "note": "Listed by the city among the hormone-therapy services that also give PrEP."
+      },
+      "populationFocus": [
+        "transgender"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-crt-dst-aids",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CRT-DST/Aids-SP (State STD/AIDS Reference and Training Centre)",
+        "pt": "Centro de Referência e Treinamento DST/Aids-SP"
+      },
+      "organization": "Secretaria de Estado da Saúde de São Paulo",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Vila Mariana",
+        "address": {
+          "pt": "Rua Santa Cruz, 81 - Vila Mariana",
+          "en": "Rua Santa Cruz, 81 - Vila Mariana"
+        },
+        "postcode": "04121-000",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5087-9837",
+          "+55 11 5084-6143"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "The São Paulo state's HIV reference centre. Its AMTIGOS trans health clinic is at the same address. The sources found give the address and phones but don't list its patient services or PEP hours; call first."
+      },
+      "populationFocus": [
+        "general",
+        "transgender"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.saude.sp.gov.br/resources/crt/assistencia/servicos-de-saude-integral-para-populacao-trans-no-estado-de-sao-paulo/enderecoservicoatualizadottsp.pdf",
+          "title": "Serviços de saúde integral para a população trans no Estado de São Paulo",
+          "publisher": "Secretaria de Estado da Saúde de São Paulo (CRT-DST/Aids)",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone numbers come from state documents of uncertain date.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cta-henfil",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CTA Henfil (Henrique de Souza Filho)",
+        "pt": "CTA Henfil (Henrique de Souza Filho)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "Sé",
+        "address": {
+          "pt": "R. do Tesouro, 39 - Centro",
+          "en": "R. do Tesouro, 39 - Centro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5128-6186"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "City testing and counselling centre (CTA): HIV and STI testing, condoms and lubricant, PEP and PrEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-8964."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cta-mooca",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CTA Mooca",
+        "pt": "CTA Mooca"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Leste",
+        "district": "Mooca",
+        "address": {
+          "pt": "R. Taquari, 549, salas 9 e 10 - Mooca",
+          "en": "R. Taquari, 549, salas 9 e 10 - Mooca"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8606"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "City testing and counselling centre (CTA): HIV and STI testing, condoms and lubricant, PEP and PrEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-8200."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-cta-santo-amaro",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "CTA Santo Amaro (Paula Legno)",
+        "pt": "CTA Santo Amaro (Paula Legno)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sul",
+        "district": "Santo Amaro",
+        "address": {
+          "pt": "R. Mário Lopes Leão, 240 - Santo Amaro",
+          "en": "R. Mário Lopes Leão, 240 - Santo Amaro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5686-1475",
+          "+55 11 5686-9960"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "network",
+        "note": "City testing and counselling centre (CTA): HIV and STI testing, condoms and lubricant, PEP and PrEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-5151."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-emilio-ribas",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Emílio Ribas Institute of Infectious Diseases",
+        "pt": "Instituto de Infectologia Emílio Ribas"
+      },
+      "organization": "Secretaria de Estado da Saúde de São Paulo",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Cerqueira César",
+        "address": {
+          "pt": "Av. Dr. Arnaldo, 165 - Pacaembu",
+          "en": "Av. Dr. Arnaldo, 165 - Pacaembu"
+        },
+        "postcode": "01246-900",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3896-1200"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "The state's infectious diseases hospital. The sources found confirm the address but not which HIV services it offers to walk-in patients; call before going."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/unidades-de-referencia/cries_imuno.pdf",
+          "title": "Unidades de referência (CRIE)",
+          "publisher": "Centro de Vigilância Epidemiológica, SES-SP",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.saude.sp.gov.br/resources/ses/perfil/cidadao/homepage-new/outros-destaques/26-01-22-edital_001-instituto_de_infectologia_emilio_ribas-retificacao.pdf",
+          "title": "Edital 001 – Instituto de Infectologia Emílio Ribas",
+          "publisher": "Secretaria de Estado da Saúde de São Paulo",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Phone from an undated state reference list; confirm before calling.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-estacao-prevencao-jorge-beloqui",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Estação Prevenção Jorge Beloqui (República metro station)",
+        "pt": "Estação Prevenção Jorge Beloqui"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "República",
+        "address": {
+          "pt": "Dentro da Estação República do Metrô (Linha 3-Vermelha), Centro",
+          "en": "Inside República metro station (Line 3-Red), Centro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": "República (Metrô Line 3-Red, Line 4-Yellow)",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Tue–Sat 17:00–23:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": false,
+        "basis": "site",
+        "note": "City prevention point inside the metro station, focused on PrEP and PEP. Open in the evening, when the CTAs and SAEs are closed. PEP has to start within 72 hours, preferably within 2 hours."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-ipq-hc-fmusp-prodath",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Adult ADHD Clinic (PRODATH), Institute of Psychiatry, Hospital das Clínicas FMUSP",
+        "pt": "Ambulatório Déficit de Atenção e Hiperatividade no Adulto (PRODATH), IPq HC-FMUSP"
+      },
+      "organization": "Hospital das Clínicas da Faculdade de Medicina da USP",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Cerqueira César",
+        "address": {
+          "pt": "Rua Dr. Ovídio Pires de Campos, 785",
+          "en": "Rua Dr. Ovídio Pires de Campos, 785"
+        },
+        "postcode": "05403-903",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://ipqhc.org.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": true,
+        "basis": "site",
+        "note": "Specialist outpatient clinic for adults with ADHD (psychiatrists, psychologists, speech therapists), with medication and psychoeducation. A tertiary SUS hospital: first visits come only through the state's SIRESP referral system, and the institute says basic mental health care is at a local UBS or CAPS."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://ipqhc.org.br/saude/ambulatorios-e-servicos/ambulatorios/",
+          "title": "Ambulatórios",
+          "publisher": "Instituto de Psiquiatria do HC-FMUSP",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://ipqhc.org.br/saude/como-ser-atendido-no-ipq/",
+          "title": "Como ser atendido no IPq",
+          "publisher": "Instituto de Psiquiatria do HC-FMUSP",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-butanta",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Butantã",
+        "pt": "SAE Butantã"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Oeste",
+        "district": "Butantã",
+        "address": {
+          "pt": "Rua Dr. Bernardo Guertzenstein, 45 - Jardim Sarah",
+          "en": "Rua Dr. Bernardo Guertzenstein, 45 - Jardim Sarah"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5239-0228",
+          "+55 11 5239-0234"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-4984."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-campos-eliseos",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Campos Elíseos",
+        "pt": "SAE Campos Elíseos"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Centro",
+        "district": "Santa Cecília",
+        "address": {
+          "pt": "Al. Cleveland, 374 - Santa Cecília",
+          "en": "Al. Cleveland, 374 - Santa Cecília"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-7551",
+          "+55 11 5237-7552"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-5452."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-ipiranga",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Ipiranga (José Francisco de Araújo)",
+        "pt": "SAE Ipiranga (José Francisco de Araújo)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sudeste",
+        "district": "Ipiranga",
+        "address": {
+          "pt": "R. Gonçalves Ledo, 606 - Ipiranga",
+          "en": "R. Gonçalves Ledo, 606 - Ipiranga"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8861",
+          "+55 11 5237-8860"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-5614."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-jabaquara",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Jabaquara (antigo SAE Ceci)",
+        "pt": "SAE Jabaquara (antigo SAE Ceci)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sul",
+        "district": "Jabaquara",
+        "address": {
+          "pt": "Rua dos Comerciários, 236 - Jabaquara",
+          "en": "Rua dos Comerciários, 236 - Jabaquara"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8845"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 95254-2431."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-lapa",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Lapa (Paulo César Bonfim)",
+        "pt": "SAE Lapa (Paulo César Bonfim)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Oeste",
+        "district": "Lapa",
+        "address": {
+          "pt": "Rua Tomé de Souza, 30 - Lapa",
+          "en": "Rua Tomé de Souza, 30 - Lapa"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3832-8618"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 95898-5432."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-penha",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Penha",
+        "pt": "SAE Penha"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Leste",
+        "district": "Penha",
+        "address": {
+          "pt": "Pça. Nossa Senhora da Penha, 55 - Penha",
+          "en": "Pça. Nossa Senhora da Penha, 55 - Penha"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-8881",
+          "+55 11 5237-8880"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-santana",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Santana (Marcos Lottenberg)",
+        "pt": "SAE Santana (Marcos Lottenberg)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Norte",
+        "district": "Mandaqui",
+        "address": {
+          "pt": "R. Dr. Luís Lustosa da Silva, 339 - Mandaqui",
+          "en": "R. Dr. Luís Lustosa da Silva, 339 - Mandaqui"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5237-7566",
+          "+55 11 5237-7565"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–20:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 95898-9122."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sae-santo-amaro",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SAE Santo Amaro (Dra. Denize Dornelas de Oliveira)",
+        "pt": "SAE Santo Amaro (Dra. Denize Dornelas de Oliveira)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo (Rede Municipal Especializada em IST/Aids)",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": "Rede Municipal Especializada em IST/Aids",
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": "Zona Sul",
+        "district": "Santo Amaro",
+        "address": {
+          "pt": "R. Padre José de Anchieta, 640 - Santo Amaro",
+          "en": "R. Padre José de Anchieta, 640 - Santo Amaro"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 5283-8330"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Mon–Fri 07:00–19:00",
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "basis": "network",
+        "note": "City specialist HIV service (SAE): consultations and treatment for HIV and co-infections such as viral hepatitis and TB, and PrEP and PEP, free through the SUS. The city says CTAs and SAEs open Monday–Friday 07:00–19:00. Phone numbers differ between the city's two lists; the network list (October 2026) is used here. WhatsApp (11) 97744-1580."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sirio-libanes",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Hospital Sírio-Libanês (Bela Vista)",
+        "pt": "Hospital Sírio-Libanês"
+      },
+      "organization": "Hospital Sírio-Libanês",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Bela Vista",
+        "address": {
+          "pt": "Rua Dona Adma Jafet, 115 - Bela Vista",
+          "en": "Rua Dona Adma Jafet, 115 - Bela Vista"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+55 11 3394-0200",
+          "+55 11 3394-5007"
+        ],
+        "line": null,
+        "website": "https://siriolibanes.org.br/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Psychiatry and diabetes clinics Mon–Fri 08:00–20:00, Sat 08:00–12:00",
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": null,
+        "diabetesCare": true,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "cgm": true,
+        "diabetesEducation": true,
+        "diabeticFootCare": true,
+        "basis": "site",
+        "note": "Private hospital. Its psychiatry centre has units for attention and impulsivity disorders and for child and adolescent psychiatry. Its Diabetes Centre treats type 1 and type 2, has a paediatric programme, a Diabetes Technology Centre for insulin pumps and glucose sensors, diabetic foot specialists and education groups. The diabetes page gives the address as Rua Dona Adma Jafet, 91."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://siriolibanes.org.br/especialidades-medicas/sao-paulo/psiquiatria",
+          "title": "Psiquiatria – São Paulo",
+          "publisher": "Hospital Sírio-Libanês",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://siriolibanes.org.br/especialidades-medicas/sao-paulo/diabetes",
+          "title": "Diabetes – São Paulo",
+          "publisher": "Hospital Sírio-Libanês",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-sprep-online",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "SPrEP – online PrEP and PEP (e-saúdeSP app)",
+        "pt": "SPrEP – PrEP e PEP online (app e-saúdeSP)"
+      },
+      "organization": "Secretaria Municipal da Saúde de São Paulo",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Online consultations in the e-saúdeSP app. PrEP can also be collected from dispensing machines at Vila Sônia and Luz (Line 4), Santana (Line 1), Consolação and Brigadeiro (Line 2) and Brás (Line 3) stations.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Every day, including weekends and holidays, 18:00–22:00",
+      "services": {
+        "hivTesting": false,
+        "prep": true,
+        "pep": true,
+        "art": false,
+        "basis": "site",
+        "note": "City telehealth channel for starting PrEP and PEP, inside the e-saúdeSP app."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids",
+          "title": "Endereços da Rede Municipal Especializada em IST/Aids",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+          "title": "Profilaxia Pré-Exposição (PrEP)",
+          "publisher": "Prefeitura de São Paulo, Secretaria Municipal da Saúde",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "br-sao-unifesp-centro-diabetes",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "sao",
+      "name": {
+        "en": "Diabetes and Endocrinology Centre, UNIFESP (Escola Paulista de Medicina)",
+        "pt": "Centro de Diabetes e Endocrinologia da UNIFESP"
+      },
+      "organization": "Universidade Federal de São Paulo (UNIFESP)",
+      "type": "public_clinic",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "BR",
+        "province": "São Paulo",
+        "city": "São Paulo",
+        "area": null,
+        "district": "Vila Clementino",
+        "address": {
+          "pt": "Rua Estado de Israel, 639 - Vila Clementino",
+          "en": "Rua Estado de Israel, 639 - Vila Clementino"
+        },
+        "postcode": "04022-001",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "basis": "site",
+        "note": "UNIFESP's endocrinology department runs its diabetes centre at this address. The sources found are university documents and don't describe how patients are referred or seen; ask by phone."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://ppg.unifesp.br/endocrino/images/Documentos/Edital_1Sem2023.pdf",
+          "title": "Edital – Programa de Pós-Graduação em Endocrinologia e Metabologia (2023)",
+          "publisher": "UNIFESP",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
     },
     {
       "id": "cn-can-baiyun-cdc",
@@ -9882,6 +12096,861 @@
       },
       "notes": null,
       "updated": "2026-11-19"
+    },
+    {
+      "id": "de-ber-charite-benjamin-franklin",
+      "conditions": [
+        "hiv",
+        "adhd"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Charité – Campus Benjamin Franklin"
+      },
+      "organization": "Charité – Universitätsmedizin Berlin",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": "Lichterfelde",
+        "district": "Steglitz-Zehlendorf",
+        "address": {
+          "en": "Hindenburgdamm 30, 12200 Berlin"
+        },
+        "postcode": "12200",
+        "locationNote": null,
+        "nearestTransit": "S Lichterfelde-Süd",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": true,
+        "art": null,
+        "adhdAssessmentChildren": false,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Its emergency department was listed for PEP in 2018. The Department of Psychiatry and Psychotherapy runs a specialist clinic for ADHD in adults (Spezialambulanz ADHS im Erwachsenenalter)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+          "title": "PEP-Kliniken (Stand August 2018)",
+          "publisher": "ratiopharm",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.hu-berlin.de/de/studium/beratung/psyber/hintergrundinformationen/hintergrundinformationen-ad-h-s-2023.pdf/@@download/file/Hintergrundinformationen%20-%20AD(H)S-2023.pdf",
+          "title": "Hintergrundinformationen AD(H)S (2023)",
+          "publisher": "Humboldt-Universität zu Berlin, psychologische Beratung",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Sources are from 2018 and 2023; confirm services before going.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-charite-virchow",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Charité – Campus Virchow-Klinikum"
+      },
+      "organization": "Charité – Universitätsmedizin Berlin",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": null,
+        "district": "Wedding",
+        "address": {
+          "en": "Augustenburger Platz 1, 13353 Berlin"
+        },
+        "postcode": "13353",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": true,
+        "art": true,
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "insulinPump": true,
+        "cgm": true,
+        "basis": "site",
+        "note": "University hospital. Its emergency department was listed for PEP in 2018, and Berlin's health department names its day clinic as a place for HIV diagnostics and infusion treatment. Its paediatric diabetes centre treats children and teenagers; in one study all 28 children followed there used an insulin pump and CGM."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+          "title": "HIV/STI: Infrastruktur",
+          "publisher": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege Berlin",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+          "title": "PEP-Kliniken (Stand August 2018)",
+          "publisher": "ratiopharm",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10132915/",
+          "title": "Study of children treated at the Charité diabetes centre",
+          "publisher": "PubMed Central",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "PEP listing dates from 2018; confirm with the emergency department.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-checkpoint-bln",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Checkpoint BLN"
+      },
+      "organization": "Schwulenberatung Berlin and Berliner Aids-Hilfe",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": null,
+        "district": "Neukölln",
+        "address": {
+          "en": "Hermannstraße 256-258, 3rd floor, 12049 Berlin"
+        },
+        "postcode": "12049",
+        "locationNote": null,
+        "nearestTransit": "U Hermannplatz (U7, U8); lift available",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+49 30 40 36 46 10"
+        ],
+        "line": null,
+        "website": "https://checkpoint-bln.de/en/",
+        "email": "mail@checkpoint-bln.de",
+        "booking": null
+      },
+      "hours": "Mon–Thu 14:00–20:00, Fri 10:00–18:00; PEP Mon–Thu 15:00–20:00. Closed 24 Dec–3 Jan.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Queer sexual health centre: anonymous HIV, syphilis, gonorrhoea, chlamydia and hepatitis C tests, STI treatment, PrEP and PEP. PEP should start as soon as possible and within 48 hours. HIV rapid test €15, lab test €10, free if you have little money; PrEP starter check €45–60. Walk-ins Mon–Thu from 14:00 and Fri from 10:00 (queue early), or book same-day appointments released from about 10:00. Interpreting in Arabic, Farsi, Russian and German Sign Language on request."
+      },
+      "populationFocus": [
+        "msm",
+        "lgbtqia",
+        "transgender"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": [
+          "de",
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://checkpoint-bln.de/en/",
+          "title": "Checkpoint BLN",
+          "publisher": "Checkpoint BLN",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://checkpoint-bln.de/preisuebersicht/",
+          "title": "Preisübersicht",
+          "publisher": "Checkpoint BLN",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-vivantes-avk",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Vivantes Auguste-Viktoria-Klinikum"
+      },
+      "organization": "Vivantes Netzwerk für Gesundheit",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": "Schöneberg",
+        "district": "Tempelhof-Schöneberg",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": true,
+        "art": true,
+        "basis": "site",
+        "note": "Berlin's main hospital for inpatient HIV care, with an immunology day clinic (listed in 2018 as open 08:00–17:00 for PEP) and an emergency department for out-of-hours PEP. Most people with HIV in Berlin are treated by HIV specialist practices that work with this hospital."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+          "title": "HIV/STI: Infrastruktur",
+          "publisher": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege Berlin",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+          "title": "PEP-Kliniken (Stand August 2018)",
+          "publisher": "ratiopharm",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "PEP hours date from 2018; the sources don't give the street address.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-zsg-friedrichshain-kreuzberg",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Centre for Sexual Health and Family Planning, Friedrichshain-Kreuzberg"
+      },
+      "organization": "Bezirksamt Friedrichshain-Kreuzberg, Gesundheitsamt",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": null,
+        "district": "Friedrichshain-Kreuzberg",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+49 30 90298 8363"
+        ],
+        "line": null,
+        "website": "https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/gesundheitsamt/fachbereiche/artikel.833280.php",
+        "email": "zentrum@ba-fk.berlin.de",
+        "booking": null
+      },
+      "hours": "Mon 13:00–16:00, Tue 09:00–12:00, Thu 13:30–17:30, Fri 09:00–12:00; tests by appointment",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "District health office sexual health centre. HIV test €10 (cash), free on a low income; counselling and tests can be anonymous. People without health insurance on a low income get PrEP counselling, free lab tests before and during PrEP, and a private prescription. People with insurance are sent to an HIV specialist practice for PrEP."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/gesundheitsamt/fachbereiche/artikel.833280.php",
+          "title": "Sexuell übertragbare Infektionen HIV / STI",
+          "publisher": "Bezirksamt Friedrichshain-Kreuzberg",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+          "title": "HIV/STI: Infrastruktur",
+          "publisher": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege Berlin",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The source page gives phone and email but not the street address.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-bcn-checkpoint",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "BCN Checkpoint"
+      },
+      "organization": "Projecte dels NOMS – Hispanosida",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": "Sant Antoni",
+        "district": "Eixample",
+        "address": {
+          "en": "Carrer del Comte Borrell, 164-166, 08015 Barcelona"
+        },
+        "postcode": "08015",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+34 933 18 20 56"
+        ],
+        "line": null,
+        "website": "https://bcncheckpoint.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Community sexual health centre for gay and bisexual men: free, anonymous HIV and STI tests. It also runs a large PrEP programme, but in 2025 more than 4,000 people were waiting, with an average wait of over two years. Listed hours differ (Mon–Fri, roughly 10:30 or 12:00 to 14:30 and 16:00–20:00), and in 2025 it announced a move to a bigger space, so check the address and hours first."
+      },
+      "populationFocus": [
+        "msm",
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.testfinder.info/centers/projecte-dels-noms-hispanosida-bcn-checkpoint/",
+          "title": "BCN Checkpoint",
+          "publisher": "European Test Finder",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://en.ara.cat/society/the-long-wait-for-the-hiv-prevention-pill-revives-the-black-market_1_5566938.html",
+          "title": "The long wait for the HIV prevention pill revives the black market",
+          "publisher": "Ara",
+          "type": "news",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://en.ara.cat/society/barcelona-will-have-new-center-to-fight-hiv-and-sexually-transmitted-infections_1_5431777.amp.html",
+          "title": "Barcelona will have new center to fight HIV and sexually transmitted infections",
+          "publisher": "Ara",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address and hours from directories (2021) and may have changed after the announced move.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-drassanes-vall-hebron",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "Drassanes Vall d'Hebron Centre for International Health and Infectious Diseases",
+        "es": "Centro Drassanes Vall d'Hebron de Salud Internacional y Enfermedades Infecciosas"
+      },
+      "organization": "Vall d'Hebron University Hospital (Institut Català de la Salut)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": "El Raval",
+        "district": "Ciutat Vella",
+        "address": {
+          "en": "Carrer de Sant Oleguer, 17, 08001 Barcelona"
+        },
+        "postcode": "08001",
+        "locationNote": null,
+        "nearestTransit": "Drassanes (Metro L3)",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+34 934 894 408"
+        ],
+        "line": null,
+        "website": null,
+        "email": "ccee.drassanes@vallhebron.cat",
+        "booking": "https://vhc.cat/pacientsdrassanes"
+      },
+      "hours": "Mon–Fri 08:00–19:30, by appointment",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Public STI unit (with PrEP), TB unit, travel medicine and transcultural psychiatry. Drassanes Exprés gives fast HIV, hepatitis C, syphilis, gonorrhoea and chlamydia tests without a GP referral: register online, fill in a questionnaire and book; results come within hours and positive cases are treated within 48–72 hours. The pages don't say whether non-residents can use it; ask by email."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases",
+          "title": "Drassanes Vall d'Hebron Centre for International Health and Infectious Diseases",
+          "publisher": "Vall d'Hebron University Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://hospital.vallhebron.com/en/healthcare/departments/drassanes-expres",
+          "title": "Drassanes Exprés",
+          "publisher": "Vall d'Hebron University Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-hospital-clinic",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "Hospital Clínic de Barcelona",
+        "es": "Hospital Clínic de Barcelona"
+      },
+      "organization": "Hospital Clínic de Barcelona",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": null,
+        "district": "Eixample",
+        "address": {
+          "en": "Carrer de Villarroel, 170, 08036 Barcelona"
+        },
+        "postcode": "08036",
+        "locationNote": null,
+        "nearestTransit": "Hospital Clínic (Metro L5)",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.clinicbarcelona.org/en",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "diabetesCare": true,
+        "diabetesCareChildren": false,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "cgm": true,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Public university hospital. Its HIV unit follows about 6,000 people with HIV, treats about 900 people a year who ask for PEP after sex, and has run PrEP since 2019. Its Diabetes Unit (endocrinology) sees about 2,500 adults, with CGM, an insulin pump programme, hybrid closed-loop systems and structured education; under-18s are sent to Hospital Sant Joan de Déu."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.elsevier.es/en-revista-enfermedades-infecciosas-microbiologia-clinica-english-428-articulo-prep-program-experience-in-hospital-S2529993X22001393",
+          "title": "PrEP program experience in hospital",
+          "publisher": "Enfermedades Infecciosas y Microbiología Clínica",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.clinicbarcelona.org/en/assistance/diseases/diabetes/diabetes-at-the-clinic",
+          "title": "Diabetes at the Clínic",
+          "publisher": "Hospital Clínic de Barcelona",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.clinicbarcelona.org/en/assistance/diseases/diabetes/type-1-diabetes",
+          "title": "Type 1 diabetes",
+          "publisher": "Hospital Clínic de Barcelona",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-sant-joan-de-deu",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "SJD Barcelona Children's Hospital (Sant Joan de Déu)",
+        "es": "Hospital Sant Joan de Déu Barcelona"
+      },
+      "organization": "Hospital Sant Joan de Déu Barcelona",
+      "type": "public_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Esplugues de Llobregat",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": "Passeig Sant Joan de Déu, 2, 08950 Esplugues de Llobregat"
+        },
+        "postcode": "08950",
+        "locationNote": "Just outside Barcelona city, on the edge of Les Corts.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+34 93 253 21 00",
+          "+34 93 600 97 83"
+        ],
+        "line": null,
+        "website": "https://www.sjdhospitalbarcelona.org/en/medical-services/endocrinology",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Call centre every day 08:00–20:30; international patients Mon–Fri 08:00–19:00",
+      "services": {
+        "diabetesCare": false,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Children's hospital whose Diabetes Unit says it is the largest in Spain, SWEET-accredited, with structured education at diagnosis and in adolescence and insulin pump treatment. +34 93 600 97 83 is the line for international (private) patients."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.sjdhospitalbarcelona.org/en/medical-services/endocrinology",
+          "title": "Endocrinology",
+          "publisher": "SJD Barcelona Children's Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Non-profit hospital in the Catalan public network (operator recorded as private).",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-vall-hebron-adhd",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "ADHD Programme, Psychiatry Department, Vall d'Hebron University Hospital",
+        "es": "Programa TDAH, Servicio de Psiquiatría, Hospital Universitari Vall d'Hebron"
+      },
+      "organization": "Vall d'Hebron University Hospital (Institut Català de la Salut)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": null,
+        "district": "Horta-Guinardó",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.vallhebron.com/en",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Public hospital psychiatry programme for ADHD across the lifespan, with a dedicated adult ADHD programme: assessment, diagnosis and treatment. The pages found don't describe how to be referred or seen."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.vallhebron.com/en/node/10259",
+          "title": "Dr. Christian Fadeuilhe Grau",
+          "publisher": "Vall d'Hebron",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.vallhebron.com/sites/default/files/2026-05/260709-programa-TDAH.pdf",
+          "title": "Programa TDAH (2026)",
+          "publisher": "Vall d'Hebron",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Ask the hospital how to be referred; the hospital's street address is not in these sources.",
+      "updated": "2026-12-23"
     },
     {
       "id": "fr-par-bichat-diabetologie",
@@ -30187,6 +33256,675 @@
       },
       "notes": null,
       "updated": "2026-11-19"
+    },
+    {
+      "id": "kr-sel-district-health-centres",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Seoul district public health centres (bogeonso)"
+      },
+      "organization": "Seoul Metropolitan Government",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Each of Seoul's 25 districts has a public health centre.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": false,
+        "pep": false,
+        "art": false,
+        "basis": "network",
+        "note": "Free, anonymous rapid HIV tests for anyone at all 25 district public health centres, with results in about 30 minutes; positive results are confirmed by the city's public health research institute. Staff mostly speak Korean."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/southkorea/health/20240501/seoul-city-provides-free-anonymous-hiv-testing-at-community-health-centers",
+          "title": "Seoul city provides free anonymous HIV testing at community health centers",
+          "publisher": "The Korea Times",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-ishap-itaewon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "iSHAP Itaewon Center (Gay AIDS Prevention Center)"
+      },
+      "organization": "Korea Federation for HIV/AIDS Prevention (iSHAP)",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": "Itaewon",
+        "district": "Yongsan-gu",
+        "address": {
+          "en": "3F, 33 Usadan-ro, Yongsan-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-749-1107"
+        ],
+        "line": null,
+        "website": "https://www.ishap.org/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "basis": "site",
+        "note": "Community HIV prevention centre for gay and bisexual men and trans women: testing and counselling. Same building as KHAP's Itaewon centre."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ishap.org/content/infor_04",
+          "title": "감염내과 의료기관 현황",
+          "publisher": "iSHAP (Korea Federation for HIV/AIDS Prevention)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-ishap-jongno",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "iSHAP Jongno Center (Gay AIDS Prevention Center)"
+      },
+      "organization": "Korea Federation for HIV/AIDS Prevention (iSHAP)",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": "Jongno-gu",
+        "address": {
+          "en": "5F, 17 Insadong-gil, Jongno-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-792-0083"
+        ],
+        "line": null,
+        "website": "https://www.ishap.org/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "basis": "site",
+        "note": "Community HIV prevention centre for gay and bisexual men and trans women: testing and counselling. iSHAP keeps a list of infectious-diseases clinics that prescribe PrEP."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.ishap.org/content/infor_04",
+          "title": "감염내과 의료기관 현황",
+          "publisher": "iSHAP (Korea Federation for HIV/AIDS Prevention)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-khap-gireum",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "KHAP HIV Prevention Support Center for Foreigners – Gireum"
+      },
+      "organization": "Korea Association for AIDS Prevention (KHAP)",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": "Gireum",
+        "district": "Seongbuk-gu",
+        "address": {
+          "en": "1F, 209 Dongsomun-ro, Seongbuk-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-927-4322",
+          "+82 2-927-4323"
+        ],
+        "line": null,
+        "website": "https://www.khap.org/",
+        "email": "khap@kaids.or.kr",
+        "booking": null
+      },
+      "hours": "Testing days are posted monthly on khap.org",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Free and anonymous rapid HIV and STI screening for foreigners living in Korea, plus counselling."
+      },
+      "populationFocus": [
+        "migrants"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.khap.org/",
+          "title": "KHAP",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.khap.org/sub/sub01_05.php",
+          "title": "Location",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-khap-itaewon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "KHAP HIV Prevention Support Center for Foreigners – Itaewon"
+      },
+      "organization": "Korea Association for AIDS Prevention (KHAP)",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": "Itaewon",
+        "district": "Yongsan-gu",
+        "address": {
+          "en": "3F, 33 Usadan-ro, Yongsan-gu, Seoul"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-749-1108",
+          "+82 2-927-4322",
+          "+82 10-2654-4322"
+        ],
+        "line": null,
+        "website": "https://www.khap.org/",
+        "email": "khap@kaids.or.kr",
+        "booking": null
+      },
+      "hours": "Testing days are posted monthly on khap.org (KDCA lists weekend rapid testing)",
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Free and anonymous rapid HIV and STI screening for foreigners living in Korea, plus counselling. KHAP's site also explains PrEP and the government PrEP support scheme."
+      },
+      "populationFocus": [
+        "migrants"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.khap.org/",
+          "title": "KHAP",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.khap.org/sub/sub01_05.php",
+          "title": "Location",
+          "publisher": "Korea Association for AIDS Prevention (KHAP)",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://kdca.go.kr/eng/4472/subview.do",
+          "title": "Prevention support program",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-red-ribbon",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Korea Catholic Red Ribbon"
+      },
+      "organization": "Korea Catholic Red Ribbon",
+      "type": "ngo_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-753-2037",
+          "+82 2-753-2038"
+        ],
+        "line": null,
+        "website": "http://www.redribbon.kr/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": false,
+        "basis": "site",
+        "note": "Government-listed support programme for vulnerable people living with HIV, including foreigners, homeless people and pregnant women; support includes help with medical costs. Not a clinic."
+      },
+      "populationFocus": [
+        "migrants"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://kdca.go.kr/eng/4466/subview.do",
+          "title": "Welfare support",
+          "publisher": "Korea Disease Control and Prevention Agency (KDCA)",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-samsung-medical-center",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Samsung Medical Center – International Health Services"
+      },
+      "organization": "Samsung Medical Center",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": "Gangnam-gu",
+        "address": {
+          "en": "81 Irwon-ro, Gangnam-gu, Seoul"
+        },
+        "postcode": "06351",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-3410-0200"
+        ],
+        "line": null,
+        "website": "https://www.samsunghospital.com/gb/language/english/main/index.do",
+        "email": "ihs.smc@samsung.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Large hospital with an international patient centre. Departments include endocrinology and metabolism, paediatric endocrinology, psychiatry and infectious diseases. Diabetes and ADHD services aren't described specifically."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "zh",
+          "ru"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.samsunghospital.com/en/departments.do",
+          "title": "Departments",
+          "publisher": "Samsung Medical Center",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "kr-sel-snuh-ihc",
+      "conditions": [
+        "hiv",
+        "adhd",
+        "diabetes"
+      ],
+      "city": "sel",
+      "name": {
+        "en": "Seoul National University Hospital – International Healthcare Center"
+      },
+      "organization": "Seoul National University Hospital",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "KR",
+        "province": "Seoul",
+        "city": "Seoul",
+        "area": null,
+        "district": "Jongno-gu",
+        "address": {
+          "en": "101 Daehak-ro, Jongno-gu, Seoul"
+        },
+        "postcode": "03080",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+82 2-2072-0505"
+        ],
+        "line": null,
+        "website": "https://snuh.org/global/en/",
+        "email": null,
+        "booking": null
+      },
+      "hours": "International Healthcare Center Mon–Fri 09:00–17:30 (not holidays)",
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "International clinic for foreign patients without Korean health insurance, with English, Chinese, Mongolian, Russian and Arabic support. The hospital has infectious diseases, endocrinology and metabolism, and psychiatry departments, and its Children's Hospital has child and adolescent psychiatry and paediatric endocrinology. The pages don't name HIV, ADHD or diabetes services specifically."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "zh",
+          "mn",
+          "ru",
+          "ar"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://snuh.org/global/en/patients/EN02002001.do",
+          "title": "International Healthcare Center",
+          "publisher": "Seoul National University Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
     },
     {
       "id": "mo-mfm-chcsj",
@@ -55828,6 +59566,551 @@
       "updated": "2026-10-23"
     },
     {
+      "id": "vn-han-bach-mai-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Department of Endocrinology and Diabetes, Bach Mai Hospital"
+      },
+      "organization": "Bach Mai Hospital (Ministry of Health)",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": "Dong Da",
+        "address": {
+          "en": "78 Giai Phong Street, Dong Da District, Hanoi"
+        },
+        "postcode": null,
+        "locationNote": "6th floor, Building P.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "1900 888 866",
+          "+84 24 3869 3731"
+        ],
+        "line": null,
+        "website": "https://bachmai.gov.vn/en/department/khoa-noi-tiet-dai-thao-duong/c070ef4b-cc24-5425-fced-85425b2be8d9",
+        "email": "icd.bachmaihospital@gmail.com",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "National hospital's endocrinology and diabetes department, recognised as a centre of excellence for diabetes treatment. Some English-speaking staff."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://bachmai.gov.vn/en/department/khoa-noi-tiet-dai-thao-duong/c070ef4b-cc24-5425-fced-85425b2be8d9",
+          "title": "Department of Endocrinology and Diabetes",
+          "publisher": "Bach Mai Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+          "title": "List of medical facilities in Vietnam (updated 24 June 2022)",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-glink-hanoi",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Glink Hanoi"
+      },
+      "organization": "Glink",
+      "type": "key_population_clinic",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "basis": "site",
+        "note": "Clinic led and owned by MSM; Glink was the first private clinic in Vietnam allowed to give PrEP and PEP, and its Hanoi branch has given PrEP since 2020. HIV testing is fee-based."
+      },
+      "populationFocus": [
+        "msm",
+        "transgender"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.differentiatedservicedelivery.org/wp-content/uploads/Differentiated-PrEP-in-Practice-G-link-Vietnam_-FINAL-Jan-27-2.pdf",
+          "title": "Differentiated PrEP in practice: Glink Vietnam",
+          "publisher": "IAS – Differentiated Service Delivery",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "No current Hanoi address found (glink.vn was unreachable); find the branch through Glink's website or social media.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-hanoi-french-hospital",
+      "conditions": [
+        "adhd",
+        "diabetes"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Hanoi French Hospital"
+      },
+      "organization": "Hanoi French Hospital",
+      "type": "private_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": "Dong Da",
+        "address": {
+          "en": "1 Phuong Mai Street, Dong Da District, Hanoi"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+84 24 3577 1100"
+        ],
+        "line": null,
+        "website": "https://hfh.com.vn/",
+        "email": "contact@hfh.com.vn",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": null,
+        "adhdMedication": null,
+        "diabetesCare": null,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Private international hospital with English-speaking staff. Its site lists an endocrinology section (a doctor with a special interest in diabetes) and a psychiatrist whose work includes child psychiatry and ADHD."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": true,
+        "languages": [
+          "en",
+          "fr"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+          "title": "List of medical facilities in Vietnam (updated 24 June 2022)",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://hfh.com.vn/en/node/182",
+          "title": "Medical specialties",
+          "publisher": "Hanoi French Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The hospital's specialty pages have moved since they were indexed; confirm services by phone.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-hmuh-shp-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Sexual Health Promotion Clinic, Hanoi Medical University Hospital"
+      },
+      "organization": "Hanoi Medical University Hospital",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": "Dong Da",
+        "address": {
+          "en": "1 Ton That Tung Street, Dong Da District, Hanoi"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+84 24 3574 7788"
+        ],
+        "line": null,
+        "website": null,
+        "email": "benhviendaihocyhanoi@hmuh.vn",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "MSM-friendly one-stop clinic in the hospital's Department of Tropical Medicine, running since 2019: PrEP (daily or event-driven), PEP, HIV and STI testing, and support for chemsex and mental health; people diagnosed with HIV are referred to ARV treatment at the hospital. By October 2023 it had started about 4,800 people on PrEP. The hospital has few English-speaking staff."
+      },
+      "populationFocus": [
+        "msm",
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://anrs.fr/wp-content/uploads/2023/11/3.5.anrs-sd-2023-shp-clinic-en.pdf",
+          "title": "The Sexual Health Promotion Clinic at HMU Hospital (2023)",
+          "publisher": "ANRS | MIE",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+          "title": "List of medical facilities in Vietnam (updated 24 June 2022)",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Hospital phone and email from the UK list (2022).",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-national-childrens-hospital",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "han",
+      "name": {
+        "en": "Vietnam National Children's Hospital – Psychiatry"
+      },
+      "organization": "Ministry of Health of Vietnam",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": true,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "The national children's hospital's psychiatry (psychology) department diagnoses ADHD in children using DSM-5 criteria, with paediatric psychiatrists; its doctors advise bringing children with symptoms there early."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://vietnamnews.vn/society/1189405/experts-advise-more-attention-to-adhd-in-children.html",
+          "title": "Experts advise more attention to ADHD in children",
+          "publisher": "Viet Nam News",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not in the source.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-national-hospital-endocrinology",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "han",
+      "name": {
+        "en": "National Hospital of Endocrinology"
+      },
+      "organization": "Ministry of Health of Vietnam",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://benhviennoitiet.vn/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "diabetesCare": true,
+        "diabetesCareChildren": null,
+        "endocrinologist": true,
+        "basis": "site",
+        "note": "Vietnam's national hospital for endocrine and metabolic diseases, including diabetes. It opened a further treatment facility in Tu Hiep commune, Hanoi."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "fee",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://en.vietnamplus.vn/new-national-endocrinology-hospital-facility-inaugurated-post78171.vnp",
+          "title": "New national endocrinology hospital facility inaugurated",
+          "publisher": "VietnamPlus",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The sources don't give the address of the main campus; check the hospital website.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "vn-han-nhtd",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "han",
+      "name": {
+        "en": "National Hospital for Tropical Diseases"
+      },
+      "organization": "Ministry of Health of Vietnam",
+      "type": "public_hospital",
+      "operator": "government_national",
+      "network": null,
+      "location": {
+        "country": "VN",
+        "province": "Hanoi",
+        "city": "Hanoi",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "basis": "site",
+        "note": "National infectious diseases hospital, listed among the public and private facilities that provide PrEP in Vietnam."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hellobacsi.com/suc-khoe-tinh-duc/hiv-aids/prep-la-gi/",
+          "title": "PrEP là gì?",
+          "publisher": "Hello Bacsi",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address not in the source; the hospital has two Hanoi campuses.",
+      "updated": "2026-12-23"
+    },
+    {
       "id": "vn-sgn-alocare-thu-duc",
       "conditions": [
         "hiv"
@@ -57866,6 +62149,512 @@
       },
       "notes": null,
       "updated": "2026-11-19"
+    },
+    {
+      "id": "za-cpt-chapel-street-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Chapel Street Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Woodstock",
+        "address": {
+          "en": "Chapel Street, Woodstock"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 814 1540",
+          "+27 21 814 1550"
+        ],
+        "line": null,
+        "website": null,
+        "email": "babalwa.zigebe@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-hout-bay-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Hout Bay Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Hout Bay",
+        "address": {
+          "en": "Main Road, Hout Bay"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 81 814 1856",
+          "+27 81 814 1860"
+        ],
+        "line": null,
+        "website": null,
+        "email": "landisiwe.mzukwa@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-ivan-toms-centre",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Ivan Toms Centre for Men's Health (Health4Men)"
+      },
+      "organization": "Anova Health Institute",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Woodstock",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": "Entrance on a side road next to Woodstock Hospital.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "The first Health4Men clinic (2009): HIV testing and treatment, PrEP, PEP (if you test HIV-negative and start within 72 hours) and STI screening and treatment, for men who have sex with men. Bookings were reported through the Call4care WhatsApp line 060 633 2512."
+      },
+      "populationFocus": [
+        "msm"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://anovahealth.co.za/ivan-toms/",
+          "title": "Ivan Toms Centre for Men's Health",
+          "publisher": "Anova Health Institute",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://groundup.news/article/how-groundbreaking-clinic-helping-men-deal-hiv_2381/",
+          "title": "How a groundbreaking clinic is helping men deal with HIV",
+          "publisher": "GroundUp",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Its old website domain now redirects elsewhere; confirm hours and booking with Anova.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-maitland-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Maitland Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Maitland",
+        "address": {
+          "en": "Norfolk Road, Maitland"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 400 4333",
+          "+27 21 400 4341"
+        ],
+        "line": null,
+        "website": null,
+        "email": "nomfundiso.mavume@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-red-cross-childrens-hospital",
+      "conditions": [
+        "diabetes",
+        "adhd"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Red Cross War Memorial Children's Hospital"
+      },
+      "organization": "Western Cape Government Health",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Rondebosch",
+        "address": {
+          "en": "Klipfontein Road, Rondebosch, Cape Town 7700"
+        },
+        "postcode": "7700",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 658 5111",
+          "+27 21 658 5035"
+        ],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": "Open 24 hours",
+      "services": {
+        "diabetesCare": false,
+        "diabetesCareChildren": true,
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": false,
+        "adhdMedication": null,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Public children's hospital. Its diabetes clinic gives children and families education, support and regular follow-up (clinic line 021 658 5035, from a 2020 notice); Groote Schuur's paediatric services moved here. The University of Cape Town's child and adolescent psychiatry division sees under-18s here as outpatients; ADHD isn't named specifically."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://health.uct.ac.za/node/35645",
+          "title": "About the Hospital",
+          "publisher": "University of Cape Town, Faculty of Health Sciences",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://westerncape.gov.za/gc-news/70/54401",
+          "title": "Groote Schuur paediatric services moving to Red Cross War Memorial Children's Hospital",
+          "publisher": "Western Cape Government",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://health.uct.ac.za/home/psychiatry-and-mental-health",
+          "title": "Department of Psychiatry and Mental Health",
+          "publisher": "University of Cape Town",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "za-cpt-spencer-road-clinic",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "cpt",
+      "name": {
+        "en": "Spencer Road Clinic"
+      },
+      "organization": "City of Cape Town Health Department",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "ZA",
+        "province": "Western Cape",
+        "city": "Cape Town",
+        "area": null,
+        "district": "Salt River",
+        "address": {
+          "en": "13 Spencer Road, Salt River"
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+27 21 444 6215",
+          "+27 21 444 6216"
+        ],
+        "line": null,
+        "website": null,
+        "email": "anelma.burgess@capetown.gov.za",
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": null,
+        "pep": null,
+        "art": null,
+        "basis": "network",
+        "note": "City of Cape Town clinic. The City says HIV testing (finger-prick, results in 10–20 minutes) is offered at all its clinics, and that PEP should be started at your nearest clinic as soon as possible. PrEP is offered at only some City clinics (22 in 2026), and the City doesn't say which; phone to ask."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+          "title": "HIV and AIDS",
+          "publisher": "City of Cape Town",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.capetown.gov.za/media/qdwpa3ao/clinics-contact-list.pdf",
+          "title": "City Health: Clinics contact list (7 September 2026)",
+          "publisher": "City of Cape Town",
+          "type": "government_registry",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
     }
   ]
 }

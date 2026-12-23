@@ -1,0 +1,434 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "bcn",
+  "providers": [
+    {
+      "id": "es-bcn-drassanes-vall-hebron",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "Drassanes Vall d'Hebron Centre for International Health and Infectious Diseases",
+        "es": "Centro Drassanes Vall d'Hebron de Salud Internacional y Enfermedades Infecciosas"
+      },
+      "organization": "Vall d'Hebron University Hospital (Institut Català de la Salut)",
+      "type": "public_clinic",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": "El Raval",
+        "district": "Ciutat Vella",
+        "address": {
+          "en": "Carrer de Sant Oleguer, 17, 08001 Barcelona"
+        },
+        "postcode": "08001",
+        "locationNote": null,
+        "nearestTransit": "Drassanes (Metro L3)",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+34 934 894 408"
+        ],
+        "line": null,
+        "website": null,
+        "email": "ccee.drassanes@vallhebron.cat",
+        "booking": "https://vhc.cat/pacientsdrassanes"
+      },
+      "hours": "Mon–Fri 08:00–19:30, by appointment",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Public STI unit (with PrEP), TB unit, travel medicine and transcultural psychiatry. Drassanes Exprés gives fast HIV, hepatitis C, syphilis, gonorrhoea and chlamydia tests without a GP referral: register online, fill in a questionnaire and book; results come within hours and positive cases are treated within 48–72 hours. The pages don't say whether non-residents can use it; ask by email."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases",
+          "title": "Drassanes Vall d'Hebron Centre for International Health and Infectious Diseases",
+          "publisher": "Vall d'Hebron University Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://hospital.vallhebron.com/en/healthcare/departments/drassanes-expres",
+          "title": "Drassanes Exprés",
+          "publisher": "Vall d'Hebron University Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-bcn-checkpoint",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "BCN Checkpoint"
+      },
+      "organization": "Projecte dels NOMS – Hispanosida",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": "Sant Antoni",
+        "district": "Eixample",
+        "address": {
+          "en": "Carrer del Comte Borrell, 164-166, 08015 Barcelona"
+        },
+        "postcode": "08015",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+34 933 18 20 56"
+        ],
+        "line": null,
+        "website": "https://bcncheckpoint.com/",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Community sexual health centre for gay and bisexual men: free, anonymous HIV and STI tests. It also runs a large PrEP programme, but in 2025 more than 4,000 people were waiting, with an average wait of over two years. Listed hours differ (Mon–Fri, roughly 10:30 or 12:00 to 14:30 and 16:00–20:00), and in 2025 it announced a move to a bigger space, so check the address and hours first."
+      },
+      "populationFocus": [
+        "msm",
+        "lgbtqia"
+      ],
+      "access": {
+        "cost": "free",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.testfinder.info/centers/projecte-dels-noms-hispanosida-bcn-checkpoint/",
+          "title": "BCN Checkpoint",
+          "publisher": "European Test Finder",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://en.ara.cat/society/the-long-wait-for-the-hiv-prevention-pill-revives-the-black-market_1_5566938.html",
+          "title": "The long wait for the HIV prevention pill revives the black market",
+          "publisher": "Ara",
+          "type": "news",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://en.ara.cat/society/barcelona-will-have-new-center-to-fight-hiv-and-sexually-transmitted-infections_1_5431777.amp.html",
+          "title": "Barcelona will have new center to fight HIV and sexually transmitted infections",
+          "publisher": "Ara",
+          "type": "news",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Address and hours from directories (2021) and may have changed after the announced move.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-hospital-clinic",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "Hospital Clínic de Barcelona",
+        "es": "Hospital Clínic de Barcelona"
+      },
+      "organization": "Hospital Clínic de Barcelona",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": null,
+        "district": "Eixample",
+        "address": {
+          "en": "Carrer de Villarroel, 170, 08036 Barcelona"
+        },
+        "postcode": "08036",
+        "locationNote": null,
+        "nearestTransit": "Hospital Clínic (Metro L5)",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.clinicbarcelona.org/en",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": true,
+        "pep": true,
+        "art": true,
+        "diabetesCare": true,
+        "diabetesCareChildren": false,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "cgm": true,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Public university hospital. Its HIV unit follows about 6,000 people with HIV, treats about 900 people a year who ask for PEP after sex, and has run PrEP since 2019. Its Diabetes Unit (endocrinology) sees about 2,500 adults, with CGM, an insulin pump programme, hybrid closed-loop systems and structured education; under-18s are sent to Hospital Sant Joan de Déu."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.elsevier.es/en-revista-enfermedades-infecciosas-microbiologia-clinica-english-428-articulo-prep-program-experience-in-hospital-S2529993X22001393",
+          "title": "PrEP program experience in hospital",
+          "publisher": "Enfermedades Infecciosas y Microbiología Clínica",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.clinicbarcelona.org/en/assistance/diseases/diabetes/diabetes-at-the-clinic",
+          "title": "Diabetes at the Clínic",
+          "publisher": "Hospital Clínic de Barcelona",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.clinicbarcelona.org/en/assistance/diseases/diabetes/type-1-diabetes",
+          "title": "Type 1 diabetes",
+          "publisher": "Hospital Clínic de Barcelona",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-vall-hebron-adhd",
+      "conditions": [
+        "adhd"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "ADHD Programme, Psychiatry Department, Vall d'Hebron University Hospital",
+        "es": "Programa TDAH, Servicio de Psiquiatría, Hospital Universitari Vall d'Hebron"
+      },
+      "organization": "Vall d'Hebron University Hospital (Institut Català de la Salut)",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Barcelona",
+        "area": null,
+        "district": "Horta-Guinardó",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": "https://www.vallhebron.com/en",
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "adhdAssessmentChildren": null,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Public hospital psychiatry programme for ADHD across the lifespan, with a dedicated adult ADHD programme: assessment, diagnosis and treatment. The pages found don't describe how to be referred or seen."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.vallhebron.com/en/node/10259",
+          "title": "Dr. Christian Fadeuilhe Grau",
+          "publisher": "Vall d'Hebron",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.vallhebron.com/sites/default/files/2026-05/260709-programa-TDAH.pdf",
+          "title": "Programa TDAH (2026)",
+          "publisher": "Vall d'Hebron",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Ask the hospital how to be referred; the hospital's street address is not in these sources.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "es-bcn-sant-joan-de-deu",
+      "conditions": [
+        "diabetes"
+      ],
+      "city": "bcn",
+      "name": {
+        "en": "SJD Barcelona Children's Hospital (Sant Joan de Déu)",
+        "es": "Hospital Sant Joan de Déu Barcelona"
+      },
+      "organization": "Hospital Sant Joan de Déu Barcelona",
+      "type": "public_hospital",
+      "operator": "private",
+      "network": null,
+      "location": {
+        "country": "ES",
+        "province": "Catalonia",
+        "city": "Esplugues de Llobregat",
+        "area": null,
+        "district": null,
+        "address": {
+          "en": "Passeig Sant Joan de Déu, 2, 08950 Esplugues de Llobregat"
+        },
+        "postcode": "08950",
+        "locationNote": "Just outside Barcelona city, on the edge of Les Corts.",
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+34 93 253 21 00",
+          "+34 93 600 97 83"
+        ],
+        "line": null,
+        "website": "https://www.sjdhospitalbarcelona.org/en/medical-services/endocrinology",
+        "email": null,
+        "booking": null
+      },
+      "hours": "Call centre every day 08:00–20:30; international patients Mon–Fri 08:00–19:00",
+      "services": {
+        "diabetesCare": false,
+        "diabetesCareChildren": true,
+        "endocrinologist": true,
+        "insulinPump": true,
+        "diabetesEducation": true,
+        "basis": "site",
+        "note": "Children's hospital whose Diabetes Unit says it is the largest in Spain, SWEET-accredited, with structured education at diagnosis and in adolescence and insulin pump treatment. +34 93 600 97 83 is the line for international (private) patients."
+      },
+      "populationFocus": [
+        "children"
+      ],
+      "access": {
+        "cost": null,
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.sjdhospitalbarcelona.org/en/medical-services/endocrinology",
+          "title": "Endocrinology",
+          "publisher": "SJD Barcelona Children's Hospital",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Non-profit hospital in the Catalan public network (operator recorded as private).",
+      "updated": "2026-12-23"
+    }
+  ]
+}

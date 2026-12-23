@@ -1,0 +1,433 @@
+{
+  "dataset": "pocket-formulary/providers",
+  "city": "ber",
+  "providers": [
+    {
+      "id": "de-ber-checkpoint-bln",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Checkpoint BLN"
+      },
+      "organization": "Schwulenberatung Berlin and Berliner Aids-Hilfe",
+      "type": "key_population_clinic",
+      "operator": "ngo",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": null,
+        "district": "Neukölln",
+        "address": {
+          "en": "Hermannstraße 256-258, 3rd floor, 12049 Berlin"
+        },
+        "postcode": "12049",
+        "locationNote": null,
+        "nearestTransit": "U Hermannplatz (U7, U8); lift available",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+49 30 40 36 46 10"
+        ],
+        "line": null,
+        "website": "https://checkpoint-bln.de/en/",
+        "email": "mail@checkpoint-bln.de",
+        "booking": null
+      },
+      "hours": "Mon–Thu 14:00–20:00, Fri 10:00–18:00; PEP Mon–Thu 15:00–20:00. Closed 24 Dec–3 Jan.",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": true,
+        "art": null,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "Queer sexual health centre: anonymous HIV, syphilis, gonorrhoea, chlamydia and hepatitis C tests, STI treatment, PrEP and PEP. PEP should start as soon as possible and within 48 hours. HIV rapid test €15, lab test €10, free if you have little money; PrEP starter check €45–60. Walk-ins Mon–Thu from 14:00 and Fri from 10:00 (queue early), or book same-day appointments released from about 10:00. Interpreting in Arabic, Farsi, Russian and German Sign Language on request."
+      },
+      "populationFocus": [
+        "msm",
+        "lgbtqia",
+        "transgender"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": true,
+        "foreignersAccepted": null,
+        "languages": [
+          "de",
+          "en"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://checkpoint-bln.de/en/",
+          "title": "Checkpoint BLN",
+          "publisher": "Checkpoint BLN",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://checkpoint-bln.de/preisuebersicht/",
+          "title": "Preisübersicht",
+          "publisher": "Checkpoint BLN",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-zsg-friedrichshain-kreuzberg",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Centre for Sexual Health and Family Planning, Friedrichshain-Kreuzberg"
+      },
+      "organization": "Bezirksamt Friedrichshain-Kreuzberg, Gesundheitsamt",
+      "type": "public_clinic",
+      "operator": "government_local",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": null,
+        "district": "Friedrichshain-Kreuzberg",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [
+          "+49 30 90298 8363"
+        ],
+        "line": null,
+        "website": "https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/gesundheitsamt/fachbereiche/artikel.833280.php",
+        "email": "zentrum@ba-fk.berlin.de",
+        "booking": null
+      },
+      "hours": "Mon 13:00–16:00, Tue 09:00–12:00, Thu 13:30–17:30, Fri 09:00–12:00; tests by appointment",
+      "services": {
+        "hivTesting": true,
+        "prep": true,
+        "pep": null,
+        "art": false,
+        "stiTesting": true,
+        "basis": "site",
+        "note": "District health office sexual health centre. HIV test €10 (cash), free on a low income; counselling and tests can be anonymous. People without health insurance on a low income get PrEP counselling, free lab tests before and during PrEP, and a private prescription. People with insurance are sent to an HIV specialist practice for PrEP."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "low_cost",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/gesundheitsamt/fachbereiche/artikel.833280.php",
+          "title": "Sexuell übertragbare Infektionen HIV / STI",
+          "publisher": "Bezirksamt Friedrichshain-Kreuzberg",
+          "type": "official_provider_site",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+          "title": "HIV/STI: Infrastruktur",
+          "publisher": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege Berlin",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "The source page gives phone and email but not the street address.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-charite-virchow",
+      "conditions": [
+        "hiv",
+        "diabetes"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Charité – Campus Virchow-Klinikum"
+      },
+      "organization": "Charité – Universitätsmedizin Berlin",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": null,
+        "district": "Wedding",
+        "address": {
+          "en": "Augustenburger Platz 1, 13353 Berlin"
+        },
+        "postcode": "13353",
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": true,
+        "art": true,
+        "diabetesCare": null,
+        "diabetesCareChildren": true,
+        "insulinPump": true,
+        "cgm": true,
+        "basis": "site",
+        "note": "University hospital. Its emergency department was listed for PEP in 2018, and Berlin's health department names its day clinic as a place for HIV diagnostics and infusion treatment. Its paediatric diabetes centre treats children and teenagers; in one study all 28 children followed there used an insulin pump and CGM."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+          "title": "HIV/STI: Infrastruktur",
+          "publisher": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege Berlin",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+          "title": "PEP-Kliniken (Stand August 2018)",
+          "publisher": "ratiopharm",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10132915/",
+          "title": "Study of children treated at the Charité diabetes centre",
+          "publisher": "PubMed Central",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "PEP listing dates from 2018; confirm with the emergency department.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-charite-benjamin-franklin",
+      "conditions": [
+        "hiv",
+        "adhd"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Charité – Campus Benjamin Franklin"
+      },
+      "organization": "Charité – Universitätsmedizin Berlin",
+      "type": "public_hospital",
+      "operator": "university",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": "Lichterfelde",
+        "district": "Steglitz-Zehlendorf",
+        "address": {
+          "en": "Hindenburgdamm 30, 12200 Berlin"
+        },
+        "postcode": "12200",
+        "locationNote": null,
+        "nearestTransit": "S Lichterfelde-Süd",
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": true,
+        "art": null,
+        "adhdAssessmentChildren": false,
+        "adhdAssessmentAdults": true,
+        "adhdMedication": null,
+        "basis": "site",
+        "note": "Its emergency department was listed for PEP in 2018. The Department of Psychiatry and Psychotherapy runs a specialist clinic for ADHD in adults (Spezialambulanz ADHS im Erwachsenenalter)."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+          "title": "PEP-Kliniken (Stand August 2018)",
+          "publisher": "ratiopharm",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://www.hu-berlin.de/de/studium/beratung/psyber/hintergrundinformationen/hintergrundinformationen-ad-h-s-2023.pdf/@@download/file/Hintergrundinformationen%20-%20AD(H)S-2023.pdf",
+          "title": "Hintergrundinformationen AD(H)S (2023)",
+          "publisher": "Humboldt-Universität zu Berlin, psychologische Beratung",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "Sources are from 2018 and 2023; confirm services before going.",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "de-ber-vivantes-avk",
+      "conditions": [
+        "hiv"
+      ],
+      "city": "ber",
+      "name": {
+        "en": "Vivantes Auguste-Viktoria-Klinikum"
+      },
+      "organization": "Vivantes Netzwerk für Gesundheit",
+      "type": "public_hospital",
+      "operator": "government_regional",
+      "network": null,
+      "location": {
+        "country": "DE",
+        "province": "Berlin",
+        "city": "Berlin",
+        "area": "Schöneberg",
+        "district": "Tempelhof-Schöneberg",
+        "address": {
+          "en": null
+        },
+        "postcode": null,
+        "locationNote": null,
+        "nearestTransit": null,
+        "lat": null,
+        "lng": null
+      },
+      "contact": {
+        "phone": [],
+        "line": null,
+        "website": null,
+        "email": null,
+        "booking": null
+      },
+      "hours": null,
+      "services": {
+        "hivTesting": null,
+        "prep": null,
+        "pep": true,
+        "art": true,
+        "basis": "site",
+        "note": "Berlin's main hospital for inpatient HIV care, with an immunology day clinic (listed in 2018 as open 08:00–17:00 for PEP) and an emergency department for out-of-hours PEP. Most people with HIV in Berlin are treated by HIV specialist practices that work with this hospital."
+      },
+      "populationFocus": [
+        "general"
+      ],
+      "access": {
+        "cost": "mixed",
+        "walkIn": null,
+        "foreignersAccepted": null,
+        "languages": []
+      },
+      "sources": [
+        {
+          "url": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+          "title": "HIV/STI: Infrastruktur",
+          "publisher": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege Berlin",
+          "type": "government_announcement",
+          "accessed": "2026-12-23"
+        },
+        {
+          "url": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+          "title": "PEP-Kliniken (Stand August 2018)",
+          "publisher": "ratiopharm",
+          "type": "third_party_directory",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "sourceChecked": "2026-12-23",
+        "lastVerified": null,
+        "method": null,
+        "verifiedBy": null,
+        "nextReviewDue": null
+      },
+      "notes": "PEP hours date from 2018; the sources don't give the street address.",
+      "updated": "2026-12-23"
+    }
+  ]
+}
