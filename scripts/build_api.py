@@ -159,7 +159,7 @@ def write_docs(base, site, release, n_meds, n_classes):
         "__BASE__": base, "__REPO__": REPO, "__DATA_VERSION__": release["version"], "__RELEASED__": release["released"],
         "__N_MEDS__": str(n_meds), "__N_CLASSES__": str(n_classes),
         "__CDN__": "https://cdn.jsdelivr.net/gh/nr1webdevelopment/pocket-formulary@main/api/v1",
-        "__FAVICON__": "data:image/svg+xml," + urllib.parse.quote(svg("logo-icon.svg"), safe=""),
+        "__FAVICONS__": __import__("site_header").FAVICONS,
     }.items():
         html = html.replace(k, v)
     import site_header  # the shared top bar (scripts/site_header.*)

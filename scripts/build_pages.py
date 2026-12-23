@@ -233,14 +233,7 @@ footer{margin-top:28px;font-size:calc(15px * var(--ts));color:var(--ink-2);max-w
 """
 
 
-def favicon():
-    import urllib.parse as up
-    svg = re.sub(r"<title>.*?</title>", "", open(os.path.join(ROOT, "assets", "logo-icon.svg"), encoding="utf-8").read().strip())
-    svg = re.sub(r"<metadata>.*?</metadata>", "", svg, flags=re.S)  # keep the per-page favicon small
-    return "data:image/svg+xml," + up.quote(svg, safe="")
-
-
-FAVICON = favicon()
+FAVICON = site_header.FAVICONS  # real favicon files at the site root
 # Shared files, cached by the browser across all these pages (written by main() into OUT/assets/)
 ASSET_V = "1"
 
@@ -277,7 +270,7 @@ def page(path, title, desc, crumbs, body, jsonld=None, report=None):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(url)}"><meta property="og:image" content="{SITE}assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="{FAVICON}">
+{FAVICON}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="/assets/pages.css?v={ASSET_V}">

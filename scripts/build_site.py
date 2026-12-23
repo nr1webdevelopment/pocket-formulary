@@ -42,7 +42,7 @@ def svg_asset(name):
     return re.sub(r"<title>.*?</title>", "", svg)
 
 
-favicon = "data:image/svg+xml," + urllib.parse.quote(svg_asset("logo-icon.svg"), safe="")
+favicon = site_header.FAVICONS
 def library_compact():
     """Compact copy of the v2 medicine library (data/library/) for site search and ingredient pages."""
     import build_library
@@ -92,7 +92,7 @@ JSONLD = [
     {"@context": "https://schema.org", "@type": "WebSite", "name": "NomadCeuticals", "alternateName": NAMES, "url": SITE,
      "inLanguage": ["en", "zh-Hans", "zh-Hant", "es", "pt", "th"]},
     {"@context": "https://schema.org", "@type": "Organization", "name": "NomadCeuticals", "alternateName": NAMES, "url": SITE,
-     "logo": SITE + "assets/og-image.png",
+     "logo": SITE + "favicon-512.png",
      "description": "Free, independent guide to medicines and care for people who travel or live abroad.",
      "sameAs": ["https://github.com/nr1webdevelopment/pocket-formulary"]},
 ]
@@ -108,7 +108,7 @@ STATIC_MAIN = (f'<main id="app"><div style="max-width:760px;margin:0 auto;paddin
 assert t.count('<main id="app"></main>') == 1
 t = t.replace('<main id="app"></main>', STATIC_MAIN)
 page = (t.replace("/*__SITE_HEADER_CSS__*/", site_header.css()).replace("/*__SITE_HEADER_JS__*/", site_header.js())
-         .replace("__FAVICON__", favicon).replace("__ICONS__", js(ICONS)).replace("__MAP__", js(map_data()))
+         .replace("__FAVICONS__", favicon).replace("__ICONS__", js(ICONS)).replace("__MAP__", js(map_data()))
          .replace("__LIBRARY__", js(library_compact()))
          .replace("__DATA__", js(drugs))
          .replace("__PROVIDERS__", js(providers))
@@ -137,7 +137,7 @@ for lang in sorted(i18n["content"]):
     assert os.path.exists(path), f"missing OTC finder translation: i18n/otc/{lang}.json"
     otc_i18n[lang] = json.load(open(path, encoding="utf-8"))
 otc = otc.replace("__OTC_I18N__", js(otc_i18n))
-otc = site_header.inject(otc.replace("__FAVICON__", favicon), base="./", active="otc")
+otc = site_header.inject(otc.replace("__FAVICONS__", favicon), base="./", active="otc")
 assert not re.findall(r"__[A-Z_]+__", otc), "unfilled placeholder in otc_finder.html"
 otc = report_form.inject(otc)
 otc = analytics.inject(otc, TAG)
@@ -155,7 +155,7 @@ for lang in sorted(i18n["content"]):
     about_i18n[lang] = json.load(open(path, encoding="utf-8"))
 about = (about.replace("__ABOUT_I18N__", js(about_i18n))
               .replace("__ABOUT_COUNTS__", js({"cities": len(cities_doc["data"]), "listings": len(providers)})))
-about = site_header.inject(about.replace("__FAVICON__", favicon), base="./")
+about = site_header.inject(about.replace("__FAVICONS__", favicon), base="./")
 assert not re.findall(r"__[A-Z_]+__", about), "unfilled placeholder in about.html"
 about = report_form.inject(about)
 about = analytics.inject(about, TAG)
@@ -208,7 +208,7 @@ learn = f"""<!doctype html>
 <meta name="description" content="Plain answers about HIV (testing, PrEP, PEP, U=U), ADHD (diagnosis, treatment, travelling with medicine), diabetes (low and high blood sugar, packing insulin) and mental health on the road (CBT self-help, medicines abroad, crisis help), each linked to its official source.">
 <link rel="canonical" href="{SITE}learn.html">
 <meta property="og:title" content="{html_esc(U["doc_title"][0])}"><meta property="og:image" content="{SITE}assets/og-image.png">
-<link rel="icon" type="image/svg+xml" href="{favicon}">
+{favicon}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <script type="application/ld+json">{js({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_ld})}</script>

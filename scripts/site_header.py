@@ -20,6 +20,11 @@ HERE = os.path.join(ROOT, "scripts")
 LANGS = [["en", "English"], ["zh-Hans", "简体中文"], ["zh-Hant", "繁體中文"], ["es", "Español"], ["pt", "Português"], ["th", "ไทย"]]
 LABEL_KEYS = ["navHome", "navMedicines", "navProviders", "navOtc", "navLearn", "navHelp", "language", "textSize", "tsDefault", "tsLarge", "tsLarger"]
 PLACEHOLDER = "<!--__SITE_HEADER__-->"
+# Favicons: real files at the site root (copied from assets/favicon/ by build_public.py). Google Search needs a
+# crawlable PNG/ICO file at a stable URL (it doesn't use inline data: SVGs), and Apple devices use apple-touch-icon.
+FAVICONS = ('<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
+            '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n'
+            '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
 HEADER_ICONS = ["stethoscope", "pill", "store", "book-open", "life-buoy"]  # from scripts/icons.json (Lucide, ISC licence)
 
 

@@ -34,6 +34,7 @@ ErrorDocument 404 /404.html
   AddType application/json .json
   AddType text/csv .csv
   AddType image/svg+xml .svg
+  AddType image/x-icon .ico
   AddType application/xml .xml
   AddCharset utf-8 .json .csv .html .svg
 </IfModule>
@@ -55,7 +56,7 @@ ErrorDocument 404 /404.html
     Header always set Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
-  <FilesMatch "\.(svg|webp|png|jpg|css|js)$">
+  <FilesMatch "\.(svg|webp|png|jpg|ico|css|js)$">
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
   <FilesMatch "\.html$">
@@ -71,6 +72,7 @@ RedirectMatch 404 ^/(?!robots\.txt$).*\.(py|yml|yaml|txt|patch|zip|DS_Store)$
 """
 
 NOT_FOUND = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>Not found · NomadCeuticals</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;500&display=swap"><style>body{margin:0;font:18px/1.6 system-ui,sans-serif;background:#F5F3EE;color:#15202B}
 main{max-width:640px;margin:15vh auto;padding:0 20px}h1{font-family:Georgia,serif;font-weight:600}a{color:#92171A}</style></head>
@@ -118,6 +120,10 @@ def main():
     for f in sorted(os.listdir(os.path.join(ROOT, "assets"))):
         if f.startswith("logo") and f.endswith(".svg"):
             shutil.copy2(os.path.join(ROOT, "assets", f), os.path.join(OUT, "assets"))
+    # favicons at the site root (stable URLs Google Search can crawl; see site_header.FAVICONS)
+    for f in sorted(os.listdir(os.path.join(ROOT, "assets", "favicon"))):
+        if not f.startswith("."):
+            shutil.copy2(os.path.join(ROOT, "assets", "favicon", f), OUT)
     open(os.path.join(OUT, ".htaccess"), "w").write(HTACCESS)
     import site_header  # the shared top bar (scripts/site_header.*)
     import analytics
