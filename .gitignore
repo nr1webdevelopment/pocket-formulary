@@ -10,3 +10,6 @@ public/
 
 # Admin secrets and inbox (only ever on the server, outside public_html)
 nc-private/
+
+# PSY96 study hub checkout used by the build (its own repo)
+psy96-src/

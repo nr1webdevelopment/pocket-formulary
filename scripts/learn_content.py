@@ -256,8 +256,8 @@ SECTIONS = [
 ]
 
 # Mental health (added 2026-11-23). General self-help from public health bodies, not course material.
-# The PSY96 study notes are linked as "go deeper" (external, unofficial student notes).
-PSY96_URL = "https://nr1webdevelopment.github.io/psy96-cbt-study-hub/"
+# The PSY96 study notes are linked as "go deeper" (unofficial student notes, served at /stanfordpsy96/).
+PSY96_URL = "/stanfordpsy96/"  # served from the PSY96 repo by scripts/build_public.py
 SECTIONS.append(
     ("mental-health", ("Mental health", "心理健康", "心理健康", "Salud mental", "Saúde mental", "สุขภาพจิต"),
      ("Travel can be stressful, and being away from your usual routine and support can make anxiety or low mood harder. These are general self-help skills from cognitive behavioural therapy (CBT) and practical tips for travelling. They don't replace professional help.",

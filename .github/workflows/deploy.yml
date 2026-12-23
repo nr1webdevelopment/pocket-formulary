@@ -3,12 +3,17 @@ name: Build public site
 # On every push to main (yours, or a save from the admin dashboard at nomadceuticals.com/admin/):
 #   1. rebuild everything made from the data (dist/, api/, index.html, otc-finder.html) and check it
 #   2. commit the rebuilt files back to main if they changed (so the repo always matches the live site)
-#   3. publish ONLY the public website files (scripts/build_public.py -> public/) to the `public` branch
+#   3. publish ONLY the public website files (scripts/build_public.py -> public/) to the `public` branch,
+#      including the PSY96 CBT study hub (its own repo) at /stanfordpsy96/
+# Also runs once a day, so changes pushed to the PSY96 repo go live within a day (or run it by hand: Actions ->
+# Build public site -> Run workflow).
 # Hostinger: hPanel -> Websites -> Advanced -> Git -> repository https://github.com/nr1webdevelopment/pocket-formulary,
 # branch "public", install path empty (public_html). Auto-deployment is on, with its webhook in GitHub -> Settings -> Webhooks.
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -23,6 +28,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Get the PSY96 study hub (served at /stanfordpsy96/)
+        uses: actions/checkout@v4
+        with:
+          repository: nr1webdevelopment/psy96-cbt-study-hub
+          path: psy96-src
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -35,7 +45,7 @@ jobs:
         run: python scripts/validate.py
       - name: Commit rebuilt files back to main
         run: |
-          git add -A dist/ api/ index.html otc-finder.html images/.cache
+          git add -A dist/ api/ index.html otc-finder.html about.html learn.html images/.cache
           if git diff --cached --quiet; then echo "Nothing to commit: built files already match."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
@@ -44,6 +54,8 @@ jobs:
           git push origin HEAD:main || echo "main changed while building; skipped (the newer run will commit)."
       - name: Assemble public site
         run: python scripts/build_public.py
+        env:
+          REQUIRE_PSY96: "1"
       - name: Publish to the public branch
         uses: peaceiris/actions-gh-pages@v4
         with:

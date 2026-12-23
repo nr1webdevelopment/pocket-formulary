@@ -25,6 +25,9 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
   RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+  # PSY96 CBT study hub: /stanfordpsy96 (any capitalisation) and /psy96 -> /stanfordpsy96/
+  RewriteCond %{REQUEST_URI} !^/stanfordpsy96/
+  RewriteRule ^(stanfordpsy96|psy96)/?$ https://%{HTTP_HOST}/stanfordpsy96/ [NC,R=301,L]
 </IfModule>
 
 <IfModule mod_mime.c>
@@ -75,6 +78,32 @@ main{max-width:640px;margin:15vh auto;padding:0 20px}h1{font-family:Georgia,seri
 """
 
 
+# The PSY96 CBT study hub (separate repo: github.com/nr1webdevelopment/psy96-cbt-study-hub) is served at
+# /stanfordpsy96/. Only these files are published; everything else in that repo (README, scripts, notes) is not.
+PSY96_FILES = ["index.html", "es/index.html", "zh-hant/index.html", "ent/index.html"]
+
+
+def psy96_source():
+    """Where the PSY96 repo is checked out: $PSY96_DIR, psy96-src/ (GitHub Actions) or "Stanford PSY96 App/" (local)."""
+    for d in (os.environ.get("PSY96_DIR"), os.path.join(ROOT, "psy96-src"), os.path.join(ROOT, "Stanford PSY96 App")):
+        if d and os.path.isfile(os.path.join(d, "index.html")):
+            return d
+    return None
+
+
+def copy_psy96():
+    src = psy96_source()
+    if not src:
+        if os.environ.get("REQUIRE_PSY96"):
+            raise SystemExit("PSY96 study hub not found (expected psy96-src/); /stanfordpsy96/ would disappear")
+        print("note: PSY96 study hub not found, /stanfordpsy96/ not built")
+        return []
+    for f in PSY96_FILES:
+        os.makedirs(os.path.dirname(os.path.join(OUT, "stanfordpsy96", f)), exist_ok=True)
+        shutil.copy2(os.path.join(src, f), os.path.join(OUT, "stanfordpsy96", f))
+    return ["stanfordpsy96/" + f.replace("index.html", "") for f in PSY96_FILES]
+
+
 def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -102,6 +131,7 @@ def main():
     # Real pages per city, condition and clinic (scripts/build_pages.py), so search engines can find them
     import build_pages
     urls += [(u, lastmod, "0.7" if "/cities/" in u else "0.6") for u, lastmod in build_pages.main(OUT)]
+    urls += [(site + path, today, "0.5") for path in copy_psy96()]
     from xml.sax.saxutils import escape
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
