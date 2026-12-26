@@ -1,0 +1,1649 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENT Study Hub</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C1515'/%3E%3Cpath d='M24 26c0-8 6-14 14-14s13 6 13 13c0 7-5 9-7 13-2 4-1 8-4 11-3 3-8 3-11 0' fill='none' stroke='%23fff' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M33 27c0-3 2-5 5-5s5 2 5 5c0 3-3 4-4 6' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#8C1515">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Same design system as the PSY96 CBT Study Hub: single reading column, sections stacked, worksheet-style figures. */
+:root{
+  --bg:#F1F3F6; --surface:#FFFFFF; --fg:#17202B; --muted:#5A6573; --line:#D3D9E1;
+  --accent:#2C55C9; --accent-soft:#E3EAFB; --hl:#E6A23C; --hl-soft:#FBF0DC;
+  --think:#2C55C9; --think-soft:#E3EAFB;
+  --feel:#B9436A; --feel-soft:#F8E4EB;
+  --act:#2F8357; --act-soft:#E0F1E7;
+  --warn:#C2512F; --warn-soft:#F9E5DE;
+  --f-display:"Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11161D; --surface:#1A212B; --fg:#E6EAF0; --muted:#9AA5B4; --line:#2E3846;
+    --accent:#8CA8F5; --accent-soft:#223152; --hl:#EDB45E; --hl-soft:#3A2E1A;
+    --think:#8CA8F5; --think-soft:#223152;
+    --feel:#EB8FAE; --feel-soft:#43222F;
+    --act:#78C79A; --act-soft:#1D3A2A;
+    --warn:#EE8C6C; --warn-soft:#42261D;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11161D; --surface:#1A212B; --fg:#E6EAF0; --muted:#9AA5B4; --line:#2E3846;
+  --accent:#8CA8F5; --accent-soft:#223152; --hl:#EDB45E; --hl-soft:#3A2E1A;
+  --think:#8CA8F5; --think-soft:#223152;
+  --feel:#EB8FAE; --feel-soft:#43222F;
+  --act:#78C79A; --act-soft:#1D3A2A;
+  --warn:#EE8C6C; --warn-soft:#42261D;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 64px}
+.wrap{max-width:880px;margin:0 auto}
+h1,h2,h3,h4{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5vw,3rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(1.55rem,3.6vw,2.1rem);font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.2rem;font-weight:700;margin-top:8px}
+h4{font-size:1rem;font-weight:700}
+p{margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.label{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono)}
+.muted{color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:18px}
+.prose{max-width:66ch}
+
+/* header */
+header.top{padding-block:48px 28px;display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}
+header.top .lede{font-size:1.12rem;max-width:62ch;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px}
+
+/* roadmap */
+.roadmap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:28px}
+.road{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:10px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--fg);min-width:0}
+.road:hover{border-color:var(--accent)}
+.road .tag{font-family:var(--f-display);font-weight:700;font-size:1.5rem;line-height:1}
+.road .t-name{font-family:var(--f-display);font-weight:500;font-size:.95rem;line-height:1.25}
+.road.k-t .tag{color:var(--hl)} .road.k-c .tag{color:var(--think)} .road.k-b .tag{color:var(--act)}
+@media (max-width:720px){.roadmap{grid-template-columns:repeat(2,minmax(0,1fr))} .road:last-child{grid-column:span 2}}
+
+/* sections */
+section.lec{padding-block:56px 8px;display:flex;flex-direction:column;gap:22px}
+.lec-head{display:flex;flex-direction:column;gap:8px}
+.lec-head .kicker{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pill{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.pill.t{background:var(--hl-soft);color:var(--fg)} .pill.b{background:var(--act-soft);color:var(--act)}
+
+figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px}
+figcaption{font-size:.92rem;color:var(--muted);max-width:70ch}
+figcaption b{color:var(--fg);font-family:var(--f-display);font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scroll svg{display:block;width:100%;height:auto;min-width:560px}
+.scroll svg.narrow{min-width:440px}
+
+/* svg styles */
+.s-box{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
+.s-soft{fill:var(--bg);stroke:var(--line);stroke-width:1.2}
+.s-think{fill:var(--think-soft);stroke:var(--think);stroke-width:2}
+.s-feel{fill:var(--feel-soft);stroke:var(--feel);stroke-width:2}
+.s-act{fill:var(--act-soft);stroke:var(--act);stroke-width:2}
+.s-hl{fill:var(--hl-soft);stroke:var(--hl);stroke-width:2}
+.s-warn{fill:var(--warn-soft);stroke:var(--warn);stroke-width:2}
+.s-line{stroke:var(--muted);stroke-width:1.6;fill:none}
+.s-dash{stroke:var(--muted);stroke-width:1.4;fill:none;stroke-dasharray:5 5}
+.s-grid{stroke:var(--line);stroke-width:1;fill:none}
+.ah{fill:var(--muted)}
+.ah-a{fill:var(--accent)} .ah-w{fill:var(--warn)} .ah-g{fill:var(--act)}
+.tx{fill:var(--fg);font-family:var(--f-body);font-size:14px}
+.tx-s{fill:var(--muted);font-family:var(--f-body);font-size:12.5px}
+.tx-h{fill:var(--fg);font-family:var(--f-display);font-weight:700;font-size:16px}
+.tx-m{fill:var(--muted);font-family:var(--f-mono);font-size:11px;letter-spacing:.04em}
+.tx-think{fill:var(--think)} .tx-feel{fill:var(--feel)} .tx-act{fill:var(--act)} .tx-warn{fill:var(--warn)} .tx-hl{fill:var(--hl)}
+.ln-a{stroke:var(--accent);stroke-width:3;fill:none;stroke-linecap:round}
+.ln-w{stroke:var(--warn);stroke-width:3;fill:none;stroke-linecap:round}
+.ln-g{stroke:var(--act);stroke-width:3;fill:none;stroke-linecap:round}
+
+/* cards / grids */
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:720px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card .q{font-style:italic;color:var(--muted);font-size:.95rem}
+.card.hl{background:var(--hl-soft);border-color:transparent}
+
+ul.tight{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.keypoints{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+
+/* OARS */
+.oars .letter{font-family:var(--f-display);font-weight:700;font-size:2.2rem;line-height:1;color:var(--accent)}
+
+/* dialogue */
+.dialogue{display:flex;flex-direction:column;gap:8px}
+.say{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;align-items:baseline}
+.say .who{font-family:var(--f-mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.say.bad .line{color:var(--warn)}
+
+/* table */
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.new{background:var(--accent-soft)}
+td.new-l{background:var(--act-soft)}
+
+/* emotion intensity scale */
+.scale{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px}
+.scale div{font-family:var(--f-mono);font-size:.8rem;text-align:center;padding:10px 0;border-radius:5px;font-variant-numeric:tabular-nums}
+.z0{background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.z1{background:var(--act-soft);color:var(--act)}
+.z2{background:var(--warn-soft);color:var(--warn)}
+.zones{display:grid;grid-template-columns:2fr 7fr 2fr;gap:8px;font-size:.88rem}
+.zones > div{min-width:0}
+@media (max-width:560px){.zones{grid-template-columns:minmax(0,1fr)}}
+
+/* spectrum */
+.spec{display:grid;grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);gap:10px;align-items:center}
+.spec .bar{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--warn),var(--line) 50%,var(--act))}
+.spec .l{text-align:right}
+.spec .side{display:flex;flex-direction:column;gap:2px}
+@media (max-width:560px){.spec{grid-template-columns:minmax(0,1fr)} .spec .l{text-align:left} .spec .bar{width:100%}}
+
+/* downward arrow */
+.chain{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.chain .step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 14px;max-width:100%}
+.chain .arrow{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);padding:4px 0 4px 18px;border-left:2px dashed var(--line);margin-left:18px}
+.chain .step.core{background:var(--feel-soft);border-color:var(--feel);font-weight:600}
+
+/* formula */
+.formula{font-family:var(--f-display);font-size:clamp(1.25rem,3.2vw,1.7rem);font-weight:500;line-height:1.35}
+.formula .blank{display:inline-block;min-width:3.5em;border-bottom:3px solid var(--hl);color:var(--hl)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column-reverse;gap:6px}
+.rung{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;align-items:center}
+.rung .n{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);text-align:right}
+.rung .b{padding:8px 12px;border-radius:6px;font-size:.95rem;color:var(--fg)}
+
+/* MI scale */
+.mi{display:flex;flex-direction:column;gap:6px}
+.mi .track{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}
+.mi .track span{font-family:var(--f-mono);font-size:.75rem;text-align:center;padding:6px 0;border-radius:4px;background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}
+.mi .track span.on{background:var(--accent);color:var(--surface);font-weight:500}
+
+/* big stat compare */
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.compare .num{font-family:var(--f-display);font-weight:700;font-size:2.2rem;line-height:1;font-variant-numeric:tabular-nums}
+@media (max-width:440px){.compare{grid-template-columns:minmax(0,1fr)}}
+
+/* which tool */
+.which{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.3fr);gap:8px 14px;align-items:center}
+.which .if{font-family:var(--f-display);font-weight:500}
+.which .arr{color:var(--muted);font-family:var(--f-mono)}
+.which .then{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+@media (max-width:520px){.which{grid-template-columns:minmax(0,1fr)} .which .arr{display:none} .which .then{margin-bottom:8px}}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* ================= APP SHELL (added) ================= */
+body{margin:0}
+.appbar{position:sticky;top:0;z-index:30;margin-inline:-16px;padding-inline:16px;
+  background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)}
+.appbar .in{max-width:880px;margin:0 auto;display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{font-family:var(--f-display);font-weight:700;font-size:1.02rem;display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--fg);white-space:nowrap}
+.brand .dot{width:24px;height:24px;border-radius:7px;background:conic-gradient(from 200deg,var(--think),var(--feel),var(--act),var(--think))}
+.tabs{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font-family:var(--f-display);font-weight:500;font-size:.95rem;padding:8px 14px;border-radius:999px;color:var(--muted);text-decoration:none;white-space:nowrap}
+.tab:hover{color:var(--fg);background:var(--surface)}
+.tab[aria-current="page"]{background:var(--fg);color:var(--bg)}
+@media (max-width:640px){
+  .appbar .in{flex-wrap:wrap;gap:6px;padding-block:10px}
+  .tabs{margin-left:0;width:100%}
+  .tab{flex:1 1 0;text-align:center;padding:8px 4px;font-size:.86rem}
+}
+.page{display:none}
+.page.on{display:block}
+section.lec{scroll-margin-top:80px}
+
+/* study guide: one section at a time */
+#page-guide section.lec{display:none}
+#page-guide section.lec.on{display:flex}
+.roadmap{grid-template-columns:repeat(6,minmax(0,1fr))}
+.road:last-child{grid-column:auto}
+.road[aria-current="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.road.k-w .tag{color:var(--feel)}
+@media (max-width:720px){.roadmap{grid-template-columns:repeat(3,minmax(0,1fr))} .road:last-child{grid-column:auto}}
+@media (max-width:420px){.roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:48px}
+.pager .btn{flex:0 1 auto;min-width:0}
+.pager .btn span{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:520px){.pager{flex-direction:column-reverse} .pager .btn{justify-content:center}}
+.study-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.study-strip a{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:10px;border:1px dashed var(--line);text-decoration:none;color:var(--fg)}
+.study-strip a:hover{border-style:solid;border-color:var(--accent)}
+.study-strip b{font-family:var(--f-display)}
+.study-strip span{font-size:.9rem;color:var(--muted)}
+@media (max-width:560px){.study-strip{grid-template-columns:minmax(0,1fr)}}
+
+/* buttons, chips, progress */
+.btn{font-family:var(--f-display);font-weight:500;font-size:.95rem;line-height:1.2;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+  padding:10px 16px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn.good{background:var(--act);border-color:var(--act);color:var(--surface)}
+.btn.ghost{background:transparent}
+.btn.sm{padding:6px 12px;font-size:.86rem}
+.btn.armed{background:var(--warn);border-color:var(--warn);color:var(--surface)}
+.btn:disabled{opacity:.4;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.chip:hover{color:var(--fg)}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.prog > i{display:block;height:100%;width:0;background:var(--accent);border-radius:3px;transition:width .3s ease}
+.tool{display:flex;flex-direction:column;gap:16px;padding-top:28px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.note{font-size:.95rem;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.note.warn{background:var(--warn-soft);border-color:transparent;color:var(--fg)}
+.toggle{display:inline-flex;gap:8px;align-items:center;font-size:.92rem;color:var(--muted);cursor:pointer}
+.toggle input{accent-color:var(--accent);width:16px;height:16px}
+
+/* ================= FLASH CARDS ================= */
+.fc-stage{perspective:1600px}
+.fc{display:block;width:100%;border:0;padding:0;margin:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:18px}
+.fc-inner{display:grid;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.fc.flipped .fc-inner{transform:rotateY(180deg)}
+.fc.instant .fc-inner{transition:none}
+.fc-face{grid-area:1/1;min-height:320px;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:18px;border:1px solid var(--line);
+  background:var(--surface);padding:clamp(20px,4vw,34px);display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 0 var(--line),0 14px 34px -22px rgb(0 0 0 / .35)}
+.fc-back{transform:rotateY(180deg);background:var(--accent-soft);border-color:transparent}
+.fc-top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.fc-q{font-family:var(--f-display);font-weight:700;font-size:clamp(1.4rem,3.6vw,2rem);line-height:1.22;letter-spacing:-.01em;margin-block:auto;text-wrap:balance}
+.fc-a{font-size:clamp(1.08rem,2.4vw,1.25rem);line-height:1.5;margin-top:auto}
+.fc-x{color:var(--muted);font-style:italic;margin-bottom:auto}
+.fc-hint{align-self:flex-start}
+.fc-state{color:var(--act)}
+.fc-controls{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fc-mark{display:flex;gap:8px}
+@media (max-width:560px){
+  .fc-face{min-height:280px}
+  .fc-controls{display:grid;grid-template-columns:1fr 1fr}
+  .fc-mark{grid-column:1/-1;order:-1;display:grid;grid-template-columns:1fr 1fr}
+  .fc-controls .btn{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.fc-inner{transition:none}}
+
+/* ================= QUIZ ================= */
+.q-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,30px);display:flex;flex-direction:column;gap:18px}
+.q-text{font-family:var(--f-display);font-weight:700;font-size:clamp(1.25rem,3vw,1.6rem);line-height:1.28;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:10px;align-items:start;text-align:left;padding:13px 14px;border:1px solid var(--line);border-radius:12px;
+  background:var(--bg);color:var(--fg);font:inherit;font-size:1rem;line-height:1.45;cursor:pointer}
+.opt .k{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;text-align:center;padding:1px 0;margin-top:2px}
+.opt .mk{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;padding-top:3px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.right{background:var(--act-soft);border-color:var(--act)} .opt.right .mk{color:var(--act)}
+.opt.wrong{background:var(--warn-soft);border-color:var(--warn)} .opt.wrong .mk{color:var(--warn)}
+.opt.dim{opacity:.55}
+.explain{border-left:3px solid var(--accent);padding:2px 0 2px 14px}
+.explain b{font-family:var(--f-display)}
+.qz-nav{display:flex;justify-content:space-between;gap:10px}
+.score-big{font-family:var(--f-display);font-weight:700;font-size:clamp(3rem,10vw,5rem);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.score-big small{font-size:.4em;color:var(--muted);letter-spacing:0}
+.lec-bars{display:flex;flex-direction:column;gap:10px}
+.lec-bar{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:.92rem}
+.lec-bar .prog{height:10px}
+.lec-bar .n{font-family:var(--f-mono);font-size:.8rem;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.missed{display:flex;flex-direction:column;gap:10px}
+.missed .card p{margin:0}
+.ans-wrong{color:var(--warn)} .ans-right{color:var(--act)}
+
+/* ================= JOURNAL ================= */
+.jsec{display:flex;flex-direction:column;gap:12px;padding-top:30px}
+.jsec-head{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.jsec-head .num{width:36px;height:36px;border-radius:10px;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-family:var(--f-display);font-weight:700}
+.jsec-head h2{font-size:1.45rem}
+.jsec-head p{margin-top:4px}
+.prompt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.prompt .q{font-family:var(--f-display);font-weight:500;font-size:1.05rem;line-height:1.35}
+.prompt .q.big{font-size:1.25rem;font-weight:700}
+.prompt .why{color:var(--muted);font-size:.93rem}
+.pr-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field > label{font-size:.95rem;font-weight:600}
+.field .hint{font-size:.85rem;color:var(--muted)}
+.j textarea,.j input[type="text"]{width:100%;font:inherit;font-size:1rem;line-height:1.5;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.j textarea{resize:vertical;min-height:80px}
+.j textarea::placeholder,.j input::placeholder{color:var(--muted);opacity:.75}
+.j textarea:focus,.j input[type="text"]:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.range{display:grid;grid-template-columns:auto minmax(0,1fr) auto 2.2em;gap:10px;align-items:center}
+.range input{width:100%;accent-color:var(--accent);margin:0}
+.rv{font-family:var(--f-display);font-weight:700;font-size:1.35rem;text-align:right;font-variant-numeric:tabular-nums}
+.zone-note{border-radius:10px;padding:12px 14px;font-size:.95rem;background:var(--bg)}
+.zone-note.work{background:var(--act-soft)}
+.zone-note.high{background:var(--warn-soft)}
+.zone-note b{font-family:var(--f-display)}
+.inline-f{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-family:var(--f-display);font-size:1.05rem}
+.inline-f input[type="text"]{flex:1 1 220px;width:auto}
+.preview{font-style:italic;color:var(--muted);font-size:.98rem}
+.preview.has{color:var(--fg)}
+.actions{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:24px;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 10px 30px -14px rgb(0 0 0 / .3)}
+.actions .grp{display:flex;gap:8px;flex-wrap:wrap}
+.entries{display:flex;flex-direction:column;gap:10px}
+.entry{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.entry summary{cursor:pointer;padding:14px 16px;display:flex;gap:6px 14px;justify-content:space-between;align-items:center;flex-wrap:wrap;list-style:none}
+.entry summary::-webkit-details-marker{display:none}
+.entry summary b{font-family:var(--f-display)}
+.entry[open] summary{border-bottom:1px solid var(--line)}
+.entry .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.entry dl{margin:0;display:flex;flex-direction:column;gap:12px}
+.entry dd{margin:2px 0 0;white-space:pre-wrap}
+.entry .rq{display:block;font-style:italic;color:var(--muted);white-space:normal}
+
+/* ================= STANFORD RED + BLACK THEME =================
+   Cardinal red #8C1515 · Black #2E2D29 · Cool grey #53565A · Fog #F4F4F4
+   Palo Alto green #175E54 (used only for "correct / behaviors")      */
+:root{
+  --bg:#F4F4F4; --surface:#FFFFFF; --fg:#2E2D29; --muted:#53565A; --line:#D5D5D4;
+  --accent:#8C1515; --accent-soft:#F6E8E8; --hl:#B83A4B; --hl-soft:#EFEDE6;
+  --think:#2E2D29; --think-soft:#EAEAEA;
+  --feel:#8C1515; --feel-soft:#F6E8E8;
+  --act:#175E54; --act-soft:#E2EEEB;
+  --warn:#B1040E; --warn-soft:#FBE7E8;
+  --bar-bg:#2E2D29; --bar-fg:#FFFFFF; --bar-muted:#C0C0BF; --cardinal:#8C1515;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1A1918; --surface:#262523; --fg:#F4F4F4; --muted:#ABABA9; --line:#43423E;
+    --accent:#EE6A72; --accent-soft:#3B1A1C; --hl:#E07F89; --hl-soft:#2F2C27;
+    --think:#EAEAEA; --think-soft:#353431;
+    --feel:#EE6A72; --feel-soft:#3B1A1C;
+    --act:#59B3A9; --act-soft:#17302C;
+    --warn:#FF7A7A; --warn-soft:#421C1D;
+    --bar-bg:#0F0E0D; --bar-fg:#FFFFFF; --bar-muted:#ABABA9; --cardinal:#8C1515;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1A1918; --surface:#262523; --fg:#F4F4F4; --muted:#ABABA9; --line:#43423E;
+  --accent:#EE6A72; --accent-soft:#3B1A1C; --hl:#E07F89; --hl-soft:#2F2C27;
+  --think:#EAEAEA; --think-soft:#353431;
+  --feel:#EE6A72; --feel-soft:#3B1A1C;
+  --act:#59B3A9; --act-soft:#17302C;
+  --warn:#FF7A7A; --warn-soft:#421C1D;
+  --bar-bg:#0F0E0D; --bar-fg:#FFFFFF; --bar-muted:#ABABA9; --cardinal:#8C1515;
+  color-scheme:dark;
+}
+/* identity strip + black nav bar, in the spirit of stanford.edu's header */
+.idbar{margin-inline:-16px;padding:7px 16px;background:var(--cardinal);color:#fff}
+.idbar .in{max-width:880px;margin:0 auto;font-family:var(--f-body);font-size:.92rem;font-weight:600;letter-spacing:.01em}
+.appbar{background:var(--bar-bg);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:4px solid var(--cardinal)}
+.brand{color:var(--bar-fg)}
+.brand .dot{background:var(--cardinal);border-radius:4px;box-shadow:inset 0 0 0 2px rgb(255 255 255 / .9)}
+.tab{color:var(--bar-muted);border-radius:6px}
+.tab:hover{color:var(--bar-fg);background:rgb(255 255 255 / .1)}
+.tab[aria-current="page"]{background:var(--cardinal);color:#fff}
+header.top > .label:first-child{color:var(--accent);font-weight:500}
+h1{color:var(--fg)}
+.btn{border-radius:6px}
+.btn.primary{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{background:var(--cardinal);border-color:var(--cardinal)}}
+:root[data-theme="dark"] .btn.primary{background:var(--cardinal);border-color:var(--cardinal)}
+.btn.good{color:#fff}
+.road{border-radius:6px;border-top:4px solid var(--line)}
+.road[aria-current="true"]{border-top-color:var(--accent)}
+.road.k-t .tag,.road.k-w .tag{color:var(--hl)}
+.fc-face,.q-card,.prompt,figure,.card{border-radius:8px}
+.fc-front{border-top:4px solid var(--accent)}
+.jsec-head .num{background:var(--cardinal);color:#fff;border-radius:6px}
+.prog > i{background:var(--accent)}
+.brand .mark{flex:none;border-radius:6px;box-shadow:0 0 0 1px rgb(255 255 255 / .35)}
+body{padding-bottom:0}
+.idbar.foot{margin-top:48px;padding-block:14px}
+
+/* ================= ENT ADDITIONS ================= */
+.tbl-s table{min-width:600px}
+td b{font-family:var(--f-display)}
+.ahi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+.ahi div{padding:10px 10px;border-radius:5px;font-size:.88rem;display:flex;flex-direction:column;gap:2px;min-width:0}
+.ahi b{font-family:var(--f-display);font-size:1rem}
+.ahi .num{font-family:var(--f-mono);font-size:.78rem;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.ahi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.terms .say{grid-template-columns:6.4em minmax(0,1fr)}
+.terms .say .who{color:var(--accent);font-weight:500}
+.redflags li::marker{color:var(--warn)}
+/* glossary */
+.search{width:100%;font:inherit;font-size:1.05rem;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+.search::placeholder{color:var(--muted);opacity:.8}
+.search:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.gl-list{display:flex;flex-direction:column}
+.gl-letter{font-family:var(--f-display);font-weight:700;font-size:1.35rem;color:var(--accent);padding:22px 0 6px;border-bottom:2px solid var(--line)}
+.gl-item{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.gl-item .t{font-family:var(--f-display);font-weight:700;line-height:1.3}
+.gl-item .t small{display:block;font-family:var(--f-mono);font-weight:400;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.gl-item .d{font-size:.98rem}
+.gl-item .d .say-it{display:block;color:var(--muted);font-size:.88rem;margin-top:2px;font-style:italic}
+@media (max-width:560px){.gl-item{grid-template-columns:minmax(0,1fr)}}
+.idbar .in{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap}
+.idbar .hub-link{color:#fff;text-underline-offset:3px;white-space:nowrap;font-weight:600}
+@media (max-width:640px){.idbar .in{flex-wrap:nowrap;align-items:flex-start}.idbar .in > span{flex:1;min-width:0;font-size:.82rem;line-height:1.35}.idbar .hub-link{font-size:.82rem}}
+mark{background:var(--hl-soft);color:inherit;padding:0 2px;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="idbar"><div class="in"><span>ENT Study Hub · Otolaryngology for people who build for ENT doctors</span><a class="hub-link" href="../index.html">← PSY96 CBT Study Hub</a></div></div>
+<div class="appbar"><div class="in">
+  <a class="brand" href="#guide"><svg class="mark" width="26" height="26" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#8C1515"/><path d="M24 26c0-8 6-14 14-14s13 6 13 13c0 7-5 9-7 13-2 4-1 8-4 11-3 3-8 3-11 0" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><path d="M33 27c0-3 2-5 5-5s5 2 5 5c0 3-3 4-4 6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>ENT · Study Hub</a>
+  <nav class="tabs" aria-label="Pages">
+    <a class="tab" data-p="guide" href="#guide" aria-current="page">Study Guide</a>
+    <a class="tab" data-p="cards" href="#cards">Flash Cards</a>
+    <a class="tab" data-p="quiz" href="#quiz">Quiz</a>
+    <a class="tab" data-p="glossary" href="#glossary">Glossary</a>
+  </nav>
+</div></div>
+<div class="wrap">
+<main class="page on" id="page-guide" aria-label="Study guide">
+<header class="top">
+  <span class="label">Self-study · Ear, Nose &amp; Throat · For designers and developers</span>
+  <h1>Speaking ENT</h1>
+  <p class="lede">A visual study guide to otolaryngology for designers and developers. Learn how the ear, nose and throat work, what goes wrong, what ENT doctors do about it, and how all of that shows up in a practice’s website, forms and booking flow.</p>
+  <div class="meta">
+    <span class="label">6 parts · about 15 minutes each</span>
+    <span class="label">Pick a part below</span>
+    <span class="label">Plain language first, medical term second</span>
+  </div>
+  <nav class="roadmap" aria-label="Parts">
+    <a class="road k-t" href="#guide/basics"><span class="label">Part 1</span><span class="tag">101</span><span class="t-name">The specialty and its word roots</span></a>
+    <a class="road k-c" href="#guide/ear"><span class="label">Part 2</span><span class="tag">E</span><span class="t-name">Ear: hearing and balance</span></a>
+    <a class="road k-c" href="#guide/nose"><span class="label">Part 3</span><span class="tag">N</span><span class="t-name">Nose and sinuses</span></a>
+    <a class="road k-c" href="#guide/throat"><span class="label">Part 4</span><span class="tag">T</span><span class="t-name">Throat, voice and sleep</span></a>
+    <a class="road k-b" href="#guide/neck"><span class="label">Part 5</span><span class="tag">H&amp;N</span><span class="t-name">Head and neck</span></a>
+    <a class="road k-w" href="#guide/tech"><span class="label">Wrap-up</span><span class="tag">✦</span><span class="t-name">ENT in the tech realm</span></a>
+  </nav>
+
+  <div class="study-strip">
+    <a href="#cards"><b>Study Flash Cards →</b><span><span id="strip-cards">48</span> cards to drill the key terms</span></a>
+    <a href="#quiz"><b>Practice Quiz →</b><span><span id="strip-quiz">30</span> multiple-choice questions</span></a>
+    <a href="#glossary"><b>ENT Glossary →</b><span>Searchable A–Z of <span id="strip-gl">100</span> terms</span></a>
+  </div>
+</header>
+
+<!-- ============ PART 1 · BASICS ============ -->
+<section class="lec" id="basics">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Part 1</span><span class="pill t">ENT 101</span></div>
+    <h2>The specialty, and how to decode its words</h2>
+    <p class="prose">ENT doctors are surgeons and physicians who treat the ear, nose, throat, and the rest of the head and neck (except the brain and eyes). Most of their vocabulary is built from a small set of Greek and Latin pieces. Learn those pieces and most terms decode themselves.</p>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 780 220" role="img" aria-labelledby="wb-t">
+      <title id="wb-t">Word builder: oto plus rhino plus laryngo plus logy makes otorhinolaryngology, the study of ear, nose and throat</title>
+      <rect class="s-think" x="20" y="30" width="170" height="86" rx="12"/>
+      <text class="tx-h" x="105" y="62" text-anchor="middle">oto-</text>
+      <text class="tx-s" x="105" y="82" text-anchor="middle">ear</text>
+      <text class="tx-m" x="105" y="102" text-anchor="middle">OTITIS · OTOSCOPE</text>
+      <text class="tx-h" x="202" y="80" text-anchor="middle">+</text>
+      <rect class="s-feel" x="215" y="30" width="170" height="86" rx="12"/>
+      <text class="tx-h tx-feel" x="300" y="62" text-anchor="middle">rhino-</text>
+      <text class="tx-s" x="300" y="82" text-anchor="middle">nose</text>
+      <text class="tx-m" x="300" y="102" text-anchor="middle">RHINITIS · RHINOPLASTY</text>
+      <text class="tx-h" x="397" y="80" text-anchor="middle">+</text>
+      <rect class="s-act" x="410" y="30" width="170" height="86" rx="12"/>
+      <text class="tx-h tx-act" x="495" y="62" text-anchor="middle">laryngo-</text>
+      <text class="tx-s" x="495" y="82" text-anchor="middle">voice box (larynx)</text>
+      <text class="tx-m" x="495" y="102" text-anchor="middle">LARYNGOSCOPY</text>
+      <text class="tx-h" x="592" y="80" text-anchor="middle">+</text>
+      <rect class="s-hl" x="605" y="30" width="155" height="86" rx="12"/>
+      <text class="tx-h" x="682" y="62" text-anchor="middle">-logy</text>
+      <text class="tx-s" x="682" y="82" text-anchor="middle">study of</text>
+      <text class="tx-m" x="682" y="102" text-anchor="middle">AUDIOLOGY</text>
+      <line class="s-dash" x1="105" y1="116" x2="105" y2="150"/>
+      <line class="s-dash" x1="300" y1="116" x2="300" y2="150"/>
+      <line class="s-dash" x1="495" y1="116" x2="495" y2="150"/>
+      <line class="s-dash" x1="682" y1="116" x2="682" y2="150"/>
+      <rect class="s-box" x="20" y="150" width="740" height="58" rx="12"/>
+      <text class="tx-h" x="390" y="175" text-anchor="middle">Otorhinolaryngology – Head and Neck Surgery</text>
+      <text class="tx-s" x="390" y="196" text-anchor="middle">The full name of the specialty. Everyone, including the doctors, just says “ENT.”</text>
+    </svg>
+    </div>
+    <figcaption><b>Word builder.</b> “Otolaryngologist” (the short official title) and “ENT” mean the same doctor. You’ll see both on credentials, directories and Google Business profiles.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure class="terms">
+      <h3>Prefixes: where it is</h3>
+      <div class="dialogue">
+        <div class="say"><span class="who">oto-</span><span>ear · <span class="muted">otalgia = ear pain</span></span></div>
+        <div class="say"><span class="who">audio-</span><span>hearing · <span class="muted">audiogram = hearing test chart</span></span></div>
+        <div class="say"><span class="who">tympano-</span><span>eardrum · <span class="muted">also “myringo-”</span></span></div>
+        <div class="say"><span class="who">rhino- / naso-</span><span>nose · <span class="muted">nasal, rhinitis</span></span></div>
+        <div class="say"><span class="who">sino-</span><span>sinuses · <span class="muted">sinusitis, sinuplasty</span></span></div>
+        <div class="say"><span class="who">pharyngo-</span><span>throat (pharynx) · <span class="muted">pharyngitis</span></span></div>
+        <div class="say"><span class="who">laryngo-</span><span>voice box (larynx) · <span class="muted">laryngitis</span></span></div>
+        <div class="say"><span class="who">sialo-</span><span>saliva, salivary glands · <span class="muted">sialolith = stone</span></span></div>
+      </div>
+      <figcaption><b>Location first.</b> The front of a word usually tells you which body part is involved.</figcaption>
+    </figure>
+    <figure class="terms">
+      <h3>Suffixes: what’s happening</h3>
+      <div class="dialogue">
+        <div class="say"><span class="who">-itis</span><span>inflammation, often infection</span></div>
+        <div class="say"><span class="who">-algia</span><span>pain</span></div>
+        <div class="say"><span class="who">-rrhea</span><span>discharge, flow · <span class="muted">rhinorrhea = runny nose</span></span></div>
+        <div class="say"><span class="who">-scopy</span><span>look inside with a scope</span></div>
+        <div class="say"><span class="who">-otomy</span><span>cut into · <span class="muted">myringotomy</span></span></div>
+        <div class="say"><span class="who">-ostomy</span><span>make a lasting opening · <span class="muted">tympanostomy</span></span></div>
+        <div class="say"><span class="who">-ectomy</span><span>cut out, remove · <span class="muted">tonsillectomy</span></span></div>
+        <div class="say"><span class="who">-plasty</span><span>repair or reshape · <span class="muted">septoplasty</span></span></div>
+      </div>
+      <figcaption><b>Then the action.</b> Rhino + plasty = reshaping the nose. Tonsill + ectomy = removing the tonsils. Myringo + tomy = a small cut in the eardrum, usually to place an ear tube.</figcaption>
+    </figure>
+  </div>
+
+  <figure>
+    <h3>The subspecialties</h3>
+    <div class="grid g3">
+      <div class="card"><span class="label">Ear</span><b>Otology / Neurotology</b><span class="muted">Hearing loss, ear surgery, balance, cochlear implants, skull base.</span></div>
+      <div class="card"><span class="label">Nose</span><b>Rhinology</b><span class="muted">Sinuses, nasal blockage, smell, polyps, endoscopic sinus surgery.</span></div>
+      <div class="card"><span class="label">Throat</span><b>Laryngology</b><span class="muted">Voice, swallowing, airway. Treats singers, teachers, speakers.</span></div>
+      <div class="card"><span class="label">Neck</span><b>Head &amp; neck oncology</b><span class="muted">Cancers of the mouth, throat, larynx, thyroid, salivary glands.</span></div>
+      <div class="card"><span class="label">Face</span><b>Facial plastic &amp; reconstructive</b><span class="muted">Rhinoplasty, facial cosmetic surgery, rebuilding after cancer or injury.</span></div>
+      <div class="card"><span class="label">Kids</span><b>Pediatric ENT</b><span class="muted">Ear tubes, tonsils and adenoids, airway problems in children.</span></div>
+      <div class="card"><span class="label">Sleep</span><b>Sleep surgery</b><span class="muted">Snoring and sleep apnea, including implant-based treatment.</span></div>
+      <div class="card"><span class="label">Allergy</span><b>Otolaryngic allergy</b><span class="muted">Many ENT practices also test for allergies and give allergy shots.</span></div>
+      <div class="card hl"><span class="label">Most common</span><b>General ENT</b><span>A typical community ENT practice treats a bit of everything.</span></div>
+    </div>
+    <figcaption><b>Why it matters for a website:</b> each subspecialty is a natural section of the site, a filter in a “find a doctor” directory, and a cluster of service pages.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <h3>Who works in an ENT practice</h3>
+      <div class="stack" style="gap:10px">
+        <div><b>Otolaryngologist</b> <span class="label">MD or DO</span><br><span class="muted">Medical school, then a 5-year surgical residency. “Board-certified” means they passed the American Board of Otolaryngology exams. FACS = Fellow of the American College of Surgeons.</span></div>
+        <div><b>Audiologist</b> <span class="label">Au.D.</span><br><span class="muted">Doctor of Audiology, not a physician. Runs hearing and balance tests, fits hearing aids.</span></div>
+        <div><b>Speech-language pathologist</b> <span class="label">CCC-SLP</span><br><span class="muted">Voice and swallowing therapy.</span></div>
+        <div><b>PA-C and NP</b><br><span class="muted">Physician assistants and nurse practitioners who see patients and handle follow-ups.</span></div>
+      </div>
+      <figcaption><b>Get titles right on the team page.</b> Calling an audiologist “Dr.” is correct; calling them a physician is not.</figcaption>
+    </figure>
+    <figure>
+      <h3>Two languages on one site</h3>
+      <div class="dialogue">
+        <div class="say"><span class="who">Patient</span><span>“My ear hurts and there’s gunk coming out.”</span></div>
+        <div class="say"><span class="who">Chart</span><span class="muted">Otalgia with otorrhea, R/O otitis externa.</span></div>
+        <div class="say"><span class="who">Patient</span><span>“The room spins when I roll over in bed.”</span></div>
+        <div class="say"><span class="who">Chart</span><span class="muted">Positional vertigo, likely BPPV.</span></div>
+      </div>
+      <figcaption><b>Patients search in plain words; doctors write in roots.</b> The best ENT pages lead with the patient’s words and teach the medical term right after. That helps people and search engines.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PART 2 · EAR ============ -->
+<section class="lec" id="ear">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Part 2</span><span class="pill">The E in ENT</span></div>
+    <h2>The ear: hearing and balance</h2>
+    <p class="prose">The ear has three parts, and each part has its own typical problems. The inner ear does two jobs: it hears, and it senses balance. That’s why ENT doctors treat dizziness as well as hearing loss.</p>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 780 330" role="img" aria-labelledby="ear-t">
+      <title id="ear-t">The three parts of the ear, the path sound takes through them, and what typically goes wrong in each</title>
+      <defs>
+        <marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah-a" d="M0,0 L10,5 L0,10 z"/></marker>
+        <marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+      </defs>
+      <rect class="s-soft" x="20" y="36" width="235" height="284" rx="12"/>
+      <rect class="s-soft" x="272" y="36" width="235" height="284" rx="12"/>
+      <rect class="s-soft" x="524" y="36" width="236" height="284" rx="12"/>
+      <text class="tx-m" x="137" y="60" text-anchor="middle">OUTER EAR</text>
+      <text class="tx-m" x="389" y="60" text-anchor="middle">MIDDLE EAR · AIR-FILLED</text>
+      <text class="tx-m" x="642" y="60" text-anchor="middle">INNER EAR · FLUID-FILLED</text>
+
+      <rect class="s-box" x="35" y="76" width="205" height="46" rx="8"/>
+      <text class="tx" x="47" y="96">Pinna (auricle)</text><text class="tx-s" x="47" y="113">the part you can see</text>
+      <rect class="s-box" x="35" y="132" width="205" height="46" rx="8"/>
+      <text class="tx" x="47" y="152">Ear canal</text><text class="tx-s" x="47" y="169">where earwax (cerumen) forms</text>
+
+      <rect class="s-think" x="287" y="76" width="205" height="46" rx="8"/>
+      <text class="tx" x="299" y="96">Eardrum</text><text class="tx-s" x="299" y="113">tympanic membrane (TM)</text>
+      <rect class="s-box" x="287" y="132" width="205" height="46" rx="8"/>
+      <text class="tx" x="299" y="152">Ossicles</text><text class="tx-s" x="299" y="169">malleus · incus · stapes</text>
+      <rect class="s-box" x="287" y="188" width="205" height="46" rx="8"/>
+      <text class="tx" x="299" y="208">Eustachian tube</text><text class="tx-s" x="299" y="225">drains to the back of the nose</text>
+
+      <rect class="s-box" x="539" y="76" width="205" height="46" rx="8"/>
+      <text class="tx" x="551" y="96">Cochlea</text><text class="tx-s" x="551" y="113">turns sound into nerve signals</text>
+      <rect class="s-box" x="539" y="132" width="205" height="46" rx="8"/>
+      <text class="tx" x="551" y="152">Vestibular system</text><text class="tx-s" x="551" y="169">balance: 3 canals + otoliths</text>
+      <rect class="s-box" x="539" y="188" width="205" height="46" rx="8"/>
+      <text class="tx" x="551" y="208">Hearing &amp; balance nerve</text><text class="tx-s" x="551" y="225">cranial nerve VIII → brain</text>
+
+      <line class="ln-a" x1="242" y1="155" x2="283" y2="104" marker-end="url(#ma)"/>
+      <line class="s-line" x1="389" y1="122" x2="389" y2="130" marker-end="url(#mg)"/>
+      <line class="ln-a" x1="494" y1="155" x2="535" y2="104" marker-end="url(#ma)"/>
+      <line class="s-line" x1="641" y1="122" x2="641" y2="130" marker-end="url(#mg)"/>
+
+      <text class="tx-m tx-warn" x="137" y="258" text-anchor="middle">WHAT GOES WRONG</text>
+      <text class="tx-m tx-warn" x="389" y="258" text-anchor="middle">WHAT GOES WRONG</text>
+      <text class="tx-m tx-warn" x="642" y="258" text-anchor="middle">WHAT GOES WRONG</text>
+      <rect class="s-warn" x="35" y="266" width="205" height="44" rx="8"/>
+      <text class="tx-s" x="47" y="284">Swimmer’s ear (otitis externa)</text><text class="tx-s" x="47" y="301">Earwax blockage</text>
+      <rect class="s-warn" x="287" y="266" width="205" height="44" rx="8"/>
+      <text class="tx-s" x="299" y="284">Ear infection (otitis media)</text><text class="tx-s" x="299" y="301">Fluid, hole in the eardrum</text>
+      <rect class="s-warn" x="539" y="266" width="205" height="44" rx="8"/>
+      <text class="tx-s" x="551" y="284">Nerve hearing loss, tinnitus</text><text class="tx-s" x="551" y="301">Vertigo, Ménière’s disease</text>
+    </svg>
+    </div>
+    <figcaption><b>How sound travels.</b> The canal funnels sound to the eardrum, three tiny bones amplify it, and the cochlea converts it to nerve signals. The eustachian tube keeps middle-ear pressure equal to the outside air; when it doesn’t work (colds, flights, kids’ short tubes), fluid and infections follow.</figcaption>
+  </figure>
+
+  <div class="compare">
+    <div class="card"><span class="label">Sound is blocked on the way in</span><span class="num" style="font-size:1.6rem;color:var(--accent)">Conductive</span><span>Problem in the outer or middle ear: wax, fluid, a hole in the eardrum, stiff bones. <b>Often fixable</b> with wax removal, ear tubes or surgery.</span></div>
+    <div class="card"><span class="label">The sensor or nerve is damaged</span><span class="num" style="font-size:1.6rem;color:var(--warn)">Sensorineural</span><span>Problem in the cochlea or nerve: aging, noise, genetics. <b>Usually permanent</b>, managed with hearing aids or cochlear implants.</span></div>
+  </div>
+  <p class="muted" style="font-size:.95rem;margin-top:-8px">Both at once is called <b>mixed</b> hearing loss. Abbreviations you’ll see: CHL and SNHL.</p>
+
+  <figure>
+    <h3>Reading an audiogram</h3>
+    <div class="scroll">
+    <svg viewBox="0 0 600 392" role="img" aria-labelledby="aud-t">
+      <title id="aud-t">An audiogram with hearing-loss bands from normal to profound, showing a typical age-related high-frequency loss</title>
+      <rect x="70" y="40" width="400" height="80.8" style="fill:var(--act-soft)"/>
+      <rect x="70" y="120.8" width="400" height="34.6" style="fill:var(--bg)"/>
+      <rect x="70" y="155.4" width="400" height="34.6" style="fill:var(--hl-soft)"/>
+      <rect x="70" y="190" width="400" height="34.6" style="fill:var(--bg)"/>
+      <rect x="70" y="224.6" width="400" height="46.2" style="fill:var(--warn-soft)"/>
+      <rect x="70" y="270.8" width="400" height="69.2" style="fill:var(--feel-soft)"/>
+      <g class="s-grid">
+        <line x1="70" y1="40" x2="70" y2="340"/><line x1="150" y1="40" x2="150" y2="340"/><line x1="230" y1="40" x2="230" y2="340"/>
+        <line x1="310" y1="40" x2="310" y2="340"/><line x1="390" y1="40" x2="390" y2="340"/><line x1="470" y1="40" x2="470" y2="340"/>
+        <line x1="70" y1="63.1" x2="470" y2="63.1"/><line x1="70" y1="109.2" x2="470" y2="109.2"/><line x1="70" y1="155.4" x2="470" y2="155.4"/>
+        <line x1="70" y1="201.5" x2="470" y2="201.5"/><line x1="70" y1="247.7" x2="470" y2="247.7"/><line x1="70" y1="293.8" x2="470" y2="293.8"/>
+        <line x1="70" y1="340" x2="470" y2="340"/>
+      </g>
+      <text class="tx-m" x="62" y="67" text-anchor="end">0</text>
+      <text class="tx-m" x="62" y="113" text-anchor="end">20</text>
+      <text class="tx-m" x="62" y="159" text-anchor="end">40</text>
+      <text class="tx-m" x="62" y="205" text-anchor="end">60</text>
+      <text class="tx-m" x="62" y="251" text-anchor="end">80</text>
+      <text class="tx-m" x="62" y="298" text-anchor="end">100</text>
+      <text class="tx-m" x="62" y="344" text-anchor="end">120</text>
+      <text class="tx-m" x="70" y="30" text-anchor="middle">250</text>
+      <text class="tx-m" x="150" y="30" text-anchor="middle">500</text>
+      <text class="tx-m" x="230" y="30" text-anchor="middle">1k</text>
+      <text class="tx-m" x="310" y="30" text-anchor="middle">2k</text>
+      <text class="tx-m" x="390" y="30" text-anchor="middle">4k</text>
+      <text class="tx-m" x="470" y="30" text-anchor="middle">8k Hz</text>
+      <text class="tx-m" x="16" y="190" text-anchor="middle" transform="rotate(-90 16 190)">LOUDNESS (dB HL)</text>
+      <text class="tx-m" x="270" y="364" text-anchor="middle">LOW PITCH ← FREQUENCY → HIGH PITCH</text>
+      <text class="tx-m tx-act" x="480" y="84">NORMAL</text>
+      <text class="tx-m" x="480" y="142">MILD</text>
+      <text class="tx-m" x="480" y="176">MODERATE</text>
+      <text class="tx-m" x="480" y="211">MOD-SEVERE</text>
+      <text class="tx-m tx-warn" x="480" y="251">SEVERE</text>
+      <text class="tx-m tx-warn" x="480" y="309">PROFOUND</text>
+      <polyline class="ln-a" points="70,97.7 150,109.2 230,120.8 310,155.4 390,201.5 470,224.6"/>
+      <g style="fill:var(--surface);stroke:var(--accent);stroke-width:2.5">
+        <circle cx="70" cy="97.7" r="7"/><circle cx="150" cy="109.2" r="7"/><circle cx="230" cy="120.8" r="7"/>
+        <circle cx="310" cy="155.4" r="7"/><circle cx="390" cy="201.5" r="7"/><circle cx="470" cy="224.6" r="7"/>
+      </g>
+      <text class="tx-s" x="86" y="300">Example: typical age-related loss. Fine at low pitches,</text>
+      <text class="tx-s" x="86" y="318">worse at high ones, so “s,” “f” and “th” get hard to hear.</text>
+      <text class="tx-s" x="270" y="386" text-anchor="middle">Degree bands follow a common audiology scale (normal ≤ 25 dB HL).</text>
+    </svg>
+    </div>
+    <figcaption><b>Lower on the chart = worse hearing.</b> Pitch runs left to right, and each mark is the quietest sound the person could hear at that pitch. On real audiograms the right ear is a red <b>O</b> and the left ear a blue <b>X</b>.</figcaption>
+  </figure>
+
+  <figure>
+    <h3>Common ear conditions</h3>
+    <div class="scroll tbl-s">
+    <table>
+      <thead><tr><th>Condition</th><th>In plain words</th><th>Typical ENT care</th></tr></thead>
+      <tbody>
+        <tr><td><b>Acute otitis media (AOM)</b></td><td>Middle-ear infection, very common in kids</td><td>Watchful waiting or antibiotics; ear tubes if it keeps coming back</td></tr>
+        <tr><td><b>Otitis media with effusion (OME)</b></td><td>Fluid behind the eardrum without infection</td><td>Monitor; ear tubes if it lasts months or affects hearing</td></tr>
+        <tr><td><b>Otitis externa</b></td><td>“Swimmer’s ear,” infection of the canal</td><td>Clean the canal, antibiotic ear drops</td></tr>
+        <tr><td><b>Cerumen impaction</b></td><td>Earwax blockage</td><td>Removal in clinic (microsuction, curette, irrigation)</td></tr>
+        <tr><td><b>Eustachian tube dysfunction (ETD)</b></td><td>Plugged, popping ears, worse on planes</td><td>Nasal sprays, pressure exercises, balloon dilation</td></tr>
+        <tr><td><b>Tympanic membrane perforation</b></td><td>A hole in the eardrum</td><td>Often heals alone; tympanoplasty to patch it</td></tr>
+        <tr><td><b>Cholesteatoma</b></td><td>A skin cyst growing in the middle ear</td><td>Surgery (mastoidectomy), since it erodes bone</td></tr>
+        <tr><td><b>Tinnitus</b></td><td>Ringing or buzzing no one else hears</td><td>Hearing test, hearing aids, sound therapy, CBT</td></tr>
+        <tr><td><b>BPPV</b></td><td>Brief spinning when you move your head</td><td>Repositioning maneuver (Epley) in the office</td></tr>
+        <tr><td><b>Ménière’s disease</b></td><td>Vertigo attacks + fluctuating hearing + fullness</td><td>Low-salt diet, medicines, injections, rarely surgery</td></tr>
+        <tr><td><b>Sudden sensorineural hearing loss</b></td><td>Hearing drops in one ear over hours or days</td><td><b>Urgent:</b> steroids work best when started early</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </figure>
+
+  <div class="grid g2">
+    <div class="keypoints">
+      <h4>Tests and procedures</h4>
+      <ul class="tight">
+        <li><b>Otoscopy</b>: looking in the ear with a lighted scope</li>
+        <li><b>Audiogram</b>: the hearing test above, done in a sound booth</li>
+        <li><b>Tympanometry</b>: puffs of air check how the eardrum moves (finds fluid)</li>
+        <li><b>VNG</b>: goggles track eye movements to test balance</li>
+        <li><b>Ear tubes</b> (tympanostomy or PE tubes): tiny tubes let the middle ear vent and drain</li>
+        <li><b>Hearing aids</b>: BTE (behind the ear), RIC (receiver in canal), ITE (in the ear)</li>
+        <li><b>Cochlear implant</b>: a surgically placed device that stimulates the hearing nerve directly</li>
+      </ul>
+    </div>
+    <div class="keypoints">
+      <h4>Medicines you’ll see mentioned</h4>
+      <ul class="tight">
+        <li><b>Amoxicillin</b>: the usual first antibiotic for ear infections in kids</li>
+        <li><b>Antibiotic ear drops</b> (ofloxacin; ciprofloxacin + dexamethasone): swimmer’s ear, draining ear tubes</li>
+        <li><b>Steroids</b> by mouth or injected through the eardrum: sudden hearing loss</li>
+        <li><b>Meclizine</b>: short-term relief of vertigo symptoms</li>
+      </ul>
+      <p class="muted" style="font-size:.9rem">Examples only, to recognize names on a page. The doctor decides treatment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PART 3 · NOSE ============ -->
+<section class="lec" id="nose">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Part 3</span><span class="pill">The N in ENT</span></div>
+    <h2>The nose and sinuses</h2>
+    <p class="prose">The nose warms, cleans and humidifies air, and it holds your sense of smell. Around it sit the <b>sinuses</b>: air-filled spaces in the skull that drain into the nose through small openings. Most nose problems come down to something being blocked, swollen or bleeding.</p>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 640 380" role="img" aria-labelledby="sin-t">
+      <title id="sin-t">The four pairs of sinuses on a front view of the face: frontal, ethmoid, maxillary and sphenoid</title>
+      <ellipse class="s-box" cx="200" cy="200" rx="140" ry="170"/>
+      <rect class="s-hl" x="152" y="92" width="42" height="36" rx="14"/>
+      <rect class="s-hl" x="206" y="92" width="42" height="36" rx="14"/>
+      <ellipse class="s-soft" cx="148" cy="160" rx="28" ry="12"/>
+      <ellipse class="s-soft" cx="252" cy="160" rx="28" ry="12"/>
+      <rect class="s-think" x="184" y="140" width="32" height="52" rx="6"/>
+      <line class="s-grid" x1="184" y1="157" x2="216" y2="157"/><line class="s-grid" x1="184" y1="174" x2="216" y2="174"/><line class="s-grid" x1="200" y1="140" x2="200" y2="192"/>
+      <rect class="s-feel" x="106" y="188" width="66" height="74" rx="20"/>
+      <rect class="s-feel" x="228" y="188" width="66" height="74" rx="20"/>
+      <rect class="s-dash" x="186" y="202" width="28" height="22" rx="6"/>
+      <path class="s-line" d="M192 196 L178 252 Q200 266 222 252 L208 196"/>
+      <path class="s-line" d="M160 312 Q200 326 240 312"/>
+
+      <rect class="s-hl" x="380" y="52" width="28" height="28" rx="8"/>
+      <text class="tx-h" x="420" y="66">Frontal</text>
+      <text class="tx-s" x="420" y="86">in the forehead, above the eyes</text>
+      <rect class="s-think" x="380" y="132" width="28" height="28" rx="8"/>
+      <text class="tx-h" x="420" y="146">Ethmoid</text>
+      <text class="tx-s" x="420" y="166">a honeycomb between the eyes</text>
+      <rect class="s-feel" x="380" y="212" width="28" height="28" rx="8"/>
+      <text class="tx-h" x="420" y="226">Maxillary</text>
+      <text class="tx-s" x="420" y="246">in the cheeks; the largest pair</text>
+      <rect class="s-dash" x="380" y="292" width="28" height="28" rx="8"/>
+      <text class="tx-h" x="420" y="306">Sphenoid</text>
+      <text class="tx-s" x="420" y="326">deep behind the nose, near</text>
+      <text class="tx-s" x="420" y="343">the brain and optic nerves</text>
+    </svg>
+    </div>
+    <figcaption><b>Four pairs of sinuses.</b> When their drainage openings swell shut (a cold, allergies, polyps), mucus gets trapped and the sinus gets inflamed: <b>sinusitis</b>, or more precisely <b>rhinosinusitis</b>, since the nose is always involved too.</figcaption>
+  </figure>
+
+  <figure>
+    <h3>How long has it lasted? Sinusitis is named by time</h3>
+    <div class="scroll">
+    <svg class="narrow" viewBox="0 0 560 110" role="img" aria-labelledby="sx-t">
+      <title id="sx-t">Sinusitis timeline: acute under 4 weeks, subacute 4 to 12 weeks, chronic 12 weeks or more</title>
+      <text class="tx-h" x="100" y="32" text-anchor="middle">Acute</text>
+      <text class="tx-h" x="280" y="32" text-anchor="middle">Subacute</text>
+      <text class="tx-h tx-warn" x="460" y="32" text-anchor="middle">Chronic</text>
+      <rect class="s-hl" x="40" y="46" width="120" height="16" rx="4"/>
+      <rect class="s-soft" x="160" y="46" width="240" height="16" rx="4"/>
+      <rect class="s-warn" x="400" y="46" width="120" height="16" rx="4"/>
+      <text class="tx-m" x="40" y="84" text-anchor="middle">0</text>
+      <text class="tx-m" x="160" y="84" text-anchor="middle">4 WEEKS</text>
+      <text class="tx-m" x="400" y="84" text-anchor="middle">12 WEEKS</text>
+      <text class="tx-m" x="520" y="84" text-anchor="middle">AND ON</text>
+    </svg>
+    </div>
+    <figcaption><b>Acute</b> sinusitis is usually viral and most people improve within about 10 days. <b>Chronic rhinosinusitis (CRS)</b> lasts 12 weeks or more and is where ENT surgeons do most of their sinus work. It comes “with” or “without nasal polyps” (CRSwNP / CRSsNP).</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <h3>Inside the nose</h3>
+      <div class="stack" style="gap:10px">
+        <div><b>Septum</b><br><span class="muted">The wall of cartilage and bone between the two nostrils. A <b>deviated septum</b> leans to one side and blocks airflow.</span></div>
+        <div><b>Turbinates</b><br><span class="muted">Three shelves on each side that warm and humidify air. When swollen (<b>turbinate hypertrophy</b>), the nose feels blocked.</span></div>
+        <div><b>Nasal valve</b><br><span class="muted">The narrowest point of the airway, just inside the nostril. If it collapses on breathing in, it’s <b>nasal valve collapse</b>.</span></div>
+        <div><b>Olfactory area</b><br><span class="muted">The smell sensors, at the very top of the nose.</span></div>
+      </div>
+    </figure>
+    <figure>
+      <h3>Common nose problems</h3>
+      <div class="stack" style="gap:10px">
+        <div><b>Allergic rhinitis</b><br><span class="muted">Hay fever: sneezing, itching, runny nose from allergens.</span></div>
+        <div><b>Nasal polyps</b><br><span class="muted">Soft, painless growths from long-term inflammation. Block airflow and smell.</span></div>
+        <div><b>Epistaxis</b><br><span class="muted">A nosebleed. Most start at the front of the septum.</span></div>
+        <div><b>Anosmia / hyposmia</b><br><span class="muted">Total / partial loss of smell. Widely discussed after COVID-19.</span></div>
+        <div><b>Nasal obstruction</b><br><span class="muted">The catch-all for “I can’t breathe through my nose.”</span></div>
+      </div>
+    </figure>
+  </div>
+
+  <div class="grid g2">
+    <div class="keypoints">
+      <h4>Tests and procedures</h4>
+      <ul class="tight">
+        <li><b>Nasal endoscopy</b>: a thin camera looks inside the nose in the office</li>
+        <li><b>CT of the sinuses</b>: the scan used to plan sinus surgery</li>
+        <li><b>Allergy testing</b>: skin-prick or blood tests</li>
+        <li><b>FESS</b> (functional endoscopic sinus surgery): opens blocked sinuses through the nostrils, no outside cuts</li>
+        <li><b>Balloon sinuplasty</b>: a balloon widens a sinus opening; often done in the office</li>
+        <li><b>Septoplasty</b>: straightens the septum (function, not looks)</li>
+        <li><b>Turbinate reduction</b>: shrinks swollen turbinates</li>
+        <li><b>Rhinoplasty / septorhinoplasty</b>: reshapes the nose, sometimes together with the septum</li>
+      </ul>
+    </div>
+    <div class="keypoints">
+      <h4>Medicines you’ll see mentioned</h4>
+      <ul class="tight">
+        <li><b>Saline rinses</b> (sinus rinse bottles, neti pots)</li>
+        <li><b>Steroid nasal sprays</b> such as fluticasone or mometasone: allergies, polyps, CRS</li>
+        <li><b>Antihistamines</b> such as cetirizine, or azelastine spray</li>
+        <li><b>Decongestant sprays</b> such as oxymetazoline: only a few days, or the nose rebounds and gets more blocked (<b>rhinitis medicamentosa</b>)</li>
+        <li><b>Biologics</b> such as dupilumab: injections for severe nasal polyps</li>
+        <li><b>Allergy shots</b> (immunotherapy) or drops under the tongue</li>
+      </ul>
+      <p class="muted" style="font-size:.9rem">Examples only. The doctor decides treatment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PART 4 · THROAT ============ -->
+<section class="lec" id="throat">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Part 4</span><span class="pill">The T in ENT</span></div>
+    <h2>The throat: voice, swallowing and sleep</h2>
+    <p class="prose">The throat is a shared hallway: air and food use the same space and then split. That one design explains a lot of ENT work: tonsils and adenoids sit in the hallway, the voice box guards the airway, and when the hallway narrows during sleep you get snoring and sleep apnea.</p>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 560 410" role="img" aria-labelledby="aw-t">
+      <title id="aw-t">The upper airway and food passage: nose and mouth lead into the three parts of the pharynx, which split into the larynx and trachea for air and the esophagus for food</title>
+      <defs>
+        <marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+      </defs>
+      <path class="s-line" d="M34 100 H24 V314 H34"/>
+      <text class="tx-m" x="14" y="207" text-anchor="middle" transform="rotate(-90 14 207)">PHARYNX (THROAT)</text>
+
+      <rect class="s-think" x="40" y="20" width="220" height="54" rx="10"/>
+      <text class="tx" x="54" y="43">Nasal cavity</text><text class="tx-s" x="54" y="62">air in, warmed, smelled</text>
+      <rect class="s-think" x="40" y="100" width="220" height="54" rx="10"/>
+      <text class="tx" x="54" y="123">Nasopharynx</text><text class="tx-s" x="54" y="142">adenoids · eustachian tubes open</text>
+      <rect class="s-hl" x="300" y="100" width="220" height="54" rx="10"/>
+      <text class="tx" x="314" y="123">Oral cavity (mouth)</text><text class="tx-s" x="314" y="142">tongue · teeth · salivary ducts</text>
+      <rect class="s-hl" x="170" y="180" width="220" height="54" rx="10"/>
+      <text class="tx" x="184" y="203">Oropharynx</text><text class="tx-s" x="184" y="222">tonsils · base of tongue</text>
+      <rect class="s-hl" x="170" y="260" width="220" height="54" rx="10"/>
+      <text class="tx" x="184" y="283">Hypopharynx</text><text class="tx-s" x="184" y="302">where the two paths split</text>
+      <rect class="s-think" x="40" y="340" width="220" height="54" rx="10"/>
+      <text class="tx" x="54" y="363">Larynx → trachea</text><text class="tx-s" x="54" y="382">voice box, vocal folds → lungs</text>
+      <rect class="s-act" x="300" y="340" width="220" height="54" rx="10"/>
+      <text class="tx" x="314" y="363">Esophagus</text><text class="tx-s" x="314" y="382">food → stomach</text>
+
+      <line class="s-line" x1="150" y1="74" x2="150" y2="98" marker-end="url(#mt)"/>
+      <line class="s-line" x1="160" y1="154" x2="222" y2="178" marker-end="url(#mt)"/>
+      <line class="s-line" x1="400" y1="154" x2="338" y2="178" marker-end="url(#mt)"/>
+      <line class="s-line" x1="280" y1="234" x2="280" y2="258" marker-end="url(#mt)"/>
+      <line class="s-line" x1="230" y1="314" x2="170" y2="338" marker-end="url(#mt)"/>
+      <line class="s-line" x1="330" y1="314" x2="390" y2="338" marker-end="url(#mt)"/>
+    </svg>
+    </div>
+    <figcaption><b>One hallway, two destinations.</b> Grey boxes carry only air, rose-outlined boxes are shared by air and food, the green box carries only food. When you swallow, a flap called the <b>epiglottis</b> covers the larynx so food goes down the esophagus.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <h3>Voice (laryngology)</h3>
+      <div class="stack" style="gap:10px">
+        <div><b>Dysphonia</b><br><span class="muted">The medical word for hoarseness or a voice problem.</span></div>
+        <div><b>Vocal fold nodules and polyps</b><br><span class="muted">Bumps from voice overuse. Common in teachers, singers, coaches.</span></div>
+        <div><b>Vocal fold paralysis</b><br><span class="muted">One fold doesn’t move: weak, breathy voice.</span></div>
+        <div><b>Laryngopharyngeal reflux (LPR)</b><br><span class="muted">Stomach contents reaching the throat: throat clearing, a lump feeling, often without heartburn.</span></div>
+        <div><b>Laryngoscopy / videostroboscopy</b><br><span class="muted">A scope (often through the nose) views the vocal folds; a strobe light shows their vibration in slow motion.</span></div>
+      </div>
+    </figure>
+    <figure>
+      <h3>Tonsils and swallowing</h3>
+      <div class="stack" style="gap:10px">
+        <div><b>Tonsillitis, strep throat</b><br><span class="muted">Infected tonsils. Repeated episodes can lead to surgery.</span></div>
+        <div><b>Peritonsillar abscess</b><br><span class="muted">Pus pocket beside a tonsil. Needs draining; an urgent visit.</span></div>
+        <div><b>Tonsil stones</b><br><span class="muted">Tonsilloliths: small, smelly deposits in tonsil crevices.</span></div>
+        <div><b>T&amp;A</b><br><span class="muted">Tonsillectomy and adenoidectomy, often for kids who snore or stop breathing in sleep.</span></div>
+        <div><b>Dysphagia</b><br><span class="muted">Trouble swallowing. Tested with FEES (a scope during swallowing) or a barium swallow X-ray; treated with SLP therapy.</span></div>
+      </div>
+    </figure>
+  </div>
+
+  <figure>
+    <h3>Snoring vs. obstructive sleep apnea (OSA)</h3>
+    <p>Snoring is noise from a narrowed airway. <b>OSA</b> is when the airway repeatedly closes during sleep and breathing stops or drops. Severity is measured by the <b>AHI</b> (apnea-hypopnea index): breathing events per hour of sleep.</p>
+    <div class="ahi">
+      <div style="background:var(--act-soft)"><b>Normal</b><span class="num">AHI under 5</span></div>
+      <div style="background:var(--hl-soft)"><b>Mild</b><span class="num">5 to 15</span></div>
+      <div style="background:var(--feel-soft)"><b>Moderate</b><span class="num">15 to 30</span></div>
+      <div style="background:var(--warn-soft)"><b>Severe</b><span class="num">30 or more</span></div>
+    </div>
+    <figcaption><b>Testing:</b> an overnight sleep study (polysomnography) or a home sleep apnea test (HSAT). <b>Treatment:</b> CPAP first, then oral appliances, position therapy, weight loss, nasal or throat surgery (such as UPPP), or <b>hypoglossal nerve stimulation</b>, an implant that moves the tongue forward during sleep (Inspire is the best-known brand). DISE, a scope exam under light sedation, shows exactly where the airway collapses.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ PART 5 · HEAD & NECK ============ -->
+<section class="lec" id="neck">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Part 5</span><span class="pill b">Head &amp; neck</span></div>
+    <h2>Head and neck: glands, lumps and cancer care</h2>
+    <p class="prose">The “Head and Neck Surgery” half of the specialty covers glands, lymph nodes, the face and tumors. This is where ENT work is most serious, so pages on these topics need the most careful, reviewed wording.</p>
+  </div>
+
+  <div class="grid g3">
+    <div class="card"><span class="label">Front of neck</span><b>Thyroid</b><span class="muted">Butterfly-shaped gland that sets metabolism. Nodules, goiter, cancer. Surgery: thyroidectomy (all) or lobectomy (half).</span></div>
+    <div class="card"><span class="label">Behind thyroid</span><b>Parathyroids</b><span class="muted">Four rice-grain glands that control calcium. Overactive one → parathyroidectomy.</span></div>
+    <div class="card"><span class="label">In front of ear</span><b>Parotid gland</b><span class="muted">Largest salivary gland. The facial nerve runs through it, so parotidectomy is delicate surgery.</span></div>
+    <div class="card"><span class="label">Under the jaw</span><b>Submandibular gland</b><span class="muted">Salivary gland prone to stones (sialolithiasis). Sialendoscopy removes them with a tiny scope.</span></div>
+    <div class="card"><span class="label">Everywhere</span><b>Lymph nodes</b><span class="muted">Hundreds in the head and neck. They swell with infection; a lump that lasts needs a look.</span></div>
+    <div class="card"><span class="label">Mouth &amp; throat</span><b>Head and neck cancer</b><span class="muted">Mouth, throat, larynx, salivary glands. Main risks: tobacco, alcohol and HPV.</span></div>
+  </div>
+
+  <div class="grid g2">
+    <figure>
+      <h3>How a neck lump is worked up</h3>
+      <div class="chain">
+        <div class="step">A lump is noticed</div>
+        <div class="arrow">history, exam, scope of the throat</div>
+        <div class="step">Imaging: ultrasound or CT</div>
+        <div class="arrow">if it looks suspicious</div>
+        <div class="step">FNA biopsy (fine-needle aspiration)</div>
+        <div class="arrow">pathology report</div>
+        <div class="step core">Diagnosis and plan</div>
+        <div class="arrow">for cancer: a tumor board decides</div>
+        <div class="step">Surgery · radiation · chemotherapy</div>
+      </div>
+      <figcaption><b>Tumor board:</b> a meeting where surgeons, oncologists and radiologists agree on each patient’s plan together.</figcaption>
+    </figure>
+    <div class="stack">
+      <div class="card hl"><span class="label">Good to know</span><b>HPV and throat cancer</b><span>HPV-related cancer of the tonsils and base of the tongue has become much more common and often affects non-smokers. It generally responds better to treatment. The HPV vaccine is expected to prevent many cases.</span></div>
+      <div class="card"><span class="label">Facial plastics</span><b>Face work by ENT surgeons</b><span class="muted">Rhinoplasty, eyelid and face-lift surgery, skin-cancer reconstruction (often after Mohs surgery), fillers and injectables. These pages read more like cosmetic marketing.</span></div>
+    </div>
+  </div>
+
+  <div class="keypoints" style="background:var(--warn-soft);border-color:transparent">
+    <h4>Red flags: when ENT problems are urgent</h4>
+    <ul class="tight redflags">
+      <li>Trouble breathing, noisy breathing (stridor), drooling or unable to swallow saliva: <b>emergency</b></li>
+      <li>Sudden hearing loss in one ear: be seen within days, not weeks</li>
+      <li>A neck lump in an adult that hasn’t gone away after about 2 weeks</li>
+      <li>Hoarseness lasting more than about 4 weeks, especially in smokers</li>
+      <li>A nosebleed that won’t stop after 15–20 minutes of firm pressure</li>
+      <li>New weakness of the face, or symptoms on one side only (one ear, one nostril)</li>
+    </ul>
+    <p style="font-size:.92rem">These are general warning signs ENT guidelines and practices teach patients. On a practice website, red-flag content should come from or be reviewed by the doctors, and point clearly to “call us” or “go to the ER.”</p>
+  </div>
+</section>
+
+<!-- ============ WRAP-UP · TECH ============ -->
+<section class="lec" id="tech">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Wrap-up</span><span class="pill t">ENT in the tech realm</span></div>
+    <h2>Turning ENT knowledge into better websites and tools</h2>
+    <p class="prose">Everything above shows up in a practice’s digital front door: the words patients search, the pages they land on, the forms they fill in and the rules around their health data. This part maps the medicine to the work.</p>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 780 170" role="img" aria-labelledby="pj-t">
+      <title id="pj-t">An ENT patient’s journey in seven steps, each with the digital touchpoint that supports it</title>
+      <defs>
+        <linearGradient id="gj" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" style="stop-color:var(--accent)"/>
+          <stop offset="1" style="stop-color:var(--act)"/>
+        </linearGradient>
+      </defs>
+      <rect x="40" y="96" width="700" height="8" rx="4" fill="url(#gj)"/>
+      <g class="tx" text-anchor="middle">
+        <text x="60" y="60">Symptom</text><text x="60" y="78">search</text>
+        <text x="170" y="60">Finds the</text><text x="170" y="78">practice</text>
+        <text x="280" y="60">Books</text><text x="280" y="78">a visit</text>
+        <text x="390" y="60">Intake</text><text x="390" y="78">forms</text>
+        <text x="500" y="60">Visit &amp;</text><text x="500" y="78">tests</text>
+        <text x="610" y="60">Procedure</text><text x="610" y="78">or plan</text>
+        <text x="720" y="60">Follow-up</text><text x="720" y="78">&amp; reviews</text>
+      </g>
+      <g style="fill:var(--surface);stroke:var(--accent);stroke-width:3">
+        <circle cx="60" cy="100" r="9"/><circle cx="170" cy="100" r="9"/><circle cx="280" cy="100" r="9"/><circle cx="390" cy="100" r="9"/>
+        <circle cx="500" cy="100" r="9" style="stroke:var(--act)"/><circle cx="610" cy="100" r="9" style="stroke:var(--act)"/><circle cx="720" cy="100" r="9" style="stroke:var(--act)"/>
+      </g>
+      <g class="tx-m" text-anchor="middle">
+        <text x="60" y="132">SEO</text><text x="60" y="148">CONTENT</text>
+        <text x="170" y="132">MAPS</text><text x="170" y="148">REVIEWS</text>
+        <text x="280" y="132">SCHEDULING</text><text x="280" y="148">INSURANCE</text>
+        <text x="390" y="132">FORMS</text><text x="390" y="148">PORTAL</text>
+        <text x="500" y="132">EHR</text><text x="500" y="148">RESULTS</text>
+        <text x="610" y="132">PRIOR AUTH</text><text x="610" y="148">PREP INFO</text>
+        <text x="720" y="132">REMINDERS</text><text x="720" y="148">SURVEYS</text>
+      </g>
+    </svg>
+    </div>
+    <figcaption><b>The patient journey.</b> A website mostly owns the first four steps. The last three live in the practice’s systems, but good sites still help: pre-op instructions, after-care pages, portal links and review requests.</figcaption>
+  </figure>
+
+  <figure>
+    <h3>How patients say it vs. how doctors write it</h3>
+    <div class="scroll tbl-s">
+    <table>
+      <thead><tr><th>Patients search for</th><th>Doctors write</th><th>Short form</th></tr></thead>
+      <tbody>
+        <tr><td>Ear infection</td><td><b>Acute otitis media</b></td><td class="mono">AOM</td></tr>
+        <tr><td>Fluid behind the eardrum</td><td><b>Otitis media with effusion</b></td><td class="mono">OME</td></tr>
+        <tr><td>Swimmer’s ear</td><td><b>Otitis externa</b></td><td class="mono">OE</td></tr>
+        <tr><td>Earwax blockage</td><td><b>Cerumen impaction</b></td><td class="mono">—</td></tr>
+        <tr><td>Ear pain</td><td><b>Otalgia</b></td><td class="mono">—</td></tr>
+        <tr><td>Ringing in the ears</td><td><b>Tinnitus</b></td><td class="mono">—</td></tr>
+        <tr><td>Room spins when I roll over</td><td><b>Benign paroxysmal positional vertigo</b></td><td class="mono">BPPV</td></tr>
+        <tr><td>Plugged ears on planes</td><td><b>Eustachian tube dysfunction</b></td><td class="mono">ETD</td></tr>
+        <tr><td>Sinus infection that won’t go away</td><td><b>Chronic rhinosinusitis</b></td><td class="mono">CRS</td></tr>
+        <tr><td>Can’t breathe through my nose</td><td><b>Nasal obstruction</b>, deviated septum</td><td class="mono">—</td></tr>
+        <tr><td>Runny nose</td><td><b>Rhinorrhea</b></td><td class="mono">—</td></tr>
+        <tr><td>Nosebleed</td><td><b>Epistaxis</b></td><td class="mono">—</td></tr>
+        <tr><td>Lost my sense of smell</td><td><b>Anosmia</b> (total), <b>hyposmia</b> (partial)</td><td class="mono">—</td></tr>
+        <tr><td>Hoarse voice</td><td><b>Dysphonia</b></td><td class="mono">—</td></tr>
+        <tr><td>Trouble swallowing</td><td><b>Dysphagia</b></td><td class="mono">—</td></tr>
+        <tr><td>Acid in my throat, always clearing it</td><td><b>Laryngopharyngeal reflux</b></td><td class="mono">LPR</td></tr>
+        <tr><td>Snoring, stop breathing at night</td><td><b>Obstructive sleep apnea</b></td><td class="mono">OSA</td></tr>
+        <tr><td>Lump in my neck</td><td><b>Neck mass</b></td><td class="mono">—</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption><b>Content rule of thumb:</b> use the left column in page titles, headings and the first sentence; teach the middle column right after. Example H1: “Ear Infections (Otitis Media) in Children and Adults.”</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure class="terms">
+      <h3>Chart shorthand</h3>
+      <div class="dialogue">
+        <div class="say"><span class="who">AD · AS · AU</span><span>right ear · left ear · both ears</span></div>
+        <div class="say"><span class="who">TM</span><span>tympanic membrane (eardrum)</span></div>
+        <div class="say"><span class="who">PE tubes</span><span>pressure-equalization (ear) tubes</span></div>
+        <div class="say"><span class="who">SNHL · CHL</span><span>sensorineural · conductive hearing loss</span></div>
+        <div class="say"><span class="who">T&amp;A</span><span>tonsillectomy and adenoidectomy</span></div>
+        <div class="say"><span class="who">FESS</span><span>functional endoscopic sinus surgery</span></div>
+        <div class="say"><span class="who">FNA</span><span>fine-needle aspiration (biopsy)</span></div>
+        <div class="say"><span class="who">HNC</span><span>head and neck cancer</span></div>
+        <div class="say"><span class="who">Hx · Dx · Tx</span><span>history · diagnosis · treatment</span></div>
+        <div class="say"><span class="who">s/p · f/u</span><span>status post (after) · follow-up</span></div>
+      </div>
+    </figure>
+    <figure>
+      <h3>Practice business terms</h3>
+      <div class="stack" style="gap:10px">
+        <div><b>Referral</b><br><span class="muted">A note from a primary-care doctor sending the patient to ENT. Some insurance plans require it.</span></div>
+        <div><b>Prior authorization</b><br><span class="muted">Insurer approval needed before certain procedures or scans.</span></div>
+        <div><b>CPT code</b><br><span class="muted">A number for what was <i>done</i>. E.g. 31231 nasal endoscopy, 92557 hearing test, 30520 septoplasty.</span></div>
+        <div><b>ICD-10 code</b><br><span class="muted">A code for <i>why</i>. E.g. J32.9 chronic sinusitis, J34.2 deviated septum, G47.33 sleep apnea.</span></div>
+        <div><b>New vs. established patient</b><br><span class="muted">Booking flows often split here (new patients need longer visits and more forms).</span></div>
+        <div><b>ASC</b><br><span class="muted">Ambulatory surgery center, where most outpatient ENT surgery happens.</span></div>
+      </div>
+    </figure>
+  </div>
+
+  <h3>Which page does this visitor need?</h3>
+  <div class="which">
+    <span class="if">“My kid keeps getting ear infections”</span><span class="arr">→</span><span class="then">Pediatric ear infections + ear tubes page, with a booking button</span>
+    <span class="if">“I snore and I’m always tired”</span><span class="arr">→</span><span class="then">Sleep apnea page: home sleep test, CPAP alternatives</span>
+    <span class="if">“I can’t hear well in restaurants”</span><span class="arr">→</span><span class="then">Audiology: hearing test, hearing aids, cochlear implants</span>
+    <span class="if">“Fourth sinus infection this year”</span><span class="arr">→</span><span class="then">Chronic sinusitis: balloon sinuplasty and FESS explained</span>
+    <span class="if">“Room spins when I turn my head”</span><span class="arr">→</span><span class="then">Dizziness and vertigo: BPPV, balance testing</span>
+    <span class="if">“My voice has been hoarse for a month”</span><span class="arr">→</span><span class="then">Voice disorders: laryngoscopy, plus a “don’t wait” note</span>
+    <span class="if">“Lump in my neck for 3 weeks”</span><span class="arr">→</span><span class="then">Neck mass page with a clear “book soon” message</span>
+  </div>
+
+  <div class="grid g2">
+    <div class="keypoints">
+      <h4>Building rules for health websites</h4>
+      <ul class="tight">
+        <li><b>HIPAA:</b> a name, email or phone combined with a health detail is protected health information (PHI). Use form, chat and scheduling tools that will sign a <b>BAA</b> (business associate agreement).</li>
+        <li><b>Tracking:</b> don’t send booking or symptom details to analytics or ad pixels. US regulators have warned health providers about this specifically.</li>
+        <li><b>No PHI in plain email:</b> contact forms should say “don’t include medical details,” or route through a secure tool.</li>
+        <li><b>Medical review:</b> show who reviewed each condition page and when. Search engines hold health content to a higher trust bar.</li>
+      </ul>
+    </div>
+    <div class="keypoints">
+      <h4>Design for ENT patients</h4>
+      <ul class="tight">
+        <li><b>Many visitors have hearing loss:</b> caption and transcribe every video, and never make the phone the only way to book.</li>
+        <li><b>Many are older or are parents in a hurry:</b> large text, strong contrast (WCAG AA), big tap targets, short forms.</li>
+        <li><b>Credentials matter:</b> show “board-certified otolaryngologist,” MD/DO, and Au.D. for audiologists.</li>
+        <li><b>Structured data:</b> schema.org types such as MedicalClinic, Physician, MedicalCondition and MedicalProcedure.</li>
+        <li><b>Blog topics staff can own:</b> allergy season, swimmer’s ear in summer, ear tubes FAQ, “is my snoring sleep apnea?”, hearing-aid myths.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">This is a learning aid for a non-medical builder, not legal or medical advice. Check compliance details with the practice and its vendors.</p>
+</section>
+
+<nav class="pager" aria-label="Previous and next section">
+  <a class="btn" id="pg-prev" href="#"><b aria-hidden="true">←</b><span></span></a>
+  <a class="btn primary" id="pg-next" href="#"><span></span><b aria-hidden="true">→</b></a>
+</nav>
+</main>
+
+<!-- ================= FLASH CARDS PAGE ================= -->
+<main class="page" id="page-cards" aria-labelledby="h-cards">
+<header class="top">
+  <span class="label">Study tool · <span id="fc-count">48</span> cards from all six parts</span>
+  <h1 id="h-cards">Study Flash Cards</h1>
+  <p class="lede">Read the prompt, answer it in your head, then flip the card to check. Mark each one so you can come back to the cards you’re still learning.</p>
+</header>
+<div class="tool">
+  <div class="chips" id="fc-filter" role="group" aria-label="Filter cards by part">
+    <button type="button" class="chip" data-k="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-k="basics" aria-pressed="false">1 · Basics</button>
+    <button type="button" class="chip" data-k="ear" aria-pressed="false">2 · Ear</button>
+    <button type="button" class="chip" data-k="nose" aria-pressed="false">3 · Nose</button>
+    <button type="button" class="chip" data-k="throat" aria-pressed="false">4 · Throat</button>
+    <button type="button" class="chip" data-k="neck" aria-pressed="false">5 · Head &amp; neck</button>
+    <button type="button" class="chip" data-k="tech" aria-pressed="false">✦ · Tech</button>
+  </div>
+  <div class="row"><span class="label" id="fc-pos">Card 1 of 48</span><span class="label" id="fc-known">0 marked “got it”</span></div>
+  <div class="prog" aria-hidden="true"><i id="fc-bar"></i></div>
+
+  <div class="note" id="fc-empty" hidden>Every card in this set is marked “got it.” Nice work. <button type="button" class="btn sm" id="fc-empty-reset">Reset marks</button></div>
+
+  <div class="fc-stage" id="fc-stage">
+    <button type="button" class="fc" id="fc" aria-label="Flash card. Press to flip.">
+      <div class="fc-inner">
+        <div class="fc-face fc-front">
+          <div class="fc-top"><span class="pill" id="fc-k1">Part 1</span><span class="label fc-state" id="fc-state"></span></div>
+          <p class="fc-q" id="fc-q"></p>
+          <span class="label fc-hint">Tap to flip ↻</span>
+        </div>
+        <div class="fc-face fc-back" aria-hidden="true">
+          <div class="fc-top"><span class="pill" id="fc-k2">Part 1</span><span class="label">Answer</span></div>
+          <p class="fc-a" id="fc-a"></p>
+          <p class="fc-x" id="fc-x"></p>
+        </div>
+      </div>
+    </button>
+  </div>
+
+  <div class="fc-controls" id="fc-controls">
+    <button type="button" class="btn" id="fc-prev">← Prev</button>
+    <div class="fc-mark">
+      <button type="button" class="btn" id="fc-learning">Still learning</button>
+      <button type="button" class="btn good" id="fc-got">Got it ✓</button>
+    </div>
+    <button type="button" class="btn" id="fc-next">Next →</button>
+  </div>
+  <div class="row">
+    <div class="row" style="justify-content:flex-start">
+      <button type="button" class="btn ghost sm" id="fc-shuffle">Shuffle</button>
+      <label class="toggle"><input type="checkbox" id="fc-only"> Only cards I’m still learning</label>
+    </div>
+    <button type="button" class="btn ghost sm" id="fc-reset">Reset marks</button>
+  </div>
+  <p class="label">Keyboard: ← → to move · Space to flip</p>
+</div>
+</main>
+
+<!-- ================= QUIZ PAGE ================= -->
+<main class="page" id="page-quiz" aria-labelledby="h-quiz">
+<header class="top">
+  <span class="label">Self-test · <span id="qz-n">30</span> questions</span>
+  <h1 id="h-quiz">Practice Quiz</h1>
+  <p class="lede">Multiple-choice questions across every part of the guide. After each answer you’ll see whether you got it and a short explanation.</p>
+  <div class="meta"><span class="label" id="qz-best"></span></div>
+</header>
+<div class="tool" id="qz" aria-live="polite"></div>
+</main>
+
+<!-- ================= GLOSSARY PAGE ================= -->
+<main class="page" id="page-glossary" aria-labelledby="h-gl">
+<header class="top">
+  <span class="label">Reference · A–Z</span>
+  <h1 id="h-gl">ENT Glossary</h1>
+  <p class="lede">Every term from the guide and more, each with a plain-English meaning. Use it while writing page copy, reading a doctor’s notes, or naming things in a design file.</p>
+</header>
+<div class="tool">
+  <input type="search" class="search" id="gl-q" placeholder="Search a term or meaning, e.g. “eardrum” or “FESS”" aria-label="Search the glossary" autocomplete="off">
+  <div class="chips" id="gl-filter" role="group" aria-label="Filter terms by area">
+    <button type="button" class="chip" data-k="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-k="ear" aria-pressed="false">Ear</button>
+    <button type="button" class="chip" data-k="nose" aria-pressed="false">Nose</button>
+    <button type="button" class="chip" data-k="throat" aria-pressed="false">Throat</button>
+    <button type="button" class="chip" data-k="neck" aria-pressed="false">Head &amp; neck</button>
+    <button type="button" class="chip" data-k="proc" aria-pressed="false">Tests &amp; procedures</button>
+    <button type="button" class="chip" data-k="biz" aria-pressed="false">Practice &amp; tech</button>
+  </div>
+  <div class="row"><span class="label" id="gl-n"></span><span class="label">Press / to search</span></div>
+  <div class="gl-list" id="gl-list"></div>
+</div>
+</main>
+
+<footer>Personal study notes compiled to understand ENT clients better. Facts are simplified for learners and may not cover every case. This is a study aid, not medical, legal or billing advice.</footer>
+</div>
+<div class="idbar foot"><div class="in">ENT Study Hub · Unofficial learning notes · not affiliated with or endorsed by any medical organization</div></div>
+<script>
+(function(){
+'use strict';
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={
+  get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+};
+const LEC={basics:'Part 1 · Basics',ear:'Part 2 · Ear',nose:'Part 3 · Nose',throat:'Part 4 · Throat',neck:'Part 5 · Head & neck',tech:'Wrap-up · Tech'};
+const PILL={basics:'pill t',ear:'pill',nose:'pill',throat:'pill',neck:'pill b',tech:'pill t'};
+
+/* ============ ROUTER ============ */
+const PAGES=['guide','cards','quiz','glossary'];
+const SECS=['basics','ear','nose','throat','neck','tech'];
+const SECNAME={basics:'Part 1 · ENT 101',ear:'Part 2 · The ear',nose:'Part 3 · Nose & sinuses',throat:'Part 4 · Throat, voice & sleep',neck:'Part 5 · Head & neck',tech:'Wrap-up · ENT in the tech realm'};
+const TITLES={guide:'Study Guide',cards:'Study Flash Cards',quiz:'Practice Quiz',glossary:'ENT Glossary'};
+let curPage=null,curSec=null;
+function showSec(s){
+  if(s===curSec)return false;curSec=s;
+  SECS.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.toggle('on',id===s)});
+  $$('#page-guide .road').forEach(a=>{if(a.getAttribute('href')==='#guide/'+s)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+  const i=SECS.indexOf(s),prev=$('#pg-prev'),next=$('#pg-next');
+  if(i>0){prev.href='#guide/'+SECS[i-1];prev.querySelector('span').textContent=SECNAME[SECS[i-1]];prev.style.visibility=''}
+  else prev.style.visibility='hidden';
+  if(i<SECS.length-1){next.href='#guide/'+SECS[i+1];next.querySelector('span').textContent=SECNAME[SECS[i+1]]}
+  else{next.href='#cards';next.querySelector('span').textContent='Test yourself with flash cards'}
+  return true;
+}
+function route(){
+  let parts=(location.hash.slice(1)||'guide').split('/'),p=parts[0],sub=parts[1];
+  if(SECS.includes(p)){sub=p;p='guide'}
+  if(!PAGES.includes(p))p='guide';
+  const changed=p!==curPage;curPage=p;
+  $$('.page').forEach(el=>el.classList.toggle('on',el.id==='page-'+p));
+  $$('.tab').forEach(t=>{if(t.dataset.p===p)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+  document.title=TITLES[p]+' · ENT Study Hub';
+  if(p==='guide'){
+    const s=SECS.includes(sub)?sub:'basics';
+    const secChanged=showSec(s);
+    if(changed||!sub)window.scrollTo(0,0);
+    else if(secChanged)document.getElementById(s).scrollIntoView({block:'start'});
+  }else if(changed)window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+
+/* ============ FLASH CARDS ============ */
+const CARDS=[
+ {k:'basics',q:'Break down “otorhinolaryngology.”',a:'oto (ear) + rhino (nose) + laryngo (voice box) + logy (study of).',x:'Everyone, doctors included, just says “ENT.”'},
+ {k:'basics',q:'What does the suffix -ectomy mean?',a:'Cut out, remove.',x:'Tonsillectomy = removing the tonsils.'},
+ {k:'basics',q:'-otomy vs. -ostomy?',a:'-otomy: cut into. -ostomy: make a lasting opening.',x:'A myringotomy cuts the eardrum; a tympanostomy tube keeps it open.'},
+ {k:'basics',q:'What does -plasty mean?',a:'Repair or reshape.',x:'Septoplasty, rhinoplasty, tympanoplasty.'},
+ {k:'basics',q:'What does -scopy mean?',a:'Looking inside with a scope (a camera or lighted tube).',x:'Laryngoscopy, nasal endoscopy.'},
+ {k:'basics',q:'What is an audiologist?',a:'A Doctor of Audiology (Au.D.) who tests hearing and balance and fits hearing aids.',x:'A “Dr.”, but not a physician.'},
+ {k:'basics',q:'How is an ENT doctor trained?',a:'Medical school (MD or DO), then a 5-year surgical residency.',x:'“Board-certified” = passed the American Board of Otolaryngology exams.'},
+ {k:'basics',q:'Name four ENT subspecialties.',a:'Otology/neurotology, rhinology, laryngology, head and neck oncology.',x:'Also: facial plastics, pediatric ENT, sleep surgery, allergy.'},
+ {k:'ear',q:'The three parts of the ear',a:'Outer (pinna, canal) · Middle (eardrum, ossicles, eustachian tube) · Inner (cochlea, balance organs).'},
+ {k:'ear',q:'The three ossicles',a:'Malleus, incus, stapes.',x:'Hammer, anvil, stirrup: the smallest bones in the body.'},
+ {k:'ear',q:'What does the eustachian tube do?',a:'Connects the middle ear to the back of the nose and equalizes pressure.',x:'When it fails: plugged ears, fluid, infections.'},
+ {k:'ear',q:'Conductive vs. sensorineural hearing loss',a:'Conductive: sound blocked in the outer or middle ear, often fixable. Sensorineural: inner ear or nerve damage, usually permanent.'},
+ {k:'ear',q:'On an audiogram, lower on the chart means…',a:'Worse hearing: the person needed a louder sound to hear it.',x:'Right ear = red O, left ear = blue X.'},
+ {k:'ear',q:'Otitis media vs. otitis externa',a:'Media: middle-ear infection behind the eardrum. Externa: ear-canal infection (swimmer’s ear).'},
+ {k:'ear',q:'What are ear tubes?',a:'Tiny tubes placed in the eardrum (tympanostomy or PE tubes) so the middle ear can vent and drain.',x:'Usually for kids with repeated infections or lasting fluid.'},
+ {k:'ear',q:'What is BPPV?',a:'Benign paroxysmal positional vertigo: brief spinning with head movement, caused by loose crystals in the inner ear.',x:'Often fixed in the office with the Epley maneuver.'},
+ {k:'ear',q:'Tinnitus',a:'Ringing, buzzing or hissing in the ears that no one else can hear.'},
+ {k:'ear',q:'Why is sudden hearing loss urgent?',a:'Steroid treatment works best when started early, so it should be seen within days.'},
+ {k:'nose',q:'The four pairs of sinuses',a:'Frontal (forehead), ethmoid (between the eyes), maxillary (cheeks), sphenoid (deep behind the nose).'},
+ {k:'nose',q:'Acute vs. chronic sinusitis',a:'Acute: under 4 weeks. Chronic: 12 weeks or more.',x:'CRS = chronic rhinosinusitis.'},
+ {k:'nose',q:'What is FESS?',a:'Functional endoscopic sinus surgery: opening blocked sinuses with a camera through the nostrils, no outside cuts.'},
+ {k:'nose',q:'What is balloon sinuplasty?',a:'A small balloon widens a blocked sinus opening. Often done in the office.'},
+ {k:'nose',q:'Septoplasty vs. rhinoplasty',a:'Septoplasty straightens the inner wall to help breathing. Rhinoplasty reshapes the outside of the nose.'},
+ {k:'nose',q:'What are the turbinates?',a:'Shelves inside the nose that warm and humidify air. When swollen, the nose feels blocked.'},
+ {k:'nose',q:'Epistaxis',a:'A nosebleed.'},
+ {k:'nose',q:'Why limit decongestant sprays like oxymetazoline?',a:'After a few days the nose rebounds and gets more blocked.',x:'This is called rhinitis medicamentosa.'},
+ {k:'throat',q:'The three parts of the pharynx',a:'Nasopharynx (behind the nose), oropharynx (behind the mouth), hypopharynx (where air and food split).'},
+ {k:'throat',q:'What is the larynx?',a:'The voice box. It holds the vocal folds and sits on top of the windpipe.'},
+ {k:'throat',q:'What does the epiglottis do?',a:'Covers the larynx when you swallow so food goes down the esophagus.'},
+ {k:'throat',q:'Dysphonia vs. dysphagia',a:'Dysphonia: a voice problem, hoarseness. Dysphagia: trouble swallowing.',x:'Memory hook: phon = sound, phag = eat.'},
+ {k:'throat',q:'What is T&A?',a:'Tonsillectomy and adenoidectomy.',x:'Often for kids with snoring, sleep apnea or repeated infections.'},
+ {k:'throat',q:'What does AHI measure?',a:'Apnea-hypopnea index: breathing events per hour of sleep.',x:'Under 5 normal · 5–15 mild · 15–30 moderate · 30+ severe.'},
+ {k:'throat',q:'First-line treatment for sleep apnea in most adults',a:'CPAP: a machine that keeps the airway open with gentle air pressure.'},
+ {k:'throat',q:'What is LPR?',a:'Laryngopharyngeal reflux: stomach contents reaching the throat. Throat clearing, hoarseness, often without heartburn.'},
+ {k:'neck',q:'What do the parathyroid glands do?',a:'Control calcium levels.',x:'Four rice-grain glands behind the thyroid.'},
+ {k:'neck',q:'Why is parotid surgery delicate?',a:'The facial nerve runs through the parotid gland.'},
+ {k:'neck',q:'What is an FNA?',a:'Fine-needle aspiration: a thin needle collects cells from a lump for testing.'},
+ {k:'neck',q:'What is a tumor board?',a:'A meeting where surgeons, oncologists and radiologists agree on each cancer patient’s plan.'},
+ {k:'neck',q:'Main risk factors for head and neck cancer',a:'Tobacco, alcohol and HPV.'},
+ {k:'neck',q:'A neck lump in an adult: when should it be checked?',a:'If it hasn’t gone away after about 2 weeks.'},
+ {k:'neck',q:'When is hoarseness a red flag?',a:'When it lasts more than about 4 weeks, especially in smokers.'},
+ {k:'tech',q:'CPT code vs. ICD-10 code',a:'CPT says what was done. ICD-10 says why (the diagnosis).'},
+ {k:'tech',q:'What is PHI?',a:'Protected health information: details that identify a person, linked to their health.'},
+ {k:'tech',q:'What is a BAA?',a:'A business associate agreement: a vendor’s contract promising to protect PHI under HIPAA.'},
+ {k:'tech',q:'AD · AS · AU',a:'Right ear · left ear · both ears.'},
+ {k:'tech',q:'What is prior authorization?',a:'Insurer approval needed before certain procedures or scans.'},
+ {k:'tech',q:'The writing rule for condition pages',a:'Lead with the patient’s words, then teach the medical term.',x:'“Ear Infections (Otitis Media)”'},
+ {k:'tech',q:'Why caption every video on an ENT site?',a:'Many of the visitors have hearing loss.'}
+].map((c,i)=>Object.assign(c,{id:i}));
+
+let fcFilter='all',fcOnly=false,fcDeck=[],fcI=0;
+let known=new Set(store.get('ent.cards.known',[]));
+const fcEl=$('#fc');
+function saveKnown(){store.set('ent.cards.known',[...known])}
+function fcSet(){return CARDS.filter(c=>fcFilter==='all'||c.k===fcFilter)}
+function fcBuild(){fcDeck=fcSet().filter(c=>!fcOnly||!known.has(c.id));fcI=0;fcRender()}
+function unflip(){fcEl.classList.add('instant');fcEl.classList.remove('flipped');void fcEl.offsetWidth;fcEl.classList.remove('instant');$('.fc-back').setAttribute('aria-hidden','true')}
+function fcRender(){
+  unflip();
+  const set=fcSet(),kn=set.filter(c=>known.has(c.id)).length,total=fcDeck.length;
+  $('#fc-known').textContent=kn+' of '+set.length+' marked “got it”';
+  const empty=!total;
+  $('#fc-empty').hidden=!empty;$('#fc-stage').hidden=empty;$('#fc-controls').hidden=empty;
+  if(empty){$('#fc-pos').textContent='No cards left';$('#fc-bar').style.width='100%';return}
+  if(fcI>=total)fcI=0;
+  const c=fcDeck[fcI];
+  $('#fc-pos').textContent='Card '+(fcI+1)+' of '+total;
+  $('#fc-bar').style.width=((fcI+1)/total*100)+'%';
+  ['#fc-k1','#fc-k2'].forEach(s=>{const p=$(s);p.className=PILL[c.k];p.textContent=LEC[c.k]});
+  $('#fc-q').textContent=c.q;$('#fc-a').textContent=c.a;$('#fc-x').textContent=c.x||'';
+  $('#fc-state').textContent=known.has(c.id)?'✓ Got it':'';
+}
+function fcFlip(){fcEl.classList.toggle('flipped');$('.fc-back').setAttribute('aria-hidden',fcEl.classList.contains('flipped')?'false':'true')}
+function fcMove(d){if(!fcDeck.length)return;fcI=(fcI+d+fcDeck.length)%fcDeck.length;fcRender()}
+function fcMark(got){
+  if(!fcDeck.length)return;const c=fcDeck[fcI];
+  if(got)known.add(c.id);else known.delete(c.id);saveKnown();
+  if(fcOnly&&got){fcDeck.splice(fcI,1);if(fcI>=fcDeck.length)fcI=0;fcRender()}else fcMove(1);
+}
+fcEl.addEventListener('click',fcFlip);
+$('#fc-prev').onclick=()=>fcMove(-1);$('#fc-next').onclick=()=>fcMove(1);
+$('#fc-got').onclick=()=>fcMark(true);$('#fc-learning').onclick=()=>fcMark(false);
+$('#fc-shuffle').onclick=()=>{for(let i=fcDeck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[fcDeck[i],fcDeck[j]]=[fcDeck[j],fcDeck[i]]}fcI=0;fcRender()};
+$('#fc-only').onchange=e=>{fcOnly=e.target.checked;fcBuild()};
+const resetMarks=()=>{known.clear();saveKnown();fcBuild()};
+$('#fc-reset').onclick=resetMarks;$('#fc-empty-reset').onclick=resetMarks;
+$('#fc-filter').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;fcFilter=b.dataset.k;$$('#fc-filter .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));fcBuild()});
+
+/* ============ QUIZ ============ */
+const QUIZ=[
+ {k:'basics',q:'What does the prefix “rhino-” mean?',o:['Throat','Nose','Ear','Tongue'],a:1,e:'Rhinitis, rhinorrhea (runny nose), rhinoplasty.'},
+ {k:'basics',q:'“Tonsillectomy” means…',o:['Inflammation of the tonsils','Looking at the tonsils with a scope','Removing the tonsils','Repairing the tonsils'],a:2,e:'-ectomy = cut out. Inflammation would be tonsillitis (-itis).'},
+ {k:'basics',q:'Which credential does an audiologist usually hold?',o:['MD','Au.D.','CCC-SLP','FACS'],a:1,e:'Doctor of Audiology. CCC-SLP is a speech-language pathologist; FACS is a surgical fellowship title.'},
+ {k:'basics',q:'Which suffix means “repair or reshape”?',o:['-itis','-ectomy','-plasty','-scopy'],a:2,e:'Septoplasty, tympanoplasty, rhinoplasty.'},
+ {k:'ear',q:'Which bones are in the middle ear?',o:['Malleus, incus and stapes','Cochlea, vestibule and canals','Septum, turbinates and valve','Hyoid, thyroid and cricoid'],a:0,e:'The ossicles pass the eardrum’s vibration to the inner ear and amplify it.'},
+ {k:'ear',q:'“Swimmer’s ear” is the everyday name for…',o:['Otitis media','Otitis externa','Ménière’s disease','Cholesteatoma'],a:1,e:'Externa = the outer ear canal. Otitis media is behind the eardrum.'},
+ {k:'ear',q:'Hearing loss caused by earwax or fluid is called…',o:['Sensorineural','Conductive','Central','Profound'],a:1,e:'Sound is blocked on its way in. It’s often fixable, unlike most sensorineural loss.'},
+ {k:'ear',q:'On an audiogram, a mark lower down the chart means…',o:['Better hearing','A higher pitch','Worse hearing','The left ear'],a:2,e:'The person needed a louder sound to hear it. Pitch runs left to right.'},
+ {k:'ear',q:'A child with repeated ear infections or months of fluid might get…',o:['A cochlear implant','Ear tubes (tympanostomy tubes)','A septoplasty','A sialendoscopy'],a:1,e:'Tubes let the middle ear vent and drain.'},
+ {k:'ear',q:'Brief spinning when rolling over in bed most often points to…',o:['BPPV','Tinnitus','Otitis externa','Presbycusis'],a:0,e:'Loose inner-ear crystals. Often fixed in the office with the Epley maneuver.'},
+ {k:'nose',q:'Which sinuses sit in the cheeks?',o:['Frontal','Sphenoid','Maxillary','Ethmoid'],a:2,e:'The maxillary sinuses are the largest pair.'},
+ {k:'nose',q:'Chronic rhinosinusitis lasts at least…',o:['1 week','4 weeks','12 weeks','1 year'],a:2,e:'Under 4 weeks is acute; 4 to 12 weeks is subacute.'},
+ {k:'nose',q:'What does FESS stand for?',o:['Functional endoscopic sinus surgery','Full ENT surgical screening','Facial esthetic septal surgery','Fiberoptic evaluation of swallowing'],a:0,e:'Don’t mix it up with FEES, the swallowing test.'},
+ {k:'nose',q:'Septoplasty is done mainly to…',o:['Change how the nose looks','Improve breathing by straightening the septum','Remove nasal polyps','Cure allergies'],a:1,e:'Changing the outside shape is rhinoplasty.'},
+ {k:'nose',q:'What does “epistaxis” mean?',o:['Loss of smell','Runny nose','Nosebleed','Sneezing'],a:2,e:'Loss of smell is anosmia; runny nose is rhinorrhea.'},
+ {k:'throat',q:'What does “dysphagia” mean?',o:['Hoarse voice','Trouble swallowing','Snoring','Sore throat'],a:1,e:'Dysphonia is the voice one. Phag = eat, phon = sound.'},
+ {k:'throat',q:'What does the epiglottis do?',o:['Produces the voice','Covers the airway when you swallow','Drains the sinuses','Holds the tonsils in place'],a:1,e:'It sends food to the esophagus instead of the windpipe.'},
+ {k:'throat',q:'Where are the (palatine) tonsils?',o:['Nasopharynx','Oropharynx','Larynx','Esophagus'],a:1,e:'The adenoids sit higher, in the nasopharynx.'},
+ {k:'throat',q:'A sleep study shows an AHI of 32. That is…',o:['Normal','Mild sleep apnea','Moderate sleep apnea','Severe sleep apnea'],a:3,e:'30 or more breathing events per hour counts as severe.'},
+ {k:'throat',q:'First-line treatment for most adults with obstructive sleep apnea',o:['Tonsillectomy','CPAP','Antibiotics','A nasal steroid spray'],a:1,e:'Surgery and implants come in when CPAP doesn’t work or isn’t tolerated.'},
+ {k:'throat',q:'A teacher with hoarseness from voice overuse may have…',o:['Vocal fold nodules','A cholesteatoma','Nasal polyps','A salivary stone'],a:0,e:'Nodules are often treated first with voice therapy from a speech-language pathologist.'},
+ {k:'neck',q:'The parathyroid glands control…',o:['Metabolism','Calcium levels','Saliva','Balance'],a:1,e:'The thyroid sets metabolism; the parathyroids handle calcium.'},
+ {k:'neck',q:'Why is parotid surgery considered delicate?',o:['The carotid artery runs through it','The facial nerve runs through it','It touches the eardrum','It controls calcium'],a:1,e:'Surgeons protect the facial nerve, which moves the muscles of the face.'},
+ {k:'neck',q:'A suspicious neck lump is usually sampled with…',o:['An audiogram','An FNA biopsy','Tympanometry','A sleep study'],a:1,e:'Fine-needle aspiration collects cells with a thin needle, often guided by ultrasound.'},
+ {k:'neck',q:'Which is a major cause of the rise in tonsil and base-of-tongue cancers?',o:['HPV','Allergies','Earwax','Sinus infections'],a:0,e:'HPV-related throat cancer often affects non-smokers and generally responds better to treatment.'},
+ {k:'tech',q:'A CPT code describes…',o:['The diagnosis','The procedure or service performed','The insurance plan','The patient’s age'],a:1,e:'ICD-10 codes describe the diagnosis: the “why.”'},
+ {k:'tech',q:'A visitor searches “ringing in my ears.” Which H1 serves them best?',o:['Tinnitus','Ringing in the Ears (Tinnitus)','Otology Services','H93.1'],a:1,e:'Lead with the patient’s words, then teach the medical term.'},
+ {k:'tech',q:'In a chart, “AU” means…',o:['Right ear','Left ear','Both ears','Audiology unit'],a:2,e:'AD = right, AS = left, AU = both.'},
+ {k:'tech',q:'Before a form tool collects patients’ health details, the vendor should sign…',o:['An NDA','A BAA (business associate agreement)','The website’s terms of service','A referral'],a:1,e:'Under HIPAA, vendors handling PHI for a practice need a BAA.'},
+ {k:'tech',q:'Why should every video on an ENT practice site have captions?',o:['Search engines require it','Many visitors have hearing loss','Videos load faster','Doctors prefer it'],a:1,e:'Captions and transcripts are basic accessibility, and especially important for this audience.'}
+];
+const L='ABCD';
+let qz={order:QUIZ.map((_,i)=>i),pos:0,ans:{}};
+const qzEl=$('#qz');
+function qzBest(){const b=store.get('ent.quiz.best',null);$('#qz-best').textContent=b==null?'':'Best score so far: '+b+' / '+QUIZ.length}
+function qzCorrect(){return Object.keys(qz.ans).filter(i=>qz.ans[i]===QUIZ[i].a).length}
+function qzRender(){
+  if(qz.pos>=qz.order.length)return qzResults();
+  const qi=qz.order[qz.pos],q=QUIZ[qi],n=QUIZ.length,answered=Object.keys(qz.ans).length,last=qz.pos===n-1;
+  qzEl.innerHTML=
+   '<div class="row"><span class="label">Question '+(qz.pos+1)+' of '+n+'</span><span class="label">Score '+qzCorrect()+' / '+answered+'</span></div>'+
+   '<div class="prog" aria-hidden="true"><i style="width:'+(qz.pos/n*100)+'%"></i></div>'+
+   '<div class="q-card"><div><span class="'+PILL[q.k]+'">'+esc(LEC[q.k])+'</span></div><p class="q-text">'+esc(q.q)+'</p>'+
+   '<div class="opts" role="group" aria-label="Answer choices">'+q.o.map((o,j)=>'<button type="button" class="opt" data-j="'+j+'"><span class="k">'+L[j]+'</span><span>'+esc(o)+'</span><span class="mk"></span></button>').join('')+'</div>'+
+   '<div class="explain" hidden></div></div>'+
+   '<div class="qz-nav"><button type="button" class="btn" id="qz-back"'+(qz.pos===0?' disabled':'')+'>← Back</button>'+
+   '<button type="button" class="btn primary" id="qz-next" disabled>'+(last?'See my results':'Next question')+' →</button></div>';
+  $$('.opt',qzEl).forEach(b=>b.onclick=()=>qzPick(+b.dataset.j));
+  $('#qz-back').onclick=()=>{qz.pos--;qzRender()};
+  $('#qz-next').onclick=()=>{qz.pos++;qzRender();window.scrollTo({top:qzEl.offsetTop-90})};
+  if(qz.ans[qi]!==undefined)qzReveal(qi);
+}
+function qzPick(j){const qi=qz.order[qz.pos];if(qz.ans[qi]!==undefined)return;qz.ans[qi]=j;qzReveal(qi);
+  const r=$('.row .label:last-child',qzEl);if(r)r.textContent='Score '+qzCorrect()+' / '+Object.keys(qz.ans).length;$('#qz-next').focus()}
+function qzReveal(qi){
+  const q=QUIZ[qi],j=qz.ans[qi],ok=j===q.a;
+  $$('.opt',qzEl).forEach(b=>{const k=+b.dataset.j;b.disabled=true;
+    if(k===q.a){b.classList.add('right');b.querySelector('.mk').textContent='Correct'}
+    else if(k===j){b.classList.add('wrong');b.querySelector('.mk').textContent='Your pick'}
+    else b.classList.add('dim')});
+  const ex=$('.explain',qzEl);ex.hidden=false;
+  ex.innerHTML='<b class="'+(ok?'ans-right':'ans-wrong')+'">'+(ok?'Correct. ':'Not quite. The answer is '+L[q.a]+'. ')+'</b>'+esc(q.e);
+  $('#qz-next').disabled=false;
+}
+function qzResults(){
+  const n=QUIZ.length,c=qzCorrect(),pct=Math.round(c/n*100);
+  const best=store.get('ent.quiz.best',null);if(best==null||c>best)store.set('ent.quiz.best',c);qzBest();
+  const msg=pct>=90?'Excellent. You can hold your own in a meeting with ENT doctors.':pct>=70?'Solid work. Look over the ones you missed below.':pct>=50?'A good start. The flash cards will help close the gaps.':'Worth another pass through the study guide, then try again. You’ll see the difference.';
+  const bars=SECS.map(k=>{const qs=QUIZ.map((q,i)=>[q,i]).filter(([q])=>q.k===k);if(!qs.length)return '';const ok=qs.filter(([q,i])=>qz.ans[i]===q.a).length;
+    return '<div class="lec-bar"><a href="#guide/'+k+'">'+esc(LEC[k].split(' · ')[1])+'</a><div class="prog"><i style="width:'+(ok/qs.length*100)+'%"></i></div><span class="n">'+ok+'/'+qs.length+'</span></div>'}).join('');
+  const missed=QUIZ.map((q,i)=>[q,i]).filter(([q,i])=>qz.ans[i]!==q.a);
+  qzEl.innerHTML=
+   '<div class="q-card"><span class="label">Your result</span><div class="score-big">'+c+'<small> / '+n+' · '+pct+'%</small></div><p>'+msg+'</p>'+
+   '<div class="row" style="justify-content:flex-start"><button type="button" class="btn primary" id="qz-again">Retake quiz</button><button type="button" class="btn" id="qz-shuf">Shuffle and retake</button><a class="btn ghost" href="#cards">Practice with flash cards</a></div></div>'+
+   '<h3 style="margin-top:12px">Score by part</h3><div class="lec-bars">'+bars+'</div>'+
+   (missed.length?'<h3 style="margin-top:12px">Questions to review ('+missed.length+')</h3><div class="missed">'+missed.map(([q,i])=>
+     '<div class="card"><span class="label">'+esc(LEC[q.k])+'</span><p><b>'+esc(q.q)+'</b></p>'+
+     '<p class="ans-wrong">Your answer: '+esc(q.o[qz.ans[i]])+'</p><p class="ans-right">Correct: '+esc(q.o[q.a])+'</p><p class="muted">'+esc(q.e)+'</p></div>').join('')+'</div>'
+     :'<p class="note">A perfect score. Nothing to review.</p>');
+  const reset=shuffle=>{const o=QUIZ.map((_,i)=>i);if(shuffle)for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}qz={order:o,pos:0,ans:{}};qzRender();window.scrollTo(0,0)};
+  $('#qz-again').onclick=()=>reset(false);$('#qz-shuf').onclick=()=>reset(true);
+}
+
+/* ============ GLOSSARY ============ */
+const CAT={ear:'Ear',nose:'Nose & sinuses',throat:'Throat',neck:'Head & neck',proc:'Test or procedure',biz:'Practice & tech'};
+const GLOSS=[
+ ['Acute otitis media (AOM)','ear','A middle-ear infection behind the eardrum. Very common in young children.','“ear infection”'],
+ ['Audiogram','proc','The chart from a hearing test: pitch left to right, loudness top to bottom. Lower marks mean worse hearing.'],
+ ['Audiologist (Au.D.)','biz','A Doctor of Audiology who tests hearing and balance and fits hearing aids. Not a physician.'],
+ ['Auricle / pinna','ear','The visible outer part of the ear.'],
+ ['BPPV','ear','Benign paroxysmal positional vertigo: brief spinning with head movement, from loose crystals in the inner ear.','“room spins when I roll over”'],
+ ['Cerumen','ear','Earwax. Normal and protective.'],
+ ['Cerumen impaction','ear','Earwax built up enough to block the canal or cause symptoms.','“blocked ear”'],
+ ['Cholesteatoma','ear','A skin cyst growing in the middle ear that slowly erodes bone. Treated with surgery.'],
+ ['Cochlea','ear','The snail-shaped inner-ear organ that turns sound into nerve signals.'],
+ ['Cochlear implant','proc','A surgically placed device that stimulates the hearing nerve directly, for severe to profound hearing loss.'],
+ ['Conductive hearing loss (CHL)','ear','Sound is blocked in the outer or middle ear (wax, fluid, eardrum, bones). Often fixable.'],
+ ['Ear tubes','proc','Tiny tubes placed in the eardrum so the middle ear can vent and drain. Also called tympanostomy or PE tubes.'],
+ ['Epley maneuver','proc','A series of head movements done in the office to move loose inner-ear crystals and stop BPPV.'],
+ ['Eustachian tube','ear','The channel from the middle ear to the back of the nose that equalizes pressure.'],
+ ['Eustachian tube dysfunction (ETD)','ear','The tube doesn’t open well: plugged, popping ears, especially on flights.'],
+ ['Hearing aid','proc','A wearable amplifier. Styles: BTE (behind the ear), RIC (receiver in canal), ITE (in the ear). OTC models also exist for mild loss.'],
+ ['Labyrinthitis / vestibular neuritis','ear','Inner-ear or balance-nerve inflammation, often after a virus, causing sudden lasting vertigo.'],
+ ['Mastoid','ear','The bone behind the ear, full of air cells connected to the middle ear.'],
+ ['Mastoidectomy','proc','Surgery to clear out the mastoid bone, often for cholesteatoma or chronic infection.'],
+ ['Ménière’s disease','ear','An inner-ear disorder with vertigo attacks, fluctuating hearing loss, tinnitus and ear fullness.'],
+ ['Myringotomy','proc','A small cut in the eardrum, usually to drain fluid and place an ear tube.'],
+ ['Ossicles','ear','The three tiny middle-ear bones: malleus, incus and stapes.'],
+ ['Otalgia','ear','Ear pain.'],
+ ['Otitis externa','ear','Infection or inflammation of the ear canal.','“swimmer’s ear”'],
+ ['Otitis media with effusion (OME)','ear','Fluid behind the eardrum without active infection.'],
+ ['Otorrhea','ear','Drainage from the ear.'],
+ ['Otosclerosis','ear','Abnormal bone growth that stiffens the stapes and causes conductive hearing loss. Can be fixed with stapedectomy.'],
+ ['Otoscope','proc','The lighted instrument used to look into the ear canal and at the eardrum.'],
+ ['Presbycusis','ear','Age-related hearing loss, usually worse at high pitches.'],
+ ['Sensorineural hearing loss (SNHL)','ear','Hearing loss from the inner ear or nerve. Usually permanent; managed with hearing aids or implants.'],
+ ['Sudden sensorineural hearing loss','ear','Rapid hearing loss in one ear over hours to days. Urgent: steroids work best when started early.'],
+ ['Tinnitus','ear','Ringing, buzzing or hissing in the ears that others can’t hear.','“ringing in the ears”'],
+ ['Tympanic membrane (TM)','ear','The eardrum.'],
+ ['Tympanometry','proc','A quick test that checks how the eardrum moves. Flat results suggest fluid.'],
+ ['Tympanoplasty','proc','Surgery to repair a hole in the eardrum.'],
+ ['Vertigo','ear','A false sense of spinning or movement. A kind of dizziness, not the same as light-headedness.'],
+ ['Vestibular system','ear','The inner-ear balance organs: three semicircular canals plus the otolith organs.'],
+ ['VNG','proc','Videonystagmography: goggles record eye movements to test the balance system.'],
+ ['Allergic rhinitis','nose','Nasal inflammation from allergies: sneezing, itching, runny or stuffy nose.','“hay fever”'],
+ ['Allergy immunotherapy','proc','Allergy shots or under-the-tongue drops that gradually train the immune system.'],
+ ['Anosmia / hyposmia','nose','Total / partial loss of the sense of smell.'],
+ ['Balloon sinuplasty','proc','A small balloon widens a blocked sinus opening. Often done in the office.'],
+ ['Chronic rhinosinusitis (CRS)','nose','Sinus and nasal inflammation lasting 12 weeks or more, with or without nasal polyps.','“sinus infection that won’t go away”'],
+ ['Deviated septum','nose','The wall between the nostrils leans to one side and blocks airflow.'],
+ ['Epistaxis','nose','A nosebleed.'],
+ ['Ethmoid sinuses','nose','A honeycomb of small sinuses between the eyes.'],
+ ['FESS','proc','Functional endoscopic sinus surgery: opening blocked sinuses with a camera through the nostrils.'],
+ ['Frontal sinuses','nose','Sinuses in the forehead, above the eyes.'],
+ ['Maxillary sinuses','nose','The largest sinuses, in the cheeks.'],
+ ['Nasal endoscopy','proc','An office exam with a thin camera to look inside the nose and sinus openings.'],
+ ['Nasal polyps','nose','Soft, painless growths from long-term inflammation that block airflow and smell.'],
+ ['Nasal valve collapse','nose','The narrowest part of the nasal airway caves in when breathing in.'],
+ ['Olfaction','nose','The sense of smell.'],
+ ['Postnasal drip','nose','Mucus running down the back of the throat.'],
+ ['Rhinitis medicamentosa','nose','Rebound congestion from using decongestant sprays for more than a few days.'],
+ ['Rhinoplasty','proc','Surgery to reshape the nose. Septorhinoplasty also straightens the septum.','“nose job”'],
+ ['Rhinorrhea','nose','A runny nose.'],
+ ['Septoplasty','proc','Surgery to straighten the septum and improve breathing.'],
+ ['Septum','nose','The wall of cartilage and bone dividing the nose into left and right.'],
+ ['Sinusitis','nose','Inflammation of the sinuses, usually with the nose (rhinosinusitis). Acute is under 4 weeks.'],
+ ['Sphenoid sinuses','nose','Deep sinuses behind the nose, near the brain and optic nerves.'],
+ ['Turbinate reduction','proc','A procedure to shrink swollen turbinates and open the nasal airway.'],
+ ['Turbinates','nose','Shelves inside the nose that warm and humidify air.'],
+ ['Adenoids','throat','Lymph tissue high in the throat behind the nose (nasopharynx). Mostly a childhood issue.'],
+ ['AHI','throat','Apnea-hypopnea index: breathing events per hour of sleep. Under 5 normal, 30+ severe.'],
+ ['CPAP','throat','Continuous positive airway pressure: a mask and machine that keep the airway open during sleep.'],
+ ['DISE','proc','Drug-induced sleep endoscopy: a scope exam under light sedation to see where the airway collapses.'],
+ ['Dysphagia','throat','Difficulty swallowing.','“trouble swallowing”'],
+ ['Dysphonia','throat','A voice problem, such as hoarseness.','“hoarse voice”'],
+ ['Epiglottis','throat','The flap that covers the larynx during swallowing.'],
+ ['Esophagus','throat','The food pipe from the throat to the stomach.'],
+ ['FEES','proc','Fiberoptic endoscopic evaluation of swallowing: a scope watches the throat while the patient eats and drinks.'],
+ ['Hypoglossal nerve stimulation','proc','An implanted device that moves the tongue forward during sleep to treat sleep apnea (Inspire is a known brand).'],
+ ['Hypopharynx','throat','The lowest part of the throat, where air and food paths split.'],
+ ['Laryngitis','throat','Inflammation of the voice box, often from a virus or overuse.'],
+ ['Laryngopharyngeal reflux (LPR)','throat','Stomach contents reaching the throat: throat clearing, hoarseness, a lump feeling.'],
+ ['Laryngoscopy','proc','Looking at the larynx and vocal folds with a scope, often passed through the nose.'],
+ ['Larynx','throat','The voice box, containing the vocal folds, on top of the windpipe.'],
+ ['Nasopharynx','throat','The upper throat behind the nose, where the adenoids and eustachian tubes are.'],
+ ['Obstructive sleep apnea (OSA)','throat','The airway repeatedly closes during sleep, stopping or reducing breathing.','“I snore and stop breathing”'],
+ ['Oropharynx','throat','The middle throat behind the mouth: tonsils, soft palate, base of tongue.'],
+ ['Peritonsillar abscess','throat','A pus pocket beside a tonsil. Needs urgent drainage.','“quinsy”'],
+ ['Pharynx','throat','The throat: nasopharynx, oropharynx and hypopharynx.'],
+ ['Polysomnography','proc','An overnight in-lab sleep study. A home sleep apnea test (HSAT) is the simpler version.'],
+ ['Stridor','throat','A high-pitched, noisy breath from a narrowed airway. Can be an emergency.'],
+ ['T&A','proc','Tonsillectomy and adenoidectomy, done together.'],
+ ['Tonsil stones','throat','Small, hard, often smelly deposits in the tonsils’ crevices. Also called tonsilloliths.'],
+ ['Tonsillectomy','proc','Surgery to remove the tonsils.'],
+ ['Tonsillitis','throat','Infected or inflamed tonsils.'],
+ ['Tonsils (palatine)','throat','Lymph tissue on both sides of the back of the mouth.'],
+ ['Trachea','throat','The windpipe, below the larynx.'],
+ ['UPPP','proc','Uvulopalatopharyngoplasty: surgery that removes or tightens throat tissue to treat sleep apnea.'],
+ ['Videostroboscopy','proc','A scope exam with a strobe light that shows vocal-fold vibration in slow motion.'],
+ ['Vocal fold nodules','throat','Callus-like bumps on the vocal folds from voice overuse.'],
+ ['Vocal fold paralysis','throat','One or both vocal folds don’t move, causing a weak, breathy voice.'],
+ ['Vocal folds','throat','The two bands of tissue in the larynx that vibrate to make voice. Also called vocal cords.'],
+ ['Facial nerve','neck','The nerve that moves the face. It runs through the ear and the parotid gland.'],
+ ['FNA biopsy','proc','Fine-needle aspiration: a thin needle collects cells from a lump for testing.'],
+ ['Goiter','neck','An enlarged thyroid gland.'],
+ ['Head and neck cancer (HNC)','neck','Cancers of the mouth, throat, larynx, nose, sinuses and salivary glands.'],
+ ['HPV-related oropharyngeal cancer','neck','Throat cancer of the tonsils or base of tongue linked to HPV. Often in non-smokers.'],
+ ['Lymphadenopathy','neck','Swollen lymph nodes.','“swollen glands”'],
+ ['Mohs reconstruction','proc','Rebuilding skin and tissue after Mohs surgery for skin cancer, often on the face.'],
+ ['Neck mass','neck','Any lump in the neck. In adults, one lasting more than about 2 weeks should be checked.','“lump in my neck”'],
+ ['Parathyroid glands','neck','Four tiny glands behind the thyroid that control calcium.'],
+ ['Parathyroidectomy','proc','Surgery to remove an overactive parathyroid gland.'],
+ ['Parotid gland','neck','The largest salivary gland, in front of the ear.'],
+ ['Parotidectomy','proc','Surgery to remove part or all of the parotid gland while protecting the facial nerve.'],
+ ['Salivary glands','neck','Glands that make saliva: parotid, submandibular and sublingual, plus many tiny ones.'],
+ ['Sialendoscopy','proc','A tiny scope passed into a salivary duct to remove stones or open blockages.'],
+ ['Sialolithiasis','neck','Salivary gland stones.'],
+ ['Submandibular gland','neck','A salivary gland under the jaw, prone to stones.'],
+ ['Thyroid','neck','A butterfly-shaped gland low in the front of the neck that regulates metabolism.'],
+ ['Thyroid nodule','neck','A lump in the thyroid. Most are benign; checked with ultrasound and sometimes FNA.'],
+ ['Thyroidectomy','proc','Surgery to remove the thyroid. Removing half is a lobectomy.'],
+ ['Tumor board','neck','A meeting of specialists who agree on each cancer patient’s treatment plan.'],
+ ['ASC','biz','Ambulatory surgery center: an outpatient facility where many ENT surgeries happen.'],
+ ['BAA','biz','Business associate agreement: a vendor’s contract to protect PHI on a practice’s behalf.'],
+ ['Board-certified','biz','Passed the specialty board’s exams. For ENT: the American Board of Otolaryngology – Head and Neck Surgery.'],
+ ['CPT code','biz','A code for the procedure or service performed. E.g. 31231 nasal endoscopy.'],
+ ['EHR / EMR','biz','Electronic health record: the practice’s clinical software.'],
+ ['FACS','biz','Fellow of the American College of Surgeons, a title after a surgeon’s name.'],
+ ['HIPAA','biz','The US law that protects patients’ health information.'],
+ ['ICD-10 code','biz','A diagnosis code. E.g. J32.9 chronic sinusitis, unspecified.'],
+ ['New vs. established patient','biz','Whether the patient has been seen recently. Affects visit length, forms and billing.'],
+ ['Otolaryngologist','biz','The official title of an ENT doctor.'],
+ ['Patient portal','biz','A secure website or app where patients see results, messages and bills.'],
+ ['PHI','biz','Protected health information: identifying details linked to health information.'],
+ ['Prior authorization','biz','Insurer approval required before certain procedures, scans or medicines.'],
+ ['Referral','biz','A primary-care doctor’s request sending a patient to a specialist. Some plans require it.'],
+ ['Schema markup','biz','Structured data (e.g. schema.org MedicalClinic, Physician, MedicalCondition) that helps search engines understand pages.'],
+ ['Telehealth','biz','Video or phone visits. Useful in ENT for follow-ups and reviewing results.'],
+ ['YMYL','biz','“Your Money or Your Life”: Google’s term for topics like health where content must show strong expertise and trust.']
+].map(([t,c,d,s])=>({t,c,d,s}));
+GLOSS.sort((a,b)=>a.t.localeCompare(b.t,undefined,{sensitivity:'base'}));
+let glFilter='all';
+const glQ=$('#gl-q');
+function hl(text,q){const e=esc(text);if(!q)return e;const re=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/&/g,'&amp;')+')','gi');return e.replace(re,'<mark>$1</mark>')}
+function glRender(){
+  const q=glQ.value.trim(),ql=q.toLowerCase();
+  const list=GLOSS.filter(g=>(glFilter==='all'||g.c===glFilter)&&(!ql||(g.t+' '+g.d+' '+(g.s||'')).toLowerCase().includes(ql)));
+  $('#gl-n').textContent=list.length+(list.length===1?' term':' terms');
+  if(!list.length){$('#gl-list').innerHTML='<p class="note">No terms match that. Try a shorter word, or switch the filter to “All.”</p>';return}
+  let html='',last='';
+  list.forEach(g=>{const L0=g.t.charAt(0).toUpperCase();if(L0!==last){last=L0;html+='<div class="gl-letter" aria-hidden="true">'+esc(L0)+'</div>'}
+    html+='<div class="gl-item"><div class="t">'+hl(g.t,q)+'<small>'+esc(CAT[g.c])+'</small></div><div class="d">'+hl(g.d,q)+(g.s?'<span class="say-it">Patients say: '+hl(g.s,q)+'</span>':'')+'</div></div>'});
+  $('#gl-list').innerHTML=html;
+}
+glQ.addEventListener('input',glRender);
+$('#gl-filter').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;glFilter=b.dataset.k;$$('#gl-filter .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));glRender()});
+
+/* ============ KEYBOARD ============ */
+document.addEventListener('keydown',e=>{
+  const t=e.target,typing=/INPUT|TEXTAREA|SELECT/.test(t.tagName);
+  if(typing||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(curPage==='cards'){
+    if(e.key==='ArrowRight'){fcMove(1);e.preventDefault()}
+    else if(e.key==='ArrowLeft'){fcMove(-1);e.preventDefault()}
+    else if(e.key===' '&&t.tagName!=='BUTTON'){fcFlip();e.preventDefault()}
+  }else if(curPage==='quiz'){
+    const m={a:0,b:1,c:2,d:3,'1':0,'2':1,'3':2,'4':3}[e.key.toLowerCase()];
+    if(m!==undefined&&$('.opt',qzEl)){qzPick(m)}
+  }else if(curPage==='glossary'&&e.key==='/'){glQ.focus();e.preventDefault()}
+});
+
+/* ============ INIT ============ */
+$('#fc-count').textContent=CARDS.length;$('#strip-cards').textContent=CARDS.length;
+$('#qz-n').textContent=QUIZ.length;$('#strip-quiz').textContent=QUIZ.length;$('#strip-gl').textContent=GLOSS.length;
+fcBuild();qzBest();qzRender();glRender();route();
+})();
+</script>
+</body>
+</html>

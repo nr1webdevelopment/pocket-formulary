@@ -1,0 +1,1567 @@
+{
+  "dataset": "cities",
+  "version": "2.0.0",
+  "released": "2026-10-23",
+  "license": "CC-BY-4.0",
+  "schema": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/schema/city.schema.json",
+  "count": 49,
+  "data": [
+    {
+      "code": "bkk",
+      "file": "bangkok.json",
+      "name": {
+        "en": "Bangkok",
+        "th": "กรุงเทพมหานคร"
+      },
+      "country": "TH",
+      "countryName": "Thailand",
+      "jurisdiction": "Thailand",
+      "dialCode": "+66",
+      "timezone": "Asia/Bangkok",
+      "currency": "THB",
+      "localLanguages": [
+        "th"
+      ],
+      "uiLanguage": "th",
+      "notes": {
+        "hiv": "PEP has to start within 72 hours. Go to a clinic that lists PEP or a hospital emergency department. The city's BKK Pride Clinic network lists PrEP and PEP as free.",
+        "adhd": "Amphetamine-based ADHD medicines such as Adderall and dexamphetamine are Category 1 narcotics in Thailand: not available, and they can't be brought in. Methylphenidate (e.g. Ritalin, Concerta) is a controlled Category 2 medicine and needs a prescription from a doctor in Thailand. Rules for lisdexamfetamine (Vyvanse) are unclear, so check with the Thai FDA before you travel.",
+        "diabetes": "Specialist centres only so far. Routine diabetes care is also available at public hospitals and BMA public health centres, usually covered by Thai public health insurance."
+      },
+      "noteSources": {
+        "adhd": "https://thaiconsulateperth.com/wp-content/uploads/2016/09/FAQs_for_Drugs_Narcotics_19092016.pdf"
+      }
+    },
+    {
+      "code": "sha",
+      "file": "shanghai.json",
+      "name": {
+        "en": "Shanghai",
+        "zh-Hans": "上海"
+      },
+      "country": "CN",
+      "countryName": "Mainland China",
+      "jurisdiction": "Mainland China",
+      "dialCode": "+86",
+      "timezone": "Asia/Shanghai",
+      "currency": "CNY",
+      "localLanguages": [
+        "zh-Hans"
+      ],
+      "uiLanguage": "zh-Hans",
+      "notes": {
+        "hiv": "Shanghai has more than 200 free HIV voluntary counselling and testing (VCT) sites. Find them through the city's official VCT finder or the 上海疾控 WeChat account. PEP must start within 72 hours.",
+        "adhd": "Only one public child psychiatry service is listed so far. Ask a local doctor which ADHD medicines are approved in Mainland China.",
+        "diabetes": "Large public teaching hospitals run diabetes and endocrine clinics; book through each hospital's official app or WeChat account."
+      },
+      "noteSources": {
+        "hiv": "https://city.sina.cn/finance/2023-11-30/detail-imzwmafq5134469.d.html?vt=4&cid=76524&node_id=76524"
+      }
+    },
+    {
+      "code": "hkg",
+      "file": "hong-kong.json",
+      "name": {
+        "en": "Hong Kong",
+        "zh-Hant": "香港"
+      },
+      "country": "HK",
+      "countryName": "Hong Kong SAR",
+      "jurisdiction": "Hong Kong SAR",
+      "dialCode": "+852",
+      "timezone": "Asia/Hong_Kong",
+      "currency": "HKD",
+      "localLanguages": [
+        "zh-Hant",
+        "en"
+      ],
+      "uiLanguage": "zh-Hant",
+      "notes": {
+        "hiv": "Reports from 2023 say Hong Kong has no public PrEP programme, so PrEP is mostly through private doctors and NGOs. For PEP within 72 hours, go to a public hospital emergency department (A&E), where doctors decide case by case, or to a private clinic (about HK$10,000–20,000 for the medicine). Department of Health clinics offer free or low-cost testing.",
+        "adhd": "Public child and adolescent psychiatry is through the Hospital Authority, usually by referral. Ask a local doctor which ADHD medicines are registered in Hong Kong.",
+        "diabetes": "Public diabetes care is through Hospital Authority clinics; specialist assessment centres may charge fees."
+      },
+      "noteSources": {
+        "hiv": "https://aidsconcern.org.hk/en/?p=3641"
+      }
+    },
+    {
+      "code": "mfm",
+      "file": "macau.json",
+      "name": {
+        "en": "Macau",
+        "zh-Hant": "澳門",
+        "pt": "Macau"
+      },
+      "country": "MO",
+      "countryName": "Macau SAR",
+      "jurisdiction": "Macau SAR",
+      "dialCode": "+853",
+      "timezone": "Asia/Macau",
+      "currency": "MOP",
+      "localLanguages": [
+        "zh-Hant",
+        "pt"
+      ],
+      "uiLanguage": "zh-Hant",
+      "notes": {
+        "hiv": "We found few public online sources for Macau. The Health Bureau (Serviços de Saúde) funds NGO HIV outreach, a hotline and rapid testing; call the Health Bureau to find a testing site, PrEP or PEP.",
+        "adhd": "Children's developmental assessments are coordinated by a joint government centre. Ask about ADHD assessment and medicines registered in Macau.",
+        "diabetes": "Public health centres and the public hospital provide chronic disease care; confirm diabetes services directly."
+      }
+    },
+    {
+      "code": "tpe",
+      "file": "taipei.json",
+      "name": {
+        "en": "Taipei",
+        "zh-Hant": "臺北"
+      },
+      "country": "TW",
+      "countryName": "Taiwan",
+      "jurisdiction": "Taiwan",
+      "dialCode": "+886",
+      "timezone": "Asia/Taipei",
+      "currency": "TWD",
+      "localLanguages": [
+        "zh-Hant"
+      ],
+      "uiLanguage": "zh-Hant",
+      "notes": {
+        "hiv": "Taiwan CDC subsidises PrEP for eligible people, such as Taiwanese nationals aged 35 or under at high risk and partners of people living with HIV; others can pay for it themselves. Non-occupational PEP is self-paid (about NT$30,000) at hospital infectious-disease clinics. CDC hotline: 1922.",
+        "adhd": "A National Taiwan University Hospital page describes methylphenidate as the only stimulant ADHD medicine available in Taiwan; check with a local doctor for current options.",
+        "diabetes": "Taiwan runs a diabetes shared-care network across hospitals and clinics; ask for a certified diabetes educator."
+      },
+      "noteSources": {
+        "hiv": "https://www.cdc.gov.tw/Category/QAPage/pzjkJa4dgVjdk6emQjM-3g"
+      }
+    },
+    {
+      "code": "sin",
+      "file": "singapore.json",
+      "name": {
+        "en": "Singapore",
+        "zh-Hans": "新加坡"
+      },
+      "country": "SG",
+      "countryName": "Singapore",
+      "jurisdiction": "Singapore",
+      "dialCode": "+65",
+      "timezone": "Asia/Singapore",
+      "currency": "SGD",
+      "localLanguages": [
+        "en",
+        "zh-Hans"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "hiv": "PrEP is prescribed at public clinics (DSC, NCID, NUH) and private GPs. Around 2022, guides quoted S$100–200 per visit plus the medicine. PEP must start within 72 hours.",
+        "adhd": "Public child ADHD care is mainly by referral from a polyclinic, CHAS GP or the school-linked REACH teams. Consultations and therapy can be subsidised by up to 70%.",
+        "diabetes": "Public diabetes centres are at the major hospitals; polyclinics manage most routine diabetes care."
+      },
+      "noteSources": {
+        "adhd": "https://www.moh.gov.sg/newsroom/attention-deficit/"
+      }
+    },
+    {
+      "code": "sfo",
+      "file": "san-francisco.json",
+      "name": {
+        "en": "San Francisco"
+      },
+      "country": "US",
+      "countryName": "United States",
+      "jurisdiction": "California, United States",
+      "dialCode": "+1",
+      "timezone": "America/Los_Angeles",
+      "currency": "USD",
+      "localLanguages": [
+        "en",
+        "es",
+        "zh-Hant"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "hiv": "San Francisco City Clinic offers free HIV testing, PrEP, PEP and treatment, including for uninsured and undocumented people. PEP must start within 72 hours.",
+        "adhd": "Most ADHD care in the US goes through your primary care doctor or insurer; academic clinics often need a referral.",
+        "diabetes": "UCSF diabetes clinics need a referral from your doctor."
+      },
+      "noteSources": {
+        "hiv": "https://www.sf.gov/cityclinic-location"
+      }
+    },
+    {
+      "code": "lax",
+      "file": "los-angeles.json",
+      "name": {
+        "en": "Los Angeles",
+        "es": "Los Ángeles"
+      },
+      "country": "US",
+      "countryName": "United States",
+      "jurisdiction": "California, United States",
+      "dialCode": "+1",
+      "timezone": "America/Los_Angeles",
+      "currency": "USD",
+      "localLanguages": [
+        "en",
+        "es"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "hiv": "LA County Public Health sexual health clinics are free (no copay) and offer HIV testing, PrEP and PEP. Book on 213-449-7009. PEP must start within 72 hours.",
+        "adhd": "Most ADHD care in the US goes through your primary care doctor or insurer; academic clinics often need a referral.",
+        "diabetes": "Specialist diabetes centres usually need a referral and insurance; LA County community clinics provide routine care."
+      },
+      "noteSources": {
+        "hiv": "http://publichealth.lacounty.gov/chs/sexualhealthclinics/"
+      }
+    },
+    {
+      "code": "gdl",
+      "file": "guadalajara.json",
+      "name": {
+        "en": "Guadalajara",
+        "es": "Guadalajara"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Jalisco, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Mexico_City",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "hiv": "The state's specialised HIV and STI centre (CAE) on Calle Gigantes offers testing, PrEP, PEP and treatment. Jalisco health line: +52 33 3823 3220. IMSS members can ask IMSS about PrEP. PEP must start within 72 hours.",
+        "adhd": "Public child psychiatry is at the Hospital Civil; ask which ADHD medicines are available in Mexico.",
+        "diabetes": "The Hospital Civil endocrinology service runs a diabetes clinic and free screening days."
+      },
+      "noteSources": {
+        "hiv": "https://teladejuicio.mx/jalisco-impulsa-jornada-estatal-para-la-deteccion-temprana-del-vih-pruebas-gratuitas-y-atencion-en-todo-el-estado/"
+      }
+    },
+    {
+      "code": "lis",
+      "file": "lisbon.json",
+      "name": {
+        "en": "Lisbon",
+        "pt": "Lisboa"
+      },
+      "country": "PT",
+      "countryName": "Portugal",
+      "jurisdiction": "Portugal",
+      "dialCode": "+351",
+      "timezone": "Europe/Lisbon",
+      "currency": "EUR",
+      "localLanguages": [
+        "pt"
+      ],
+      "uiLanguage": "pt",
+      "notes": {
+        "hiv": "Community centres such as CheckpointLX offer free, anonymous testing. PrEP is prescribed through the national health service (SNS); in July 2025 Lisbon's hospital PrEP clinics had waits of a year or more. For PEP within 72 hours, go to a hospital emergency department.",
+        "adhd": "Public ADHD care is through SNS child psychiatry and psychiatry services, by referral from your family doctor.",
+        "diabetes": "APDP runs a large diabetes clinic that works alongside the SNS."
+      },
+      "noteSources": {
+        "hiv": "https://www.rtp.pt/noticias/pais/listas-de-espera-em-lisboa-para-prevencao-do-vih-superiores-a-um-ano_n1669327"
+      }
+    },
+    {
+      "code": "ayt",
+      "file": "antalya.json",
+      "name": {
+        "en": "Antalya"
+      },
+      "country": "TR",
+      "countryName": "Türkiye",
+      "jurisdiction": "Türkiye",
+      "dialCode": "+90",
+      "timezone": "Europe/Istanbul",
+      "currency": "TRY",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Public hospital outpatient clinics are booked through MHRS, the national appointment system: call 182 or use mhrs.gov.tr.",
+        "hiv": "No free anonymous HIV test centre (GDTM) or HIV clinic in Antalya is listed yet; a 2025 list of Turkey's 13 GDTMs had none here. HIV tests are also done at state, university and private hospitals and private labs. PEP must start within 72 hours (ideally 24): go to a hospital infectious diseases department or emergency department. PrEP is not given free in Turkey; it can be paid for privately with an infectious diseases specialist's approval.",
+        "adhd": "Turkish customs let you bring medicine for your own treatment only if you can show a prescription or a report from a doctor or health institution. For medicines with narcotic content, the report must state the medicine and the dose you need during your stay. No fixed quantity is published: bring only what you need for the trip. Stimulant ADHD medicines such as methylphenidate and lisdexamfetamine are controlled, so carry them in original packaging with the doctor's report, and check with a Turkish embassy before you travel. To get more in Turkey you need an assessment by a doctor in Turkey and a Turkish prescription. No ADHD service in Antalya is confirmed yet.",
+        "diabetes": "You can bring a reasonable amount of insulin and other medicines for personal use if you can show a prescription or doctor's report. Public hospital endocrinology and diabetes education clinics are listed below."
+      },
+      "noteSources": {
+        "general": "https://cemiltascioglush.saglik.gov.tr/EN-881422/infectious-diseases-and-clinical-microbiology.html",
+        "hiv": "https://www.tapv.org.tr/wp-content/uploads/2026/07/cybe-brosur-2026-tr-v2-web.pdf",
+        "adhd": "https://belgrad-be.mfa.gov.tr/Mission/ShowAnnouncement/162663",
+        "diabetes": "https://ticaret.gov.tr/gumruk-muhafaza/sikca-sorulan-sorular"
+      }
+    },
+    {
+      "code": "cun",
+      "file": "cancun.json",
+      "name": {
+        "en": "Cancún",
+        "es": "Cancún"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Quintana Roo, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Cancun",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front and claim from your insurer later; not all deal directly with insurers. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them.",
+        "hiv": "The state's HIV clinic is CAPASITS Cancún; state health officials say HIV services in the public network are free. Local media reported in September 2026 that it was moving from Región 102 to Avenida Fonatur from October, so confirm the address first. Free HIV tests are offered at the municipal medical unit next to City Hall. PEP has to start within 72 hours; Mexican state health guidance says you can ask for it at any hospital.",
+        "adhd": "No ADHD specialist service in Cancún is confirmed yet; Hospiten and Amerimed list psychiatrists. Rules for bringing controlled medicines such as stimulants into Mexico are set by COFEPRIS, and this guide hasn't confirmed them: contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish.",
+        "diabetes": "No specialist diabetes centre is confirmed yet. Hospiten, Amerimed and Galenia have 24-hour emergency departments, and the municipal medical unit offers free glucose screening. Many pharmacies in large Mexican cities open 24 hours; bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "hiv": "https://ruptura360.mx/el-estado/uneme-capasits-cancun-medicamentos/",
+        "hiv-free": "https://ruptura360.mx/el-estado/casos-de-vih-quintana-roo-nacional/",
+        "hiv-testing": "https://ruptura360.mx/gobierno/servicios-unidad-medica-municipal-cancun/",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes-screening": "https://ruptura360.mx/gobierno/servicios-unidad-medica-municipal-cancun/"
+      }
+    },
+    {
+      "code": "dxb",
+      "file": "dubai.json",
+      "name": {
+        "en": "Dubai"
+      },
+      "country": "AE",
+      "countryName": "United Arab Emirates",
+      "jurisdiction": "Dubai, United Arab Emirates",
+      "dialCode": "+971",
+      "timezone": "Asia/Dubai",
+      "currency": "AED",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Dubai Health hospitals list visitors among the people they serve, and their emergency departments are walk-in 24/7. Non-UAE nationals pay (for example AED 187.50 for an emergency visit at Dubai Hospital in 2022) or use insurance.",
+        "hiv": "Tourists are not tested for HIV on entry. Anyone applying for a residence visa must take a blood test, and residents who test positive for HIV can be detained and deported. Health facilities must report HIV cases to the health authority, so a positive test is not fully confidential. Reports conflict on whether visitors may bring HIV medicines; check with the UAE Ministry of Health before you travel. PEP has been approved in the UAE since 2008 but is prescription-only.",
+        "adhd": "Narcotic and psychotropic (controlled) medicines need care. Visitors can apply in advance, free, for a Ministry of Health and Prevention (MOHAP) permit on its website or app using UAE PASS; this is optional for visitors. Without it, declare the medicines on arrival with a prescription issued within the last 3 months and a medical report from the last year, both stamped by the clinic. You can bring at most a 3-month supply. Transit passengers who stay in the airport don't need approval. Check MOHAP's list of controlled medicines for your specific ADHD medicine before you travel.",
+        "diabetes": "The public Dubai Diabetes Center (Al Hudaiba) treats adults and children, runs insulin pump, CGM, education and foot care clinics, and lists visitors as eligible. Carry your prescription for insulin and supplies."
+      },
+      "noteSources": {
+        "general": "https://www.dha.gov.ae/uploads/062022/fb431907-99dd-4912-8db0-47a6aa474e05.pdf",
+        "hiv": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+        "adhd": "https://mohap.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use",
+        "diabetes": "https://international-diabetes-federation.s3.eu-west-1.amazonaws.com/media/uploads/2023/04/Dubai-Diabetes-Center_Service-Catalogue.pdf"
+      }
+    },
+    {
+      "code": "ist",
+      "file": "istanbul.json",
+      "name": {
+        "en": "Istanbul"
+      },
+      "country": "TR",
+      "countryName": "Türkiye",
+      "jurisdiction": "Türkiye",
+      "dialCode": "+90",
+      "timezone": "Europe/Istanbul",
+      "currency": "TRY",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Public hospital outpatient clinics are booked through MHRS, the national appointment system: call 182 or use mhrs.gov.tr.",
+        "hiv": "Free, anonymous HIV testing (no name or ID) is offered at voluntary counselling and testing centres (GDTM). In Istanbul these are run with Şişli, Beşiktaş and Avcılar municipalities and Bahçeşehir University. PEP must start within 72 hours (ideally 24): go to a hospital infectious diseases department or emergency department. PrEP is not given free in Turkey. You can pay for it yourself, but it needs an infectious diseases specialist's approval and regular check-ups.",
+        "adhd": "Turkish customs let you bring medicine for your own treatment only if you can show a prescription or a report from a doctor or health institution. For medicines with narcotic content, the report must state the medicine and the dose you need during your stay. No fixed quantity is published: bring only what you need for the trip. Stimulant ADHD medicines such as methylphenidate and lisdexamfetamine are controlled, so carry them in original packaging with the doctor's report, and check with a Turkish embassy before you travel. To get more in Turkey you need an assessment by a doctor in Turkey and a Turkish prescription.",
+        "diabetes": "You can bring a reasonable amount of insulin and other medicines for personal use if you can show a prescription or doctor's report. Several public and private hospitals list insulin pump and CGM support, including paediatric diabetes care."
+      },
+      "noteSources": {
+        "general": "https://cemiltascioglush.saglik.gov.tr/EN-881422/infectious-diseases-and-clinical-microbiology.html",
+        "hiv": "https://www.tapv.org.tr/wp-content/uploads/2026/07/cybe-brosur-2026-tr-v2-web.pdf",
+        "adhd": "https://belgrad-be.mfa.gov.tr/Mission/ShowAnnouncement/162663",
+        "diabetes": "https://ticaret.gov.tr/gumruk-muhafaza/sikca-sorulan-sorular"
+      }
+    },
+    {
+      "code": "kul",
+      "file": "kuala-lumpur.json",
+      "name": {
+        "en": "Kuala Lumpur",
+        "zh-Hans": "吉隆坡"
+      },
+      "country": "MY",
+      "countryName": "Malaysia",
+      "jurisdiction": "Malaysia",
+      "dialCode": "+60",
+      "timezone": "Asia/Kuala_Lumpur",
+      "currency": "MYR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Non-citizens pay foreigner rates at government hospitals: for example RM40 a day for a general outpatient visit, RM120 for a first specialist-clinic visit and RM100 for emergency treatment. Private hospitals charge more; have travel insurance.",
+        "hiv": "Free PrEP at government health clinics (Klinik Kesihatan Kuala Lumpur and Cheras) is for Malaysian citizens aged 18 and over. Visitors can get PrEP and PEP at private clinics, which charge. PEP has to start within 72 hours: the Malaysian AIDS Council says it is available at selected Ministry of Health hospitals with infectious disease doctors, university hospitals and private clinics. Out of hours, go to a hospital emergency department.",
+        "adhd": "Methylphenidate (e.g. Ritalin, Concerta) and atomoxetine are the ADHD medicines on the Ministry of Health formulary. Methylphenidate, amphetamine and dexamphetamine are controlled psychotropic substances. You may bring up to one month's supply that was prescribed to you, in its original packaging, with the prescription or a doctor's letter in English (medicine name, dose, quantity). Amphetamine is also a 'dangerous drug' under the Dangerous Drugs Act 1952, and medicines containing dangerous drugs must be declared on arrival. Lisdexamfetamine (Vyvanse) isn't named in these rules, so check with the Pharmaceutical Services Programme (+603 7841 3200, pelesenanbpf@moh.gov.my) before you travel. Staying more than a month? Get a prescription from a Malaysian doctor. Private adult ADHD assessments typically cost RM500–1,500 or more; public clinics are cheaper but waits can be long.",
+        "diabetes": "Bring insulin and supplies in their original packaging. Malaysia lets travellers bring up to one month's supply of medicines for personal use; for longer stays get a prescription from a Malaysian doctor. Hospital Kuala Lumpur runs a type 1 diabetes clinic; private hospitals (Prince Court, Gleneagles, Pantai) offer insulin pump care."
+      },
+      "noteSources": {
+        "general": "https://jknpahang.moh.gov.my/index.php/en/informasi2/caj-rawatan?showall=1",
+        "hiv": "https://mac.org.my/v4/prep-pep/",
+        "hiv-prep-eligibility": "https://maf.org.my/V2/pre-exposure-prophylaxis-prep",
+        "adhd": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/travellers-guide-bringing-medication-malaysia-personal-use-edited-16012019.pdf",
+        "adhd-psychotropics": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/poisons-psychotropic-substances-regulations-1989-2-0_0.pdf",
+        "adhd-dangerous-drugs": "https://www.importlicensing.wto.org/sites/default/files/members/91/Act%20No.234%20-%20Dangerous%20Drugs%201952_01.01.2006.pdf",
+        "adhd-formulary": "https://mymahtas2.moh.gov.my/files/QR_Management_of_Attention-Deficit_Hyperactivity_Disorder_(Second_Edition)_06072021%20(1).pdf",
+        "adhd-cost": "https://thesun.my/news/behind-the-burnout-why-thousands-of-adults-are-discovering-undiagnosed-adhd/",
+        "diabetes": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/travellers-guide-bringing-medication-malaysia-personal-use-edited-16012019.pdf",
+        "diabetes-hkl": "https://hkl.moh.gov.my/en/about-us/department/medical/general-medicine"
+      }
+    },
+    {
+      "code": "lon",
+      "file": "london.json",
+      "name": {
+        "en": "London"
+      },
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "jurisdiction": "England, United Kingdom",
+      "dialCode": "+44",
+      "timezone": "Europe/London",
+      "currency": "GBP",
+      "localLanguages": [
+        "en"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "NHS A&E departments, urgent treatment centres, walk-in centres and NHS 111 are free for everyone, including visitors. If you are staying more than 24 hours and less than 3 months you can ask a GP practice to register you as a temporary patient, free of charge (practices can refuse). Prescription charges apply, and hospital care after you're admitted is charged at 150% of NHS cost unless you're exempt. In a life-threatening emergency call 999.",
+        "hiv": "Under NHS rules, diagnosing and treating HIV and other STIs is free for everyone, including overseas visitors. PEP should be started within 72 hours: go to a sexual health clinic (several take PEP walk-ins) or, if they're closed, an A&E department. PrEP is free on the NHS from sexual health clinics; official guidance doesn't say whether short-term visitors can start it, so call a clinic first.",
+        "adhd": "Methylphenidate, lisdexamfetamine and amphetamine are Schedule 2 controlled drugs in the UK. If you don't live in the UK you can bring up to 3 months' supply of medicine prescribed to you, with a letter from your prescriber giving your name, the medicine, dose and strength, travel dates and amount, and the prescriber's signature and registration details. More than 3 months needs a Home Office licence (ask at least 1 month before travel). UK pharmacies can't dispense foreign prescriptions for Schedule 1–3 controlled drugs, even from the EEA or Switzerland, so refills need a UK prescriber, usually a private psychiatrist. NHS ADHD services need a referral and can have waits of years.",
+        "diabetes": "Specialist NHS diabetes clinics need a referral from a GP or hospital team; A&E is free, and suspected new diabetes in a child needs same-day A&E care. If you run out of insulin or other medicines, pharmacies can supply certain emergency medicines without a prescription (you may have to pay), and if you've completely run out, NHS 111 online's emergency prescription service may refer you to a pharmacy. Prescriptions from EEA countries and Switzerland can be dispensed in the UK; prescriptions from elsewhere can't."
+      },
+      "noteSources": {
+        "general": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/how-to-access-nhs-services-in-england-if-you-are-visiting-from-abroad/",
+        "hiv": "https://www.gov.uk/guidance/nhs-entitlements-migrant-health-guide",
+        "adhd": "https://www.gov.uk/guidance/controlled-drugs-personal-licences",
+        "diabetes": "https://www.gov.uk/guidance/prescriptions-issued-in-the-eea-and-switzerland-guidance-for-pharmacists"
+      }
+    },
+    {
+      "code": "mec",
+      "file": "mecca.json",
+      "name": {
+        "en": "Mecca"
+      },
+      "country": "SA",
+      "countryName": "Saudi Arabia",
+      "jurisdiction": "Saudi Arabia",
+      "dialCode": "+966",
+      "timezone": "Asia/Riyadh",
+      "currency": "SAR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Saudi law bars non-Muslims from entering Mecca. During the Hajj season only pilgrims with a Hajj permit may enter or stay in the city; visit-visa holders are turned away and fined.",
+        "hiv": "Hajj and Umrah pilgrims and other short-term visitors are exempt from Saudi Arabia's HIV test requirement, but people coming to work or live must be tested, and a resident found to have HIV is expelled and banned from re-entering. Ministry of Health voluntary counselling and testing clinics are confidential: no name or ID is recorded and you get a code number. No HIV clinic in Mecca is listed yet. For PEP, go to a hospital emergency department straight away.",
+        "adhd": "Narcotic and psychotropic (controlled) medicines need a clearance permit from the Saudi Food and Drug Authority (SFDA) before you travel. Apply through the Controlled Drugs System (cds.sfda.gov.sa) with a passport copy, a prescription or report issued within the past 6 months and a photo of the medicine and its box. You can bring at most a 30-day supply, or enough for your stay if shorter. Check whether your ADHD medicine is controlled in Saudi Arabia before you travel. No ADHD service in Mecca is listed yet.",
+        "diabetes": "Saudi Ministry of Health advice for diabetic pilgrims: bring enough medicine, keep insulin cool in a cool box or fridge (not directly on ice), carry a detailed health report and a card saying you have diabetes, wear comfortable shoes and socks and check your feet daily, carry snacks, and stop the rituals if you feel signs of low blood sugar. Summer temperatures can exceed 50°C."
+      },
+      "noteSources": {
+        "general": "https://www.arabnews.com/saudi-arabia/saudi-citizen-arrested-referred-to-public-prosecution-for-helping-non-muslim-illegally-enter-makkah-spa-2127646",
+        "hiv": "https://www.moh.gov.sa/en/Ministry/Rules/Documents/Implementing-Regulations-of-Aids-Prevention-Law.pdf",
+        "adhd": "https://www.sfda.gov.sa/en/news/5521869",
+        "diabetes": "https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/patients-diabetes.aspx"
+      }
+    },
+    {
+      "code": "nyc",
+      "file": "new-york.json",
+      "name": {
+        "en": "New York City"
+      },
+      "country": "US",
+      "countryName": "United States",
+      "jurisdiction": "New York, United States",
+      "dialCode": "+1",
+      "timezone": "America/New_York",
+      "currency": "USD",
+      "localLanguages": [
+        "en"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "NYC Health + Hospitals, the city's public hospital system, says no one is denied services because they can't pay, and serves patients regardless of immigration status. Its Options sliding-scale programme (fees can be $0) covers people who live in or visit New York City; NYC Care is for city residents only.",
+        "hiv": "NYC Health Department sexual health clinics see anyone aged 12 or older regardless of immigration status, mostly on a walk-in basis, for HIV testing, PrEP, PEP and HIV treatment. Adults are asked for a sliding-scale fee but are seen even without insurance or money. PEP must start within 72 hours: if clinics are closed, call the 24/7 NYC PEP Hotline 844-3-PEPNYC (844-373-7692) or go to an emergency room. NYC Health + Hospitals offers PEP at its 11 public hospitals and PrEP at its 17 HIV clinics, regardless of insurance or immigration status.",
+        "adhd": "Under DEA rules, foreign visitors may bring up to 50 dosage units of a controlled-substance medicine, such as an ADHD stimulant, for personal use. Declare it to US Customs and Border Protection and keep it in its original container, labelled with the drug name (or pharmacy/prescriber details and prescription number). Medicines not approved in the US can be confiscated. Private ADHD evaluations can be expensive without insurance; for example, the Child Mind Institute charges $1,600–$3,500 for a diagnostic evaluation.",
+        "diabetes": "Academic diabetes centres (Columbia's Naomi Berrie, Mount Sinai) book first appointments by phone and bill insurance. NYC Health + Hospitals runs diabetes services, such as Queens Hospital's Diabetes Center of Excellence, with sliding-scale financial assistance that covers visitors. In an emergency call 911 or go to the nearest emergency department."
+      },
+      "noteSources": {
+        "general": "https://www.nychealthandhospitals.org/financial-assistance/",
+        "hiv": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
+        "adhd": "https://www.dea.gov/sites/default/files/2026-05/Traveling%20With%20Medication_5.pdf",
+        "diabetes": "https://www.nychealthandhospitals.org/queens/services/diabetes-care/"
+      }
+    },
+    {
+      "code": "par",
+      "file": "paris.json",
+      "name": {
+        "en": "Paris"
+      },
+      "country": "FR",
+      "countryName": "France",
+      "jurisdiction": "France",
+      "dialCode": "+33",
+      "timezone": "Europe/Paris",
+      "currency": "EUR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "In a medical emergency call 15 (SAMU) or 112; calls are free. Visitors usually pay doctors and pharmacies upfront and claim the money back from their insurer, so bring your EHIC/GHIC or insurance details and keep receipts. A prescription from a doctor in another EU country is valid in French pharmacies.",
+        "hiv": "PEP should start as soon as possible, ideally within 4 hours and no later than 48 hours: go to a hospital emergency department (urgences), especially at night or weekends. At the emergency department the consultation and tests aren't charged on the spot (you get an invoice later), and you're given a 3–5 day starter kit; you pay for the rest at a pharmacy. CeGIDD centres test for HIV and STIs free of charge, anonymously if you wish, whatever your health coverage. Visitors can get PrEP at a CeGIDD: the appointment and tests are free, but you pay for the medicine. If you run out of HIV treatment, the infectious diseases departments at Saint-Louis, Pitié-Salpêtrière and Bichat see people without an appointment.",
+        "adhd": "Methylphenidate (Ritalin, Concerta, Medikinet, Quasym and generics) and lisdexamfetamine (Xurta, authorised in January 2025) are available on a secure prescription (ordonnance sécurisée). Xurta is classed as a narcotic (stupéfiant): 28 days per prescription, with the first prescription each year reserved for neurologists, paediatricians or psychiatrists. In 2026 some Concerta and Quasym strengths were in short supply. To bring narcotic or psychotropic medicines into France from a Schengen country you need the certificate from your home country's authorities (Schengen Article 75); from outside Schengen you must carry your prescription. You can bring what your prescription covers, or one month's treatment without one.",
+        "diabetes": "AP-HP hospital diabetes departments take first appointments online (mon.aphp.fr) or by phone, and paediatric services ask for a referral from a health professional. For an urgent problem go to a hospital emergency department or call 15. Prescriptions from other EU countries can be filled in French pharmacies."
+      },
+      "noteSources": {
+        "general": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+        "hiv": "https://www.sida-info-service.org/medical-care-for-foreign-tourists-in-france/",
+        "adhd": "https://www.douane.gouv.fr/fiche/le-transport-de-medicaments-en-france-par-des-particuliers",
+        "diabetes": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/prescriptions/index_en.htm"
+      }
+    },
+    {
+      "code": "bom",
+      "file": "mumbai.json",
+      "name": {
+        "en": "Mumbai"
+      },
+      "country": "IN",
+      "countryName": "India",
+      "jurisdiction": "Maharashtra, India",
+      "dialCode": "+91",
+      "timezone": "Asia/Kolkata",
+      "currency": "INR",
+      "localLanguages": [
+        "en"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "In an emergency dial 112 (ambulance, fire and police); the service supports English, Hindi and other languages, and the 112 India app can share your location. Most medicines that need a prescription in the UK also need one in India, so carry your prescription and the original packaging.",
+        "hiv": "Government ART centres run by NACO give people living with HIV free diagnostics and free first-, second- and third-line antiretroviral treatment; Mumbai has ART centres at KEM (Parel), Sion, Nair, J. J., Cooper, Bhabha (Bandra), Rajawadi and other municipal hospitals (Wadia Hospital for children). NACO's guidelines don't say whether non-Indian nationals are covered, so call or visit in OPD hours before relying on them for a refill. PEP should start as soon as possible, ideally within 2 hours and no later than 72 hours after exposure: go to a hospital emergency (casualty) department. NACO's 2022 PrEP guidelines allow PrEP through government ART centres, STI clinics, private infectious-disease clinics and community sites, but its 2025 programme guidelines still list PrEP as 'proposed (when approved)', so free government PrEP is not routinely available; private infectious-disease doctors prescribe it for a fee.",
+        "adhd": "Under a Central Bureau of Narcotics public notice of 17 October 2026, international travellers may bring narcotic or psychotropic (controlled) medicines for personal use, but only the quantity needed for the treatment course prescribed for their stay. Carry a valid prescription that states the medicine name, dose and treatment length, plus other medical documents, and keep them ready for Indian Customs. No fixed quantity limit is given. Substances in Schedule I of the NDPS Rules are prohibited; if you need one, apply to the Narcotics Commissioner well before you travel. In India, these medicines can be supplied to a foreigner only on a medical prescription, by licensed pharmacists. Public options include the Pediatric Neurodevelopmental Centre at Sion Hospital, which screens children for ADHD; private hospitals such as Bombay Hospital and Hinduja assess children, and Amaha offers adult ADHD assessments.",
+        "diabetes": "KEM Hospital runs diabetes and diabetic foot clinics on Monday, Tuesday, Friday and Saturday mornings; private hospitals such as Bombay Hospital (adults and children, CGM), Hinduja and Lilavati have endocrinology services for a fee. Bring your prescription and the original packaging for insulin and supplies: most medicines that need a prescription in the UK also need one in India."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/india/health",
+        "hiv": "https://www.aidsdatahub.org/sites/default/files/resource/naco-national-guidelines-hiv-care-and-treatment-2021.pdf",
+        "adhd": "https://cbn.gov.in/pdf/notification/PN-Foreign_Traveler-17-10-2026.pdf",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/india/health"
+      }
+    },
+    {
+      "code": "can",
+      "file": "guangzhou.json",
+      "name": {
+        "en": "Guangzhou",
+        "zh-Hans": "广州"
+      },
+      "country": "CN",
+      "countryName": "Mainland China",
+      "jurisdiction": "Mainland China",
+      "dialCode": "+86",
+      "timezone": "Asia/Shanghai",
+      "currency": "CNY",
+      "localLanguages": [
+        "zh-Hans"
+      ],
+      "uiLanguage": "zh-Hans",
+      "notes": {
+        "general": "Healthcare is not free in China and can be very expensive, so have travel and medical insurance. In an emergency call 120 for an ambulance. Mainland China is a separate jurisdiction from Hong Kong and Macau, with its own medicine rules; prescriptions from Hong Kong or abroad are generally not accepted. Guangzhou United Family Hospital (Pazhou) has a 24-hour emergency department and English-speaking staff, and Clifford Hospital in Panyu has an international hotline and a 24-hour emergency line; most public hospitals work in Chinese only.",
+        "hiv": "Guangzhou's HIV PrEP/PEP clinics are at the four designated HIV treatment hospitals (Guangzhou Eighth People's Hospital, the Third Affiliated Hospital of Sun Yat-sen University, Nanfang Hospital and Panyu District Central Hospital), at Yuncheng Street Community Health Service Center in Baiyun (since August 2025) and at Guangzhou United Family Hospital. Guangzhou CDC and the district CDCs offer HIV testing; most take bookings through the 查呗 WeChat mini program. China lifted its entry ban on people with HIV in 2010. PEP should start as soon as possible, ideally within 2 hours and no later than 72 hours, and is taken for 28 days. Voluntary HIV counselling and initial screening are free under national policy. China's free antiretroviral treatment does not cover foreign nationals (except some in cross-border marriages): they pay for treatment or get it at home, so bring enough HIV medicine for your whole stay.",
+        "adhd": "Methylphenidate (e.g. Concerta, Ritalin) is a Category 1 psychotropic medicine in Mainland China and is marked on the official list as produced and used in China. Amphetamine and dexamfetamine (e.g. Adderall, Dexedrine) are also Category 1 psychotropics but aren't marked as produced or used in China; lisdexamfetamine (Vyvanse) isn't on the 2013 list, so check with a Chinese embassy before travelling with it. Atomoxetine isn't on the 2013 narcotic or psychotropic lists. China Customs says you can carry narcotic and Category 1 psychotropic medicines for your own treatment only with a medical diagnosis certificate from a medical institution and proof of identity, and only up to the most allowed on one Chinese prescription (Customs gives 3 days' supply for most forms and 7 days for controlled-release forms). These medicines can't be sent by post. In Guangzhou, the Affiliated Brain Hospital of Guangzhou Medical University and Guangzhou Women and Children's Medical Center assess children; Guangzhou United Family Hospital's mental health team sees children and teenagers with ADHD in English.",
+        "diabetes": "Bring enough insulin, other diabetes medicines and supplies for your trip: the UK government warns that some medicines may not be available in China. Large public hospitals such as Guangdong Provincial People's Hospital run endocrinology and diabetes clinics, mostly in Chinese; Guangzhou Women and Children's Medical Center has a childhood diabetes centre. For a diabetes emergency, call 120 or go to an emergency department; Guangzhou United Family Hospital's is open 24 hours."
+      },
+      "noteSources": {
+        "general": "https://guangzhou.china.embassy.gov.au/files/gzho/acggz_medical_2020.pdf",
+        "hiv": "https://ncaids.chinacdc.cn/sjb/wjgf/202011/W020201116802422550750.pdf",
+        "adhd": "https://news.qq.com/rain/a/20220311A06RX400",
+        "diabetes": "https://gov.uk/foreign-travel-advice/china/health"
+      }
+    },
+    {
+      "code": "del",
+      "file": "delhi.json",
+      "name": {
+        "en": "Delhi"
+      },
+      "country": "IN",
+      "countryName": "India",
+      "jurisdiction": "Delhi, India",
+      "dialCode": "+91",
+      "timezone": "Asia/Kolkata",
+      "currency": "INR",
+      "localLanguages": [
+        "en"
+      ],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "In an emergency dial 112 (ambulance, fire and police); the service supports English, Hindi and other languages, and the 112 India app can share your location. Most medicines that need a prescription in the UK also need one in India, so carry your prescription and the original packaging.",
+        "hiv": "Government ART centres run by NACO give people living with HIV free diagnostics and free first-, second- and third-line antiretroviral treatment; Delhi has ART centres at AIIMS, Safdarjung, RML, Lok Nayak, GTB, DDU and other government hospitals (Kalawati Saran Children's Hospital for children). NACO's guidelines don't say whether non-Indian nationals are covered, so call or visit in OPD hours before relying on them for a refill. PEP should start as soon as possible, ideally within 2 hours and no later than 72 hours after exposure: go to a hospital emergency (casualty) department. NACO's 2022 PrEP guidelines allow PrEP through government ART centres, STI clinics, private infectious-disease clinics and community sites, but its 2025 programme guidelines still list PrEP as 'proposed (when approved)', so free government PrEP is not routinely available; private infectious-disease doctors prescribe it for a fee.",
+        "adhd": "Under a Central Bureau of Narcotics public notice of 17 October 2026, international travellers may bring narcotic or psychotropic (controlled) medicines for personal use, but only the quantity needed for the treatment course prescribed for their stay. Carry a valid prescription that states the medicine name, dose and treatment length, plus other medical documents, and keep them ready for Indian Customs. No fixed quantity limit is given. Substances in Schedule I of the NDPS Rules are prohibited; if you need one, apply to the Narcotics Commissioner well before you travel. In India, these medicines can be supplied to a foreigner only on a medical prescription, by licensed pharmacists. Public child psychiatry runs through weekly child guidance clinics (for example AIIMS and IHBAS) with morning or early-afternoon token queues; private clinics such as Children First and Sir Ganga Ram's Child Development Clinic assess children for ADHD.",
+        "diabetes": "Government hospitals (AIIMS, Safdarjung, Lok Nayak) run diabetes and endocrinology clinics, including paediatric clinics, on set weekdays with morning registration. Private hospitals such as Sir Ganga Ram, Fortis C-DOC and Apollo offer insulin pump and CGM care for a fee. Bring your prescription and the original packaging for insulin and supplies: most medicines that need a prescription in the UK also need one in India."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/india/health",
+        "hiv": "https://www.aidsdatahub.org/sites/default/files/resource/naco-national-guidelines-hiv-care-and-treatment-2021.pdf",
+        "adhd": "https://cbn.gov.in/pdf/notification/PN-Foreign_Traveler-17-10-2026.pdf",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/india/health"
+      }
+    },
+    {
+      "code": "hkt",
+      "file": "phuket.json",
+      "name": {
+        "en": "Phuket",
+        "th": "ภูเก็ต"
+      },
+      "country": "TH",
+      "countryName": "Thailand",
+      "jurisdiction": "Thailand",
+      "dialCode": "+66",
+      "timezone": "Asia/Bangkok",
+      "currency": "THB",
+      "localLanguages": [
+        "th"
+      ],
+      "uiLanguage": "th",
+      "notes": {
+        "general": "The Australian Embassy lists Bangkok Hospital Phuket and Bangkok Hospital Siriroj (Phuket International Hospital) in Phuket Town as private hospitals where English is spoken. Vachira Phuket Hospital is the province's main government hospital.",
+        "hiv": "PEP has to start within 72 hours. Go to a clinic that lists PEP or a hospital emergency department. Free PrEP under Thailand's universal health coverage scheme is for eligible Thai citizens, so visitors should expect to pay at private clinics and hospitals.",
+        "adhd": "Amphetamine-based ADHD medicines such as Adderall and dexamphetamine are Category 1 narcotics in Thailand: not available, and they can't be brought in, even for personal use. Methylphenidate (e.g. Ritalin, Concerta) is a controlled Category 2 medicine: you may bring up to 30 days' supply for your own use, in its original packaging, with your doctor's prescription or medical document. Don't bring more than 30 days' supply without checking with the Thai FDA first. To get more in Thailand you need a prescription from a doctor in Thailand. Rules for lisdexamfetamine (Vyvanse) are unclear, so check with the Thai FDA before you travel. In Phuket, Bangkok Hospital Phuket's Children Clinic lists ADHD; no adult ADHD service is confirmed yet.",
+        "diabetes": "You can bring up to 30 days' supply of your medicines, in original labelled packaging, and medical devices in the quantities you need for personal use. Bangkok Hospital Phuket has a diabetes and endocrine centre with endocrinologists; Vachira Phuket Hospital runs a public diabetes clinic."
+      },
+      "noteSources": {
+        "general": "https://thailand.embassy.gov.au/files/bkok/Hospital%20List%20(August%202025).pdf",
+        "hiv": "https://english.redcross.or.th/news/medical-and-health-care-services/5794/",
+        "adhd": "https://thaiconsulateperth.com/wp-content/uploads/2016/09/FAQs_for_Drugs_Narcotics_19092016.pdf",
+        "diabetes": "https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/"
+      }
+    },
+    {
+      "code": "prg",
+      "file": "prague.json",
+      "name": {
+        "en": "Prague"
+      },
+      "country": "CZ",
+      "countryName": "Czech Republic",
+      "jurisdiction": "Czech Republic",
+      "dialCode": "+420",
+      "timezone": "Europe/Prague",
+      "currency": "CZK",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Anyone who needs urgent medical care in the Czech Republic is entitled to it, insured or not, but you may be billed afterwards depending on your insurance. For an emergency call 155. A prescription from a doctor in another EU country is valid in Czech pharmacies, though the medicine may have another name or be unavailable.",
+        "hiv": "PEP should start as soon as possible, ideally within 48 hours: the HIV centres at Nemocnice Na Bulovce (weekdays 06:30–14:00) and ÚVN Střešovice give it. PEP and PrEP are not covered by Czech health insurance (PEP exceptions: crime victims and healthcare workers injured at work), so visitors should expect to pay. PrEP is prescribed at Prague's HIV centres and a few clinics (Bulovka, ÚVN, Motol, ČSAP's PrEP Point, Medicentrum); some only see people with particular Czech insurers. ČSAP's CheckPoint in Karlín offers free, anonymous HIV tests without an appointment, open to foreigners; from 14 October to 31 December 2026 its syphilis and hepatitis tests are temporarily charged.",
+        "adhd": "If you live in another Schengen country, carry the Schengen certificate (Article 75) from your home authorities: one per controlled medicine, valid for up to 30 days. For travel from outside Schengen or longer stays, check in advance with the Ministry of Health's Inspectorate for Narcotic and Psychotropic Substances (opl@mzd.gov.cz, +420 224 972 710). Czech prescriptions for highly addictive substances are issued as 'blue stripe' ePrescriptions with mandatory record-keeping. English-speaking private clinics in Prague see children with ADHD, but Canadian Medical says it doesn't specialise in adult ADHD.",
+        "diabetes": "IKEM and the VFN diabetes centre are Prague's main public diabetes centres; VFN's children's clinic runs a weekly paediatric diabetology session. Private clinics such as Canadian Medical and Unicare see self-paying visitors and bill some international insurers directly. In an emergency call 155. Prescriptions from other EU countries can be filled in Czech pharmacies."
+      },
+      "noteSources": {
+        "general": "https://www.aids-pomoc.cz/english",
+        "hiv": "https://www.chciprep.cz/nemocnice-na-bulovce-hiv-centrum",
+        "adhd": "https://eur-lex.europa.eu/eli/dec/1994/28(3)/oj",
+        "diabetes": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/prescriptions/index_en.htm"
+      }
+    },
+    {
+      "code": "pyx",
+      "file": "pattaya.json",
+      "name": {
+        "en": "Pattaya",
+        "th": "พัทยา"
+      },
+      "country": "TH",
+      "countryName": "Thailand",
+      "jurisdiction": "Thailand",
+      "dialCode": "+66",
+      "timezone": "Asia/Bangkok",
+      "currency": "THB",
+      "localLanguages": [
+        "th"
+      ],
+      "uiLanguage": "th",
+      "notes": {
+        "general": "The Australian Embassy lists government Banglamung Hospital and private Pattaya Memorial Hospital (328/1 Moo 9 Central Pattaya Road, +66 38 488 777) and Pattaya International Hospital (Soi Pattaya 4, Pattaya 2nd Road) as hospitals where English is spoken.",
+        "hiv": "PEP has to start within 72 hours. Go to a clinic that lists PEP or a hospital emergency department. Free PrEP under Thailand's universal health coverage scheme is for eligible Thai citizens, so visitors should expect to pay at private clinics and hospitals.",
+        "adhd": "Amphetamine-based ADHD medicines such as Adderall and dexamphetamine are Category 1 narcotics in Thailand: not available, and they can't be brought in, even for personal use. Methylphenidate (e.g. Ritalin, Concerta) is a controlled Category 2 medicine: you may bring up to 30 days' supply for your own use, in its original packaging, with your doctor's prescription or medical document. Don't bring more than 30 days' supply without checking with the Thai FDA first. To get more in Thailand you need a prescription from a doctor in Thailand. Rules for lisdexamfetamine (Vyvanse) are unclear, so check with the Thai FDA before you travel. In Pattaya, Bangkok Hospital Pattaya's Mental Health Center lists ADHD among the conditions it treats.",
+        "diabetes": "You can bring up to 30 days' supply of your medicines, in original labelled packaging, and medical devices in the quantities you need for personal use. Bangkok Hospital Pattaya has a diabetes and endocrine centre with endocrinologists, diabetes education and foot screening."
+      },
+      "noteSources": {
+        "general": "https://thailand.embassy.gov.au/files/bkok/Hospital%20List%20(August%202025).pdf",
+        "hiv": "https://english.redcross.or.th/news/medical-and-health-care-services/5794/",
+        "adhd": "https://thaiconsulateperth.com/wp-content/uploads/2016/09/FAQs_for_Drugs_Narcotics_19092016.pdf",
+        "diabetes": "https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/"
+      }
+    },
+    {
+      "code": "rom",
+      "file": "rome.json",
+      "name": {
+        "en": "Rome"
+      },
+      "country": "IT",
+      "countryName": "Italy",
+      "jurisdiction": "Italy",
+      "dialCode": "+39",
+      "timezone": "Europe/Rome",
+      "currency": "EUR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Public hospital specialist visits are booked through the Lazio regional booking centre ReCUP (06 99 39), usually with a referral (impegnativa); first visits often carry a co-payment (ticket). A prescription from a doctor in another EU country is valid in Italian pharmacies, but the medicine may have another name or not be available. Foreigners without Italian health registration can get an STP or ENI code for National Health Service care, for example at the INMP clinic in Trastevere.",
+        "hiv": "PEP should start within 72 hours, ideally within 48: walk in at the Spallanzani's CHIP centre (Via Portuense 292, Mon–Sat mornings) or, out of hours, its 24/7 Accettazione at Via Giacomo Folchi 6/A; the PEP assessment and HIV test are free. Since May 2023 PrEP (emtricitabine/tenofovir disoproxil) has been reimbursed by the National Health Service: an infectious disease specialist prescribes it and it's dispensed only by hospital pharmacies. AIFA's rules don't say whether short-term visitors qualify, so ask the PrEP clinic (e.g. Spallanzani, INMP). Free, anonymous rapid HIV tests are offered at community checkpoints such as Roma Checkpoint and Checkpoint Plus Roma.",
+        "adhd": "Methylphenidate (e.g. Ritalin) and atomoxetine (Strattera) are prescribed in Lazio under a therapeutic plan from an authorised centre such as Tor Vergata; for adults, reimbursed methylphenidate is mainly for people who started treatment before 18, and public adult ADHD services are few, with waits. No lisdexamfetamine (Vyvanse/Elvanse) medicine is authorised in Italy; since May 2025 it is a Table I controlled substance and subject to Italy's traveller rules for narcotic medicines. Travellers resident in another Schengen country need their home country's Schengen certificate (Article 75), one per medicine, valid up to 30 days. Others should carry a certificate or prescription from their home country's health authority giving the patient's details, trade name, active ingredient and total quantity, which customs checks on entry.",
+        "diabetes": "Public diabetes centres (Gemelli, Tor Vergata, Campus Bio-Medico) take first visits through ReCUP (06 99 39) or privately. For an urgent problem go to a hospital emergency department (pronto soccorso), or Bambino Gesù for children. UPMC Salvator Mundi's paid Urgent Care (daily 07:30–19:00) sees English-speaking walk-ins. Prescriptions from other EU countries can be filled in Italian pharmacies."
+      },
+      "noteSources": {
+        "general": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/prescriptions/index_en.htm",
+        "hiv": "https://www.aifa.gov.it/en/-/aifa-approva-rimborsabilita-farmaci-per-la-prep",
+        "adhd": "https://portale.fnomceo.it/wp-content/uploads/2025/05/DECRETO-18-APRILE-25.pdf",
+        "diabetes": "https://www.policlinicogemelli.it/reparti/diabetologia/"
+      }
+    },
+    {
+      "code": "szx",
+      "file": "shenzhen.json",
+      "name": {
+        "en": "Shenzhen",
+        "zh-Hans": "深圳"
+      },
+      "country": "CN",
+      "countryName": "Mainland China",
+      "jurisdiction": "Mainland China",
+      "dialCode": "+86",
+      "timezone": "Asia/Shanghai",
+      "currency": "CNY",
+      "localLanguages": [
+        "zh-Hans"
+      ],
+      "uiLanguage": "zh-Hans",
+      "notes": {
+        "general": "Healthcare is not free in China and can be very expensive, so have travel and medical insurance. In an emergency call 120 for an ambulance. Mainland China is a separate jurisdiction from Hong Kong and Macau, with its own medicine rules; prescriptions from Hong Kong or abroad are generally not accepted. Several Shenzhen hospitals have international departments, including The University of Hong Kong–Shenzhen Hospital (English booking line), Shenzhen People's Hospital, Peking University Shenzhen Hospital (English-language services) and Shenzhen New Frontier United Family Hospital (24-hour emergency department). Public hospital appointments can be booked through the 健康深圳 WeChat mini program; a Chinese-speaking companion helps.",
+        "hiv": "In December 2025 Shenzhen had seven HIV PEP clinics (爱心门诊), set up since 2018 for PEP and PrEP. Shenzhen Third People's Hospital's clinic is open every day including public holidays, and the TCM Anorectal Hospital in Futian is open until 22:30 daily; outside clinic hours, go to an emergency department. District CDCs are among the city's free HIV testing (VCT) sites. China lifted its entry ban on people with HIV in 2010. PEP should start as soon as possible, ideally within 2 hours and no later than 72 hours, and is taken for 28 days. Voluntary HIV counselling and initial screening are free under national policy. China's free antiretroviral treatment does not cover foreign nationals (except some in cross-border marriages): they pay for treatment or get it at home, so bring enough HIV medicine for your whole stay.",
+        "adhd": "Methylphenidate (e.g. Concerta, Ritalin) is a Category 1 psychotropic medicine in Mainland China and is marked on the official list as produced and used in China. Amphetamine and dexamfetamine (e.g. Adderall, Dexedrine) are also Category 1 psychotropics but aren't marked as produced or used in China; lisdexamfetamine (Vyvanse) isn't on the 2013 list, so check with a Chinese embassy before travelling with it. Atomoxetine isn't on the 2013 narcotic or psychotropic lists. China Customs says you can carry narcotic and Category 1 psychotropic medicines for your own treatment only with a medical diagnosis certificate from a medical institution and proof of identity, and only up to the most allowed on one Chinese prescription (Customs gives 3 days' supply for most forms and 7 days for controlled-release forms). These medicines can't be sent by post. In Shenzhen, Shenzhen Kangning Hospital assesses children and adults (adult ADHD bookings have been months ahead), and Shenzhen New Frontier United Family Hospital has English-speaking psychiatrists.",
+        "diabetes": "Bring enough insulin, other diabetes medicines and supplies for your trip: the UK government warns that some medicines may not be available in China. Large public hospitals run endocrinology and diabetes clinics, mostly in Chinese. The University of Hong Kong–Shenzhen Hospital and Shenzhen New Frontier United Family Hospital (24-hour emergency department) have English-speaking services; for a diabetes emergency, call 120 or go to an emergency department."
+      },
+      "noteSources": {
+        "general": "https://gov.uk/foreign-travel-advice/china/health",
+        "hiv": "https://ncaids.chinacdc.cn/sjb/wjgf/202011/W020201116802422550750.pdf",
+        "adhd": "https://news.qq.com/rain/a/20220311A06RX400",
+        "diabetes": "https://gov.uk/foreign-travel-advice/china/health"
+      }
+    },
+    {
+      "code": "tyo",
+      "file": "tokyo.json",
+      "name": {
+        "en": "Tokyo"
+      },
+      "country": "JP",
+      "countryName": "Japan",
+      "jurisdiction": "Japan",
+      "dialCode": "+81",
+      "timezone": "Asia/Tokyo",
+      "currency": "JPY",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "For an ambulance call 119. The Tokyo Metropolitan Government's free Himawari line (03-5285-8181, daily 09:00–20:00, in English, Chinese, Korean, Thai and Spanish) helps you find clinics that speak your language and estimate costs without Japanese insurance. Visitors without Japanese health insurance pay the full bill, so bring travel insurance details.",
+        "hiv": "PEP must start within 72 hours. The national AIDS Clinical Center (JIHS, Shinjuku) gives PEP on weekdays 08:30–14:00; it isn't covered by Japanese insurance and costs ¥20,000 for the first consultation plus ¥10,000 a day for the medicine (¥280,000 for 28 days) plus tax. Outside those hours an emergency doctor may give a few days' supply until you can get to the clinic. Private sexual health clinics also sell PEP and PrEP at your own cost; PLACE TOKYO's MHLW-funded 'PrEP in JAPAN' site lists them. HIV and syphilis tests are free and anonymous at the Tokyo Metropolitan Government's Shinjuku East Exit testing room and ward health centres; you need to book, results take a week and no certificates are issued. Hospital HIV clinics ask new patients for a referral letter (from abroad, in Japanese or English) and suggest bringing a month's supply of your current medicine.",
+        "adhd": "Amphetamine (Adderall) and dexamfetamine are prohibited in Japan: you can't bring them in, even with a prescription. Lisdexamfetamine (Vyvanse) is a stimulant raw material and needs advance permission from the MHLW Narcotics Control Department: apply at least 14 days before you travel (Tokyo accepts no last-minute applications), with the application form, a doctor's certificate dated within 3 months giving the reason you take it, and photos of the packaging. Methylphenidate (Ritalin, Concerta) is a psychotropic: up to 2.16 g of methylphenidate in total needs no paperwork, more needs a doctor's certificate, and psychotropics can't be sent by post. In Japan, Vyvanse is prescribed and dispensed only by doctors and pharmacies registered with a national distribution system, Concerta goes only through registered pharmacies, and Concerta has been in short supply since September 2025.",
+        "diabetes": "You can bring up to one month's supply of insulin or other self-injected medicine with its syringes without an import certificate. For more, apply for a Yunyu Kakunin-sho (import confirmation) and get it before you leave home. Syringes or needles brought without the medicine count as medical devices and always need one. Hospital diabetes departments usually want a referral letter and an appointment (JIHS may charge ¥11,000 without one); for an urgent problem go to an emergency department, such as St. Luke's, which is open 24 hours."
+      },
+      "noteSources": {
+        "general": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/iryo_hoken/medical_info_eng/himawari",
+        "hiv": "https://www.acc.jihs.go.jp/general/pep_eng.html",
+        "adhd": "https://www.ncd.mhlw.go.jp/en/application2.html",
+        "diabetes": "https://www.mhlw.go.jp/english/policy/health-medical/pharmaceuticals/dl/qa2.doc"
+      }
+    },
+    {
+      "code": "cnx",
+      "file": "chiang-mai.json",
+      "name": {
+        "en": "Chiang Mai",
+        "th": "เชียงใหม่"
+      },
+      "country": "TH",
+      "countryName": "Thailand",
+      "jurisdiction": "Thailand",
+      "dialCode": "+66",
+      "timezone": "Asia/Bangkok",
+      "currency": "THB",
+      "localLanguages": [
+        "th"
+      ],
+      "uiLanguage": "th",
+      "notes": {
+        "general": "The Australian Embassy lists McCormick Hospital (133 Kaewnawarat Road, +66 53 921 777), Lanna Hospital (1 Sukkasem Road, +66 52 134 777), Chiangmai Ram Hospital (8 Boon Rueangrit Road, +66 52 004 699), Rajavej Hospital (316/1 Chiang Mai–Lamphun Road, +66 52 011 999) and the government Suan Prung Psychiatric Hospital (131 Changlo Road, +66 53 908 500) as places where English is spoken. Maharaj Nakorn Chiang Mai Hospital (110 Intrawarorot Road, +66 53 936 150), the Chiang Mai University teaching hospital, is listed with Thai only. Nakornping Hospital, in Mae Rim north of the city, is the province's main Ministry of Public Health hospital.",
+        "hiv": "PEP has to start within 72 hours. Go to a clinic that lists PEP or a hospital emergency department. Free PrEP under Thailand's universal health coverage scheme is for eligible Thai citizens, so visitors should expect to pay at private clinics and hospitals. In Chiang Mai, the MPlus clinic lists HIV testing and PrEP/PEP, run with Nakornping Hospital.",
+        "adhd": "Amphetamine-based ADHD medicines such as Adderall and dexamphetamine are Category 1 narcotics in Thailand: not available, and they can't be brought in, even for personal use. Methylphenidate (e.g. Ritalin, Concerta) is a controlled Category 2 medicine: you may bring up to 30 days' supply for your own use, in its original packaging, with your doctor's prescription or medical document. Don't bring more than 30 days' supply without checking with the Thai FDA first. To get more in Thailand you need a prescription from a doctor in Thailand. Rules for lisdexamfetamine (Vyvanse) are unclear, so check with the Thai FDA before you travel. In Chiang Mai, Nakornping Hospital's psychiatry service lists ADHD under child and adolescent mental health; no adult ADHD service is confirmed yet. Suan Prung Psychiatric Hospital runs a weekend fee-paying psychiatry clinic that lists a price for foreign patients.",
+        "diabetes": "You can bring up to 30 days' supply of your medicines, in original labelled packaging, and medical devices in the quantities you need for personal use. Bangkok Hospital Chiang Mai runs a diabetes clinic with endocrinologists, education, foot screening, CGM and insulin pumps; Maharaj Nakorn Chiang Mai Hospital and its fee-paying Sriphat Medical Center have endocrine and diabetes clinics."
+      },
+      "noteSources": {
+        "general": "https://thailand.embassy.gov.au/files/bkok/Hospital%20List%20(August%202025).pdf",
+        "hiv": "https://english.redcross.or.th/news/medical-and-health-care-services/5794/",
+        "adhd": "https://thaiconsulateperth.com/wp-content/uploads/2016/09/FAQs_for_Drugs_Narcotics_19092016.pdf",
+        "diabetes": "https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/"
+      }
+    },
+    {
+      "code": "dps",
+      "file": "bali.json",
+      "name": {
+        "en": "Bali"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Makassar",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. Prof. Ngoerah Hospital in Denpasar (formerly Sanglah) is the main public referral hospital; the UK government lists BIMC (Kuta and Nusa Dua), Siloam (Kuta), Kasih Ibu, Bali International Hospital (Sanur) and Bali Royal Hospital as having English-speaking staff.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. HIV and STI testing is available at puskesmas (community health centres), Prof. Ngoerah Hospital's VCT clinic and Bali Peduli's clinics in Denpasar and Ubud; Bali Peduli publishes fees for non-Indonesians (HIV rapid test Rp200,000 in 2026).",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia.",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Bali for a prescription. Prof. Ngoerah Hospital runs a public diabetic clinic (weekdays), Bali International Hospital and Siloam Hospitals Denpasar list endocrinology, and BIMC Kuta's emergency department, laboratory and pharmacy are open 24 hours."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "hiv-testing-fees": "https://balipeduli.org/contact-us/find-clinic-get-tested/",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia"
+      }
+    },
+    {
+      "code": "sgn",
+      "file": "ho-chi-minh-city.json",
+      "name": {
+        "en": "Ho Chi Minh City"
+      },
+      "country": "VN",
+      "countryName": "Vietnam",
+      "jurisdiction": "Vietnam",
+      "dialCode": "+84",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "currency": "VND",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Medical care is not free for visitors in Vietnam, even at public hospitals. Many providers want payment up front, often in cash, and the US State Department says US health insurance is usually not accepted, so have travel insurance that covers medical evacuation. For an ambulance, dial 115. International hospitals and clinics with English-speaking staff include FV Hospital, Family Medical Practice, Vinmec Central Park, Columbia Asia and Victoria Healthcare.",
+        "hiv": "The US State Department knows of no HIV entry restrictions for visitors or foreign residents. In November 2023, 37 public and private clinics in Ho Chi Minh City offered PrEP. PrEP isn't covered by Vietnam's national health insurance; a 2024 EU report quoted about 700,000 VND a month for imported PrEP and about 300,000 VND for the Vietnamese-made version. PEP has to start within 72 hours: go to a clinic that lists PEP (such as Glink or Galant) or the Hospital for Tropical Diseases. HIV medicines (ART) have not been free since 2019: insured patients pay up to 20%, and uninsured people, including most visitors, pay full price. Bring enough HIV medicine for your trip.",
+        "adhd": "Vietnam strictly restricts medicines containing narcotic or psychotropic substances, and the US State Department warns that common ADHD ingredients may be affected, so check with Vietnam's Ministry of Health before you travel. The Vietnamese Embassy in Australia says you may bring, for your own use and without an import licence, up to 7 days' supply of a narcotic medicine or 10 days' supply of a psychotropic medicine. You must declare these medicines to customs and carry the prescription, which must show your name and age, the medicine, its strength, the quantity or number of days, the dosage, and the doctor's name, signature and address. The UK government says more than 7 days' supply of these medicines is illegal, so 7 days is the safe limit. If you need more, declare it on arrival with your itinerary and a doctor's letter explaining why; customs decides. Methylphenidate is registered in Vietnam as Concerta (18, 27 and 36 mg) and Medikinet MR (5, 10 and 20 mg), but the Drug Administration warned of temporary Concerta shortages in 2025. We found no official confirmation that amphetamine-based medicines (Adderall, Vyvanse) are available. Psychiatric services are limited; private psychiatrists at FV Hospital and Family Medical Practice list ADHD care.",
+        "diabetes": "Bring insulin and supplies in their original packaging with your prescription. Under the rules the Vietnamese Embassy in Australia describes, ordinary (non-controlled) medicines for personal use are limited to US$200 in customs value per entry, no more than three times a year. Medicines for serious illnesses may be worth up to 10 million VND per entry, up to four times a year. University Medical Center HCMC lists insulin pump, CGM and diabetes education services. Cho Ray Hospital has a diabetic foot unit, and Children's Hospital 1 treats children with type 1 diabetes. For urgent problems, international hospitals such as FV Hospital and Vinmec Central Park have 24-hour emergency departments."
+      },
+      "noteSources": {
+        "general": "https://travel.state.gov/en/international-travel/travel-advisories/vietnam.html",
+        "general-ambulance": "https://gov.uk/foreign-travel-advice/vietnam/health",
+        "general-hospitals": "https://hcmc.vietnam.embassy.gov.au/files/hchi/list_of_hospitals_jul_2026.pdf",
+        "hiv": "https://hcdc.vn/mo-rong-dieu-tri-prep-huong-den-bao-phu-toan-thanh-pho-fg2UvQ.html",
+        "hiv-costs": "https://coi.euaa.europa.eu/administration/easo/PLib/2024_09_EUAA_MedCOI_Report_Vietnam_HIV.pdf",
+        "hiv-entry": "https://travel.state.gov/en/international-travel/travel-advisories/vietnam.html",
+        "adhd": "https://vietnamembassy.org.au/en/bring-medication-viet-nam",
+        "adhd-uk": "https://gov.uk/foreign-travel-advice/vietnam/health",
+        "adhd-methylphenidate": "https://luatvietnam.vn/thuc-pham/cong-van-1964-qld-kd-cua-cuc-quan-ly-duoc-ve-viec-dam-bao-cung-ung-thuoc-chua-hoat-chat-methylphenidat-hcl-405276-d6.html",
+        "adhd-shortage": "https://soyt.langson.gov.vn/upload/105380/20250205/T2_cung_ung_Methylphenidat_ffd6e.pdf",
+        "diabetes": "https://vietnamembassy.org.au/en/bring-medication-viet-nam",
+        "diabetes-umc": "https://bvdaihoc.com.vn/en/specialties/endocrinology-department"
+      }
+    },
+    {
+      "code": "bdo",
+      "file": "bandung.json",
+      "name": {
+        "en": "Bandung"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. RSUP Dr. Hasan Sadikin (Jl. Pasteur 38) is a Class A Ministry of Health hospital; the UK government lists it and Rumah Sakit Santo Borromeus (Jl. Ir. H. Juanda 100) as having English-speaking staff.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. Bandung's city government says HIV testing is offered at puskesmas (community health centres) and ARV treatment at hospitals and several puskesmas. Hasan Sadikin Hospital runs Klinik Teratai, its HIV clinic.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Bandung, the Ministry of Health hospital registry lists psychiatry and child growth-and-development services at Hasan Sadikin and several private hospitals; the West Java Provincial Mental Hospital (RSJ Provinsi Jawa Barat) is in West Bandung regency, north of the city.",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Bandung for a prescription. The Ministry of Health hospital registry lists endocrinology services and a 24-hour emergency department at Hasan Sadikin Hospital, and at private hospitals including Santo Borromeus, Santosa Hospital Bandung Central, Mayapada, Advent and Immanuel."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "hiv-bandung": "https://www.bandung.go.id/news/read/6891/pengidap-hiv-bisa-sehat-dan-produktif-jika-lakukan-ini?lang=en",
+        "hiv-rshs": "https://keslan.kemkes.go.id/read/3224/hari-aids-sedunia-2025-rshs-merangkul-dengan-empati",
+        "adhd-bandung": "https://keslan.kemkes.go.id/rumahsakit/profile/cDdPRG1vOUJnRU9PQmM5Vy9MbEEwZz09",
+        "diabetes-bandung": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09",
+        "general-rshs": "https://keslan.kemkes.go.id/rumahsakit/profile/Wk52Q2x2MWU5emxMYy9iekVrRFJIQT09"
+      }
+    },
+    {
+      "code": "jkt",
+      "file": "jakarta.json",
+      "name": {
+        "en": "Jakarta"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. In Jakarta, RSCM (Jl. Diponegoro 71, Central Jakarta) is the national referral hospital. The UK government lists SOS Medika Klinik Cipete, Medistra Hospital and RS Pondok Indah as having English-speaking staff; SOS Medika Cipete (International SOS) is open 24/7, including public holidays.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. RSCM, Mayapada Hospital Jakarta Selatan and SOS Medika Klinik Cipete have 24-hour emergency care. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. In Jakarta, the private Angsamerah clinics (Menteng and Fatmawati) list PrEP, PEP and HIV treatment and prescribe PrEP after a doctor's consultation, but their subsidised PrEP needs an Indonesian ID card (KTP), so visitors should expect to pay. Jakarta's health office says all 44 district puskesmas (community health centres) offer HIV counselling and testing and HIV care and treatment; RSCM's integrated HIV clinic and RS St. Carolus's Ruang Carlo are long-established HIV treatment centres.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Jakarta, the Ministry of Health lists child and adolescent psychiatry as a flagship service of RS Soeharto Heerdjan, the public psychiatric hospital in Grogol (West Jakarta), and RSCM, the national referral hospital, has child and adolescent psychiatrists; private hospitals such as RS Pondok Indah also have child psychiatry. At public hospitals BPJS (national insurance) patients need a referral; self-paying patients pay fees. Adult ADHD services aren't publicly listed, so ask a psychiatrist (Sp.KJ).",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Jakarta for a prescription. RSCM is the Ministry of Health's national referral centre for diabetes, with a diabetes clinic offering education and diabetic foot care. Private hospitals with endocrinologists (Sp.PD-KEMD) include RS Premier Jatinegara, Medistra and Pantai Indah Kapuk Hospital; the UK government lists Medistra and RS Pondok Indah as having English-speaking staff."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "general-rscm": "https://keslan.kemkes.go.id/uptkami/detail/1",
+        "general-sos": "https://www.internationalsos.com/locations/indonesia/sos-medika-cipete",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "hiv-prep-private": "https://blog.angsamerah.com/prep-di-angsamerah/",
+        "hiv-puskesmas": "https://www.iapac.org/files/2023/10/REV12.30FTC2023_PHCSlideDeck3.pdf",
+        "hiv-emergency": "https://www.mayapadahospital.com/hospital/mayapada-hospital-jakarta-selatan",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "adhd-jakarta": "https://keslan.kemkes.go.id/uptkami/detail/26",
+        "adhd-jakarta-private": "https://www.rspondokindah.co.id/en/medical-specialties/tumbuh-kembang---edukasi-terpadu",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "diabetes-rscm": "https://www.kemkes.go.id/eng/%20rscm-dan-joslin-diabetes-center-amerika-jalin-kerja-sama-pengampuan-layanan-diabetes",
+        "diabetes-rscm-clinic": "https://idf.org/our-network/centres-of-excellence/dr-cipto-mangunkusumo-national-general-hospital-rscm-diabetes-clinic/",
+        "diabetes-private": "https://pikhospital.co.id/en/fasilities/layanan-unggulan/integrated-diabetes-clinic",
+        "diabetes-private-endocrinologist": "https://www.rspremierjatinegara.com/en/rspj/dr-suharko-soebardi-sp-pd-kemd"
+      }
+    },
+    {
+      "code": "jog",
+      "file": "yogyakarta.json",
+      "name": {
+        "en": "Yogyakarta"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. RSUP Dr. Sardjito, just north of the city centre in Sleman, is the main public referral and university teaching hospital, with a 24-hour emergency department; its outpatient clinics open Monday to Saturday and are closed on Sundays and public holidays. The UK government lists Sardjito, RS Bethesda and RS JIH (Jogja International Hospital) in Yogyakarta as having English-speaking staff.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. In Yogyakarta, HIV care is available at Sardjito Hospital's Edelweis clinic and RSUD Kota Yogyakarta's Klinik Melati (HIV/AIDS clinic); RS Panti Rapih's Klinik Carlo offers evening HIV counselling and testing for a fee (Rp197,500 including the lab test in 2025) as well as ARV treatment.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Yogyakarta, Grhasia, the provincial mental hospital in Pakem, runs child and adolescent psychiatry and adult psychiatry clinics; its mental health outpatients need a referral letter, while self-paying patients register with ID.",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Yogyakarta for a prescription. Sardjito Hospital has internal medicine and endocrine clinics (the endocrine clinic includes foot care) and a 24-hour emergency department; RS Panti Rapih runs a free online diabetes telenursing service."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-sardjito": "https://sardjito.go.id/rawat-jalan/",
+        "hiv-testing-fees": "https://pantirapih.or.id/rspr/klinik-carlo-rs-panti-rapih-bagi-pasien-hiv-aids/",
+        "adhd-local": "https://grhasia.jogjaprov.go.id/layanan_detail/index?id_page=667&kategori=310",
+        "diabetes-local": "https://sardjito.go.id/rawat-jalan/",
+        "diabetes-telenursing": "https://pantirapih.or.id/rspr/telenursing-manajemen-diabetes/"
+      }
+    },
+    {
+      "code": "sub",
+      "file": "surabaya.json",
+      "name": {
+        "en": "Surabaya"
+      },
+      "country": "ID",
+      "countryName": "Indonesia",
+      "jurisdiction": "Indonesia",
+      "dialCode": "+62",
+      "timezone": "Asia/Jakarta",
+      "currency": "IDR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Tourists pay for all medical care in Indonesia. Hospitals usually want proof of medical insurance or a deposit before treating you, so carry your insurance details. For a medical emergency call 119 (ambulance and rescue 118). Psychiatric services are limited. In Surabaya, RSUD Dr. Soetomo is East Java's main public referral hospital; the UK government lists it and Siloam Hospitals Surabaya (Gubeng) as having English-speaking staff. Since November 2023 all 63 of the city's puskesmas (community health centres) offer general examination, treatment and emergency care around the clock (the 40 outpatient-only ones on weekdays), open to all patients.",
+        "hiv": "The US State Department says it knows of no HIV entry restrictions for visitors or foreign residents of Indonesia. PEP must be started as soon as possible and within 72 hours: go to a hospital emergency department (IGD) and ask for HIV PEP. RSUD Dr. Soetomo, Universitas Airlangga Hospital and Siloam Hospitals Surabaya have 24-hour emergency departments. Indonesia's government PrEP programme requires Indonesian citizenship, so visitors should bring their own supply. Surabaya's health office (Dinas Kesehatan) said in December 2025 that HIV testing is offered at 126 sites (63 puskesmas, 62 hospitals and a clinic) and that puskesmas are the main places people with HIV get antiretroviral treatment. In 2022 it said testing was free and open to people from outside Surabaya, but the mayor said in 2025 that free HIV treatment at city facilities is guaranteed for holders of a Surabaya ID card (KTP), so visitors should expect to pay. Some puskesmas publish fees, e.g. Puskesmas Kalijudan: HIV rapid test Rp35,000 in 2026. RSUD Dr. Soetomo's UPIPI clinic is a long-established HIV treatment centre for patients from across East Java.",
+        "adhd": "Amphetamine and dexamphetamine are Category I narcotics in Indonesia, and the US State Department says amphetamine-based ADHD medicines such as Adderall and Vyvanse (lisdexamfetamine) are illegal there. Don't bring them. Methylphenidate (e.g. Ritalin, Concerta) is a Category II psychotropic: it's sold in Indonesia only as a slow-release tablet and only with a doctor's prescription. The Ministry of Health said in 2022 that atomoxetine was not available. If you bring prescribed medicine, carry a doctor's letter (your name as in your passport, the medicine, daily dose and that it's for personal use), keep it in its original packaging with the prescription, declare it on the All Indonesia arrival form, and bring only enough for your stay. BPOM's import rules require extra approval for narcotics and psychotropics, and travellers may be asked to complete a BPOM form, so contact BPOM before travelling with methylphenidate. Never post medicines to Indonesia. In Surabaya, children with ADHD are seen at RSUD Dr. Soetomo's child and adolescent psychiatry outpatient unit, and RSJ Menur, the provincial mental hospital, has a child and adolescent mental health clinic. At public hospitals BPJS (national insurance) patients need a referral; self-paying patients register with ID and pay fees. Adult ADHD services aren't publicly listed, so ask a psychiatrist (Sp.KJ).",
+        "diabetes": "Insulin is a prescription-only medicine (obat keras) in Indonesia, and buying prescription-only medicine without an Indonesian prescription is illegal, so bring enough insulin and supplies for your whole trip, in original packaging, with a doctor's letter and prescription, and declare them on arrival. If you need more, see a doctor in Surabaya for a prescription. RSUD Dr. Soetomo and Universitas Airlangga Hospital have endocrinologists (Sp.PD-KEMD), and Dr. Soetomo's paediatric endocrine division treats children with type 1 diabetes. Siloam Hospitals Surabaya lists endocrinologists and a 24-hour emergency department."
+      },
+      "noteSources": {
+        "general": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "general-facilities": "https://www.gov.uk/government/publications/indonesia-list-of-medical-facilities-and-funeral-directors/list-of-medical-facilities-in-indonesia",
+        "general-puskesmas": "https://www.detik.com/jatim/berita/d-7020762/63-puskesmas-di-surabaya-kini-buka-24-jam",
+        "hiv": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "hiv-prep": "https://hivpreventioncoalition.unaids.org/sites/default/files/attachments/indonesia_petunjuk_teknis_prep_2023_eng.pdf",
+        "hiv-testing-sites": "https://jatimtimes.com/baca/350576/20251202/092500/privacy",
+        "hiv-free-testing": "https://jatimtimes.com/baca/258694/20220120/174500/privacy",
+        "hiv-treatment-eligibility": "https://www.metrotvnews.com/read/NrWCoPaB-pemkot-surabaya-pastikan-layanan-hivaids-gratis-tak-terdampak-efisiensi",
+        "hiv-testing-fees": "https://dinkes.surabaya.go.id/portal_dinkes/storage/app/dokumen/20260624_1.%20STANDAR%20PELAYANAN%202026.pdf",
+        "adhd": "https://peraturan.go.id/files/permenkes-no-15-tahun-2025.pdf",
+        "adhd-methylphenidate": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes006.pdf",
+        "adhd-availability": "https://keslan.kemkes.go.id/view_artikel/997/mengenal-obat-obatan-pada-adhd",
+        "adhd-travel": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "adhd-bpom": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf",
+        "adhd-surabaya": "https://repository.unair.ac.id/32932/2/2.%20ABSTRAK.pdf",
+        "diabetes": "https://satusehat.kemkes.go.id/kfa-browser/poa-detail/93020912",
+        "diabetes-travel": "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+        "diabetes-surabaya": "https://keslan.kemkes.go.id/rumahsakit/profile/dElla2MxcGVEdGNTK1ZrRndFK3RwUT09"
+      }
+    },
+    {
+      "code": "bog",
+      "file": "bogota.json",
+      "name": {
+        "en": "Bogotá",
+        "es": "Bogotá"
+      },
+      "country": "CO",
+      "countryName": "Colombia",
+      "jurisdiction": "Bogotá D.C., Colombia",
+      "dialCode": "+57",
+      "timezone": "America/Bogota",
+      "currency": "COP",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Colombia's emergency number is 123 (ask for an ambulance). The UK government says private clinics in large cities give good care, while public facilities are often poorly funded; have travel health insurance and funds to pay. The UK FCDO publishes a list of facilities in Bogotá and Medellín with English-speaking staff. Colombian prescriptions must be written in Spanish with the generic medicine name.",
+        "hiv": "Colombia's Ministry of Health guideline (June 2023) says anyone exposed to HIV should go straight to an emergency department (urgencias) for PEP, which must start as soon as possible and no later than 72 hours after exposure, and is taken for 28–30 days. PrEP (oral tenofovir/emtricitabine) can be offered by hospitals, clinics and NGO or community services; the guideline sets no nationality requirement, but it doesn't say what people outside the Colombian health system pay, so ask the clinic first. In Bogotá, the city's 'Pruébate' points give free HIV tests (bring an ID document); Hospital Universitario San Ignacio runs an HIV programme with free PrEP, and AHF offers free rapid tests.",
+        "adhd": "Under Colombia's Resolución 1478 de 2006 (article 83), travellers entering Colombia may carry controlled medicines for personal use, up to a standard 30-day course, with a copy of the prescription. If you stay longer than a month and need to continue, a doctor licensed in Colombia must write a new prescription. Methylphenidate is a controlled medicine sold only by pharmacies authorised by the Fondo Nacional de Estupefacientes or the departmental fund, on a special prescription (recetario oficial or institutional form) collected within 15 days. Amphetamine-type stimulants are controlled with a 30-day prescription limit; this guide hasn't confirmed which amphetamine or lisdexamfetamine products are sold in Colombia. Keep medicines in their original packaging in your hand luggage. In Bogotá, Fundación Santa Fe's child and adolescent psychiatry lists ADHD among the problems it treats, and Hospital San Ignacio has child and adult psychiatry clinics.",
+        "diabetes": "Bring enough insulin and supplies for your trip in your hand luggage, in original containers, with a copy of your prescription (the UK government advises this for Colombia). Colombian prescriptions must be in Spanish and use generic names. This guide hasn't confirmed whether pharmacies sell insulin without a local prescription; the large private hospitals listed have emergency departments. In Bogotá, Fundación Santa Fe and Hospital San Ignacio have endocrinology services, and the Asociación Colombiana de Diabetes runs a diabetes centre with education and a foot clinic."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "general-facilities": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+        "hiv": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-profilaxis-preesposicion-vih-prep.pdf",
+        "adhd": "https://normograma.invima.gov.co/compilacion/docs/resolucion_minproteccion_1478_2006.htm",
+        "adhd-methylphenidate": "https://fne.minsalud.gov.co/Medicamentos-del-Estado/PublishingImages/Paginas/Portafolio/Metilfenidato/Informacion_para_pacientes.pdf",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "hiv-testing": "https://www.saludcapital.gov.co/cmpas/Documents/VIH_en_Bogota.pdf",
+        "hiv-prep": "https://www.husi.org.co/en/servicios-y-especialidades/especialidades-clinicas/infectologia"
+      }
+    },
+    {
+      "code": "bue",
+      "file": "buenos-aires.json",
+      "name": {
+        "en": "Buenos Aires",
+        "es": "Buenos Aires"
+      },
+      "country": "AR",
+      "countryName": "Argentina",
+      "jurisdiction": "Ciudad Autónoma de Buenos Aires, Argentina",
+      "dialCode": "+54",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "currency": "ARS",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "For an emergency call 107 (SAME ambulance) or 911, or go to a hospital emergency department (guardia). Public hospitals must treat emergencies whatever your migration status or ability to pay. Since March 2025 the City of Buenos Aires charges foreigners without Argentine residence for scheduled, non-emergency care in its public hospitals, and since 12 August 2026 national hospitals do too (Resolución 1066/2026): outside emergencies, care is given on showing health insurance or after paying. Bring travel insurance that covers treatment.",
+        "hiv": "PEP must start within 72 hours: go to the nearest hospital guardia and ask for it. Fundación Huésped says public guardias, obras sociales and prepagas must give PEP free, immediately and confidentially, and that PrEP is free in public hospitals and health centres; whether non-resident visitors are charged for scheduled PrEP visits under the 2025–2026 rules isn't confirmed, so ask. Free, confidential rapid HIV and syphilis tests are offered at City health centres (CeSAC), several hospitals and NGOs such as Fundación Huésped (WhatsApp +54 9 11 6468-1673). National HIV line: 0800 333 3444.",
+        "adhd": "Argentina's psychotropics law (Ley 19.303) tightly controls prescribing: for List II psychotropics a doctor must write an official prescription form, it is dispensed once, and no more than 20 days' treatment can be prescribed. Under Mercosur rules, travellers carrying medicines that contain narcotics or psychotropics must carry a legalised prescription giving patient name and address, drug, active ingredient, strength, form, quantity and dose, and the doctor's name, signature and registration number. Quantity limits for visitors aren't published: bring your prescription and check with ANMAT before you travel. INECO offers adult and child ADHD assessment privately.",
+        "diabetes": "The City's public diabetes network (Red de Diabetes) runs diabetes care and education in its hospitals and some health centres, but non-emergency visits are charged to non-resident foreigners. Private hospitals such as the Hospital Británico have 24-hour emergency departments and international patient offices. Bring enough insulin and supplies, and your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.elsol.com.ar/wp-content/uploads/2026/08/aviso_345792.pdf",
+        "general-emergencies": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-argentina",
+        "general-caba": "https://chequeado.com/el-explicador/cobro-a-extranjeros-en-hospitales-publicos-claves-para-entender-como-esta-funcionando-en-caba-y-otras-jurisdicciones/",
+        "hiv": "https://huesped.org.ar/informacion/vih-informacion",
+        "hiv-testing": "https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0",
+        "hiv-line": "https://www.argentina.gob.ar/node/45795",
+        "adhd": "https://www.argentina.gob.ar/normativa/nacional/norma-20966/texto",
+        "adhd-travel": "https://www.argentina.gob.ar/node/160068",
+        "diabetes": "https://buenosaires.gob.ar/gcaba_historico/diabetes/programa-de-prevencion-y-asistencia-la-diabetes"
+      }
+    },
+    {
+      "code": "lim",
+      "file": "lima.json",
+      "name": {
+        "en": "Lima",
+        "es": "Lima"
+      },
+      "country": "PE",
+      "countryName": "Peru",
+      "jurisdiction": "Lima, Peru",
+      "dialCode": "+51",
+      "timezone": "America/Lima",
+      "currency": "PEN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "For an ambulance call 106. Private ambulance services operate in Lima and must be paid for; have insurance or funds for treatment. Many medicines are sold over the counter in Peru, but some need a local prescription. Medical care is harder to get outside Lima.",
+        "hiv": "PEP is free from Ministry of Health (MINSA) facilities, especially emergency departments, and must start within 72 hours. Since 2023 MINSA has given PrEP free at public facilities in Lima, including Hospital María Auxiliadora, Hospital de Emergencias Villa El Salvador and several health centres; call MINSA's line 113 (option 3) to find one. Antiretroviral treatment is given at major MINSA hospitals. A November 2024 law (Ley 32154) lets uninsured non-resident foreigners with HIV join the public SIS insurance temporarily, with a passport or other ID. Pre-treatment lab tests may not be covered.",
+        "adhd": "Methylphenidate (e.g. Ritalin) is a controlled psychotropic in Peru (List IIIA), as is dexamphetamine. Medicines on Lists IA and IB, including methamphetamine, are prohibited. Lisdexamfetamine and atomoxetine are not on the controlled-substances catalogue, which doesn't mean they are sold in Peru. Methylphenidate 10 mg tablets are on the national essential medicines list and are dispensed by public mental health hospitals. Pharmacies are fined for selling psychotropics without a prescription. Customs allows medicines clearly for a traveller's personal use, but DIGEMID says psychotropics are subject to control and its personal-import authorisation needs a prescription from a prescriber in Peru. This guide found no official rule for travellers carrying stimulants, so contact DIGEMID before you travel (+51 1 631 4300, ext. 6300) and carry your prescription.",
+        "diabetes": "Hospital Loayza's endocrinology service runs a diabetic-foot programme. Free type 1 diabetes care for children is offered under the Changing Diabetes in Children programme in Lima Sur, including at Hospital de Emergencias Villa El Salvador; INSN Breña has a children's diabetes programme. Private hospitals such as Clínica Ricardo Palma have 24-hour emergency departments. This guide hasn't confirmed whether pharmacies need a prescription for insulin; bring enough insulin and supplies and your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/peru/health",
+        "hiv": "https://www.elperuano.pe/noticia/257045-nuevo-beneficio-sis-extranjeros-con-tb-o-vih-podran-afiliarse-temporalmente",
+        "hiv-prep": "https://andina.pe/agencia/noticia-minsa-entrega-gratis-pastilla-reduce-riesgo-contraer-vih-donde-encuentras-956299.aspx",
+        "hiv-pep": "https://andina.pe/ingles/noticia-tuviste-una-conducta-sexual-riesgo-este-tratamiento-evita-transmision-del-vih-734292.aspx",
+        "hiv-treatment": "https://data.unhcr.org/ar/documents/download/69617",
+        "adhd": "https://www.digemid.minsa.gob.pe/Archivos/PortalWeb/Informativo/Catalogacion/SUSTANCIA_CONTROLADA_NOVIEMBRE_2024.pdf",
+        "adhd-import": "https://www.digemid.minsa.gob.pe/Archivos/PortalWeb/Tramites/PersonaNatural/ProductosFarmaceuticos/Consideraciones_%202026.pdf",
+        "adhd-customs": "https://www.sunat.gob.pe/orientacionaduanera/viajeros/formatos/DDJJ-Espanol.pdf",
+        "adhd-pnume": "https://api-repositorio-digemid.minsa.gob.pe/server/api/core/bitstreams/5687a3a4-7ced-4ab2-8b1d-77814bc60cd2/content",
+        "adhd-prescription": "https://andina.pe/agencia/noticia-multa-vender-psicofarmacos-sin-exigir-receta-medica-es-4950-soles-942321.aspx",
+        "diabetes": "https://andina.pe/agencia/noticia-clinica-diabetes-tipo-1-inicia-atencion-hospital-emergencias-villa-salvador-892647.aspx",
+        "diabetes-loayza": "https://andina.pe/agencia/noticia-hospital-loayza-alerta-sobre-aumento-pie-diabetico-temporada-verano-1060529.aspx"
+      }
+    },
+    {
+      "code": "mde",
+      "file": "medellin.json",
+      "name": {
+        "en": "Medellín",
+        "es": "Medellín"
+      },
+      "country": "CO",
+      "countryName": "Colombia",
+      "jurisdiction": "Antioquia, Colombia",
+      "dialCode": "+57",
+      "timezone": "America/Bogota",
+      "currency": "COP",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Colombia's emergency number is 123 (ask for an ambulance). The UK government says private clinics in large cities give good care, while public facilities are often poorly funded; have travel health insurance and funds to pay. The UK FCDO publishes a list of facilities in Bogotá and Medellín with English-speaking staff. Colombian prescriptions must be written in Spanish with the generic medicine name.",
+        "hiv": "Colombia's Ministry of Health guideline (June 2023) says anyone exposed to HIV should go straight to an emergency department (urgencias) for PEP, which must start as soon as possible and no later than 72 hours after exposure, and is taken for 28–30 days. PrEP (oral tenofovir/emtricitabine) can be offered by hospitals, clinics and NGO or community services; the guideline sets no nationality requirement, but it doesn't say what people outside the Colombian health system pay, so ask the clinic first. In Medellín, the city health department gives free HIV tests at a fixed point at the Gerencia de Diversidades on Tuesdays, mainly for key populations; uninsured people and migrants who test positive are referred to the public network (Metrosalud).",
+        "adhd": "Under Colombia's Resolución 1478 de 2006 (article 83), travellers entering Colombia may carry controlled medicines for personal use, up to a standard 30-day course, with a copy of the prescription. If you stay longer than a month and need to continue, a doctor licensed in Colombia must write a new prescription. Methylphenidate is a controlled medicine sold only by pharmacies authorised by the Fondo Nacional de Estupefacientes or the departmental fund, on a special prescription (recetario oficial or institutional form) collected within 15 days. Amphetamine-type stimulants are controlled with a 30-day prescription limit; this guide hasn't confirmed which amphetamine or lisdexamfetamine products are sold in Colombia. Keep medicines in their original packaging in your hand luggage. In the Medellín area, the public Hospital Mental de Antioquia (in Bello) assesses ADHD through neuropsychology and has child psychiatry.",
+        "diabetes": "Bring enough insulin and supplies for your trip in your hand luggage, in original containers, with a copy of your prescription (the UK government advises this for Colombia). Colombian prescriptions must be in Spanish and use generic names. This guide hasn't confirmed whether pharmacies sell insulin without a local prescription; the large private hospitals listed have emergency departments. In Medellín, San Vicente Fundación (adult and children's hospitals) and Clínica Las Américas have endocrinology services that treat diabetes."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "general-facilities": "https://www.gov.uk/government/publications/colombia-list-of-medical-facilities/list-of-medical-facilities-in-colombia",
+        "hiv": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-profilaxis-preesposicion-vih-prep.pdf",
+        "adhd": "https://normograma.invima.gov.co/compilacion/docs/resolucion_minproteccion_1478_2006.htm",
+        "adhd-methylphenidate": "https://fne.minsalud.gov.co/Medicamentos-del-Estado/PublishingImages/Paginas/Portafolio/Metilfenidato/Informacion_para_pacientes.pdf",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/colombia/health",
+        "hiv-testing": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-fortalece-la-educacion-y-atencion-en-salud-sexual-con-5-000-personas-impactadas-en-2025/"
+      }
+    },
+    {
+      "code": "mex",
+      "file": "mexico-city.json",
+      "name": {
+        "en": "Mexico City",
+        "es": "Ciudad de México"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Ciudad de México, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Mexico_City",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front, or leave a deposit, and claim from your insurer later; not all deal directly with insurers. In an emergency dial 911; in Mexico City the emergency buttons on street CCTV posts connect straight to emergency services. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them.",
+        "hiv": "The city's public HIV service is the Clínicas Especializadas Condesa (Benjamín Hill 24 in Condesa, and Iztapalapa): HIV and STI tests, PrEP, PEP and antiretroviral treatment. Testing is free, and treatment is free for people living with HIV in Mexico City who have no social security. Their programme for survivors of sexual violence, including prophylaxis, is free whatever your nationality; official sources don't say whether short-term visitors can start PrEP, so ask. The city's trans health unit (USIPT) also offers PrEP and PEP. PEP has to start within 72 hours and lasts 28 days; Mexican state health guidance says you can ask for it at any hospital. IMSS members can ask their family medicine unit (UMF) about PrEP.",
+        "adhd": "Mexico's consulates say you can bring medicines, including psychotropic ones, if you carry the prescription, bring only the amount you need for your stay, and have your doctor's professional licence number or contact details. Rules for controlled medicines such as stimulants are set by COFEPRIS; if in doubt contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish. The public children's psychiatric hospital's ADHD guide uses methylphenidate (immediate and extended release), lisdexamfetamine and atomoxetine. Public child psychiatry is at Hospital Psiquiátrico Infantil Juan N. Navarro (under-18s); the Instituto Nacional de Psiquiatría sees people aged 13 and over after a Preconsulta assessment.",
+        "diabetes": "The Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán runs a diabetes clinic (including type 1, insulin pumps and diabetic foot care) and the CAIPaDi programme for adults with recently diagnosed type 2 diabetes; entry is through Preconsulta with a doctor's referral and can take weeks. The city government runs free diabetes clinics for people with type 2 diabetes and a free paediatric endocrinology clinic at Hospital Pediátrico Azcapotzalco. For urgent problems go to a 24-hour emergency department (Médica Sur, ABC, Hospital Angeles) and expect to pay up front. Many pharmacies in large cities open 24 hours and many have a doctor who can assess you and prescribe; bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "general-payment": "https://gpa-mprod-mwp.s3.amazonaws.com/uploads/sites/15/2021/04/CDMX_HospitalList20200407.pdf",
+        "hiv": "https://condesa.cdmx.gob.mx/boletin/boletin-condesa-abr-jun-2025.pdf",
+        "hiv-system": "https://salud.cdmx.gob.mx/storage/app/media/2026/16042026-secretaria-de-salud-publica-crea-el-sistema-condesa-para-fortalecer-la-prevencion-y-atencion-del-vih-y-sida-en-la-cdmx.pdf",
+        "hiv-free": "https://condesa.cdmx.gob.mx/boletin/abr-jun-2026/boletin-condesa-6.pdf",
+        "hiv-testing": "https://salud.cdmx.gob.mx/storage/app/uploads/public/66d/75f/ea2/66d75fea23983398515479.pdf",
+        "hiv-trans": "https://salud.cdmx.gob.mx/storage/app/uploads/public/667/1e4/648/6671e4648365b562824433.pdf",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "hiv-prep-imss": "https://www.imss.gob.mx/node/101410",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-bringing-medicines": "https://consulmex.sre.gob.mx/montreal/index.php/es/viaje-a-mexico/396-que-puedo-llevar-en-mi-viaje-a-mexico",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "adhd-medicines": "https://www.gob.mx/cms/uploads/attachment/file/304293/Trastorno_por_Deficit_de_Atencion_e_Hiperactividad__TDAH__2018.pdf",
+        "adhd-inprf": "https://tutoria.unam.mx/assets/pdfs/DAD/DAD107.pdf",
+        "diabetes": "https://www.incmnsz.mx/2023/manuales/Organizacion_Endocrinologia_y_Metabolismo_de_Lipidos_2021.pdf",
+        "diabetes-preconsulta": "https://www.incmnsz.mx/2026/triptico-Preconsulta.pdf",
+        "diabetes-caipadi": "https://www.incmnsz.mx/2023/CAIPaDi/CAIPaDi_SECTEI.pdf",
+        "diabetes-city-clinics": "https://salud.cdmx.gob.mx/storage/app/media/2018-2024/manual-para-pacientes-viviendo-con-diabetes-viviendo-bien-clinica-diabetes-portada-4-1.pdf",
+        "diabetes-children": "https://www.salud.cdmx.gob.mx/storage/app/uploads/public/644/eb5/b23/644eb5b23cc40824298604.pdf",
+        "diabetes-pharmacies": "https://www.gov.uk/foreign-travel-advice/mexico/health"
+      }
+    },
+    {
+      "code": "mty",
+      "file": "monterrey.json",
+      "name": {
+        "en": "Monterrey",
+        "es": "Monterrey"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Nuevo León, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Monterrey",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front and claim from your insurer later; not all deal directly with insurers. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them. This guide covers the Monterrey metro area, including San Pedro Garza García, San Nicolás de los Garza and Guadalupe.",
+        "hiv": "The state's HIV clinic is CAPASITS Monterrey (Calle Miguel Barragán s/n, Colonia Industrial; +52 81 8374 4773), which treats people with HIV who have no social security cover. The state HIV programme, Coesida, offers free rapid HIV, syphilis and hepatitis C tests at events and has said people with a risky exposure can come to it for PrEP or PEP. IMSS offers PrEP to its insured members through their family-medicine unit. PEP has to start within 72 hours; Mexican state health guidance says you can ask for it at any hospital.",
+        "adhd": "Public psychiatry is at the Hospital Universitario (UANL): first visits must be booked by phone and its website does not describe an ADHD clinic. TecSalud's Hospital Zambrano Hellion in San Pedro Garza García has a neurodevelopmental clinic that includes ADHD, and child psychiatry. Rules for bringing controlled medicines such as stimulants into Mexico are set by COFEPRIS, and this guide hasn't confirmed them: contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish.",
+        "diabetes": "The Hospital Universitario (UANL) has endocrinology and paediatric endocrinology clinics; a paediatric endocrinology visit costs 310 pesos, with reductions for people who cannot pay. TecSalud's Hospital Zambrano Hellion has a 24-hour emergency department and adult and paediatric endocrinologists who treat diabetes. Many pharmacies in large Mexican cities open 24 hours; bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "hiv": "https://www.cedhnl.org.mx/bs/secciones/publicaciones/cartillas/Cartilla-VIH-2022.pdf",
+        "hiv-coesida": "https://www.publimetro.com.mx/nuevo-leon/2026/06/14/coesida-entregara-200-mil-preservativos-y-aplicara-pruebas-de-vih-durante-el-mundial/",
+        "hiv-imss-prep": "https://www.imss.gob.mx/node/101410",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "adhd-public": "https://www.medicina.uanl.mx/psiquiatria/?page_id=385",
+        "adhd-private": "https://www.tecsalud.mx/neurologia",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes-public": "https://www.medicina.uanl.mx/pediatria/?page_id=660",
+        "diabetes-emergency": "https://www.tecsalud.mx/urgencias"
+      }
+    },
+    {
+      "code": "pvr",
+      "file": "puerto-vallarta.json",
+      "name": {
+        "en": "Puerto Vallarta",
+        "es": "Puerto Vallarta"
+      },
+      "country": "MX",
+      "countryName": "Mexico",
+      "jurisdiction": "Jalisco, Mexico",
+      "dialCode": "+52",
+      "timezone": "America/Mexico_City",
+      "currency": "MXN",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "Hospitals in Mexico may ask you to pay up front and claim from your insurer later; not all deal directly with insurers. The German embassy notes that the first phone contact with a hospital is usually in Spanish and that bills are often paid in instalments every 2–3 days before discharge. Prescriptions issued outside Mexico should be translated into Spanish, and pharmacies may still refuse them. Nuevo Vallarta and Bucerías, across the bay, are in the state of Nayarit, which runs its own public health services.",
+        "hiv": "The state's HIV clinic is CAPASITS Puerto Vallarta (Aldama 1013, Villas del Real; +52 322 299 4715), which offers free testing, treatment and PrEP; free PrEP is for Mexicans and residents, and a 2026 guide says it needs a CURP and a Jalisco address. Visitors can get free rapid HIV tests and fee-based PrEP and PEP at the Vallarta Gay+ Community Center in Centro. PEP has to start within 72 hours; Mexican state health guidance says you can ask for it at any hospital.",
+        "adhd": "No ADHD specialist service in Puerto Vallarta is confirmed yet; ask the private hospitals whether a psychiatrist can see you. Rules for bringing controlled medicines such as stimulants into Mexico are set by COFEPRIS, and this guide hasn't confirmed them: contact COFEPRIS before you travel (800 033 5050, contactociudadano@cofepris.gob.mx). Carry your prescription translated into Spanish.",
+        "diabetes": "No specialist adult diabetes centre is confirmed yet. CMQ's three hospitals (two in Puerto Vallarta, one in Bucerías) have 24/7 emergency departments and internists who treat diabetes, and Hospiten has a paediatric endocrinologist. Jalisco's 'Somos Uno' programme provides insulin, glucose sensors and care for children and young people with type 1 diabetes, including in the Puerto Vallarta health region. Bring enough insulin and supplies and a Spanish translation of your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "general-hospitals": "https://mexiko.diplo.de/resource/blob/2644726/325169311e27feaf374d0521a752165b/hospitales-data.pdf",
+        "hiv": "https://outandaboutpv.com/prep-offered-free-by-capasits/",
+        "hiv-visitors": "https://gaypv.com/blog/lifestyletrending/vallarta-gay-center-guide/",
+        "hiv-pep": "https://salud.sonora.gob.mx/media/attachments/2026/01/05/pep-y-prep-documento-2025.pdf",
+        "adhd": "https://www.gob.mx/cofepris",
+        "adhd-prescriptions": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes": "https://www.gov.uk/foreign-travel-advice/mexico/health",
+        "diabetes-private": "https://hospitalcmq.com/doctors/internists-in-puerto-vallarta/",
+        "diabetes-children": "https://www.cronica.com.mx/jalisco/bienestar/2026/07/18/supervisan-en-puerto-vallarta-atencion-a-menores-con-diabetes-tipo-1-del-programa-somos-uno/"
+      }
+    },
+    {
+      "code": "sao",
+      "file": "sao-paulo.json",
+      "name": {
+        "en": "São Paulo",
+        "pt": "São Paulo"
+      },
+      "country": "BR",
+      "countryName": "Brazil",
+      "jurisdiction": "São Paulo, Brazil",
+      "dialCode": "+55",
+      "timezone": "America/Sao_Paulo",
+      "currency": "BRL",
+      "localLanguages": [
+        "pt"
+      ],
+      "uiLanguage": "pt",
+      "notes": {
+        "general": "For an ambulance call 192 (SAMU); police 190. Public health care (SUS) is free; private hospitals expect payment or insurance. City STI/HIV services open Monday–Friday 07:00–19:00.",
+        "hiv": "PEP has to start within 72 hours, ideally within 2 hours. All of the city's STI/Aids services (CTAs and SAEs) give PrEP and PEP free on weekdays; in the evening go to the Estação Prevenção Jorge Beloqui inside República metro station (Tuesday–Saturday 17:00–23:00) or use the SPrEP channel in the e-saúdeSP app (every day 18:00–22:00). The public health system (SUS) gives antiretroviral treatment free to foreigners, including tourists and other non-residents: a Ministry of Health note says non-residents need a medicine request form filled in by a Brazilian health service, a passport and a signed statement that they are passing through, with their expected return date.",
+        "adhd": "Brazil's public system (SUS) doesn't supply ADHD medicines: the 2022 national ADHD protocol recommends non-drug treatment, and the health technology agency Conitec advised against adding methylphenidate and lisdexamfetamine. Anvisa lets travellers bring medicines for their own use in a quantity that matches the treatment, in the original packaging and with the prescription, but some controlled substances need Anvisa's authorisation first; in 2021 it refused a personal import of lisdexamfetamine because Venvanse is registered in Brazil. This guide hasn't confirmed whether Brazilian pharmacies accept foreign prescriptions for stimulants, so expect to need a Brazilian doctor. Contact Anvisa before you travel (0800 642 9782) and carry your prescription. The Institute of Psychiatry at Hospital das Clínicas runs a public adult ADHD clinic, by SUS referral only.",
+        "diabetes": "The Farmácia Popular programme gives human insulin (NPH and regular) free at accredited pharmacies to people with a valid prescription (public or private), photo ID and a CPF (Brazilian tax number), so most visitors can't use it. Bring enough insulin and supplies, with your prescription. Hospital Sírio-Libanês (private) has a diabetes technology centre for pumps and sensors, and ADJ Diabetes Brasil gives free nurse, nutrition and podiatry appointments."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/brazil/getting-help",
+        "hiv-foreigners": "https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2018/nota_informativa_no_032018_-_recomendacoes_sobre_o_atendimento_e_o_fornecimento_de_antirretrovirais_arv_para_pessoas_estrangeiras_vivendo_com_hiv_no_bras.pdf",
+        "adhd": "https://www.gov.br/conitec/pt-br/midias/protocolos/portariaconjuntan14pcdttranstornododeficitdeatencaocomhiperatividadetdah.pdf",
+        "adhd-import": "https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/20745/1/SEI_3867482_Decisao.pdf",
+        "adhd-lisdexamfetamine": "https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos/cd-442-2021-voto.pdf",
+        "adhd-anvisa": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/importacao",
+        "diabetes": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/insulinas-humanas",
+        "hiv": "https://prefeitura.sp.gov.br/web/saude/w/istaids/248175",
+        "hiv-network": "https://prefeitura.sp.gov.br/web/saude/w/istaids/enderecos-ist-aids"
+      }
+    },
+    {
+      "code": "rio",
+      "file": "rio-de-janeiro.json",
+      "name": {
+        "en": "Rio de Janeiro",
+        "pt": "Rio de Janeiro"
+      },
+      "country": "BR",
+      "countryName": "Brazil",
+      "jurisdiction": "Rio de Janeiro, Brazil",
+      "dialCode": "+55",
+      "timezone": "America/Sao_Paulo",
+      "currency": "BRL",
+      "localLanguages": [
+        "pt"
+      ],
+      "uiLanguage": "pt",
+      "notes": {
+        "general": "For an ambulance call 192 (SAMU); police 190. Public health care (SUS) is free; private hospitals expect payment or insurance. The city's 1746 line (24 hours) and prefeitura.rio/ondeseratendido find your nearest clinic.",
+        "hiv": "PEP has to start within 72 hours. Any city primary care clinic (Clínica da Família or CMS) can prescribe PrEP, and the CMS Rocha Maia in Botafogo runs a PrEP service every day 07:00–22:00 without an appointment. The public health system (SUS) gives antiretroviral treatment free to foreigners, including tourists and other non-residents: a Ministry of Health note says non-residents need a medicine request form filled in by a Brazilian health service, a passport and a signed statement that they are passing through, with their expected return date.",
+        "adhd": "Brazil's public system (SUS) doesn't supply ADHD medicines: the 2022 national ADHD protocol recommends non-drug treatment, and the health technology agency Conitec advised against adding methylphenidate and lisdexamfetamine. Anvisa lets travellers bring medicines for their own use in a quantity that matches the treatment, in the original packaging and with the prescription, but some controlled substances need Anvisa's authorisation first; in 2021 it refused a personal import of lisdexamfetamine because Venvanse is registered in Brazil. This guide hasn't confirmed whether Brazilian pharmacies accept foreign prescriptions for stimulants, so expect to need a Brazilian doctor. Contact Anvisa before you travel (0800 642 9782) and carry your prescription.",
+        "diabetes": "The Farmácia Popular programme gives human insulin (NPH and regular) free at accredited pharmacies to people with a valid prescription (public or private), photo ID and a CPF (Brazilian tax number), so most visitors can't use it. Bring enough insulin and supplies, with your prescription. The state's IEDE institute in Centro is the public reference centre for diabetes."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/brazil/getting-help",
+        "hiv-foreigners": "https://www.gov.br/aids/pt-br/central-de-conteudo/notas-informativas/2018/nota_informativa_no_032018_-_recomendacoes_sobre_o_atendimento_e_o_fornecimento_de_antirretrovirais_arv_para_pessoas_estrangeiras_vivendo_com_hiv_no_bras.pdf",
+        "adhd": "https://www.gov.br/conitec/pt-br/midias/protocolos/portariaconjuntan14pcdttranstornododeficitdeatencaocomhiperatividadetdah.pdf",
+        "adhd-import": "https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/20745/1/SEI_3867482_Decisao.pdf",
+        "adhd-lisdexamfetamine": "https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos/cd-442-2021-voto.pdf",
+        "adhd-anvisa": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/importacao",
+        "diabetes": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/insulinas-humanas",
+        "hiv": "https://prefeitura.rio/saude/prefeitura-amplia-acesso-a-profilaxia-ao-hiv/",
+        "general-1746": "https://prefeitura.rio/"
+      }
+    },
+    {
+      "code": "sel",
+      "file": "seoul.json",
+      "name": {
+        "en": "Seoul"
+      },
+      "country": "KR",
+      "countryName": "South Korea",
+      "jurisdiction": "South Korea",
+      "dialCode": "+82",
+      "timezone": "Asia/Seoul",
+      "currency": "KRW",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "For an ambulance call 119; police 112. The tourist hotline 1330 helps in English and other languages (07:00–midnight), and the Danuri call centre (1577-1366) interprets 24 hours. Big hospitals run international clinics with English-speaking staff for patients without Korean health insurance, such as Seoul National University Hospital, Severance and Samsung Medical Center.",
+        "hiv": "PEP has to start within 72 hours: go to a hospital emergency department. All 25 district public health centres give free, anonymous rapid HIV tests to anyone, and KHAP's centres in Itaewon and Gireum test foreign residents free and anonymously. PrEP is prescribed at infectious-diseases clinics; without national health insurance it costs about 400,000 won a month. The government PrEP support scheme (you pay 60,000 won a month) is only for people in national health insurance, and undocumented foreigners can't use it.",
+        "adhd": "Anyone entering Korea with medicines that contain narcotics or psychotropic substances needs a permit from the Ministry of Food and Drug Safety (MFDS) before arrival, whatever their nationality; apply online (English help +82-43-719-1564). Methylphenidate is controlled and needs a Korean prescription, and no amphetamine products (such as Adderall) are approved in Korea. Psychiatrists assess with diagnostic criteria and at least one rating scale before prescribing stimulants.",
+        "diabetes": "Bring enough insulin and supplies with your prescription. International clinics at Seoul National University Hospital and Samsung Medical Center can refer you to endocrinology, and SNUH's Children's Hospital has paediatric endocrinology."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/south-korea/getting-help",
+        "general-hospitals": "https://snuh.org/global/en/patients/EN02002001.do",
+        "hiv": "https://www.koreatimes.co.kr/southkorea/health/20240501/seoul-city-provides-free-anonymous-hiv-testing-at-community-health-centers",
+        "hiv-prep": "https://www.khap.org/sub/sub03_03.php",
+        "hiv-prep-cost": "https://www.ishap.org/content/prevention_05",
+        "hiv-khap": "https://kdca.go.kr/eng/4472/subview.do",
+        "adhd": "https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=72497",
+        "adhd-amphetamine": "https://www.asiae.co.kr/en/article/2024110515143572781",
+        "adhd-assessment": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7324844",
+        "diabetes": "https://www.samsunghospital.com/en/departments.do"
+      }
+    },
+    {
+      "code": "ber",
+      "file": "berlin.json",
+      "name": {
+        "en": "Berlin"
+      },
+      "country": "DE",
+      "countryName": "Germany",
+      "jurisdiction": "Berlin, Germany",
+      "dialCode": "+49",
+      "timezone": "Europe/Berlin",
+      "currency": "EUR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "For an ambulance call 112; police 110. You may bring medicines for your own use, as a rule up to three months' supply; for controlled medicines, see the ADHD note.",
+        "hiv": "PEP should start as soon as possible, at the latest within 48–72 hours. Checkpoint BLN in Neukölln gives PEP Monday–Thursday 15:00–20:00 and anonymous HIV and STI tests for a small fee (free if you have little money); at other times go to a hospital emergency department such as Charité Campus Virchow or Benjamin Franklin, or Vivantes Auguste-Viktoria-Klinikum. The district sexual health centres test anonymously and give uninsured people on a low income PrEP check-ups and a private prescription. With health insurance, PrEP and HIV treatment come from HIV specialist practices (Schwerpunktpraxen).",
+        "adhd": "Prescribed narcotic medicines may be carried in amounts suited to the length of the trip. If you live in a Schengen country, bring an Article 75 certificate filled in by your doctor and authenticated by your health authority (valid up to 30 days, one per medicine). From outside Schengen, BfArM points to the INCB guidance: carry a certificate or the prescription showing the generic name, single and daily doses and the trip length. ADHD stimulants are controlled in Germany. Charité runs a specialist clinic for adult ADHD at Campus Benjamin Franklin.",
+        "diabetes": "You can bring insulin and supplies for your own use (as a rule up to three months' supply). Charité's paediatric diabetes centre at Campus Virchow treats children and teenagers, with insulin pumps and CGM."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/germany/getting-help",
+        "general-medicines": "https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland",
+        "hiv": "https://checkpoint-bln.de/en/",
+        "hiv-pep-hospitals": "https://ratiopharm.de/assets/media/ratiopharm-de_RWD/Ratgeber/HIV/PEP-Kliniken-Stand-Aug_2018.pdf",
+        "hiv-zsg": "https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/gesundheitsamt/fachbereiche/artikel.833280.php",
+        "hiv-infrastructure": "https://www.berlin.de/sen/gesundheit/gesundheitsfoerderung-und-praevention/sti/infrastruktur-1364608.php",
+        "adhd": "https://bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Travelling-with-narcotic-drugs/_node.html",
+        "adhd-stimulants": "https://adxs.org/en/page/458/taking-stimulants-abroad",
+        "diabetes": "https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland"
+      }
+    },
+    {
+      "code": "bcn",
+      "file": "barcelona.json",
+      "name": {
+        "en": "Barcelona",
+        "es": "Barcelona"
+      },
+      "country": "ES",
+      "countryName": "Spain",
+      "jurisdiction": "Catalonia, Spain",
+      "dialCode": "+34",
+      "timezone": "Europe/Madrid",
+      "currency": "EUR",
+      "localLanguages": [
+        "es"
+      ],
+      "uiLanguage": "es",
+      "notes": {
+        "general": "In an emergency call 112. Registering with the Catalan public health service (CatSalut) requires being on the local residents' register (padrón), so short-term visitors usually rely on emergency departments, private care or travel insurance.",
+        "hiv": "PEP has to start within 72 hours: go to a hospital emergency department; Hospital Clínic's HIV unit treats about 900 people a year who ask for PEP. Drassanes Vall d'Hebron gives fast HIV and STI tests by online booking without a GP referral, and BCN Checkpoint tests free and anonymously. Public PrEP in Catalonia has long waiting lists (more than 4,000 people, over two years at BCN Checkpoint); a pilot to give PrEP free from pharmacies was announced for 2027.",
+        "adhd": "Spain's medicines agency (AEMPS) requires travellers carrying narcotic or psychotropic medicines above the INCB thresholds to get its authorisation: email estupefacientes_viajeros@aemps.es at least 10 days before you travel, with the application form, a medical certificate, your prescription, a passport copy and your tickets. You may bring up to three months' supply, and no permit is needed just to transit. Vall d'Hebron's psychiatry department runs a programme for ADHD in adults.",
+        "diabetes": "Hospital Clínic's Diabetes Unit treats adults (CGM, insulin pumps, hybrid closed-loop systems); children go to Hospital Sant Joan de Déu, whose diabetes unit is the largest in Spain. Bring insulin and supplies with your prescription."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/spain/getting-help",
+        "general-catsalut": "https://www.barcelona.cat/internationalwelcome/need/health-care",
+        "hiv": "https://www.elsevier.es/en-revista-enfermedades-infecciosas-microbiologia-clinica-english-428-articulo-prep-program-experience-in-hospital-S2529993X22001393",
+        "hiv-drassanes": "https://hospital.vallhebron.com/en/healthcare/departments/drassanes-expres",
+        "hiv-prep-wait": "https://en.ara.cat/society/the-long-wait-for-the-hiv-prevention-pill-revives-the-black-market_1_5566938.html",
+        "hiv-prep-pharmacies": "https://en.ara.cat/society/the-pill-to-prevent-hiv-will-be-dispensed-for-free-at-pharmacies-in-catalonia_1_5923708.html",
+        "adhd": "https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/preguntas-y-respuestas-sobre-medicamentos-estupefacientes-y-o-psicotropos-de-personas-que-viajen-a-espana/",
+        "adhd-programme": "https://www.vallhebron.com/en/node/10259",
+        "diabetes": "https://www.clinicbarcelona.org/en/assistance/diseases/diabetes/diabetes-at-the-clinic",
+        "diabetes-children": "https://www.sjdhospitalbarcelona.org/en/medical-services/endocrinology"
+      }
+    },
+    {
+      "code": "han",
+      "file": "hanoi.json",
+      "name": {
+        "en": "Hanoi"
+      },
+      "country": "VN",
+      "countryName": "Vietnam",
+      "jurisdiction": "Vietnam",
+      "dialCode": "+84",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "currency": "VND",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "Medical care is not free for visitors in Vietnam, even at public hospitals. Many providers want payment up front, often in cash, so have travel insurance that covers medical evacuation. For an ambulance, dial 115. In Hanoi, clinics and hospitals with English-speaking staff include Family Medical Practice, Raffles Medical, Hanoi French Hospital and Vinmec Times City.",
+        "hiv": "The US State Department knows of no HIV entry restrictions for visitors or foreign residents. PEP has to start within 72 hours. Hanoi Medical University Hospital's Sexual Health Promotion clinic gives PrEP, PEP and HIV and STI tests, and Glink has a Hanoi clinic offering PrEP and PEP. PrEP isn't covered by Vietnam's national health insurance, and HIV medicines (ART) have not been free since 2019: uninsured people, including most visitors, pay full price. Bring enough HIV medicine for your trip.",
+        "adhd": "Vietnam strictly restricts medicines containing narcotic or psychotropic substances, and the US State Department warns that common ADHD ingredients may be affected, so check with Vietnam's Ministry of Health before you travel. The Vietnamese Embassy in Australia says you may bring, for your own use and without an import licence, up to 7 days' supply of a narcotic medicine or 10 days' supply of a psychotropic medicine. You must declare these medicines to customs and carry the prescription, which must show your name and age, the medicine, its strength, the quantity or number of days, the dosage, and the doctor's name, signature and address. The UK government says more than 7 days' supply of these medicines is illegal, so 7 days is the safe limit. Methylphenidate is registered in Vietnam as Concerta and Medikinet MR, but the Drug Administration warned of temporary Concerta shortages in 2025. The National Children's Hospital's psychiatry department diagnoses ADHD in children.",
+        "diabetes": "Bring insulin and supplies in their original packaging with your prescription. Under the rules the Vietnamese Embassy in Australia describes, ordinary medicines for personal use are limited to US$200 in customs value per entry, no more than three times a year; medicines for serious illnesses may be worth up to 10 million VND per entry, up to four times a year. Bach Mai Hospital's endocrinology and diabetes department is a national centre of excellence, and the National Hospital of Endocrinology is also in Hanoi."
+      },
+      "noteSources": {
+        "general": "https://travel.state.gov/en/international-travel/travel-advisories/vietnam.html",
+        "general-ambulance": "https://gov.uk/foreign-travel-advice/vietnam/health",
+        "general-hospitals": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-vietnam/list-of-medical-facilities-in-hanoi-and-northern-provinces",
+        "hiv": "https://anrs.fr/wp-content/uploads/2023/11/3.5.anrs-sd-2023-shp-clinic-en.pdf",
+        "hiv-costs": "https://coi.euaa.europa.eu/administration/easo/PLib/2024_09_EUAA_MedCOI_Report_Vietnam_HIV.pdf",
+        "hiv-entry": "https://travel.state.gov/en/international-travel/travel-advisories/vietnam.html",
+        "adhd": "https://vietnamembassy.org.au/en/bring-medication-viet-nam",
+        "adhd-uk": "https://gov.uk/foreign-travel-advice/vietnam/health",
+        "adhd-methylphenidate": "https://luatvietnam.vn/thuc-pham/cong-van-1964-qld-kd-cua-cuc-quan-ly-duoc-ve-viec-dam-bao-cung-ung-thuoc-chua-hoat-chat-methylphenidat-hcl-405276-d6.html",
+        "adhd-shortage": "https://soyt.langson.gov.vn/upload/105380/20250205/T2_cung_ung_Methylphenidat_ffd6e.pdf",
+        "adhd-children": "https://vietnamnews.vn/society/1189405/experts-advise-more-attention-to-adhd-in-children.html",
+        "diabetes": "https://vietnamembassy.org.au/en/bring-medication-viet-nam",
+        "diabetes-bachmai": "https://bachmai.gov.vn/en/department/khoa-noi-tiet-dai-thao-duong/c070ef4b-cc24-5425-fced-85425b2be8d9"
+      }
+    },
+    {
+      "code": "cpt",
+      "file": "cape-town.json",
+      "name": {
+        "en": "Cape Town"
+      },
+      "country": "ZA",
+      "countryName": "South Africa",
+      "jurisdiction": "Western Cape, South Africa",
+      "dialCode": "+27",
+      "timezone": "Africa/Johannesburg",
+      "currency": "ZAR",
+      "localLanguages": [],
+      "uiLanguage": "en",
+      "notes": {
+        "general": "For emergencies call 112 from a mobile, 10177 for an ambulance, 10111 for police. City and Western Cape public clinics give free primary care, though foreigners have at times been asked for South African ID; private hospitals (such as Netcare, Mediclinic and Melomed) need insurance or payment.",
+        "hiv": "HIV testing is free at all City clinics, with results in 10–20 minutes. PEP should start within an hour if possible and no later than 72 hours: go to the nearest clinic or a hospital emergency unit. PrEP is offered only at some public sites (22 City clinics) and at the Ivan Toms Centre for Men's Health in Woodstock. If you're diagnosed with HIV you can start ART immediately. Reports in June 2026 said the National Health Insurance Act as written would bar many foreigners from HIV treatment, and advocates are pushing to change it.",
+        "adhd": "Methylphenidate (Ritalin, Concerta) is a Schedule 6 controlled medicine in South Africa. Travellers can normally bring one month's supply of medicines for personal use; anything more must be declared, with a doctor's letter or certified prescription. Check with SAHPRA, the medicines regulator, before you travel. The University of Cape Town's child and adolescent psychiatry division sees under-18s at Red Cross War Memorial Children's Hospital.",
+        "diabetes": "Bring insulin and supplies with your prescription (one month's supply is normally allowed without declaring it). Red Cross War Memorial Children's Hospital runs a diabetes clinic for children with education and family support."
+      },
+      "noteSources": {
+        "general": "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help",
+        "general-foreigners": "https://www.hrw.org/sites/default/files/related_material/Letter%20to%20SA%20Deputy%20President_HIV-AIDS_ART%20access_8-25-08.pdf",
+        "hiv": "https://www.capetown.gov.za/Family%20and%20home/personal-health/sexual-health/hiv-and-aids",
+        "hiv-prep-sites": "https://www.capetown.gov.za/Family%20and%20home/See-all-City-facilities/Our-service-facilities/Clinics%20and%20healthcare%20facilities",
+        "hiv-nhi": "https://mg.co.za/news/health/2026-06-29-could-the-nhi-fuel-anti-immigrant-sentiment/",
+        "adhd": "https://allafrica.com/stories/202506120281.html",
+        "adhd-import": "https://um.dk/sydafrika/en/travel-and-residence/other-consular-matters/medication/",
+        "diabetes": "https://westerncape.gov.za/gc-news/70/54401"
+      }
+    }
+  ],
+  "jurisdictionNotes": {
+    "greater-china": {
+      "cities": [
+        "sha",
+        "hkg",
+        "mfm",
+        "tpe"
+      ],
+      "text": "Mainland China, Hong Kong, Macau and Taiwan are four separate jurisdictions. Each has its own laws, medicine regulator, lists of approved and controlled medicines, prescription rules and health insurance. A medicine that is approved or prescribed in one may be unavailable or restricted in another, and a prescription from one is generally not accepted in the others. Check the rules where you are."
+    }
+  }
+}

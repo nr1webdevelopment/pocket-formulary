@@ -1,0 +1,1770 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PSY96 · Centro de estudio de TCC</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C1515'/%3E%3Cpath d='M32 15 L50 46 H14 Z' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='15' r='7' fill='%23fff'/%3E%3Ccircle cx='14' cy='46' r='7' fill='%23fff'/%3E%3Ccircle cx='50' cy='46' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#8C1515">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column like a course workbook; lecture sections stacked, each with worksheet-style figures. */
+:root{
+  --bg:#F1F3F6; --surface:#FFFFFF; --fg:#17202B; --muted:#5A6573; --line:#D3D9E1;
+  --accent:#2C55C9; --accent-soft:#E3EAFB; --hl:#E6A23C; --hl-soft:#FBF0DC;
+  --think:#2C55C9; --think-soft:#E3EAFB;
+  --feel:#B9436A; --feel-soft:#F8E4EB;
+  --act:#2F8357; --act-soft:#E0F1E7;
+  --warn:#C2512F; --warn-soft:#F9E5DE;
+  --f-display:"Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11161D; --surface:#1A212B; --fg:#E6EAF0; --muted:#9AA5B4; --line:#2E3846;
+    --accent:#8CA8F5; --accent-soft:#223152; --hl:#EDB45E; --hl-soft:#3A2E1A;
+    --think:#8CA8F5; --think-soft:#223152;
+    --feel:#EB8FAE; --feel-soft:#43222F;
+    --act:#78C79A; --act-soft:#1D3A2A;
+    --warn:#EE8C6C; --warn-soft:#42261D;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11161D; --surface:#1A212B; --fg:#E6EAF0; --muted:#9AA5B4; --line:#2E3846;
+  --accent:#8CA8F5; --accent-soft:#223152; --hl:#EDB45E; --hl-soft:#3A2E1A;
+  --think:#8CA8F5; --think-soft:#223152;
+  --feel:#EB8FAE; --feel-soft:#43222F;
+  --act:#78C79A; --act-soft:#1D3A2A;
+  --warn:#EE8C6C; --warn-soft:#42261D;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 64px}
+.wrap{max-width:880px;margin:0 auto}
+h1,h2,h3,h4{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5vw,3rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(1.55rem,3.6vw,2.1rem);font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.2rem;font-weight:700;margin-top:8px}
+h4{font-size:1rem;font-weight:700}
+p{margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.label{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono)}
+.muted{color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:18px}
+.prose{max-width:66ch}
+
+/* header */
+header.top{padding-block:48px 28px;display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}
+header.top .lede{font-size:1.12rem;max-width:62ch;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px}
+
+/* roadmap */
+.roadmap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:28px}
+.road{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:10px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--fg);min-width:0}
+.road:hover{border-color:var(--accent)}
+.road .tag{font-family:var(--f-display);font-weight:700;font-size:1.5rem;line-height:1}
+.road .t-name{font-family:var(--f-display);font-weight:500;font-size:.95rem;line-height:1.25}
+.road.k-t .tag{color:var(--hl)} .road.k-c .tag{color:var(--think)} .road.k-b .tag{color:var(--act)}
+@media (max-width:720px){.roadmap{grid-template-columns:repeat(2,minmax(0,1fr))} .road:last-child{grid-column:span 2}}
+
+/* sections */
+section.lec{padding-block:56px 8px;display:flex;flex-direction:column;gap:22px}
+.lec-head{display:flex;flex-direction:column;gap:8px}
+.lec-head .kicker{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pill{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.pill.t{background:var(--hl-soft);color:var(--fg)} .pill.b{background:var(--act-soft);color:var(--act)}
+
+figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px}
+figcaption{font-size:.92rem;color:var(--muted);max-width:70ch}
+figcaption b{color:var(--fg);font-family:var(--f-display);font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scroll svg{display:block;width:100%;height:auto;min-width:560px}
+.scroll svg.narrow{min-width:440px}
+
+/* svg styles */
+.s-box{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
+.s-soft{fill:var(--bg);stroke:var(--line);stroke-width:1.2}
+.s-think{fill:var(--think-soft);stroke:var(--think);stroke-width:2}
+.s-feel{fill:var(--feel-soft);stroke:var(--feel);stroke-width:2}
+.s-act{fill:var(--act-soft);stroke:var(--act);stroke-width:2}
+.s-hl{fill:var(--hl-soft);stroke:var(--hl);stroke-width:2}
+.s-warn{fill:var(--warn-soft);stroke:var(--warn);stroke-width:2}
+.s-line{stroke:var(--muted);stroke-width:1.6;fill:none}
+.s-dash{stroke:var(--muted);stroke-width:1.4;fill:none;stroke-dasharray:5 5}
+.s-grid{stroke:var(--line);stroke-width:1;fill:none}
+.ah{fill:var(--muted)}
+.ah-a{fill:var(--accent)} .ah-w{fill:var(--warn)} .ah-g{fill:var(--act)}
+.tx{fill:var(--fg);font-family:var(--f-body);font-size:14px}
+.tx-s{fill:var(--muted);font-family:var(--f-body);font-size:12.5px}
+.tx-h{fill:var(--fg);font-family:var(--f-display);font-weight:700;font-size:16px}
+.tx-m{fill:var(--muted);font-family:var(--f-mono);font-size:11px;letter-spacing:.04em}
+.tx-think{fill:var(--think)} .tx-feel{fill:var(--feel)} .tx-act{fill:var(--act)} .tx-warn{fill:var(--warn)} .tx-hl{fill:var(--hl)}
+.ln-a{stroke:var(--accent);stroke-width:3;fill:none;stroke-linecap:round}
+.ln-w{stroke:var(--warn);stroke-width:3;fill:none;stroke-linecap:round}
+.ln-g{stroke:var(--act);stroke-width:3;fill:none;stroke-linecap:round}
+
+/* cards / grids */
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:720px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card .q{font-style:italic;color:var(--muted);font-size:.95rem}
+.card.hl{background:var(--hl-soft);border-color:transparent}
+
+ul.tight{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.keypoints{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+
+/* OARS */
+.oars .letter{font-family:var(--f-display);font-weight:700;font-size:2.2rem;line-height:1;color:var(--accent)}
+
+/* dialogue */
+.dialogue{display:flex;flex-direction:column;gap:8px}
+.say{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;align-items:baseline}
+.say .who{font-family:var(--f-mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.say.bad .line{color:var(--warn)}
+
+/* table */
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.new{background:var(--accent-soft)}
+td.new-l{background:var(--act-soft)}
+
+/* emotion intensity scale */
+.scale{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px}
+.scale div{font-family:var(--f-mono);font-size:.8rem;text-align:center;padding:10px 0;border-radius:5px;font-variant-numeric:tabular-nums}
+.z0{background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.z1{background:var(--act-soft);color:var(--act)}
+.z2{background:var(--warn-soft);color:var(--warn)}
+.zones{display:grid;grid-template-columns:2fr 7fr 2fr;gap:8px;font-size:.88rem}
+.zones > div{min-width:0}
+@media (max-width:560px){.zones{grid-template-columns:minmax(0,1fr)}}
+
+/* spectrum */
+.spec{display:grid;grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);gap:10px;align-items:center}
+.spec .bar{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--warn),var(--line) 50%,var(--act))}
+.spec .l{text-align:right}
+.spec .side{display:flex;flex-direction:column;gap:2px}
+@media (max-width:560px){.spec{grid-template-columns:minmax(0,1fr)} .spec .l{text-align:left} .spec .bar{width:100%}}
+
+/* downward arrow */
+.chain{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.chain .step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 14px;max-width:100%}
+.chain .arrow{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);padding:4px 0 4px 18px;border-left:2px dashed var(--line);margin-left:18px}
+.chain .step.core{background:var(--feel-soft);border-color:var(--feel);font-weight:600}
+
+/* formula */
+.formula{font-family:var(--f-display);font-size:clamp(1.25rem,3.2vw,1.7rem);font-weight:500;line-height:1.35}
+.formula .blank{display:inline-block;min-width:3.5em;border-bottom:3px solid var(--hl);color:var(--hl)}
+
+/* ladder */
+.ladder{display:flex;flex-direction:column-reverse;gap:6px}
+.rung{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;align-items:center}
+.rung .n{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);text-align:right}
+.rung .b{padding:8px 12px;border-radius:6px;font-size:.95rem;color:var(--fg)}
+
+/* MI scale */
+.mi{display:flex;flex-direction:column;gap:6px}
+.mi .track{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}
+.mi .track span{font-family:var(--f-mono);font-size:.75rem;text-align:center;padding:6px 0;border-radius:4px;background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}
+.mi .track span.on{background:var(--accent);color:var(--surface);font-weight:500}
+
+/* big stat compare */
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.compare .num{font-family:var(--f-display);font-weight:700;font-size:2.2rem;line-height:1;font-variant-numeric:tabular-nums}
+@media (max-width:440px){.compare{grid-template-columns:minmax(0,1fr)}}
+
+/* which tool */
+.which{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.3fr);gap:8px 14px;align-items:center}
+.which .if{font-family:var(--f-display);font-weight:500}
+.which .arr{color:var(--muted);font-family:var(--f-mono)}
+.which .then{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+@media (max-width:520px){.which{grid-template-columns:minmax(0,1fr)} .which .arr{display:none} .which .then{margin-bottom:8px}}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* ================= APP SHELL (added) ================= */
+body{margin:0}
+.appbar{position:sticky;top:0;z-index:30;margin-inline:-16px;padding-inline:16px;
+  background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)}
+.appbar .in{max-width:880px;margin:0 auto;display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{font-family:var(--f-display);font-weight:700;font-size:1.02rem;display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--fg);white-space:nowrap}
+.brand .dot{width:24px;height:24px;border-radius:7px;background:conic-gradient(from 200deg,var(--think),var(--feel),var(--act),var(--think))}
+.tabs{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font-family:var(--f-display);font-weight:500;font-size:.95rem;padding:8px 14px;border-radius:999px;color:var(--muted);text-decoration:none;white-space:nowrap}
+.tab:hover{color:var(--fg);background:var(--surface)}
+.tab[aria-current="page"]{background:var(--fg);color:var(--bg)}
+@media (max-width:640px){
+  .appbar .in{flex-wrap:wrap;gap:6px;padding-block:10px}
+  .tabs{margin-left:0;width:100%}
+  .tab{flex:1 1 0;text-align:center;padding:8px 4px;font-size:.86rem}
+}
+.page{display:none}
+.page.on{display:block}
+section.lec{scroll-margin-top:80px}
+
+/* study guide: one section at a time */
+#page-guide section.lec{display:none}
+#page-guide section.lec.on{display:flex}
+.roadmap{grid-template-columns:repeat(6,minmax(0,1fr))}
+.road:last-child{grid-column:auto}
+.road[aria-current="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.road.k-w .tag{color:var(--feel)}
+@media (max-width:720px){.roadmap{grid-template-columns:repeat(3,minmax(0,1fr))} .road:last-child{grid-column:auto}}
+@media (max-width:420px){.roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:48px}
+.pager .btn{flex:0 1 auto;min-width:0}
+.pager .btn span{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:520px){.pager{flex-direction:column-reverse} .pager .btn{justify-content:center}}
+.study-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.study-strip a{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:10px;border:1px dashed var(--line);text-decoration:none;color:var(--fg)}
+.study-strip a:hover{border-style:solid;border-color:var(--accent)}
+.study-strip b{font-family:var(--f-display)}
+.study-strip span{font-size:.9rem;color:var(--muted)}
+@media (max-width:560px){.study-strip{grid-template-columns:minmax(0,1fr)}}
+
+/* buttons, chips, progress */
+.btn{font-family:var(--f-display);font-weight:500;font-size:.95rem;line-height:1.2;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+  padding:10px 16px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn.good{background:var(--act);border-color:var(--act);color:var(--surface)}
+.btn.ghost{background:transparent}
+.btn.sm{padding:6px 12px;font-size:.86rem}
+.btn.armed{background:var(--warn);border-color:var(--warn);color:var(--surface)}
+.btn:disabled{opacity:.4;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.chip:hover{color:var(--fg)}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.prog > i{display:block;height:100%;width:0;background:var(--accent);border-radius:3px;transition:width .3s ease}
+.tool{display:flex;flex-direction:column;gap:16px;padding-top:28px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.note{font-size:.95rem;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.note.warn{background:var(--warn-soft);border-color:transparent;color:var(--fg)}
+.toggle{display:inline-flex;gap:8px;align-items:center;font-size:.92rem;color:var(--muted);cursor:pointer}
+.toggle input{accent-color:var(--accent);width:16px;height:16px}
+
+/* ================= FLASH CARDS ================= */
+.fc-stage{perspective:1600px}
+.fc{display:block;width:100%;border:0;padding:0;margin:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:18px}
+.fc-inner{display:grid;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.fc.flipped .fc-inner{transform:rotateY(180deg)}
+.fc.instant .fc-inner{transition:none}
+.fc-face{grid-area:1/1;min-height:320px;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:18px;border:1px solid var(--line);
+  background:var(--surface);padding:clamp(20px,4vw,34px);display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 0 var(--line),0 14px 34px -22px rgb(0 0 0 / .35)}
+.fc-back{transform:rotateY(180deg);background:var(--accent-soft);border-color:transparent}
+.fc-top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.fc-q{font-family:var(--f-display);font-weight:700;font-size:clamp(1.4rem,3.6vw,2rem);line-height:1.22;letter-spacing:-.01em;margin-block:auto;text-wrap:balance}
+.fc-a{font-size:clamp(1.08rem,2.4vw,1.25rem);line-height:1.5;margin-top:auto}
+.fc-x{color:var(--muted);font-style:italic;margin-bottom:auto}
+.fc-hint{align-self:flex-start}
+.fc-state{color:var(--act)}
+.fc-controls{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fc-mark{display:flex;gap:8px}
+@media (max-width:560px){
+  .fc-face{min-height:280px}
+  .fc-controls{display:grid;grid-template-columns:1fr 1fr}
+  .fc-mark{grid-column:1/-1;order:-1;display:grid;grid-template-columns:1fr 1fr}
+  .fc-controls .btn{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.fc-inner{transition:none}}
+
+/* ================= QUIZ ================= */
+.q-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,30px);display:flex;flex-direction:column;gap:18px}
+.q-text{font-family:var(--f-display);font-weight:700;font-size:clamp(1.25rem,3vw,1.6rem);line-height:1.28;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:10px;align-items:start;text-align:left;padding:13px 14px;border:1px solid var(--line);border-radius:12px;
+  background:var(--bg);color:var(--fg);font:inherit;font-size:1rem;line-height:1.45;cursor:pointer}
+.opt .k{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;text-align:center;padding:1px 0;margin-top:2px}
+.opt .mk{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;padding-top:3px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.right{background:var(--act-soft);border-color:var(--act)} .opt.right .mk{color:var(--act)}
+.opt.wrong{background:var(--warn-soft);border-color:var(--warn)} .opt.wrong .mk{color:var(--warn)}
+.opt.dim{opacity:.55}
+.explain{border-left:3px solid var(--accent);padding:2px 0 2px 14px}
+.explain b{font-family:var(--f-display)}
+.qz-nav{display:flex;justify-content:space-between;gap:10px}
+.score-big{font-family:var(--f-display);font-weight:700;font-size:clamp(3rem,10vw,5rem);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.score-big small{font-size:.4em;color:var(--muted);letter-spacing:0}
+.lec-bars{display:flex;flex-direction:column;gap:10px}
+.lec-bar{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:.92rem}
+.lec-bar .prog{height:10px}
+.lec-bar .n{font-family:var(--f-mono);font-size:.8rem;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.missed{display:flex;flex-direction:column;gap:10px}
+.missed .card p{margin:0}
+.ans-wrong{color:var(--warn)} .ans-right{color:var(--act)}
+
+/* ================= JOURNAL ================= */
+.jsec{display:flex;flex-direction:column;gap:12px;padding-top:30px}
+.jsec-head{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.jsec-head .num{width:36px;height:36px;border-radius:10px;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-family:var(--f-display);font-weight:700}
+.jsec-head h2{font-size:1.45rem}
+.jsec-head p{margin-top:4px}
+.prompt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.prompt .q{font-family:var(--f-display);font-weight:500;font-size:1.05rem;line-height:1.35}
+.prompt .q.big{font-size:1.25rem;font-weight:700}
+.prompt .why{color:var(--muted);font-size:.93rem}
+.pr-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field > label{font-size:.95rem;font-weight:600}
+.field .hint{font-size:.85rem;color:var(--muted)}
+.j textarea,.j input[type="text"]{width:100%;font:inherit;font-size:1rem;line-height:1.5;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.j textarea{resize:vertical;min-height:80px}
+.j textarea::placeholder,.j input::placeholder{color:var(--muted);opacity:.75}
+.j textarea:focus,.j input[type="text"]:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.range{display:grid;grid-template-columns:auto minmax(0,1fr) auto 2.2em;gap:10px;align-items:center}
+.range input{width:100%;accent-color:var(--accent);margin:0}
+.rv{font-family:var(--f-display);font-weight:700;font-size:1.35rem;text-align:right;font-variant-numeric:tabular-nums}
+.zone-note{border-radius:10px;padding:12px 14px;font-size:.95rem;background:var(--bg)}
+.zone-note.work{background:var(--act-soft)}
+.zone-note.high{background:var(--warn-soft)}
+.zone-note b{font-family:var(--f-display)}
+.inline-f{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-family:var(--f-display);font-size:1.05rem}
+.inline-f input[type="text"]{flex:1 1 220px;width:auto}
+.preview{font-style:italic;color:var(--muted);font-size:.98rem}
+.preview.has{color:var(--fg)}
+.actions{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:24px;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 10px 30px -14px rgb(0 0 0 / .3)}
+.actions .grp{display:flex;gap:8px;flex-wrap:wrap}
+.entries{display:flex;flex-direction:column;gap:10px}
+.entry{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.entry summary{cursor:pointer;padding:14px 16px;display:flex;gap:6px 14px;justify-content:space-between;align-items:center;flex-wrap:wrap;list-style:none}
+.entry summary::-webkit-details-marker{display:none}
+.entry summary b{font-family:var(--f-display)}
+.entry[open] summary{border-bottom:1px solid var(--line)}
+.entry .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.entry dl{margin:0;display:flex;flex-direction:column;gap:12px}
+.entry dd{margin:2px 0 0;white-space:pre-wrap}
+.entry .rq{display:block;font-style:italic;color:var(--muted);white-space:normal}
+
+/* ================= STANFORD RED + BLACK THEME =================
+   Cardinal red #8C1515 · Black #2E2D29 · Cool grey #53565A · Fog #F4F4F4
+   Palo Alto green #175E54 (used only for "correct / behaviors")      */
+:root{
+  --bg:#F4F4F4; --surface:#FFFFFF; --fg:#2E2D29; --muted:#53565A; --line:#D5D5D4;
+  --accent:#8C1515; --accent-soft:#F6E8E8; --hl:#B83A4B; --hl-soft:#EFEDE6;
+  --think:#2E2D29; --think-soft:#EAEAEA;
+  --feel:#8C1515; --feel-soft:#F6E8E8;
+  --act:#175E54; --act-soft:#E2EEEB;
+  --warn:#B1040E; --warn-soft:#FBE7E8;
+  --bar-bg:#2E2D29; --bar-fg:#FFFFFF; --bar-muted:#C0C0BF; --cardinal:#8C1515;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1A1918; --surface:#262523; --fg:#F4F4F4; --muted:#ABABA9; --line:#43423E;
+    --accent:#EE6A72; --accent-soft:#3B1A1C; --hl:#E07F89; --hl-soft:#2F2C27;
+    --think:#EAEAEA; --think-soft:#353431;
+    --feel:#EE6A72; --feel-soft:#3B1A1C;
+    --act:#59B3A9; --act-soft:#17302C;
+    --warn:#FF7A7A; --warn-soft:#421C1D;
+    --bar-bg:#0F0E0D; --bar-fg:#FFFFFF; --bar-muted:#ABABA9; --cardinal:#8C1515;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1A1918; --surface:#262523; --fg:#F4F4F4; --muted:#ABABA9; --line:#43423E;
+  --accent:#EE6A72; --accent-soft:#3B1A1C; --hl:#E07F89; --hl-soft:#2F2C27;
+  --think:#EAEAEA; --think-soft:#353431;
+  --feel:#EE6A72; --feel-soft:#3B1A1C;
+  --act:#59B3A9; --act-soft:#17302C;
+  --warn:#FF7A7A; --warn-soft:#421C1D;
+  --bar-bg:#0F0E0D; --bar-fg:#FFFFFF; --bar-muted:#ABABA9; --cardinal:#8C1515;
+  color-scheme:dark;
+}
+/* identity strip + black nav bar, in the spirit of stanford.edu's header */
+.idbar{margin-inline:-16px;padding:7px 16px;background:var(--cardinal);color:#fff}
+.idbar .in{max-width:880px;margin:0 auto;font-family:var(--f-body);font-size:.92rem;font-weight:600;letter-spacing:.01em}
+.appbar{background:var(--bar-bg);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:4px solid var(--cardinal)}
+.brand{color:var(--bar-fg)}
+.brand .dot{background:var(--cardinal);border-radius:4px;box-shadow:inset 0 0 0 2px rgb(255 255 255 / .9)}
+.tab{color:var(--bar-muted);border-radius:6px}
+.tab:hover{color:var(--bar-fg);background:rgb(255 255 255 / .1)}
+.tab[aria-current="page"]{background:var(--cardinal);color:#fff}
+header.top > .label:first-child{color:var(--accent);font-weight:500}
+h1{color:var(--fg)}
+.btn{border-radius:6px}
+.btn.primary{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{background:var(--cardinal);border-color:var(--cardinal)}}
+:root[data-theme="dark"] .btn.primary{background:var(--cardinal);border-color:var(--cardinal)}
+.btn.good{color:#fff}
+.road{border-radius:6px;border-top:4px solid var(--line)}
+.road[aria-current="true"]{border-top-color:var(--accent)}
+.road.k-t .tag,.road.k-w .tag{color:var(--hl)}
+.fc-face,.q-card,.prompt,figure,.card{border-radius:8px}
+.fc-front{border-top:4px solid var(--accent)}
+.jsec-head .num{background:var(--cardinal);color:#fff;border-radius:6px}
+.prog > i{background:var(--accent)}
+.brand .mark{flex:none;border-radius:6px;box-shadow:0 0 0 1px rgb(255 255 255 / .35)}
+body{padding-bottom:0}
+.idbar.foot{margin-top:48px;padding-block:14px}
+
+/* language switcher in the identity strip */
+.idbar .in{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap}
+.langs{display:flex;gap:2px;margin-left:auto}
+.langs a{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.04em;color:#fff;opacity:.8;text-decoration:none;padding:3px 9px;border-radius:4px;border:1px solid transparent}
+.langs a:hover{opacity:1;border-color:rgb(255 255 255 / .5)}
+.langs a[aria-current="true"]{opacity:1;background:rgb(0 0 0 / .25);border-color:rgb(255 255 255 / .6)}
+.idbar.foot .langs{display:none}
+@media (max-width:640px){.idbar .in{flex-wrap:nowrap;align-items:flex-start}.idbar .in > span{flex:1;min-width:0;font-size:.82rem;line-height:1.35}.langs a{padding:2px 6px}}
+.tab .t-short{display:none}
+@media (max-width:520px){.tab .t-long{display:none}.tab .t-short{display:inline}}
+/* ================= MEDICATIONS ================= */
+.md-tools{display:flex;flex-direction:column;gap:12px;padding-top:28px}
+.md-search{width:100%;font:inherit;font-size:1rem;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:11px 14px}
+.md-search::placeholder{color:var(--muted);opacity:.8}
+.md-search:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.md-group{padding-top:34px;display:flex;flex-direction:column;gap:10px}
+.md-group > h2{font-size:1.4rem}
+.md-group > p{color:var(--muted);font-size:.95rem;max-width:68ch}
+.md{background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:0}
+.md summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}
+.md summary::-webkit-details-marker{display:none}
+.md summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.md .nm{font-family:var(--f-display);font-weight:700;font-size:1.08rem;line-height:1.25}
+.md .br{color:var(--muted);font-size:.92rem;grid-column:1}
+.md .tags{display:flex;flex-wrap:wrap;gap:6px;grid-column:1;margin-top:4px}
+.md .chev{grid-row:1 / span 3;grid-column:2;color:var(--muted);font-family:var(--f-mono);transition:transform .15s}
+.md[open] .chev{transform:rotate(90deg)}
+.md[open] summary{border-bottom:1px solid var(--line)}
+.md.gone{opacity:.8}
+.md .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.md dl{margin:0;display:grid;grid-template-columns:11em minmax(0,1fr);gap:10px 16px}
+.md dt{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.md dd{margin:0;font-size:.97rem}
+.md dd.w{background:var(--warn-soft);border-radius:6px;padding:8px 10px}
+@media (max-width:560px){.md dl{grid-template-columns:minmax(0,1fr);gap:4px}.md dd{margin-bottom:8px}}
+.tg{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--act-soft);color:var(--act);white-space:nowrap}
+.tg.off{background:transparent;border:1px dashed var(--line);color:var(--muted)}
+.tg.gone{background:var(--warn-soft);color:var(--warn)}
+.md-key{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:.88rem;color:var(--muted)}
+.md-safety{margin-top:20px}
+.md-safety ul{margin:6px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.md-qs{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.idbar .hub-link{color:#fff;text-underline-offset:3px;white-space:nowrap;font-weight:600}
+</style>
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="alternate" hreflang="zh-Hant" href="../zh-hant/index.html">
+<link rel="alternate" hreflang="es" href="../es/index.html">
+<link rel="alternate" hreflang="x-default" href="../index.html">
+</head>
+<body>
+<div class="idbar"><div class="in"><span>Stanford University · PSY96: Managing Emotions with Skill</span><nav class="langs" aria-label="Idioma"><a href="../index.html" hreflang="en" lang="en" title="English">EN</a><a href="../zh-hant/index.html" hreflang="zh-Hant" lang="zh-Hant" title="繁體中文">繁中</a><a href="../es/index.html" hreflang="es" lang="es" title="Español" aria-current="true">ES</a></nav></div></div>
+<div class="appbar"><div class="in">
+  <a class="brand" href="#guide"><svg class="mark" width="26" height="26" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#8C1515"/><path d="M32 15 L50 46 H14 Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="15" r="7" fill="#fff"/><circle cx="14" cy="46" r="7" fill="#fff"/><circle cx="50" cy="46" r="7" fill="#fff"/></svg>PSY96 · Centro de estudio</a>
+  <nav class="tabs" aria-label="Páginas">
+    <a class="tab" data-p="guide" href="#guide" aria-current="page" aria-label="Guía de estudio"><span class="t-long">Guía de estudio</span><span class="t-short" aria-hidden="true">Guía</span></a>
+    <a class="tab" data-p="cards" href="#cards">Tarjetas</a>
+    <a class="tab" data-p="quiz" href="#quiz">Cuestionario</a>
+    <a class="tab" data-p="journal" href="#journal">Diario</a>
+    <a class="tab" data-p="meds" href="#meds" aria-label="Medicamentos"><span class="t-long">Medicamentos</span><span class="t-short" aria-hidden="true">Medic.</span></a>
+  </nav>
+</div></div>
+<div class="wrap">
+<main class="page on" id="page-guide" aria-label="Guía de estudio">
+<header class="top">
+  <span class="label">Stanford Continuing Studies · PSY96 · Primavera 2026</span>
+  <h1>Manejar las emociones con habilidad</h1>
+  <p class="lede">Una guía de estudio visual de las cinco clases de una introducción a la terapia cognitivo-conductual (TCC), impartida por la Dra. Natalie Solomon. El curso recorre en orden las letras de CBT, la sigla en inglés: primero la <b>T</b> (terapia), luego la <b>C</b> (cognitiva) y después la <b>B</b> (conductual, <i>behavioral</i>).</p>
+  <div class="meta">
+    <span class="label">5 clases · unas 2 horas cada una</span>
+    <span class="label">Elige una clase abajo</span>
+    <span class="label">Basado en las grabaciones de clase</span>
+  </div>
+  <nav class="roadmap" aria-label="Clases">
+    <a class="road k-t" href="#guide/l1"><span class="label">Clase 1</span><span class="tag">T</span><span class="t-name">Qué es la terapia y por qué funciona</span></a>
+    <a class="road k-c" href="#guide/l2"><span class="label">Clase 2</span><span class="tag">C</span><span class="t-name">Notar y poner a prueba los pensamientos</span></a>
+    <a class="road k-c" href="#guide/l3"><span class="label">Clase 3</span><span class="tag">C</span><span class="t-name">Actualizar pensamientos, poner a prueba predicciones</span></a>
+    <a class="road k-c" href="#guide/l4"><span class="label">Clase 4</span><span class="tag">C</span><span class="t-name">Creencias centrales y validación</span></a>
+    <a class="road k-b" href="#guide/l5"><span class="label">Clase 5</span><span class="tag">B</span><span class="t-name">Activación y exposición</span></a>
+      <a class="road k-w" href="#guide/toolkit"><span class="label">Cierre</span><span class="tag">✦</span><span class="t-name">La caja de herramientas: qué usar y cuándo</span></a>
+  </nav>
+
+  <div class="study-strip">
+    <a href="#cards"><b>Tarjetas de estudio →</b><span>46 tarjetas para afianzar las ideas clave</span></a>
+    <a href="#quiz"><b>Cuestionario de práctica →</b><span>30 preguntas de opción múltiple</span></a>
+    <a href="#journal"><b>Mi diario de TCC →</b><span>Usa las herramientas en tu propio día</span></a>
+  </div>
+</header>
+
+<!-- ============ LECTURE 1 ============ -->
+<section class="lec" id="l1">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Clase 1</span><span class="pill t">La T de CBT</span></div>
+    <h2>Qué es la terapia y dónde encaja la TCC</h2>
+    <p class="prose">La primera clase explicó qué es la terapia moderna, dónde se ubica la TCC entre otros enfoques y qué hace que cualquier terapia funcione. También presentó el triángulo sobre el que se construye el resto del curso.</p>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 560 400" role="img" aria-labelledby="tri-t">
+      <title id="tri-t">El triángulo de la TCC: pensamientos, emociones y conductas se influyen mutuamente en ambas direcciones</title>
+      <defs>
+        <marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+      </defs>
+      <!-- edges -->
+      <line class="s-line" x1="238" y1="122" x2="128" y2="270" marker-start="url(#m1)" marker-end="url(#m1)"/>
+      <line class="s-line" x1="322" y1="122" x2="432" y2="270" marker-start="url(#m1)" marker-end="url(#m1)"/>
+      <line class="s-line" x1="178" y1="318" x2="382" y2="318" marker-start="url(#m1)" marker-end="url(#m1)"/>
+      <!-- nodes -->
+      <rect class="s-think" x="185" y="30" width="190" height="92" rx="14"/>
+      <text class="tx-h tx-think" x="280" y="62" text-anchor="middle">Pensamientos</text>
+      <text class="tx-s" x="280" y="84" text-anchor="middle">“Nadie me quiere”.</text>
+      <text class="tx-s" x="280" y="102" text-anchor="middle">“Voy a reprobar los exámenes”.</text>
+
+      <rect class="s-feel" x="20" y="272" width="160" height="92" rx="14"/>
+      <text class="tx-h tx-feel" x="100" y="304" text-anchor="middle">Emociones</text>
+      <text class="tx-s" x="100" y="326" text-anchor="middle">Triste, decaído</text>
+      <text class="tx-s" x="100" y="344" text-anchor="middle">Ansioso, inquieto</text>
+
+      <rect class="s-act" x="380" y="272" width="160" height="92" rx="14"/>
+      <text class="tx-h tx-act" x="460" y="304" text-anchor="middle">Conductas</text>
+      <text class="tx-s" x="460" y="326" text-anchor="middle">Aislarse, quedarse en cama</text>
+      <text class="tx-s" x="460" y="344" text-anchor="middle">Evitar las lecturas</text>
+
+      <text class="tx-m" x="280" y="226" text-anchor="middle">CAMBIA UNA ESQUINA</text>
+      <text class="tx-m" x="280" y="242" text-anchor="middle">Y LAS OTRAS SE MUEVEN</text>
+      <text class="tx-s" x="280" y="388" text-anchor="middle">Aislarse significa no obtener evidencia nueva, así que “nadie me quiere” nunca se pone a prueba.</text>
+    </svg>
+    </div>
+    <figcaption><b>El triángulo de la TCC.</b> Cada conexión funciona en ambas direcciones y la investigación respalda todas. Si quieres sentirte diferente, tienes dos puertas de entrada: cambiar lo que piensas o cambiar lo que haces.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <div class="scroll">
+      <svg class="narrow" viewBox="0 0 440 200" role="img" aria-labelledby="ty-t">
+        <title id="ty-t">Enfoque que usan los terapeutas en EE. UU.: TCC, alrededor del 50 %; integrativo, 25 %; psicodinámico, 15 %</title>
+        <line class="s-grid" x1="130" y1="20" x2="130" y2="160"/>
+        <line class="s-grid" x1="250" y1="20" x2="250" y2="160"/>
+        <line class="s-grid" x1="370" y1="20" x2="370" y2="160"/>
+        <text class="tx-m" x="130" y="178" text-anchor="middle">0%</text>
+        <text class="tx-m" x="250" y="178" text-anchor="middle">25%</text>
+        <text class="tx-m" x="370" y="178" text-anchor="middle">50%</text>
+        <rect x="130" y="30" width="240" height="28" rx="4" style="fill:var(--accent)"/>
+        <text class="tx" x="120" y="49" text-anchor="end">TCC</text>
+        <text class="tx-m" x="378" y="49">~50%</text>
+        <rect x="130" y="74" width="120" height="28" rx="4" style="fill:var(--muted)"/>
+        <text class="tx" x="120" y="93" text-anchor="end">Integrativo</text>
+        <text class="tx-m" x="258" y="93">~25%</text>
+        <rect x="130" y="118" width="72" height="28" rx="4" style="fill:var(--muted)"/>
+        <text class="tx" x="120" y="137" text-anchor="end">Psicodinámico</text>
+        <text class="tx-m" x="210" y="137">~15%</text>
+      </svg>
+      </div>
+      <figcaption><b>Lo que practican los terapeutas en EE. UU.</b>, según la encuesta que se mostró en clase. Las cifras no suman 100 % porque algunos terapeutas usan otros enfoques.</figcaption>
+    </figure>
+    <figure>
+      <div class="stack" style="gap:10px">
+        <h4>Qué tan bien funciona la TCC</h4>
+        <div class="card" style="background:var(--act-soft);border-color:transparent"><span class="label" style="color:var(--act)">Evidencia sólida</span><span>Ansiedad (generalizada, social, fobias), depresión, TOC, bulimia</span></div>
+        <div class="card" style="background:var(--hl-soft);border-color:transparent"><span class="label">Ayuda, pero otros tratamientos funcionan mejor</span><span>TDAH, psicosis, consumo de sustancias, autolesiones</span></div>
+      </div>
+      <figcaption><b>El panorama de la investigación</b> proviene de una revisión de unos 270 metaanálisis. La TCC se basa en habilidades y es de corto plazo: la meta es que, con el tiempo, te conviertas en tu propio terapeuta.</figcaption>
+    </figure>
+  </div>
+
+  <figure>
+    <h3>Qué hace que cualquier terapia funcione</h3>
+    <div class="scroll">
+    <svg class="narrow" viewBox="0 0 520 210" role="img" aria-labelledby="cf-t">
+      <title id="cf-t">Factores comunes en la terapia; la alianza terapéutica es el mayor predictor</title>
+      <circle cx="140" cy="105" r="88" class="s-hl"/>
+      <text class="tx-h" x="140" y="96" text-anchor="middle">La alianza</text>
+      <text class="tx-s" x="140" y="116" text-anchor="middle">confianza, comodidad,</text>
+      <text class="tx-s" x="140" y="132" text-anchor="middle">conexión</text>
+      <text class="tx-m" x="140" y="160" text-anchor="middle">MAYOR PREDICTOR</text>
+      <rect class="s-box" x="270" y="18" width="232" height="50" rx="10"/>
+      <text class="tx" x="286" y="40">Expectativas positivas</text>
+      <text class="tx-s" x="286" y="58">“Esto podría funcionarme”</text>
+      <rect class="s-box" x="270" y="80" width="232" height="50" rx="10"/>
+      <text class="tx" x="286" y="102">Ser observado</text>
+      <text class="tx-s" x="286" y="120">Rendición de cuentas (efecto Hawthorne)</text>
+      <rect class="s-box" x="270" y="142" width="232" height="50" rx="10"/>
+      <text class="tx" x="286" y="164">Enfrentar el problema</text>
+      <text class="tx-s" x="286" y="182">Tiempo protegido para un tema difícil</text>
+    </svg>
+    </div>
+    <figcaption><b>Factores comunes.</b> Importan sea cual sea el tipo de terapia. Si la relación es sólida, es probable que el resultado también lo sea. La instructora dijo que la investigación todavía no tiene claro si una IA puede ofrecer esa conexión humana.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <h3>El método socrático: preguntas, no consejos</h3>
+      <div class="dialogue">
+        <div class="say bad"><span class="who">Con buena intención</span><span class="line">“No seas tonto, vas a estar bien”.</span></div>
+        <div class="say"><span class="who">Terapeuta</span><span>¿Qué temes que pase en la autopista?</span></div>
+        <div class="say"><span class="who">Cliente</span><span>Que me dé pánico, pierda el control y me salga del carril.</span></div>
+        <div class="say"><span class="who">Terapeuta</span><span>¿Eso te ha pasado alguna vez a ti o a alguien que conozcas?</span></div>
+        <div class="say"><span class="who">Cliente</span><span>No… solo en una película. Lo más probable es que esté bien.</span></div>
+      </div>
+      <figcaption>Llegar tú mismo a “voy a estar bien” funciona muy distinto a que te lo digan. En el video de búsqueda de empleo, el cliente se dio cuenta de que solo había enviado 4 solicitudes y luego escribió una <b>tarjeta de afrontamiento</b> para no olvidar esa idea.</figcaption>
+    </figure>
+    <figure class="oars">
+      <h3>OARS: construir la relación</h3>
+      <div class="stack" style="gap:12px">
+        <div style="display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px"><span class="letter">O</span><div><b>Preguntas abiertas (<i>Open-ended</i>)</b><br><span class="muted">“Cuéntame de tu fin de semana”, no “¿Tuviste un buen fin de semana?”</span></div></div>
+        <div style="display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px"><span class="letter">A</span><div><b>Afirmaciones</b><br><span class="muted">Nombra una fortaleza real. Busca lo que a la persona le importa: “Parece que tu mamá es importante para ti”.</span></div></div>
+        <div style="display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px"><span class="letter">R</span><div><b>Reflejos</b><br><span class="muted">“Parece que te frustra que tu compañero de piso no haga su parte”.</span></div></div>
+      </div>
+      <figcaption>Un reflejo, luego una afirmación y después una pregunta abierta suele funcionar bien. Las afirmaciones pueden ser sutiles y deben encajar con la cultura de la persona: “¿Qué cenaste?” puede significar “te quiero”.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ LECTURE 2 ============ -->
+<section class="lec" id="l2">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Clase 2</span><span class="pill">La C de CBT · Parte 1</span></div>
+    <h2>Notar los pensamientos y ponerlos a prueba</h2>
+    <p class="prose">Los <b>pensamientos automáticos</b> aparecen todo el tiempo, no los elegimos, pueden contradecirse y a menudo están distorsionados. Un pensamiento distorsionado es como un espejo de feria: se basa en algo real, pero estirado. Esta clase mostró cuánto influyen estos pensamientos en cómo nos sentimos y cómo ponerlos a prueba.</p>
+  </div>
+
+  <figure>
+    <h3>El modelo ABC</h3>
+    <div class="scroll">
+    <svg viewBox="0 0 780 300" role="img" aria-labelledby="abc-t">
+      <title id="abc-t">Modelo ABC: el mismo acontecimiento activador lleva a consecuencias diferentes según la creencia</title>
+      <defs>
+        <marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+      </defs>
+      <text class="tx-m" x="100" y="22" text-anchor="middle">A · ACONTECIMIENTO</text>
+      <text class="tx-m" x="390" y="22" text-anchor="middle">B · CREENCIA</text>
+      <text class="tx-m" x="670" y="22" text-anchor="middle">C · CONSECUENCIAS</text>
+
+      <rect class="s-hl" x="20" y="112" width="160" height="70" rx="12"/>
+      <text class="tx-h" x="100" y="144" text-anchor="middle">Divorcio</text>
+      <text class="tx-s" x="100" y="164" text-anchor="middle">Pasa algo difícil</text>
+
+      <rect class="s-act" x="270" y="40" width="240" height="90" rx="12"/>
+      <text class="tx-m tx-act" x="286" y="62">RACIONAL</text>
+      <text class="tx" x="286" y="86">“Esto es muy desafortunado</text>
+      <text class="tx" x="286" y="106">y doloroso, pero estaré bien”.</text>
+
+      <rect class="s-warn" x="270" y="170" width="240" height="90" rx="12"/>
+      <text class="tx-m tx-warn" x="286" y="192">IRRACIONAL (DISTORSIONADA)</text>
+      <text class="tx" x="286" y="216">“Nunca volveré a tener amor”.</text>
+      <text class="tx-s" x="286" y="238">Adivinar el futuro: nadie lo sabe</text>
+
+      <rect class="s-box" x="580" y="40" width="180" height="90" rx="12"/>
+      <text class="tx" x="596" y="66">Esperanza, algo de duelo</text>
+      <text class="tx-s" x="596" y="88">Hace planes,</text>
+      <text class="tx-s" x="596" y="106">busca a otras personas</text>
+
+      <rect class="s-box" x="580" y="170" width="180" height="90" rx="12"/>
+      <text class="tx" x="596" y="196">Sin esperanza, deprimido</text>
+      <text class="tx-s" x="596" y="218">Se aísla, se retrae,</text>
+      <text class="tx-s" x="596" y="236">se siente estancado</text>
+
+      <path class="s-line" d="M180,135 C220,135 230,85 266,85" marker-end="url(#m2)"/>
+      <path class="s-line" d="M180,160 C220,160 230,215 266,215" marker-end="url(#m2)"/>
+      <line class="s-line" x1="510" y1="85" x2="576" y2="85" marker-end="url(#m2)"/>
+      <line class="s-line" x1="510" y1="215" x2="576" y2="215" marker-end="url(#m2)"/>
+      <text class="tx-s" x="390" y="290" text-anchor="middle">El mito es que A causa C directamente (“Estoy mal porque me divorcié”). Eso se salta la B.</text>
+    </svg>
+    </div>
+    <figcaption><b>Es la interpretación la que mueve la emoción.</b> Un ejemplo más simple: un ruido fuerte de noche. Si piensas “un ladrón”, sientes miedo. Si piensas “el gato tiró algo”, te molestas. No se trata de forzar el pensamiento positivo, sino de notar tu interpretación.</figcaption>
+  </figure>
+
+  <figure>
+    <h3>Las emociones apuntan a temas</h3>
+    <div class="grid g3">
+      <div class="card"><span class="label" style="color:var(--feel)">Tristeza</span><span>Pérdida · <i>mira atrás</i></span><span class="mono muted" style="font-size:.78rem">IMPULSO → RETIRARSE</span></div>
+      <div class="card"><span class="label" style="color:var(--feel)">Ansiedad</span><span>Amenaza · <i>mira adelante</i></span><span class="mono muted" style="font-size:.78rem">IMPULSO → EVITAR</span></div>
+      <div class="card"><span class="label" style="color:var(--feel)">Enojo</span><span>Injusticia</span><span class="mono muted" style="font-size:.78rem">IMPULSO → ATACAR</span></div>
+      <div class="card"><span class="label">Culpa</span><span>“<i>Hice</i> algo malo”</span></div>
+      <div class="card"><span class="label">Vergüenza</span><span>“<i>Soy</i> malo”</span></div>
+      <div class="card"><span class="label">Bochorno</span><span>Los demás se enterarán</span></div>
+      <div class="card"><span class="label">Frustración</span><span>Sentirse bloqueado</span></div>
+      <div class="card"><span class="label">Envidia</span><span>Comparación</span></div>
+      <div class="card"><span class="label">Arrepentimiento</span><span>Una mala decisión</span></div>
+    </div>
+    <figcaption><b>Un perro puede sentir culpa, pero no vergüenza.</b> Cuando aparezca el enojo, pregúntate qué te parece injusto. Los impulsos de esta lista vuelven en la clase 5, donde las herramientas conductuales buscan romperlos.</figcaption>
+  </figure>
+
+  <figure>
+    <h3>¿El pensamiento está distorsionado? Un flujo de decisión</h3>
+    <div class="scroll">
+    <svg viewBox="0 0 780 420" role="img" aria-labelledby="ev-t">
+      <title id="ev-t">Diagrama de flujo para evaluar un pensamiento</title>
+      <defs>
+        <marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+      </defs>
+      <rect class="s-think" x="270" y="14" width="240" height="56" rx="12"/>
+      <text class="tx-h" x="390" y="40" text-anchor="middle">Nota el pensamiento</text>
+      <text class="tx-s" x="390" y="58" text-anchor="middle">“Mi hermana no quiere hablar conmigo”</text>
+
+      <line class="s-line" x1="390" y1="70" x2="390" y2="102" marker-end="url(#m3)"/>
+      <polygon class="s-hl" points="390,106 510,150 390,194 270,150"/>
+      <text class="tx-h" x="390" y="146" text-anchor="middle">¿Coincide con</text>
+      <text class="tx-h" x="390" y="166" text-anchor="middle">los hechos?</text>
+
+      <path class="s-line" d="M270,150 L130,150 L130,224" marker-end="url(#m3)"/>
+      <text class="tx-m" x="200" y="142" text-anchor="middle">NO, ESTÁ DISTORSIONADO</text>
+      <line class="s-line" x1="390" y1="194" x2="390" y2="224" marker-end="url(#m3)"/>
+      <text class="tx-m" x="398" y="214">NO SÉ</text>
+      <path class="s-line" d="M510,150 L650,150 L650,224" marker-end="url(#m3)"/>
+      <text class="tx-m" x="580" y="142" text-anchor="middle">SÍ, COINCIDE</text>
+
+      <rect class="s-box" x="30" y="228" width="200" height="118" rx="12"/>
+      <text class="tx-h" x="46" y="254">Cuestiónalo</text>
+      <text class="tx-s" x="46" y="276">Haz una lista a favor y en contra</text>
+      <text class="tx-s" x="46" y="294">Escribe un pensamiento equilibrado</text>
+      <text class="tx-s" x="46" y="318" style="font-style:italic">“Solemos hablar más, pero</text>
+      <text class="tx-s" x="46" y="334" style="font-style:italic">me dijo que ha estado ocupada”.</text>
+
+      <rect class="s-box" x="290" y="228" width="200" height="118" rx="12"/>
+      <text class="tx-h" x="306" y="254">¿Te sirve?</text>
+      <text class="tx-s" x="306" y="276">Si no te ayuda,</text>
+      <text class="tx-s" x="306" y="294">actualízalo igual</text>
+      <text class="tx-s" x="306" y="318" style="font-style:italic">“Lo siento por mis pacientes,</text>
+      <text class="tx-s" x="306" y="334" style="font-style:italic">soy la de menos experiencia”.</text>
+
+      <rect class="s-box" x="550" y="228" width="200" height="118" rx="12"/>
+      <text class="tx-h" x="566" y="254">Resuelve y acepta</text>
+      <text class="tx-s" x="566" y="276">No discutas con los hechos.</text>
+      <text class="tx-s" x="566" y="294">Procésalo, planea los pasos</text>
+      <text class="tx-s" x="566" y="318" style="font-style:italic">“Me dijo que no quiere</text>
+      <text class="tx-s" x="566" y="334" style="font-style:italic">contacto y me bloqueó”.</text>
+
+      <text class="tx-s" x="390" y="392" text-anchor="middle">Prueba: ¿se sostendría en un juicio? Bajo estrés, los pensamientos se distorsionan más.</text>
+    </svg>
+    </div>
+    <figcaption><b>No des por hecho que un pensamiento está equivocado.</b> Los pensamientos formados por experiencias reales de racismo o sexismo, por ejemplo, pueden coincidir con los hechos. Revisa la evidencia antes de decidir.</figcaption>
+  </figure>
+
+  <div class="stack" style="gap:12px">
+    <h3>Distorsiones de pensamiento comunes</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Catastrofizar / adivinar el futuro</h4><span class="q">“Sé que no me van a dar este trabajo”.</span><span class="muted" style="font-size:.9rem">Estar seguro de que el futuro saldrá mal.</span></div>
+      <div class="card"><h4>Leer la mente</h4><span class="q">“No me devolvió el saludo. Debe estar enojada conmigo”.</span><span class="muted" style="font-size:.9rem">Estar seguro de lo que piensan los demás.</span></div>
+      <div class="card"><h4>Pensamiento de todo o nada</h4><span class="q">“Si saco una B, mi experiencia en la facultad de derecho está arruinada”.</span><span class="muted" style="font-size:.9rem">En blanco y negro, en términos absolutos.</span></div>
+      <div class="card"><h4>Comparaciones injustas</h4><span class="q">“Nunca tendré el carisma de ese comediante”.</span><span class="muted" style="font-size:.9rem">Compararte en un solo aspecto.</span></div>
+      <div class="card"><h4>Razonamiento emocional</h4><span class="q">“Siento que voy a fracasar, así que fracasaré”.</span><span class="muted" style="font-size:.9rem">Atento a “siento que…” seguido de una oración completa.</span></div>
+      <div class="card"><h4>Se superponen</h4><span class="q">“Si tengo otro ataque de pánico, voy a colapsar”.</span><span class="muted" style="font-size:.9rem">Todo o nada y adivinar el futuro a la vez.</span></div>
+    </div>
+  </div>
+
+  <figure>
+    <h3>El registro de pensamientos automáticos</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Situación</th><th>Emociones</th><th>Pensamientos automáticos</th><th>Distorsión</th><th>Evidencia a favor</th><th>Evidencia en contra</th><th>Pensamiento equilibrado</th></tr></thead>
+        <tbody><tr>
+          <td>Leer un texto de matemáticas una y otra vez</td>
+          <td>Triste, ansioso, avergonzado</td>
+          <td>“Soy tonto. Voy a reprobar el examen. La gente me juzgaría”.</td>
+          <td>Adivinar el futuro, leer la mente</td>
+          <td class="new">Reprobó un examen de matemáticas antes; sacó C en el último</td>
+          <td class="new">Aprobó todos los demás exámenes; el texto era difícil; estaba cansado; entendió otros capítulos</td>
+          <td class="new-l">“Reprobé un examen <i>y</i> aprobé muchos. Este texto era difícil y estaba cansado. Eso no significa que sea tonto”.</td>
+        </tr></tbody>
+      </table>
+    </div>
+    <figcaption><b>La hoja de tarea.</b> Las columnas sombreadas son nuevas en esta clase. Un pensamiento equilibrado puede simplemente combinar la evidencia a favor y la evidencia en contra.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ LECTURE 3 ============ -->
+<section class="lec" id="l3">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Clase 3</span><span class="pill">La C de CBT · Parte 2</span></div>
+    <h2>Actualizar pensamientos y poner a prueba predicciones</h2>
+    <p class="prose">Esta clase trató cuándo usar un registro de pensamientos, cómo nos afecta la manera en que explicamos lo que pasa, cómo llegar a un pensamiento mejor y cómo poner a prueba en la vida real las predicciones que dan miedo.</p>
+  </div>
+
+  <figure>
+    <h3>Cuándo hacer un registro de pensamientos</h3>
+    <div class="scale" aria-label="Escala de intensidad emocional de 0 a 10">
+      <div class="z0">0</div><div class="z0">1</div>
+      <div class="z1">2</div><div class="z1">3</div><div class="z1">4</div><div class="z1">5</div><div class="z1">6</div><div class="z1">7</div><div class="z1">8</div>
+      <div class="z2">9</div><div class="z2">10</div>
+    </div>
+    <div class="zones">
+      <div><span class="label">Muy baja</span><br><span class="muted">No hay carga emocional con qué trabajar</span></div>
+      <div><span class="label" style="color:var(--act)">La zona de trabajo</span><br>Hay emoción, pero todavía puedes pensar con claridad. Los registros de pensamientos y las demás herramientas cognitivas funcionan mejor aquí.</div>
+      <div><span class="label" style="color:var(--warn)">Muy alta</span><br><span class="muted">Pánico, llanto, furia. Primero cálmate (ver clase 5).</span></div>
+    </div>
+    <figcaption><b>Intensidad emocional, 0–10.</b> En la clase 3, la zona de trabajo era de 2 a 8 aproximadamente. En la clase 5, el límite superior se fijó en alrededor de 9.</figcaption>
+  </figure>
+
+  <figure>
+    <h3>Cómo explicamos lo que pasa: tres dimensiones</h3>
+    <div class="stack" style="gap:16px">
+      <div class="spec">
+        <div class="side l"><b>Interna</b><span class="q muted" style="font-style:italic;font-size:.9rem">“No soy capaz de mantener una relación”.</span></div>
+        <div class="bar" aria-hidden="true"></div>
+        <div class="side"><b>Externa</b><span class="muted" style="font-style:italic;font-size:.9rem">“Nos distanciamos; le pasa a la mitad de los matrimonios”.</span></div>
+      </div>
+      <div class="spec">
+        <div class="side l"><b>Estable</b><span class="muted" style="font-style:italic;font-size:.9rem">“Siempre voy a estar solo”.</span></div>
+        <div class="bar" aria-hidden="true"></div>
+        <div class="side"><b>Inestable</b><span class="muted" style="font-style:italic;font-size:.9rem">“No sé qué me depara el futuro”.</span></div>
+      </div>
+      <div class="spec">
+        <div class="side l"><b>Global</b><span class="muted" style="font-style:italic;font-size:.9rem">“Esto siempre me pasa a mí”.</span></div>
+        <div class="bar" aria-hidden="true"></div>
+        <div class="side"><b>Específica</b><span class="muted" style="font-style:italic;font-size:.9rem">“Esta relación no funcionó”.</span></div>
+      </div>
+    </div>
+    <figcaption><b>El lado izquierdo trae más tristeza y ansiedad.</b> Ver un tropiezo como algo totalmente tuyo, permanente y en todas partes es lo que más duele. La meta no es culpar de todo a factores externos, sino notar cuando te inclinas mucho hacia la izquierda. Un compañero señaló la relación con las “3 P” de Seligman (personalización, permanencia, generalización).</figcaption>
+  </figure>
+
+  <figure>
+    <h3>El video de la bandeja en la cafetería: dos lecciones sobre la ansiedad</h3>
+    <div class="compare">
+      <div class="card"><span class="label">Primera estimación de Gina</span><span class="num" style="color:var(--warn)">10%</span><span class="muted">de probabilidad de que se le caiga la bandeja</span></div>
+      <div class="card"><span class="label">Tras contar sus almuerzos reales</span><span class="num" style="color:var(--act)">~1 en 10 000</span><span class="muted">una estimación aproximada de la sesión</span></div>
+    </div>
+    <div class="grid g2">
+      <div class="card hl"><h4>1. Sobreestimamos la probabilidad de que algo salga mal</h4><span>Miles de almuerzos, y nunca se le ha caído una bandeja.</span></div>
+      <div class="card hl"><h4>2. Subestimamos lo bien que lo afrontaríamos</h4><span>Si pasara: un desorden, unas cuantas miradas y luego todos siguen comiendo.</span></div>
+    </div>
+    <figcaption><b>Reacción de la clase:</b> el cálculo de probabilidades se sintió brusco. Explorar el miedo social (“¿Qué haces <i>tú</i> cuando a otra persona se le cae una bandeja?”) pareció más útil. A nadie le hace bien que le digan que es ilógico.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <div class="keypoints">
+      <h3>Preguntas para encontrar un pensamiento mejor</h3>
+      <ul class="tight">
+        <li>¿Qué le dirías a un amigo en esta situación?</li>
+        <li>¿Ha habido momentos en que esto no fue cierto?</li>
+        <li>¿Estás ignorando alguna de tus fortalezas?</li>
+        <li>¿Cuáles son los resultados <b>peor, mejor y más realista</b>?</li>
+        <li>Si pasara lo peor, ¿podrías afrontarlo?</li>
+        <li>¿Hay otra explicación?</li>
+        <li>¿Te estás culpando por algo que está fuera de tu control?</li>
+      </ul>
+    </div>
+    <div class="keypoints">
+      <h3>Di “y” en lugar de “pero”</h3>
+      <p><span class="muted">“Eres competente, <s>pero</s> algunas cosas te cuestan”.</span></p>
+      <p><b>“Eres competente <span style="color:var(--accent)">y</span> algunas cosas te cuestan”.</b></p>
+      <p class="muted" style="font-size:.95rem">La “y” permite que dos cosas verdaderas convivan, así no tienes que elegir una. También es una regla básica de la improvisación y es útil en el trabajo. En el juego de roles en vivo, un pensamiento nuevo (“La vida es un maratón, con altibajos”) se sentía cierto en teoría, pero todavía no en las entrañas. Es normal, y la práctica cierra esa brecha.</p>
+    </div>
+  </div>
+
+  <figure>
+    <h3>Experimentos conductuales: pon a prueba la predicción</h3>
+    <div class="scroll">
+    <svg viewBox="0 0 780 170" role="img" aria-labelledby="be-t">
+      <title id="be-t">Pasos de un experimento conductual: predicción, experimento, resultado, aprendizaje</title>
+      <defs>
+        <marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+      </defs>
+      <rect class="s-warn" x="10" y="20" width="170" height="130" rx="12"/>
+      <text class="tx-m tx-warn" x="24" y="42">1 · PREDICCIÓN</text>
+      <text class="tx" x="24" y="68">“Si hablo, voy a</text>
+      <text class="tx" x="24" y="88">temblar y la gente</text>
+      <text class="tx" x="24" y="108">se va a reír”.</text>
+      <rect class="s-box" x="206" y="20" width="170" height="130" rx="12"/>
+      <text class="tx-m" x="220" y="42">2 · EXPERIMENTO</text>
+      <text class="tx" x="220" y="68">Presentar datos el</text>
+      <text class="tx" x="220" y="88">lunes, gesticular</text>
+      <text class="tx" x="220" y="108">libremente y luego</text>
+      <text class="tx" x="220" y="128">preguntar a 2 amigos</text>
+      <rect class="s-box" x="402" y="20" width="170" height="130" rx="12"/>
+      <text class="tx-m" x="416" y="42">3 · RESULTADO</text>
+      <text class="tx" x="416" y="68">Se sintió nervioso.</text>
+      <text class="tx" x="416" y="88">Sus amigos no</text>
+      <text class="tx" x="416" y="108">notaron temblor.</text>
+      <rect class="s-act" x="598" y="20" width="172" height="130" rx="12"/>
+      <text class="tx-m tx-act" x="612" y="42">4 · APRENDIZAJE</text>
+      <text class="tx" x="612" y="68">“Me pongo nervioso,</text>
+      <text class="tx" x="612" y="88">pero se nota mucho</text>
+      <text class="tx" x="612" y="108">menos de lo que</text>
+      <text class="tx" x="612" y="128">creo”.</text>
+      <line class="s-line" x1="180" y1="85" x2="202" y2="85" marker-end="url(#m4)"/>
+      <line class="s-line" x1="376" y1="85" x2="398" y2="85" marker-end="url(#m4)"/>
+      <line class="s-line" x1="572" y1="85" x2="594" y2="85" marker-end="url(#m4)"/>
+    </svg>
+    </div>
+    <figcaption><b>Dos maneras de poner a prueba una predicción:</b> <i>hacerlo</i> o <i>preguntar</i> a personas que te digan la verdad. La clase hizo una encuesta interna sobre cuánto tiempo puede estar un yogur fuera del refrigerador, con respuestas de 30 minutos a 24 horas. Las encuestas también muestran lo común que es el síndrome del impostor. Los experimentos nunca deben ser peligrosos: tener miedo de saltar de un edificio es un miedo sano.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ LECTURE 4 ============ -->
+<section class="lec" id="l4">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Clase 4</span><span class="pill">La C de CBT · Parte 3</span></div>
+    <h2>Creencias centrales y el equilibrio entre validación y cambio</h2>
+    <p class="prose">Debajo de los pensamientos pasajeros hay capas más profundas, más difíciles de notar y con más influencia. Esta clase mostró cómo encontrarlas y aflojarlas, y por qué el cambio solo funciona junto con la aceptación.</p>
+  </div>
+
+  <figure>
+    <h3>Tres niveles de cognición</h3>
+    <div class="scroll">
+    <svg viewBox="0 0 780 330" role="img" aria-labelledby="lv-t">
+      <title id="lv-t">Niveles de cognición: pensamientos automáticos, supuestos subyacentes y creencias centrales</title>
+      <polygon class="s-think" points="250,20 530,20 560,98 220,98"/>
+      <text class="tx-h" x="390" y="54" text-anchor="middle">Pensamientos automáticos</text>
+      <text class="tx-s" x="390" y="76" text-anchor="middle">ligados a la situación · fáciles de notar</text>
+
+      <line x1="40" y1="114" x2="740" y2="114" style="stroke:var(--accent);stroke-width:1.5;stroke-dasharray:2 6"/>
+      <text class="tx-m" x="44" y="108">FÁCIL DE NOTAR ↑</text>
+      <text class="tx-m" x="44" y="130">DIFÍCIL DE NOTAR ↓</text>
+
+      <polygon class="s-hl" points="214,130 566,130 610,214 170,214"/>
+      <text class="tx-h" x="390" y="164" text-anchor="middle">Supuestos subyacentes</text>
+      <text class="tx-s" x="390" y="186" text-anchor="middle">reglas “si… entonces…”</text>
+
+      <polygon class="s-feel" points="164,226 616,226 666,310 114,310"/>
+      <text class="tx-h" x="390" y="262" text-anchor="middle">Creencias centrales</text>
+      <text class="tx-s" x="390" y="284" text-anchor="middle">sobre uno mismo, los demás y el mundo · mueven todo lo de arriba</text>
+    </svg>
+    </div>
+    <div class="grid g3">
+      <div class="card"><span class="label" style="color:var(--think)">Pensamiento</span><span>“Esta fiesta va a ser muy estresante”.</span></div>
+      <div class="card"><span class="label">Supuesto</span><span>“Si la gente me conoce de verdad, no le voy a caer bien”.</span></div>
+      <div class="card"><span class="label" style="color:var(--feel)">Creencia central</span><span>“No merezco que me quieran”.</span></div>
+    </div>
+    <figcaption><b>Ejemplo: ansiedad social.</b> Otros supuestos comunes: “Si molesto a la gente, me rechazará”. “Si no puedo hacerlo bien, no vale la pena hacerlo”. “Si no estoy optimizando todo el tiempo, no puedo ser feliz”. Que la madre de la instructora no usara la direccional apuntaba a la creencia central “los demás quieren hacerme daño”.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <h3>La flecha descendente</h3>
+      <div class="chain">
+        <div class="step">“Voy a decir algo tonto en el trabajo”.</div>
+        <div class="arrow">SI ESO FUERA CIERTO, ¿QUÉ SIGNIFICARÍA?</div>
+        <div class="step">“La gente pensaría que soy raro”.</div>
+        <div class="arrow">¿Y SI ESO FUERA CIERTO?</div>
+        <div class="step">“No querrían ser mis amigos”.</div>
+        <div class="arrow">¿QUÉ TENDRÍA DE MALO?</div>
+        <div class="step">“Estaría solo todo el día”.</div>
+        <div class="arrow">¿QUÉ DICE ESO DE TI?</div>
+        <div class="step core">“No valgo la pena como amigo”.</div>
+      </div>
+      <figcaption><b>La sesión de Hannah (video).</b> A la clase le pareció que hacer la misma pregunta una y otra vez puede sentirse como un interrogatorio, así que varía tus palabras y pregunta cómo va la persona sobre la marcha.</figcaption>
+    </figure>
+    <figure>
+      <h3>Sopesar la evidencia redujo su creencia</h3>
+      <div class="scroll">
+      <svg class="narrow" viewBox="0 0 440 210" role="img" aria-labelledby="hb-t">
+        <title id="hb-t">La creencia central bajó de 90 a 40 sobre 100</title>
+        <line class="s-grid" x1="110" y1="20" x2="110" y2="150"/>
+        <line class="s-grid" x1="182.5" y1="20" x2="182.5" y2="150"/>
+        <line class="s-grid" x1="255" y1="20" x2="255" y2="150"/>
+        <line class="s-grid" x1="327.5" y1="20" x2="327.5" y2="150"/>
+        <line class="s-grid" x1="400" y1="20" x2="400" y2="150"/>
+        <text class="tx-m" x="110" y="168" text-anchor="middle">0</text>
+        <text class="tx-m" x="182.5" y="168" text-anchor="middle">25</text>
+        <text class="tx-m" x="255" y="168" text-anchor="middle">50</text>
+        <text class="tx-m" x="327.5" y="168" text-anchor="middle">75</text>
+        <text class="tx-m" x="400" y="168" text-anchor="middle">100</text>
+        <rect x="110" y="36" width="261" height="34" rx="4" style="fill:var(--feel)"/>
+        <text class="tx" x="100" y="58" text-anchor="end">Antes</text>
+        <text class="tx-m" x="377" y="58">90</text>
+        <rect x="110" y="96" width="116" height="34" rx="4" style="fill:var(--act)"/>
+        <text class="tx" x="100" y="118" text-anchor="end">Después</text>
+        <text class="tx-m" x="232" y="118">40</text>
+        <text class="tx-s" x="255" y="198" text-anchor="middle">Cuánto lo creía (0–100)</text>
+      </svg>
+      </div>
+      <div class="grid g2" style="gap:8px">
+        <div class="card"><span class="label">A favor</span><span style="font-size:.92rem">Excluida en la escuela; a veces apartada en el trabajo; evita las fiestas grandes</span></div>
+        <div class="card"><span class="label">En contra</span><span style="font-size:.92rem">Familia cercana; amigos de muchos años; organiza cumpleaños; tolera la ansiedad por sus amigos</span></div>
+      </div>
+      <figcaption><b>La creencia no desapareció.</b> Se debilitó, que es la meta realista. Las creencias centrales se aprenden durante años, así que desaprenderlas también lleva tiempo.</figcaption>
+    </figure>
+  </div>
+
+  <div class="keypoints">
+    <h3>Tres maneras de cuestionar una creencia central</h3>
+    <div class="grid g3">
+      <div><b>Mira las palabras</b><p class="muted" style="font-size:.95rem">Defínelas. ¿Qué significa en realidad “no merezco que me quieran” o “no valgo nada”? ¿Qué contaría como evidencia concreta?</p></div>
+      <div><b>Usa contrastes extremos</b><p class="muted" style="font-size:.95rem">Piensa en alguien que sea un fracaso total de verdad. Hasta los asesinos en serie tienen pareja. ¿Es justa la comparación?</p></div>
+      <div><b>Sopesa la evidencia</b><p class="muted" style="font-size:.95rem">El sesgo de confirmación hace que contemos la evidencia que encaja y descartemos el resto. Oblígate a contar ambos lados.</p></div>
+    </div>
+  </div>
+
+  <figure>
+    <h3>Validación: “tiene sentido”, no “estoy de acuerdo”</h3>
+    <p class="formula">Dado <span class="blank">&nbsp;eso&nbsp;</span>, tiene sentido que <span class="blank">&nbsp;esto&nbsp;</span>.</p>
+    <div class="grid g3">
+      <div class="card"><span class="label">Hechos del pasado</span><span>“Dado tu divorcio y que la última cita salió mal…”</span></div>
+      <div class="card"><span class="label">Vulnerabilidades</span><span>“Dado que siempre has sido tímido…”</span></div>
+      <div class="card"><span class="label">Lo que pasa ahora</span><span>“Dado lo ansioso que estás esta noche…”</span></div>
+    </div>
+    <p class="muted">“…tiene sentido que estés nervioso y quieras cancelar tu cita con Sean”.</p>
+    <div class="grid g2">
+      <div class="card"><h4>Encuentra la parte que tiene sentido</h4><span style="font-size:.95rem">Recaída: volver a una forma antigua de afrontar el estrés. Faltar a la escuela por acoso: querer estar a salvo. Validas la razón, no la conducta.</span></div>
+      <div class="card"><h4>Por qué funciona</h4><span style="font-size:.95rem">Fortalece la relación y <b>reduce</b> la intensidad emocional. En un estudio, a los estudiantes a quienes se les dijo “este examen es difícil, a otros también les costó” les fue mejor que a quienes se les dijo “esto debería ser fácil”.</span></div>
+    </div>
+    <figcaption><b>La aceptación va antes del cambio.</b> “¡No te preocupes, te va a ir genial!” es amable, pero invalida. La validación puede sentirse extraña si tu cultura o tu familia no la usaban. Funciona mejor cuando es sincera, y también ayuda preguntar: “¿Quieres que te escuche o que te ayude a resolverlo?”.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ LECTURE 5 ============ -->
+<section class="lec" id="l5">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Clase 5</span><span class="pill b">La B de CBT</span></div>
+    <h2>Activación conductual y exposición</h2>
+    <p class="prose">Estas herramientas se enseñan al final, pero en un tratamiento real suelen ir <b>primero</b>, porque son las que alivian más rápido. La regla general: para el ánimo bajo, activación conductual; para la ansiedad, exposición.</p>
+  </div>
+
+  <div class="grid g2">
+    <figure>
+      <h3>Cómo se mantiene la depresión</h3>
+      <div class="scroll">
+      <svg class="narrow" viewBox="0 0 440 380" role="img" aria-labelledby="dep-t">
+        <title id="dep-t">El ciclo de la depresión y dónde lo rompe la activación conductual</title>
+        <defs>
+          <marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+          <marker id="m5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="ah-g" d="M0,0 L10,5 L0,10 z"/></marker>
+        </defs>
+        <rect class="s-feel" x="150" y="14" width="140" height="56" rx="12"/>
+        <text class="tx-h" x="220" y="40" text-anchor="middle">Ánimo bajo</text>
+        <text class="tx-s" x="220" y="58" text-anchor="middle">triste, decaído</text>
+        <rect class="s-box" x="290" y="150" width="140" height="56" rx="12"/>
+        <text class="tx-h" x="360" y="176" text-anchor="middle">Impulso de</text>
+        <text class="tx-h" x="360" y="194" text-anchor="middle">retirarse</text>
+        <rect class="s-box" x="150" y="286" width="140" height="56" rx="12"/>
+        <text class="tx" x="220" y="310" text-anchor="middle">Quedarse en cama,</text>
+        <text class="tx" x="220" y="328" text-anchor="middle">cancelar planes</text>
+        <rect class="s-box" x="10" y="150" width="140" height="56" rx="12"/>
+        <text class="tx" x="80" y="172" text-anchor="middle">Menos ocasiones</text>
+        <text class="tx" x="80" y="190" text-anchor="middle">de disfrutar</text>
+        <text class="tx-s" x="80" y="204" text-anchor="middle"></text>
+        <path class="s-line" d="M290,50 C340,60 360,100 360,146" marker-end="url(#m5)"/>
+        <path class="s-line" d="M360,206 C360,250 340,300 294,312" marker-end="url(#m5)"/>
+        <path class="s-line" d="M150,312 C100,300 80,250 80,210" marker-end="url(#m5)"/>
+        <path class="s-line" d="M80,150 C80,100 100,60 146,50" marker-end="url(#m5)"/>
+        <line x1="262" y1="182" x2="334" y2="252"style="stroke:var(--act);stroke-width:3" marker-end="url(#m5g)"/>
+        <rect class="s-act" x="146" y="140" width="148" height="42" rx="21"/>
+        <text class="tx-h tx-act" x="220" y="166" text-anchor="middle">Mejor, actívate</text>
+        <text class="tx-s" x="220" y="372" text-anchor="middle">Actúa como lo harías si no estuvieras deprimido.</text>
+      </svg>
+      </div>
+      <figcaption><b>Cambia el ánimo de afuera hacia adentro.</b> Programa actividades que den <b>placer</b> (cenar fuera, juegos de mesa, estar al aire libre) o <b>sensación de logro</b> (una clase, ordenar, metas de ejercicio). La clase usó una lista de actividades placenteras para elegir una.</figcaption>
+    </figure>
+    <figure>
+      <h3>Por qué importa la conducta</h3>
+      <div class="stack" style="gap:10px">
+        <div class="card"><h4>Video “Cómo ser infeliz”</h4><span style="font-size:.95rem">Quedarse quieto, dormir a horas irregulares, vivir en las pantallas, rumiar malas noticias, ponerse metas vagas, perseguir la felicidad directamente, seguir cada impulso. Si la conducta puede hacernos infelices, también puede hacernos menos infelices.</span></div>
+        <div class="card"><h4>Sueño y ejercicio</h4><span style="font-size:.95rem">El sueño y el ánimo se influyen en ambas direcciones. El ejercicio aeróbico promueve factores de crecimiento cerebral y ayuda a manejar el estrés.</span></div>
+        <div class="card"><h4>El estudio Rat Park</h4><span style="font-size:.95rem">Las ratas en jaulas vacías bebieron agua con opioides hasta morir. Las ratas en un parque enriquecido casi no la tocaron. Hacer más de algo bueno es la mejor manera de hacer menos de algo no deseado.</span></div>
+      </div>
+    </figure>
+  </div>
+
+  <figure>
+    <h3>Construir motivación</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Empieza en pequeño</h4><span style="font-size:.95rem">Corta la meta a la mitad, y luego otra vez a la mitad. Ponte la ropa de ejercicio. Abre un documento en blanco llamado “CV”.</span></div>
+      <div class="card"><h4>Pide en grande, luego en pequeño</h4><span style="font-size:.95rem">“¿Correr todos los días este mes?” No. “¿Una tarde esta semana?” Eso parece posible.</span></div>
+      <div class="card"><h4>Defiende el otro lado</h4><span style="font-size:.95rem">“Quizá la lectura puede esperar al próximo año”. Esto suele provocar un “No, llevo años posponiéndolo”.</span></div>
+    </div>
+    <div class="grid g2">
+      <div class="mi">
+        <span class="label">¿Qué tan importante es limpiar más esta semana? (1–10)</span>
+        <div class="track"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="on">9</span><span>10</span></div>
+        <span class="muted" style="font-size:.9rem">“¿Por qué 9 y no menos?” → “Si no, le pago 100 dólares al hijo del vecino”.</span>
+      </div>
+      <div class="mi">
+        <span class="label">¿Qué tan seguro estás de que lo harás? (1–10)</span>
+        <div class="track"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span class="on">8</span><span>9</span><span>10</span></div>
+        <span class="muted" style="font-size:.9rem">Pregunta siempre por qué el número no es <i>más bajo</i>, para que la persona diga sus propias razones.</span>
+      </div>
+    </div>
+    <figcaption><b>Entrevista motivacional</b> (de un juego de roles en vivo): muestra empatía, señala la distancia entre cómo están las cosas y cómo la persona quiere que estén, evita discutir, acompaña la resistencia y apoya su confianza en que puede lograrlo. Haz espacio uniendo el nuevo hábito a algo que ya hace, como lavarse los dientes o el trayecto al trabajo.</figcaption>
+  </figure>
+
+  <div class="keypoints" style="background:var(--warn-soft);border-color:transparent">
+    <h3>Cuando la emoción llega a 9–10: primero, cálmate</h3>
+    <p>Lo opuesto a la respuesta de lucha o huida es el <b>reflejo de inmersión</b>, que calma el sistema nervioso. Puedes activarlo con los sentidos (nombra algo que veas, oigas, sientas y huelas) o con <b>agua fría en la cara o las manos</b>. Con otras personas, hazlo con suavidad: “Tomemos todos unos segundos, quizá estirarnos o tomar un sorbo de agua”.</p>
+  </div>
+
+  <figure>
+    <h3>La curva de la ansiedad: por qué evitar mantiene vivo el miedo</h3>
+    <div class="grid g2" style="gap:16px">
+      <div class="scroll">
+      <svg class="narrow" viewBox="0 0 500 260" role="img" aria-labelledby="ac1-t">
+        <title id="ac1-t">Una exposición: quedarse deja que la ansiedad suba y baje; escapar da alivio inmediato, pero el miedo se queda</title>
+        <line class="s-grid" x1="50" y1="20" x2="480" y2="20"/>
+        <line class="s-grid" x1="50" y1="120" x2="480" y2="120"/>
+        <line class="s-line" x1="50" y1="220" x2="480" y2="220"/>
+        <line class="s-line" x1="50" y1="20" x2="50" y2="220"/>
+        <text class="tx-m" x="42" y="24" text-anchor="end">100</text>
+        <text class="tx-m" x="42" y="124" text-anchor="end">50</text>
+        <text class="tx-m" x="42" y="224" text-anchor="end">0</text>
+        <text class="tx-m" x="265" y="246" text-anchor="middle">TIEMPO EN LA SITUACIÓN →</text>
+        <path class="ln-a" d="M50,180 C110,176 140,70 190,70 C260,70 330,170 470,180"/>
+        <path class="ln-w" d="M50,180 C100,177 130,92 168,88 L172,200 L300,200" style="stroke-dasharray:7 6"/>
+        <circle cx="170" cy="88" r="5" style="fill:var(--warn)"/>
+        <text class="tx-s tx-warn" x="178" y="154">Escapar: alivio ahora,</text>
+        <text class="tx-s tx-warn" x="178" y="170">el miedo sigue para la próxima</text>
+        <text class="tx-s tx-think" x="214" y="62">Quedarse: sube…</text>
+        <text class="tx-s tx-think" x="356" y="150">…y luego baja sola</text>
+        <text class="tx-s" x="56" y="40">El impulso de evitar es más fuerte mientras la ansiedad sube</text>
+      </svg>
+      </div>
+      <div class="scroll">
+      <svg class="narrow" viewBox="0 0 500 260" role="img" aria-labelledby="ac2-t">
+        <title id="ac2-t">Exposiciones repetidas: el pico de ansiedad baja cada vez</title>
+        <line class="s-grid" x1="50" y1="20" x2="480" y2="20"/>
+        <line class="s-grid" x1="50" y1="120" x2="480" y2="120"/>
+        <line class="s-line" x1="50" y1="220" x2="480" y2="220"/>
+        <line class="s-line" x1="50" y1="20" x2="50" y2="220"/>
+        <text class="tx-m" x="42" y="24" text-anchor="end">100</text>
+        <text class="tx-m" x="42" y="124" text-anchor="end">50</text>
+        <text class="tx-m" x="42" y="224" text-anchor="end">0</text>
+        <path class="ln-g" d="M60,190 C85,190 88,60 115,60 C142,60 150,190 180,190"/>
+        <path class="ln-g" d="M200,190 C225,190 228,110 255,110 C282,110 290,190 320,190" style="opacity:.8"/>
+        <path class="ln-g" d="M340,190 C365,190 368,150 395,150 C422,150 430,190 460,190" style="opacity:.6"/>
+        <text class="tx-m" x="115" y="48" text-anchor="middle">1.ª VEZ</text>
+        <text class="tx-m" x="255" y="98" text-anchor="middle">2.ª</text>
+        <text class="tx-m" x="395" y="138" text-anchor="middle">3.ª</text>
+        <text class="tx-m" x="265" y="246" text-anchor="middle">EXPOSICIONES REPETIDAS →</text>
+      </svg>
+      </div>
+    </div>
+    <figcaption><b>Malestar (SUDS, 0–100) a lo largo del tiempo.</b> Estas curvas muestran la forma general, no datos medidos. Evitar se siente bien en el momento y mantiene el miedo a largo plazo. Repetir la exposición baja el pico cada vez (“habituación”). En el video de la terapia de rechazo, la sensación de pánico ya había desaparecido para el día 2.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <figure>
+      <h3>Jerarquía de miedos (agujas)</h3>
+      <div class="ladder">
+        <div class="rung"><span class="n">bajo</span><span class="b" style="background:var(--act-soft)">Sentarse en la sala de espera del médico</span></div>
+        <div class="rung"><span class="n"></span><span class="b" style="background:var(--act-soft)">Ver fotos de sangre</span></div>
+        <div class="rung"><span class="n"></span><span class="b" style="background:var(--hl-soft)">Sentarse en un centro de donación de sangre</span></div>
+        <div class="rung"><span class="n"></span><span class="b" style="background:var(--hl-soft)">Ver fotos de jeringas y luego sostener una</span></div>
+        <div class="rung"><span class="n"></span><span class="b" style="background:var(--hl-soft)">Ver un video de una extracción de sangre</span></div>
+        <div class="rung"><span class="n"></span><span class="b" style="background:var(--warn-soft)">Ver a otra persona recibir un pinchazo o una extracción</span></div>
+        <div class="rung"><span class="n">alto</span><span class="b" style="background:var(--warn-soft)">Que te saquen sangre</span></div>
+      </div>
+      <figcaption><b>Desensibilización sistemática.</b> Ordena las situaciones temidas, empieza por la de abajo y sube solo cuando estés listo. Puede hacerse en la vida real, en la imaginación o en realidad virtual. El terapeuta se mantiene tranquilo como modelo y el cliente conserva el control.</figcaption>
+    </figure>
+    <figure>
+      <h3>Cómo se aprenden los miedos y cómo se desaprenden</h3>
+      <div class="stack" style="gap:10px">
+        <div class="card"><span class="label">Modelado</span><span style="font-size:.95rem">Mucha gente le teme al dentista antes de ir por primera vez; lo aprendió de sus padres y de los medios.</span></div>
+        <div class="card"><span class="label">Asociación</span><span style="font-size:.95rem">Al pequeño Albert le enseñaron a temer las cosas blancas y peludas asociándolas con un ruido fuerte.</span></div>
+        <div class="card"><span class="label">Se mantiene por la evitación</span><span style="font-size:.95rem">Después de un asalto en University Ave, tomar calles laterales significa que nunca aprendes que la calle vuelve a ser segura.</span></div>
+        <div class="card hl"><span class="label">Se desaprende con la exposición</span><span style="font-size:.95rem">Siéntate en un café de esa calle al mediodía. El video de la fobia a las serpientes terminó con la paciente sosteniendo la serpiente. La gente elige la exposición cuando el miedo empieza a limitar su vida, como cuando necesita volar a una boda.</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ TOOLKIT ============ -->
+<section class="lec" id="toolkit">
+  <div class="lec-head">
+    <div class="kicker"><span class="label">Cierre</span><span class="pill t">La caja de herramientas</span></div>
+    <h2>Cinco herramientas y cuándo usar cada una</h2>
+  </div>
+
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 780 200" role="img" aria-labelledby="tk-t">
+      <title id="tk-t">Las cinco herramientas de la TCC, de lo cognitivo a lo conductual</title>
+      <defs>
+        <linearGradient id="gk" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" style="stop-color:var(--think)"/>
+          <stop offset="1" style="stop-color:var(--act)"/>
+        </linearGradient>
+      </defs>
+      <rect x="40" y="96" width="700" height="8" rx="4" fill="url(#gk)"/>
+      <text class="tx-m tx-think" x="40" y="130">COGNITIVO</text>
+      <text class="tx-m tx-act" x="740" y="130" text-anchor="end">CONDUCTUAL</text>
+
+      <circle cx="110" cy="100" r="9" style="fill:var(--think)"/>
+      <text class="tx" x="110" y="60" text-anchor="middle">Registrar y cuestionar</text>
+      <text class="tx" x="110" y="78" text-anchor="middle">pensamientos automáticos</text>
+      <text class="tx-m" x="110" y="160" text-anchor="middle">CLASES 2–3</text>
+
+      <circle cx="260" cy="100" r="9" style="fill:var(--think)"/>
+      <text class="tx" x="260" y="60" text-anchor="middle">Cuestionar</text>
+      <text class="tx" x="260" y="78" text-anchor="middle">creencias centrales</text>
+      <text class="tx-m" x="260" y="160" text-anchor="middle">CLASE 4</text>
+
+      <circle cx="390" cy="100" r="9" style="fill:var(--hl)"/>
+      <text class="tx" x="390" y="60" text-anchor="middle">Experimentos</text>
+      <text class="tx" x="390" y="78" text-anchor="middle">conductuales</text>
+      <text class="tx-m" x="390" y="160" text-anchor="middle">CLASE 3 · EN MEDIO</text>
+
+      <circle cx="540" cy="100" r="9" style="fill:var(--act)"/>
+      <text class="tx" x="540" y="60" text-anchor="middle">Activación</text>
+      <text class="tx" x="540" y="78" text-anchor="middle">conductual</text>
+      <text class="tx-m" x="540" y="160" text-anchor="middle">CLASE 5</text>
+
+      <circle cx="670" cy="100" r="9" style="fill:var(--act)"/>
+      <text class="tx" x="670" y="60" text-anchor="middle">Exposición</text>
+      <text class="tx-m" x="670" y="160" text-anchor="middle">CLASE 5</text>
+    </svg>
+    </div>
+    <figcaption><b>La caja de herramientas de la TCC.</b> La relación (OARS, validación) y el método socrático sostienen cada una de estas herramientas.</figcaption>
+  </figure>
+
+  <div class="which">
+    <span class="if">Te sientes decaído o deprimido</span><span class="arr">→</span><span class="then">Activación conductual: programa placer y logro, empezando en pequeño</span>
+    <span class="if">Ansiedad o evitas algo</span><span class="arr">→</span><span class="then">Exposición: acércate poco a poco y deja que la ansiedad suba y baje</span>
+    <span class="if">Un pensamiento parece exagerado</span><span class="arr">→</span><span class="then">Registro de pensamientos: evidencia a favor y en contra, luego un pensamiento equilibrado</span>
+    <span class="if">El mismo tema vuelve una y otra vez</span><span class="arr">→</span><span class="then">Flecha descendente hasta la creencia central, luego cuestiónala</span>
+    <span class="if">Una predicción que da miedo</span><span class="arr">→</span><span class="then">Experimento conductual: hazlo o pregunta a otros, luego anota lo que aprendiste</span>
+    <span class="if">Emoción en 9–10</span><span class="arr">→</span><span class="then">Primero cálmate: usa los sentidos o agua fría</span>
+    <span class="if">Alguien comparte algo difícil</span><span class="arr">→</span><span class="then">Primero valida (“Dado…, tiene sentido…”), luego haz preguntas abiertas</span>
+  </div>
+</section>
+
+<nav class="pager" aria-label="Sección anterior y siguiente">
+  <a class="btn" id="pg-prev" href="#"><b aria-hidden="true">←</b><span></span></a>
+  <a class="btn primary" id="pg-next" href="#"><span></span><b aria-hidden="true">→</b></a>
+</nav>
+</main>
+
+<!-- ================= FLASH CARDS PAGE ================= -->
+<main class="page" id="page-cards" aria-labelledby="h-cards">
+<header class="top">
+  <span class="label">Herramienta de estudio · <span id="fc-count">46</span> tarjetas de las cinco clases</span>
+  <h1 id="h-cards">Tarjetas de estudio</h1>
+  <p class="lede">Lee la pregunta, respóndela mentalmente y luego voltea la tarjeta para comprobar. Marca cada una para volver a las que todavía estás aprendiendo.</p>
+</header>
+<div class="tool">
+  <div class="chips" id="fc-filter" role="group" aria-label="Filtrar tarjetas por clase">
+    <button type="button" class="chip" data-k="all" aria-pressed="true">Todas</button>
+    <button type="button" class="chip" data-k="l1" aria-pressed="false">C1 · Terapia</button>
+    <button type="button" class="chip" data-k="l2" aria-pressed="false">C2 · Pensamientos</button>
+    <button type="button" class="chip" data-k="l3" aria-pressed="false">C3 · Actualizar</button>
+    <button type="button" class="chip" data-k="l4" aria-pressed="false">C4 · Creencias</button>
+    <button type="button" class="chip" data-k="l5" aria-pressed="false">C5 · Conducta</button>
+  </div>
+  <div class="row"><span class="label" id="fc-pos">Tarjeta 1 de 46</span><span class="label" id="fc-known">0 marcadas como “ya la sé”</span></div>
+  <div class="prog" aria-hidden="true"><i id="fc-bar"></i></div>
+
+  <div class="note" id="fc-empty" hidden>Todas las tarjetas de este grupo están marcadas como “ya la sé”. ¡Buen trabajo! <button type="button" class="btn sm" id="fc-empty-reset">Reiniciar marcas</button></div>
+
+  <div class="fc-stage" id="fc-stage">
+    <button type="button" class="fc" id="fc" aria-label="Tarjeta. Pulsa para voltear.">
+      <div class="fc-inner">
+        <div class="fc-face fc-front">
+          <div class="fc-top"><span class="pill" id="fc-k1">Clase 1</span><span class="label fc-state" id="fc-state"></span></div>
+          <p class="fc-q" id="fc-q"></p>
+          <span class="label fc-hint">Toca para voltear ↻</span>
+        </div>
+        <div class="fc-face fc-back" aria-hidden="true">
+          <div class="fc-top"><span class="pill" id="fc-k2">Clase 1</span><span class="label">Respuesta</span></div>
+          <p class="fc-a" id="fc-a"></p>
+          <p class="fc-x" id="fc-x"></p>
+        </div>
+      </div>
+    </button>
+  </div>
+
+  <div class="fc-controls" id="fc-controls">
+    <button type="button" class="btn" id="fc-prev">← Anterior</button>
+    <div class="fc-mark">
+      <button type="button" class="btn" id="fc-learning">Todavía no</button>
+      <button type="button" class="btn good" id="fc-got">Ya la sé ✓</button>
+    </div>
+    <button type="button" class="btn" id="fc-next">Siguiente →</button>
+  </div>
+  <div class="row">
+    <div class="row" style="justify-content:flex-start">
+      <button type="button" class="btn ghost sm" id="fc-shuffle">Mezclar</button>
+      <label class="toggle"><input type="checkbox" id="fc-only"> Solo las que todavía estoy aprendiendo</label>
+    </div>
+    <button type="button" class="btn ghost sm" id="fc-reset">Reiniciar marcas</button>
+  </div>
+  <p class="label">Teclado: ← → para moverte · Espacio para voltear</p>
+</div>
+</main>
+
+<!-- ================= QUIZ PAGE ================= -->
+<main class="page" id="page-quiz" aria-labelledby="h-quiz">
+<header class="top">
+  <span class="label">Autoevaluación · 30 preguntas</span>
+  <h1 id="h-quiz">Cuestionario de práctica</h1>
+  <p class="lede">Treinta preguntas de opción múltiple sobre todas las clases. Después de cada respuesta verás si acertaste y una breve explicación basada en el material del curso.</p>
+  <div class="meta"><span class="label" id="qz-best"></span></div>
+</header>
+<div class="tool" id="qz" aria-live="polite"></div>
+</main>
+
+<!-- ================= JOURNAL PAGE ================= -->
+<main class="page" id="page-journal" aria-labelledby="h-journal">
+<header class="top">
+  <span class="label">Práctica diaria · unos 10 minutos</span>
+  <h1 id="h-journal">Mi diario de TCC</h1>
+  <p class="lede">Un lugar para usar las herramientas de la clase en tu propia vida. Responde tantas preguntas como quieras; una sola línea sincera cuenta. La meta no es forzar el pensamiento positivo, sino notar, tratarte con amabilidad y hacer una pequeña cosa que ayude.</p>
+  <div class="meta"><span class="label" id="j-date"></span><span class="label" id="j-status"></span></div>
+</header>
+
+<p class="note warn" id="j-nostore" hidden>Este navegador no permite que la página guarde datos. Usa “Exportar” antes de cerrarla para no perder lo que escribiste.</p>
+
+<form id="jf" class="j" autocomplete="off" onsubmit="return false">
+
+<section class="jsec">
+  <div class="jsec-head"><span class="num">1</span><div><h2>Cómo estás</h2><p class="muted">Primero nota, antes de intentar cambiar nada.</p></div></div>
+  <div class="prompt">
+    <label class="q" for="j-mood">¿Cómo está tu ánimo en general ahora mismo?</label>
+    <div class="range"><span class="label">Bajo</span><input type="range" min="0" max="10" value="5" id="j-mood" data-f="mood"><span class="label">Genial</span><output class="rv" for="j-mood">5</output></div>
+  </div>
+  <div class="prompt">
+    <span class="q">¿Qué emociones están presentes? <span class="muted">Elige las que quieras.</span></span>
+    <div class="chips" data-g="emotions" id="j-emos"></div>
+    <p class="why" id="j-theme">En clase, cada emoción apuntaba a un tema. Elige una para ver qué podría estar diciéndote.</p>
+  </div>
+  <div class="prompt">
+    <label class="q" for="j-int">¿Qué tan intensa es la emoción más fuerte, de 0 a 10?</label>
+    <div class="range"><span class="label">0</span><input type="range" min="0" max="10" value="5" id="j-int" data-f="intensity"><span class="label">10</span><output class="rv" for="j-int">5</output></div>
+    <div class="zone-note" id="j-zone"></div>
+  </div>
+</section>
+
+<section class="jsec">
+  <div class="jsec-head"><span class="num">2</span><div><h2>Reflexión del día</h2><p class="muted">Una pregunta tomada de las clases. Elige otra si esta no encaja con tu día.</p></div></div>
+  <div class="prompt">
+    <div class="pr-top"><span class="pill" id="j-rk">Clase 1</span><button type="button" class="btn ghost sm" id="j-shuffle">Otra pregunta ↻</button></div>
+    <label class="q big" id="j-rq" for="j-reflect"></label>
+    <textarea id="j-reflect" data-f="reflection" rows="4" placeholder="Escribe lo que te venga…"></textarea>
+  </div>
+</section>
+
+<section class="jsec">
+  <div class="jsec-head"><span class="num">3</span><div><h2>Desenreda un pensamiento</h2><p class="muted">Un mini registro de pensamientos (clases 2 y 3). Funciona mejor cuando la emoción está entre 2 y 8.</p></div></div>
+  <div class="prompt">
+    <div class="field"><label for="j-sit">¿Qué pasó? <span class="muted">(el acontecimiento activador)</span></label><input type="text" id="j-sit" data-f="situation" placeholder="p. ej., Mi amiga no respondió mi mensaje en todo el día"></div>
+    <div class="field"><label for="j-th">¿Qué te pasó por la mente?</label><textarea id="j-th" data-f="thought" rows="2" placeholder="p. ej., “Está molesta conmigo”."></textarea></div>
+    <div class="field"><span style="font-weight:600;font-size:.95rem">¿Parece una distorsión de pensamiento?</span><div class="chips" data-g="distortions" id="j-dist"></div></div>
+    <div class="grid g2">
+      <div class="field"><label for="j-for">Evidencia a favor del pensamiento</label><textarea id="j-for" data-f="evFor" rows="3" placeholder="Solo hechos. ¿Se sostendría en un juicio?"></textarea></div>
+      <div class="field"><label for="j-ag">Evidencia en contra</label><textarea id="j-ag" data-f="evAgainst" rows="3" placeholder="Veces en que no fue cierto, otras explicaciones, fortalezas que estás ignorando"></textarea></div>
+    </div>
+    <div class="field"><label for="j-bal">Un pensamiento más equilibrado</label><span class="hint">Intenta unir ambos lados con “y” en lugar de “pero”.</span><textarea id="j-bal" data-f="balanced" rows="2" placeholder="p. ej., “Todavía no me responde, y entre semana suele tardar”."></textarea></div>
+  </div>
+</section>
+
+<section class="jsec">
+  <div class="jsec-head"><span class="num">4</span><div><h2>Trátate con amabilidad</h2><p class="muted">Validación, la prueba del amigo y una afirmación (clases 1, 3 y 4).</p></div></div>
+  <div class="prompt">
+    <span class="q">Valídate: “tiene sentido”, no “estoy de acuerdo”.</span>
+    <div class="inline-f"><label for="j-ga">Dado</label><input type="text" id="j-ga" data-f="givenA" placeholder="lo pesada que ha sido esta semana"></div>
+    <div class="inline-f"><label for="j-gb">tiene sentido que yo</label><input type="text" id="j-gb" data-f="givenB" placeholder="me sienta sin energía e irritable"></div>
+    <p class="preview" id="j-vprev">Dado …, tiene sentido que yo ….</p>
+  </div>
+  <div class="prompt">
+    <label class="q" for="j-fr">Si un buen amigo estuviera hoy en tu situación, ¿qué le dirías?</label>
+    <textarea id="j-fr" data-f="friend" rows="3"></textarea>
+  </div>
+  <div class="prompt">
+    <label class="q" for="j-str">Nombra una fortaleza real que mostraste hoy, por pequeña que sea.</label>
+    <input type="text" id="j-str" data-f="strength" placeholder="p. ej., Pedí ayuda en lugar de cargar con todo solo">
+  </div>
+</section>
+
+<section class="jsec">
+  <div class="jsec-head"><span class="num">5</span><div><h2>Haz una cosa</h2><p class="muted">Cambia el ánimo de afuera hacia adentro (clase 5). Empieza en pequeño.</p></div></div>
+  <div class="prompt">
+    <div class="grid g2">
+      <div class="field"><label for="j-pl">Algo por <b>placer</b></label><input type="text" id="j-pl" data-f="pleasure" placeholder="cenar fuera, caminar al aire libre, un juego de mesa"></div>
+      <div class="field"><label for="j-ma">Algo por <b>sensación de logro</b></label><input type="text" id="j-ma" data-f="mastery" placeholder="ordenar un estante, un ejercicio corto, una clase"></div>
+    </div>
+    <div class="field"><label for="j-tiny">Ahora córtalo a la mitad, y otra vez a la mitad. ¿Cuál es el primer paso diminuto?</label><input type="text" id="j-tiny" data-f="tiny" placeholder="p. ej., ponerme los tenis para correr"></div>
+    <label class="q" for="j-imp">¿Qué tan importante es para ti hacerlo, de 1 a 10?</label>
+    <div class="range"><span class="label">1</span><input type="range" min="1" max="10" value="6" id="j-imp" data-f="importance"><span class="label">10</span><output class="rv" for="j-imp">6</output></div>
+    <div class="field"><label for="j-why">¿Por qué ese número y no uno más bajo?</label><input type="text" id="j-why" data-f="whyNotLower" placeholder="Tus propias razones son la mejor motivación"></div>
+  </div>
+  <div class="prompt">
+    <label class="q" for="j-av">¿Hay algo que has estado evitando? ¿Cuál es el peldaño más bajo de esa escalera que podrías intentar?</label>
+    <textarea id="j-av" data-f="approach" rows="2" placeholder="Evitar mantiene vivo el miedo. Acércate despacio y deja que la ansiedad suba y baje."></textarea>
+  </div>
+</section>
+
+<section class="jsec">
+  <div class="jsec-head"><span class="num">6</span><div><h2>Cierra el día</h2><p class="muted">Termina con lo que notaste, no con un veredicto.</p></div></div>
+  <div class="prompt">
+    <div class="field"><label for="j-ok">Algo que salió bien hoy</label><input type="text" id="j-ok" data-f="wentOk"></div>
+    <div class="field"><label for="j-le">Algo que aprendiste sobre ti</label><input type="text" id="j-le" data-f="learned"></div>
+  </div>
+  <div class="prompt">
+    <label class="q" for="j-after">Ahora que escribiste, ¿cómo está tu ánimo?</label>
+    <div class="range"><span class="label">Bajo</span><input type="range" min="0" max="10" value="5" id="j-after" data-f="moodAfter"><span class="label">Genial</span><output class="rv" for="j-after">5</output></div>
+  </div>
+</section>
+
+<div class="actions">
+  <span class="label" id="j-draft">Los borradores se guardan solos</span>
+  <div class="grp">
+    <button type="button" class="btn ghost" id="j-clear">Borrar</button>
+    <button type="button" class="btn primary" id="j-save">Guardar entrada</button>
+  </div>
+</div>
+</form>
+
+<section class="jsec" id="j-past">
+  <div class="jsec-head"><span class="num">✦</span><div><h2>Entradas anteriores</h2><p class="muted">Se guardan en este navegador, en este dispositivo. Expórtalas para tener una copia en cualquier lugar.</p></div></div>
+  <div class="row"><span class="label" id="j-n"></span><button type="button" class="btn sm" id="j-export">Exportar como Markdown ↓</button></div>
+  <div class="entries" id="j-list"></div>
+</section>
+
+<p class="note" style="margin-top:28px">Este diario es una práctica de autoayuda basada en el material de la clase, no es terapia. Si estás pasando por un momento difícil o en algún momento te sientes en peligro, busca a un profesional de la salud mental o a los servicios de emergencia de tu localidad.</p>
+</main>
+
+<main class="page" id="page-meds" aria-labelledby="h-meds">
+<header class="top">
+  <span class="label">Referencia · Depresión, ansiedad, TDAH y depresión posparto</span>
+  <h1 id="h-meds">Directorio de medicamentos</h1>
+  <p class="lede">Notas en lenguaje sencillo sobre los medicamentos que más se recetan junto con terapias como la TCC. Úsalo para entender lo que te han ofrecido a ti o a alguien que te importa, y para llevar mejores preguntas a quien te receta.</p>
+  <div class="meta"><span class="label">Medicamentos de EE. UU. · Actualizado en noviembre de 2026</span></div>
+</header>
+
+<p class="note warn md-safety"><b>Esto no es consejo médico.</b> Nunca empieces, dejes ni cambies una dosis sin hablar con quien te receta. Muchos de estos medicamentos causan síntomas de abstinencia o discontinuación si se dejan de golpe. Si piensas en el suicidio o no te sientes a salvo, llama o envía un mensaje de texto al <b>988</b> (Línea de Prevención del Suicidio y Crisis de EE. UU.; marca 2 para español) o al número de emergencias de tu país. Para apoyo posparto, la Línea Nacional de Salud Mental Materna es el <b>1-833-852-6262</b> (llamada o texto, 24/7, en español e inglés).</p>
+
+<section class="md-group" aria-labelledby="h-md-cbt">
+  <h2 id="h-md-cbt">Medicamentos y TCC</h2>
+  <div class="grid g2">
+    <div class="card"><h4>A menudo se usan juntos</h4><p>Para la depresión y la ansiedad leves a moderadas, la TCC y los medicamentos funcionan más o menos igual de bien. En la depresión más grave, combinarlos suele funcionar mejor que cualquiera de los dos por separado.</p></div>
+    <div class="card"><h4>Habilidades que se quedan contigo</h4><p>El medicamento ayuda mientras lo tomas. Las habilidades de la TCC siguen funcionando cuando termina el tratamiento, lo que se asocia con menos recaídas.</p></div>
+    <div class="card"><h4>El medicamento puede facilitar la TCC</h4><p>Cuando la energía, el sueño o la concentración están muy bajos, el medicamento puede hacer posible la activación conductual, la exposición y los registros de pensamientos.</p></div>
+    <div class="card"><h4>Cuidado con las conductas de seguridad</h4><p>Tomar una pastilla “según necesidad” para escapar de la ansiedad puede funcionar como el escape de la Clase 5: alivio inmediato, pero el miedo se queda. Habla con tu terapeuta y con quien te receta sobre cómo combinar las dos cosas.</p></div>
+  </div>
+</section>
+
+<section class="md-group" aria-labelledby="h-md-qs">
+  <h2 id="h-md-qs">Preguntas para quien te receta</h2>
+  <ol class="md-qs">
+    <li>¿Para qué es este medicamento y cómo sabremos si está funcionando?</li>
+    <li>¿Cuánto tardaré en notar un cambio? ¿Cuándo hacemos seguimiento?</li>
+    <li>¿Qué efectos secundarios son comunes al principio y cuáles significan que debo llamarte?</li>
+    <li>¿Interactúa con mis otros medicamentos, suplementos, alcohol o cannabis?</li>
+    <li>¿Qué pasa si olvido una dosis? ¿Cómo lo dejaría de forma segura si lo necesito?</li>
+    <li>¿Es seguro si estoy embarazada, planeo un embarazo o estoy amamantando?</li>
+  </ol>
+</section>
+
+<div class="md-tools">
+  <label for="md-q" class="label">Busca por nombre genérico o comercial</label>
+  <input type="search" id="md-q" class="md-search" placeholder="p. ej. Zoloft, bupropión, Vyvanse" autocomplete="off">
+  <div class="chips" id="md-cond" role="group" aria-label="Filtrar por condición">
+    <button type="button" class="chip" data-c="all" aria-pressed="true">Todos</button>
+    <button type="button" class="chip" data-c="dep" aria-pressed="false">Depresión</button>
+    <button type="button" class="chip" data-c="anx" aria-pressed="false">Ansiedad</button>
+    <button type="button" class="chip" data-c="adhd" aria-pressed="false">TDAH</button>
+    <button type="button" class="chip" data-c="ppd" aria-pressed="false">Depresión posparto</button>
+  </div>
+  <div class="md-key"><span class="label" id="md-count" aria-live="polite"></span><span><span class="tg">Depresión</span> aprobado por la FDA</span><span><span class="tg off">Ansiedad · fuera de indicación</span> se usa pero no está aprobado</span></div>
+</div>
+<div id="md-list"></div>
+<p class="note" id="md-empty" hidden></p>
+
+<p class="note" style="margin-top:36px">Recopilado a partir de la información de prescripción de la FDA y de fuentes de salud pública. Este directorio sigue las aprobaciones de EE. UU.; en otros países las aprobaciones y los nombres comerciales pueden variar. Las aprobaciones, advertencias y disponibilidad cambian, así que consulta la ficha de DailyMed enlazada para ver los datos más actuales. Los nombres comerciales se incluyen solo para reconocerlos. Las listas de efectos secundarios cubren los comunes, no todos los posibles.</p>
+</main>
+
+<footer>Basado en transcripciones automáticas de las cinco grabaciones de la clase PSY96, por lo que algunos nombres y frases pueden no ser exactos. Los ejemplos y las cifras son los que se presentaron en clase. Es una ayuda de estudio, no terapia ni consejo clínico.</footer>
+</div>
+<div class="idbar foot"><div class="in"><span>Notas no oficiales de un estudiante de PSY96: Managing Emotions with Skill · sin afiliación ni respaldo de Stanford University</span><a class="hub-link" href="../ent/index.html">También: ENT Study Hub (en inglés) →</a></div></div>
+<script>
+window.PSY96_DATA={"locale": "es", "lec": {"l1": "Clase 1", "l2": "Clase 2", "l3": "Clase 3", "l4": "Clase 4", "l5": "Clase 5", "toolkit": "Cierre"}, "secname": {"l1": "Clase 1 · Qué es la terapia", "l2": "Clase 2 · Notar los pensamientos", "l3": "Clase 3 · Actualizar pensamientos", "l4": "Clase 4 · Creencias centrales", "l5": "Clase 5 · Activación y exposición", "toolkit": "Cierre · Caja de herramientas"}, "titles": {"guide": "Guía de estudio", "cards": "Tarjetas de estudio", "quiz": "Cuestionario de práctica", "journal": "Mi diario de TCC", "meds": "Directorio de medicamentos"}, "cards": [{"k": "l1", "q": "¿Qué es el triángulo de la TCC?", "a": "Pensamientos, emociones y conductas, cada uno influye en los otros en ambas direcciones.", "x": "Para sentirte diferente, cambia lo que piensas o cambia lo que haces."}, {"k": "l1", "q": "¿Cuál es la meta principal de la TCC?", "a": "Enseñar habilidades prácticas en poco tiempo para que, con el tiempo, te conviertas en tu propio terapeuta."}, {"k": "l1", "q": "¿Dónde tiene la TCC la evidencia más sólida?", "a": "Ansiedad (generalizada, social, fobias), depresión, TOC y bulimia.", "x": "Según una revisión de unos 270 metaanálisis."}, {"k": "l1", "q": "¿Dónde ayuda la TCC, pero otros tratamientos funcionan mejor?", "a": "TDAH, psicosis, consumo de sustancias y autolesiones."}, {"k": "l1", "q": "¿Cuál es el mayor predictor de éxito en cualquier terapia?", "a": "La alianza terapéutica: confianza, comodidad y conexión con el terapeuta."}, {"k": "l1", "q": "Nombra los otros “factores comunes” de la terapia.", "a": "Expectativas positivas, ser observado (rendición de cuentas, efecto Hawthorne) y tiempo protegido para enfrentar el problema."}, {"k": "l1", "q": "¿Qué es el método socrático?", "a": "Hacer preguntas en lugar de dar consejos, para que la persona llegue a su propia conclusión.", "x": "“¿Eso te ha pasado alguna vez a ti o a alguien que conozcas?”"}, {"k": "l1", "q": "¿Qué es una tarjeta de afrontamiento?", "a": "Una tarjeta escrita que guarda una idea de la sesión para volver a ella cuando la necesites."}, {"k": "l1", "q": "¿Qué significan O, A y R en OARS?", "a": "Preguntas abiertas (Open-ended), Afirmaciones (Affirmations) y Reflejos (Reflections).", "x": "Un reflejo, luego una afirmación y después una pregunta abierta suele funcionar bien."}, {"k": "l2", "q": "¿Qué son los pensamientos automáticos?", "a": "Pensamientos que aparecen todo el tiempo, que no elegimos, que pueden contradecirse y que a menudo están distorsionados.", "x": "Como un espejo de feria: se basan en algo real, pero estirado."}, {"k": "l2", "q": "¿Qué significa ABC?", "a": "Acontecimiento activador (A) → Creencia (B, de belief) → Consecuencias (C).", "x": "Es la interpretación (B), no el acontecimiento (A), la que mueve la emoción (C)."}, {"k": "l2", "q": "Tristeza: ¿qué tema y qué impulso?", "a": "Pérdida, mira hacia atrás. El impulso es retirarse."}, {"k": "l2", "q": "Ansiedad: ¿qué tema y qué impulso?", "a": "Amenaza, mira hacia adelante. El impulso es evitar."}, {"k": "l2", "q": "Enojo: ¿qué tema y qué impulso?", "a": "Injusticia. El impulso es atacar.", "x": "Cuando aparezca el enojo, pregúntate qué te parece injusto."}, {"k": "l2", "q": "¿Culpa o vergüenza?", "a": "Culpa: “Hice algo malo”. Vergüenza: “Soy malo”.", "x": "Un perro puede sentir culpa, pero no vergüenza."}, {"k": "l2", "q": "Catastrofizar / adivinar el futuro", "a": "Estar seguro de que el futuro saldrá mal.", "x": "“Sé que no me van a dar este trabajo”."}, {"k": "l2", "q": "Leer la mente", "a": "Estar seguro de saber lo que piensan los demás.", "x": "“No me devolvió el saludo. Debe estar enojada conmigo”."}, {"k": "l2", "q": "Pensamiento de todo o nada", "a": "Ver las cosas en blanco y negro, en términos absolutos.", "x": "“Si saco una B, mi experiencia en la facultad de derecho está arruinada”."}, {"k": "l2", "q": "Comparaciones injustas", "a": "Compararte con alguien en un solo aspecto.", "x": "“Nunca tendré el carisma de ese comediante”."}, {"k": "l2", "q": "Razonamiento emocional", "a": "Tratar una emoción como si fuera una prueba.", "x": "Atento a “siento que…” seguido de una oración completa."}, {"k": "l2", "q": "Las siete columnas de un registro de pensamientos", "a": "Situación · Emociones · Pensamientos automáticos · Distorsión · Evidencia a favor · Evidencia en contra · Pensamiento equilibrado."}, {"k": "l2", "q": "¿Y si un pensamiento doloroso coincide con los hechos?", "a": "No discutas con él. Resuelve, acepta y planea los siguientes pasos.", "x": "Prueba: ¿se sostendría en un juicio?"}, {"k": "l3", "q": "¿Qué es la “zona de trabajo” para los registros de pensamientos?", "a": "Una intensidad emocional de 2 a 8 sobre 10, aproximadamente: suficiente emoción para trabajar, pero todavía puedes pensar con claridad.", "x": "En 9–10, primero calma el cuerpo."}, {"k": "l3", "q": "Tres dimensiones de cómo explicamos lo que pasa", "a": "Interna vs. externa · Estable vs. inestable · Global vs. específica.", "x": "“Soy yo, es para siempre, es en todo” es lo que más duele."}, {"k": "l3", "q": "Dos lecciones sobre la ansiedad del video de la bandeja", "a": "Sobreestimamos la probabilidad de que algo salga mal y subestimamos lo bien que lo afrontaríamos."}, {"k": "l3", "q": "Preguntas que ayudan a encontrar un pensamiento mejor", "a": "¿Qué le dirías a un amigo? ¿Alguna vez no fue cierto? ¿Qué fortalezas ignoras? ¿Peor, mejor y más realista? ¿Podrías afrontarlo? ¿Hay otra explicación?"}, {"k": "l3", "q": "¿Por qué decir “y” en lugar de “pero”?", "a": "La “y” permite que dos cosas verdaderas convivan, así no tienes que elegir una.", "x": "“Eres competente y algunas cosas te cuestan”."}, {"k": "l3", "q": "Los cuatro pasos de un experimento conductual", "a": "Predicción → Experimento → Resultado → Aprendizaje."}, {"k": "l3", "q": "Dos maneras de poner a prueba una predicción", "a": "Hacerlo, o preguntar a personas que te digan la verdad."}, {"k": "l4", "q": "Tres niveles de cognición", "a": "Pensamientos automáticos (fáciles de notar) → Supuestos subyacentes (“si… entonces…”) → Creencias centrales (sobre uno mismo, los demás y el mundo)."}, {"k": "l4", "q": "Da un ejemplo de supuesto subyacente.", "a": "“Si la gente me conoce de verdad, no le voy a caer bien”.", "x": "Otro: “Si no puedo hacerlo bien, no vale la pena hacerlo”."}, {"k": "l4", "q": "¿Qué es la flecha descendente?", "a": "Preguntar una y otra vez “Si eso fuera cierto, ¿qué significaría?” para seguir un pensamiento hasta su creencia central.", "x": "Varía las palabras para que no parezca un interrogatorio."}, {"k": "l4", "q": "Tres maneras de cuestionar una creencia central", "a": "Mirar las palabras (definirlas), usar contrastes extremos y sopesar la evidencia de ambos lados."}, {"k": "l4", "q": "¿Cuál es la meta realista al cuestionar una creencia central?", "a": "Debilitarla, no borrarla. La creencia de Hannah bajó de 90 a 40 sobre 100."}, {"k": "l4", "q": "La fórmula de la validación", "a": "“Dado ___, tiene sentido que ___”.", "x": "Apóyate en hechos del pasado, vulnerabilidades o lo que pasa ahora."}, {"k": "l4", "q": "¿Validar es lo mismo que estar de acuerdo?", "a": "No. Validas la razón, no la conducta: “tiene sentido”, no “estoy de acuerdo”.", "x": "La aceptación va antes del cambio."}, {"k": "l5", "q": "Regla general: ¿qué herramienta conductual para qué problema?", "a": "Ánimo bajo → activación conductual. Ansiedad → exposición."}, {"k": "l5", "q": "¿Qué es la activación conductual?", "a": "Actuar como lo harías si no estuvieras deprimido, programando actividades que den placer o sensación de logro.", "x": "Cambia el ánimo de afuera hacia adentro."}, {"k": "l5", "q": "El estudio Rat Park", "a": "Las ratas en jaulas vacías bebieron agua con opioides; las ratas en un parque enriquecido casi no la tocaron.", "x": "Hacer más de algo bueno es la mejor manera de hacer menos de algo no deseado."}, {"k": "l5", "q": "¿Cómo se “empieza en pequeño”?", "a": "Corta la meta a la mitad, y luego otra vez a la mitad.", "x": "Ponte la ropa de ejercicio. Abre un documento en blanco llamado “CV”."}, {"k": "l5", "q": "Escala de motivación: ¿qué preguntas siempre?", "a": "“¿Por qué ese número y no uno más bajo?”, para que la persona diga sus propias razones."}, {"k": "l5", "q": "¿Qué es el reflejo de inmersión?", "a": "Lo opuesto a la respuesta de lucha o huida: calma el sistema nervioso. Se activa con agua fría en la cara o las manos, o a través de los sentidos."}, {"k": "l5", "q": "¿Por qué evitar mantiene vivo el miedo?", "a": "Escapar da alivio inmediato, así que nunca aprendes que la ansiedad habría subido y bajado sola."}, {"k": "l5", "q": "¿Qué es la habituación?", "a": "Con la exposición repetida, el pico de ansiedad baja cada vez."}, {"k": "l5", "q": "¿Qué es la desensibilización sistemática?", "a": "Ordenar las situaciones temidas en una jerarquía, empezar por la más baja y subir solo cuando estés listo."}, {"k": "l5", "q": "¿Cómo se aprenden los miedos?", "a": "Por modelado (aprenderlos de otros) y por asociación (el pequeño Albert). La evitación los mantiene."}], "quiz": [{"k": "l1", "q": "En el triángulo de la TCC, ¿qué tres cosas se influyen entre sí?", "o": ["Recuerdos, sueños y hábitos", "Pensamientos, emociones y conductas", "Genes, crianza y decisiones", "Pasado, presente y futuro"], "a": 1, "e": "Cada conexión funciona en ambas direcciones, así que puedes sentirte diferente cambiando lo que piensas o lo que haces."}, {"k": "l1", "q": "Según la encuesta mostrada en clase, ¿qué porcentaje aproximado de los terapeutas en EE. UU. practica la TCC?", "o": ["Alrededor del 15 %", "Alrededor del 25 %", "Alrededor del 50 %", "Alrededor del 90 %"], "a": 2, "e": "Aproximadamente la mitad. El enfoque integrativo rondaba el 25 % y el psicodinámico el 15 %."}, {"k": "l1", "q": "En todos los tipos de terapia, ¿cuál es el mayor predictor individual de un buen resultado?", "o": ["La alianza terapéutica (confianza y conexión)", "Los años de experiencia del terapeuta", "El tipo específico de terapia", "La cantidad de sesiones a las que se asiste"], "a": 0, "e": "Si la relación es sólida, es probable que el resultado también lo sea. Es uno de los “factores comunes” que importan en cualquier terapia."}, {"k": "l1", "q": "¿Para cuál de estos tiene la TCC la evidencia más sólida?", "o": ["TDAH", "Psicosis", "Consumo de sustancias", "Ansiedad social y depresión"], "a": 3, "e": "Evidencia sólida: ansiedad (generalizada, social, fobias), depresión, TOC y bulimia. Para el TDAH, la psicosis y el consumo de sustancias, la TCC ayuda, pero otros tratamientos funcionan mejor."}, {"k": "l1", "q": "¿Qué es el método socrático en terapia?", "o": ["Dar consejos claros de experto", "Asegurarle al cliente que todo saldrá bien", "Hacer preguntas para que la persona llegue a su propia conclusión", "Interpretar la infancia del cliente"], "a": 2, "e": "Llegar tú mismo a “lo más probable es que esté bien” funciona muy distinto a que te lo digan."}, {"k": "l5", "q": "¿Qué sugirió el estudio Rat Park?", "o": ["Las ratas prefieren el agua con opioides sin importar su entorno", "Hacer más de algo bueno es la mejor manera de hacer menos de algo no deseado", "El aislamiento no influye en la conducta", "El castigo es la forma más rápida de cambiar un hábito"], "a": 1, "e": "Las ratas en jaulas vacías bebieron el agua con opioides hasta morir; las ratas en un parque enriquecido casi no la tocaron."}, {"k": "l1", "q": "¿Cuál de estas es una pregunta abierta?", "o": ["“¿Tuviste un buen fin de semana?”", "“¿Estuvo pesado el trabajo hoy?”", "“¿Te sientes mejor?”", "“Cuéntame de tu fin de semana”."], "a": 3, "e": "Las preguntas abiertas invitan a contar una historia en lugar de responder sí o no. Son la O de OARS."}, {"k": "l2", "q": "En el modelo ABC, ¿qué representa la B?", "o": ["La creencia (belief)", "La conducta (behavior)", "El cuerpo (body)", "El límite (boundary)"], "a": 0, "e": "Acontecimiento activador → Creencia → Consecuencias. La creencia (tu interpretación) es lo que mueve la emoción."}, {"k": "l2", "q": "¿Qué mito común corrige el modelo ABC?", "o": ["Que las creencias causan los acontecimientos", "Que el acontecimiento (A) causa directamente la consecuencia (C)", "Que las emociones siempre son racionales", "Que la conducta nunca cambia el ánimo"], "a": 1, "e": "“Estoy mal porque me divorcié” se salta la B: la creencia sobre lo que significa el divorcio."}, {"k": "l5", "q": "Tu emoción está en 9–10 sobre 10. ¿Qué recomendó la clase hacer primero?", "o": ["Llenar un registro de pensamientos completo", "Discutir con el pensamiento hasta que desaparezca", "Calmar primero el cuerpo, con los sentidos o con agua fría", "Aguantar y tomar una gran decisión"], "a": 2, "e": "Con esa intensidad cuesta pensar con claridad. El reflejo de inmersión (agua fría en la cara o las manos) o nombrar algo que ves, oyes, sientes y hueles calma el sistema nervioso."}, {"k": "l2", "q": "¿Con qué tema se relaciona la ansiedad?", "o": ["Pérdida, mirando atrás", "Injusticia", "Comparación", "Amenaza, mirando adelante"], "a": 3, "e": "La tristeza mira atrás, a la pérdida; la ansiedad mira adelante, a la amenaza, y su impulso es evitar."}, {"k": "l2", "q": "¿Cuál es la diferencia entre culpa y vergüenza?", "o": ["Culpa es “hice algo malo”; vergüenza es “soy malo”", "Culpa es “soy malo”; vergüenza es “hice algo malo”", "Significan lo mismo", "La culpa es sobre los demás; la vergüenza, sobre el futuro"], "a": 0, "e": "Por eso un perro puede sentir culpa, pero no vergüenza."}, {"k": "l2", "q": "“No me devolvió el saludo. Debe estar enojada conmigo”. ¿Qué distorsión es?", "o": ["Pensamiento de todo o nada", "Leer la mente", "Comparación injusta", "Razonamiento emocional"], "a": 1, "e": "Leer la mente es estar seguro de saber lo que piensan los demás."}, {"k": "l2", "q": "“Si saco una B, mi experiencia en la facultad de derecho está arruinada”. ¿Qué distorsión es?", "o": ["Leer la mente", "Razonamiento emocional", "Pensamiento de todo o nada", "Comparación injusta"], "a": 2, "e": "Términos absolutos, en blanco y negro: cualquier cosa por debajo de la perfección cuenta como fracaso total."}, {"k": "l2", "q": "“Siento que voy a fracasar, así que fracasaré”. ¿Qué distorsión es?", "o": ["Catastrofizar", "Leer la mente", "Comparación injusta", "Razonamiento emocional"], "a": 3, "e": "Atento a “siento que…” seguido de una oración completa. Una emoción no es una prueba."}, {"k": "l2", "q": "Revisas un pensamiento doloroso y coincide con los hechos. ¿Cuál es el mejor siguiente paso?", "o": ["Cuestionarlo con más fuerza hasta que cambie", "Resolver el problema y aceptarlo", "Fingir que está distorsionado de todos modos", "Ignorarlo"], "a": 1, "e": "No discutas con los hechos. Procésalo y planea los siguientes pasos. No todo pensamiento negativo está distorsionado."}, {"k": "l2", "q": "¿Qué va en la última columna del registro de pensamientos automáticos?", "o": ["Un pensamiento equilibrado", "La situación", "Tus emociones", "El nombre de la distorsión"], "a": 0, "e": "Situación → emociones → pensamientos automáticos → distorsión → evidencia a favor → evidencia en contra → pensamiento equilibrado."}, {"k": "l3", "q": "¿Con qué intensidad emocional funcionan mejor los registros de pensamientos?", "o": ["0–1, cuando casi no sientes nada", "Alrededor de 2–8, la zona de trabajo", "9–10, en el punto más alto", "Solo justo después de despertar"], "a": 1, "e": "Si es muy baja, no hay nada con qué trabajar; si es muy alta, primero hay que calmarse."}, {"k": "l3", "q": "Después de una ruptura, ¿qué explicación suele traer más tristeza?", "o": ["“Nos distanciamos; pasa”.", "“Esta relación no funcionó”.", "“No soy capaz de mantener una relación. Siempre voy a estar solo. Esto siempre me pasa”.", "“No sé qué me depara el futuro”."], "a": 2, "e": "Las explicaciones internas, estables y globales (todo es por mí, para siempre, en todo) son las que más duelen."}, {"k": "l3", "q": "El video de la bandeja en la cafetería mostró que la ansiedad nos hace…", "o": ["subestimar la probabilidad de que algo salga mal", "sobreestimar la probabilidad de que algo salga mal y subestimar lo bien que lo afrontaríamos", "sobreestimar lo bien que lo afrontaríamos", "recordar con exactitud lo que pasó"], "a": 1, "e": "Gina calculó un 10 % de probabilidad de que se le cayera la bandeja; la cifra real se acercaba a 1 en 10 000. Y si pasara, lo afrontaría."}, {"k": "l3", "q": "¿Por qué usar “y” en lugar de “pero”?", "o": ["Suena más formal", "Anula la primera mitad de la oración", "Permite que dos cosas verdaderas convivan", "Hace que toda frase sea positiva"], "a": 2, "e": "“Eres competente y algunas cosas te cuestan”. No tienes que elegir una."}, {"k": "l3", "q": "¿Cuál es el orden de un experimento conductual?", "o": ["Experimento → Predicción → Aprendizaje → Resultado", "Resultado → Predicción → Experimento → Aprendizaje", "Aprendizaje → Experimento → Resultado → Predicción", "Predicción → Experimento → Resultado → Aprendizaje"], "a": 3, "e": "Escribe la predicción que te da miedo, ponla a prueba, anota lo que pasó y luego lo que aprendiste."}, {"k": "l3", "q": "¿Cuáles son las dos maneras de poner a prueba una predicción que se enseñaron en clase?", "o": ["Hacerlo, o preguntar a personas que te digan la verdad", "Ignorarlo, o distraerte", "Preguntarle a un terapeuta, o leer sobre el tema", "Escribirlo, o decirlo en voz alta"], "a": 0, "e": "La clase hizo una encuesta interna sobre cuánto tiempo puede estar un yogur fuera del refrigerador, con respuestas de 30 minutos a 24 horas."}, {"k": "l4", "q": "¿Cuál es el nivel de cognición más profundo y difícil de notar?", "o": ["Pensamientos automáticos", "Supuestos subyacentes", "Tarjetas de afrontamiento", "Creencias centrales"], "a": 3, "e": "Las creencias centrales sobre uno mismo, los demás y el mundo mueven los supuestos y pensamientos que están encima."}, {"k": "l4", "q": "¿Qué forma suelen tener los supuestos subyacentes?", "o": ["Una sola palabra", "Reglas “si… entonces…”", "Una pregunta", "Un recuerdo"], "a": 1, "e": "Por ejemplo: “Si la gente me conoce de verdad, entonces no le voy a caer bien”."}, {"k": "l4", "q": "¿Qué pregunta impulsa la técnica de la flecha descendente?", "o": ["“Si eso fuera cierto, ¿qué significaría?”", "“¿Qué evidencia hay en contra?”", "“¿Qué tan intensa es esa emoción, de 0 a 10?”", "“¿Qué le dirías a un amigo?”"], "a": 0, "e": "Si se pregunta una y otra vez (con distintas palabras), sigue un pensamiento hasta la creencia central que hay debajo."}, {"k": "l4", "q": "En la sesión de Hannah, su creencia bajó de 90 a 40 sobre 100. ¿Qué muestra eso?", "o": ["Que la técnica falló porque no llegó a 0", "Que la meta realista es debilitar una creencia central, no borrarla", "Que las creencias centrales se pueden eliminar en una sesión", "Que la evidencia no afecta a las creencias"], "a": 1, "e": "Las creencias centrales se aprenden durante años, así que desaprenderlas también lleva tiempo."}, {"k": "l4", "q": "¿Qué significa validar?", "o": ["Estar de acuerdo con todo lo que hace la persona", "Decir “¡No te preocupes, te va a ir genial!”", "Resolver el problema lo más rápido posible", "Transmitir “Dado…, tiene sentido que…”"], "a": 3, "e": "Validas la razón, no la conducta. La aceptación va antes del cambio."}, {"k": "l5", "q": "¿Cuál es la regla general para elegir una herramienta conductual?", "o": ["Ánimo bajo → exposición; ansiedad → activación conductual", "Ánimo bajo → activación conductual; ansiedad → exposición", "Usar la exposición para todo", "Usar herramientas conductuales solo después de las cognitivas"], "a": 1, "e": "En un tratamiento real, las herramientas conductuales suelen ir primero porque son las que alivian más rápido."}, {"k": "l5", "q": "Cuando repites una exposición, el pico de ansiedad baja cada vez. ¿Cómo se llama esto?", "o": ["Catastrofización", "Modelado", "Habituación", "Activación conductual"], "a": 2, "e": "Escapar da alivio inmediato pero mantiene vivo el miedo; quedarse deja que la ansiedad suba y baje."}], "emo": [{"id": "Sadness", "label": "Tristeza", "theme": "La tristeza apunta a una <b>pérdida<\/b> y mira hacia atrás. Su impulso es retirarse, así que nota si te estás alejando de la gente o de tus planes."}, {"id": "Anxiety", "label": "Ansiedad", "theme": "La ansiedad apunta a una <b>amenaza<\/b> y mira hacia adelante. Su impulso es evitar. ¿Hay aquí una predicción que podrías poner a prueba?"}, {"id": "Anger", "label": "Enojo", "theme": "El enojo apunta a una <b>injusticia<\/b>. Pregúntate: ¿qué te parece injusto ahora mismo?"}, {"id": "Guilt", "label": "Culpa", "theme": "La culpa dice “<b>hice<\/b> algo malo”. Se trata de una acción, y eso significa que se puede reparar."}, {"id": "Shame", "label": "Vergüenza", "theme": "La vergüenza dice “<b>soy<\/b> malo”. Es una afirmación del tamaño de una creencia central. ¿Se sostendría en un juicio?"}, {"id": "Embarrassment", "label": "Bochorno", "theme": "El bochorno tiene que ver con que <b>los demás se enteren<\/b>. Recuerda la bandeja: la gente suele volver a su almuerzo."}, {"id": "Frustration", "label": "Frustración", "theme": "La frustración significa sentirse <b>bloqueado<\/b>. ¿Qué se interpone y cuál es el paso más pequeño para rodearlo?"}, {"id": "Envy", "label": "Envidia", "theme": "La envidia viene de la <b>comparación<\/b>. ¿Te estás comparando en un solo aspecto?"}, {"id": "Regret", "label": "Arrepentimiento", "theme": "El arrepentimiento apunta a una <b>decisión<\/b> que se siente equivocada. ¿Qué le dirías a un amigo que hubiera tomado la misma?"}, {"id": "Calm", "label": "Calma", "theme": "Una buena emoción que vale la pena notar. ¿Qué la hizo aparecer hoy? Quizá valga la pena repetirlo."}, {"id": "Content", "label": "Satisfacción", "theme": "Una buena emoción que vale la pena notar. ¿Qué la hizo aparecer hoy? Quizá valga la pena repetirlo."}, {"id": "Hopeful", "label": "Esperanza", "theme": "La esperanza también mira hacia adelante, pero de una forma más amable. ¿Qué estás esperando con ilusión?"}, {"id": "Grateful", "label": "Gratitud", "theme": "Vale la pena saborearla. ¿A quién o a qué le agradeces, y podrías decírselo?"}], "dist": [{"id": "Catastrophizing / fortune telling", "label": "Catastrofizar / adivinar el futuro"}, {"id": "Mind reading", "label": "Leer la mente"}, {"id": "All-or-nothing", "label": "Todo o nada"}, {"id": "Unfair comparison", "label": "Comparación injusta"}, {"id": "Emotional reasoning", "label": "Razonamiento emocional"}, {"id": "None: it fits the facts", "label": "Ninguna: coincide con los hechos"}], "reflect": [{"k": "l1", "q": "¿Qué esquina del triángulo te parece más fácil de cambiar esta semana: un pensamiento o algo que haces?"}, {"k": "l1", "q": "¿Quién en tu vida sabe escuchar bien? ¿Qué hace que te ayuda a sentirte escuchado?"}, {"k": "l2", "q": "Elige una emoción de hoy. ¿A qué tema apunta: pérdida, amenaza, injusticia, sentirte bloqueado u otra cosa?"}, {"k": "l2", "q": "¿Cuándo fue la última vez que sentiste enojo? ¿Qué te pareció injusto?"}, {"k": "l2", "q": "Piensa en un momento de hoy en que tu interpretación influyó en cómo te sentiste. ¿De qué otra manera podrías haber leído la situación?"}, {"k": "l3", "q": "Describe un tropiezo reciente. Ahora reescribe tu explicación para que sea más específica y menos permanente."}, {"k": "l3", "q": "Escribe dos cosas verdaderas sobre ti, unidas con “y”."}, {"k": "l3", "q": "¿Estás haciendo alguna predicción sobre el futuro que podrías poner a prueba, intentándolo o preguntándole a alguien sincero?"}, {"k": "l3", "q": "¿Qué diría un amigo amable y honesto sobre cómo manejaste el día de hoy?"}, {"k": "l4", "q": "Escribe una regla con la que vives, en forma de “Si… entonces…”. ¿Dónde la aprendiste y todavía te sirve?"}, {"k": "l4", "q": "¿Qué creencia sobre ti te gustaría aflojar? ¿Cuánto la crees, de 0 a 100? Escribe una evidencia en su contra."}, {"k": "l4", "q": "Dado todo lo que está pasando en tu vida ahora, ¿qué tiene sentido de cómo te has sentido últimamente?"}, {"k": "l5", "q": "¿Qué actividades te dan placer casi siempre? ¿Cuáles te dan sensación de logro? ¿Cuándo podrías hacer una esta semana?"}, {"k": "l5", "q": "Piensa en algo que evitaste hace poco. ¿De qué te protegió evitarlo y qué te costó?"}, {"k": "l5", "q": "Recuerda un miedo que ya superaste. ¿Qué te ayudó a superarlo?"}, {"k": "l5", "q": "¿Qué hiciste hoy que el video “Cómo ser infeliz” no aprobaría?"}], "fields": [["reflection", "Reflexión"], ["situation", "Qué pasó"], ["thought", "Pensamiento automático"], ["evFor", "Evidencia a favor"], ["evAgainst", "Evidencia en contra"], ["balanced", "Pensamiento equilibrado"], ["validation", "Validación propia"], ["friend", "Lo que le diría a un amigo"], ["strength", "Una fortaleza que mostré"], ["pleasure", "Actividad de placer"], ["mastery", "Actividad de logro"], ["tiny", "Primer paso diminuto"], ["whyNotLower", "Por qué esa importancia y no menos"], ["approach", "Algo que he estado evitando"], ["wentOk", "Algo que salió bien"], ["learned", "Lo que aprendí sobre mí"]], "ui": {"toFlash": "Ponte a prueba con las tarjetas", "cardsMarked": "{n} de {t} marcadas como “ya la sé”", "noCards": "No quedan tarjetas", "cardPos": "Tarjeta {i} de {t}", "gotIt": "✓ Ya la sé", "best": "Mejor puntaje hasta ahora: {n} / {t}", "qPos": "Pregunta {i} de {t}", "score": "Puntaje {c} / {n}", "choices": "Opciones de respuesta", "seeResults": "Ver mis resultados", "nextQ": "Siguiente pregunta", "back": "← Atrás", "correctMk": "Correcta", "yourPick": "Tu respuesta", "correct": "¡Correcto! ", "notQuite": "No exactamente. La respuesta es la {L}. ", "msg27": "Excelente. Dominas la caja de herramientas.", "msg21": "Buen trabajo. Revisa abajo las que fallaste.", "msg15": "Un buen comienzo. Las tarjetas te ayudarán a cerrar las brechas.", "msg0": "Vale la pena repasar la guía de estudio y volver a intentarlo. Notarás la diferencia.", "yourResult": "Tu resultado", "retake": "Repetir el cuestionario", "shuffleRetake": "Mezclar y repetir", "practiceCards": "Practicar con tarjetas", "byLecture": "Puntaje por clase", "toReview": "Preguntas para repasar ({n})", "yourAnswer": "Tu respuesta: ", "correctAns": "Correcta: ", "perfect": "Puntaje perfecto. No hay nada que repasar.", "themeDefault": "En clase, cada emoción apuntaba a un tema. Elige una para ver qué podría estar diciéndote.", "zoneHigh": "<b>Eso es muy intenso. Haz una pausa antes de escribir.<\/b> Primero calma el cuerpo: nombra algo que puedas ver, oír, sentir y oler, o pon las manos o la cara bajo agua fría (el reflejo de inmersión). Vuelve al pensamiento cuando baje de 9.", "zoneWork": "<b>Estás en la zona de trabajo (entre 2 y 8, aproximadamente).<\/b> Es cuando las herramientas de pensamiento funcionan mejor, así que la sección 3 es un buen lugar para dedicar unos minutos.", "zoneLow": "<b>Poca carga emocional ahora mismo.<\/b> Un buen momento para la sección 5: planea algo agradable o que te dé satisfacción, o anota lo que va bien.", "draftSaved": "Borrador guardado a las {t}", "draftsAuto": "Los borradores se guardan solos", "draftRestored": "Borrador recuperado", "from": "De la {lec}", "validation": "Dado {a}, tiene sentido que yo {b}.", "clear": "Borrar", "clearArm": "Toca otra vez para borrar", "cleared": "Formulario borrado", "writeFirst": "Escribe algo primero, aunque sea una línea", "cantSave": "No se pudo guardar en este navegador. Usa Exportar.", "saved": "Entrada guardada ✓", "entry1": "{n} entrada", "entryN": "{n} entradas", "noEntries": "Todavía no hay entradas. Cuando guardes una, aparecerá aquí.", "feelings": "Emociones", "distSpotted": "Distorsión detectada", "moodLine": "Ánimo {a} → {b} · Intensidad {c}", "del": "Eliminar entrada", "delArm": "Toca otra vez para eliminar", "deleted": "Entrada eliminada", "nothingExport": "Todavía no hay nada que exportar", "exported": "Se exportó psy96-journal.md", "mdTitle": "# Mi diario de TCC (PSY96)", "mdMood": "Ánimo", "mdIntensity": "Intensidad de la emoción más fuerte", "listSep": ", "}, "meds": {"classes": [["ssri", "ISRS", "Inhibidores selectivos de la recaptación de serotonina", "Suelen ser el primer medicamento que se prueba para la depresión y la ansiedad. Mantienen más serotonina disponible entre las neuronas. El beneficio aumenta a lo largo de 2 a 6 semanas; los efectos secundarios suelen aparecer primero y luego disminuyen."], ["snri", "IRSN", "Inhibidores de la recaptación de serotonina y noradrenalina", "Como los ISRS, pero también aumentan la noradrenalina. Se prueban a menudo cuando un ISRS no ha ayudado lo suficiente o cuando también hay dolor. Pueden subir la presión arterial, y dejarlos de golpe suele causar síntomas de discontinuación fuertes."], ["atyp", "Otros antidepresivos", "Antidepresivos atípicos", "Antidepresivos que actúan de forma distinta a los ISRS e IRSN. Cada uno tiene su propio perfil de efectos secundarios, que suele ser la razón para elegirlo (por ejemplo, menos efectos sexuales o ayuda para dormir)."], ["rapid", "Acción rápida", "Tratamientos nuevos de acción rápida para la depresión", "Actúan sobre el sistema del glutamato y pueden hacer efecto en días en lugar de semanas. Suelen reservarse para la depresión que no ha respondido a otros tratamientos."], ["ppd", "Específicos posparto", "Esteroides neuroactivos para la depresión posparto", "Actúan sobre los receptores GABA-A, el mismo sistema calmante que cambia bruscamente después del parto cuando bajan las hormonas. Se dan como un tratamiento corto, no a largo plazo."], ["older", "Antidepresivos antiguos", "Tricíclicos (ATC) e IMAO", "Eficaces, pero con más efectos secundarios e interacciones que las opciones más nuevas, así que no suelen probarse primero. Los tricíclicos son peligrosos en sobredosis; los IMAO requieren restricciones en la dieta y revisar con cuidado otros medicamentos."], ["aug", "Complementarios (potenciación)", "Antipsicóticos atípicos añadidos a un antidepresivo", "En dosis bajas, algunos están aprobados como complemento cuando un antidepresivo solo no ha funcionado lo suficiente. En este papel no se usan solos para la depresión."], ["anx", "Ansiolíticos", "Otros medicamentos para la ansiedad", "Opciones que se usan junto con los antidepresivos o en su lugar para la ansiedad. Algunos actúan rápido pero tienen riesgo de dependencia; otros son más lentos pero no crean hábito."], ["stim", "Estimulantes", "Estimulantes para el TDAH", "Primera línea para el TDAH en la mayoría de las personas. Aumentan la dopamina y la noradrenalina en los circuitos cerebrales de la atención y la planificación, y hacen efecto en menos de una hora. Son sustancias controladas de la Lista II por el riesgo de uso indebido."], ["nonstim", "No estimulantes", "No estimulantes para el TDAH", "Se usan cuando los estimulantes no le convienen a alguien (efectos secundarios, riesgo de uso indebido, tics, ansiedad) o se añaden a un estimulante. No son sustancias controladas. La mayoría tarda varias semanas en hacer efecto completo."]], "list": [{"g": "Sertralina", "b": "Zoloft", "c": "ssri", "k": ["dep", "anx"], "pp": true, "use": "Depresión, trastorno de pánico, ansiedad social, TEPT, TOC, trastorno disfórico premenstrual.", "know": "Uno de los antidepresivos más recetados. A menudo es la primera opción durante la lactancia porque pasa muy poco a la leche materna.", "se": "Náuseas, heces blandas, dolor de cabeza, dificultad para dormir, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan).", "preg": "De los más estudiados en embarazo y lactancia; niveles muy bajos en la leche materna.", "q": "Sertraline"}, {"g": "Fluoxetina", "b": "Prozac", "c": "ssri", "k": ["dep", "anx"], "pp": true, "use": "Depresión (también desde los 8 años), trastorno de pánico, TOC, bulimia.", "know": "Dura mucho tiempo en el cuerpo, así que las dosis olvidadas y la suspensión causan menos síntomas de discontinuación. Al principio puede dar energía.", "se": "Náuseas, dificultad para dormir, nerviosismo o inquietud, dolor de cabeza, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Interactúa con muchos fármacos por la forma en que el hígado lo elimina.", "preg": "Bien estudiada en el embarazo. Alcanza niveles más altos en la leche materna que la sertralina.", "q": "Fluoxetine"}, {"g": "Escitalopram", "b": "Lexapro", "c": "ssri", "k": ["dep", "anx"], "pp": true, "use": "Depresión (desde los 12 años), trastorno de ansiedad generalizada (desde los 7 años).", "know": "Por lo general bien tolerado y con relativamente pocas interacciones. Una primera opción común para la ansiedad.", "se": "Náuseas, somnolencia o dificultad para dormir, sudoración, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Puede afectar el ritmo cardíaco (QT) en dosis altas.", "preg": "De uso común; coméntalo con quien te receta.", "q": "Escitalopram"}, {"g": "Citalopram", "b": "Celexa", "c": "ssri", "k": ["dep"], "o": ["anx"], "pp": true, "use": "Depresión. A menudo se usa fuera de indicación para la ansiedad.", "know": "Parecido al escitalopram. Tiene una dosis máxima más baja que otros ISRS por sus efectos sobre el ritmo cardíaco.", "se": "Náuseas, boca seca, somnolencia, sudoración, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Prolongación del QT (ritmo cardíaco) según la dosis; más precaución después de los 60 años.", "preg": "De uso común; coméntalo con quien te receta.", "q": "Citalopram"}, {"g": "Paroxetina", "b": "Paxil, Pexeva", "c": "ssri", "k": ["dep", "anx"], "use": "Depresión, trastorno de pánico, ansiedad social, ansiedad generalizada, TEPT, TOC.", "know": "Aprobada para la mayor variedad de trastornos de ansiedad, pero es el ISRS con los síntomas de discontinuación más fuertes si se deja de golpe. Más probable que cause aumento de peso y somnolencia.", "se": "Somnolencia, boca seca, estreñimiento, aumento de peso, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan).", "preg": "Por lo general se evita al inicio del embarazo por una posible relación con defectos cardíacos. Niveles bajos en la leche materna.", "q": "Paroxetine"}, {"g": "Venlafaxina XR", "b": "Effexor XR", "c": "snri", "k": ["dep", "anx"], "use": "Depresión, ansiedad generalizada, ansiedad social, trastorno de pánico.", "know": "En dosis bajas actúa más como un ISRS y en dosis altas añade efectos sobre la noradrenalina. Olvidar incluso una dosis puede causar mareo y “descargas eléctricas” en la cabeza.", "se": "Náuseas, sudoración, boca seca, mareo, presión arterial alta, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Vigilar la presión arterial. Síntomas de discontinuación fuertes; reducir poco a poco.", "preg": "Coméntalo con quien te receta.", "q": "Venlafaxine"}, {"g": "Desvenlafaxina", "b": "Pristiq", "c": "snri", "k": ["dep"], "use": "Depresión.", "know": "Es la forma activa de la venlafaxina. Menos interacciones porque depende poco de las enzimas del hígado.", "se": "Náuseas, mareo, sudoración, estreñimiento, dificultad para dormir.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Vigilar la presión arterial; reducir poco a poco al dejarla.", "preg": "Coméntalo con quien te receta.", "q": "Desvenlafaxine"}, {"g": "Duloxetina", "b": "Cymbalta, Drizalma", "c": "snri", "k": ["dep", "anx"], "use": "Depresión, ansiedad generalizada (desde los 7 años), dolor neuropático por diabetes, fibromialgia, dolor musculoesquelético crónico.", "know": "Se elige a menudo cuando la depresión o la ansiedad vienen con dolor crónico.", "se": "Náuseas, boca seca, somnolencia, estreñimiento, menos apetito, sudoración.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Rara vez daño hepático; evitar el consumo excesivo de alcohol. Reducir poco a poco al dejarla.", "preg": "Coméntalo con quien te receta.", "q": "Duloxetine"}, {"g": "Levomilnaciprán", "b": "Fetzima", "c": "snri", "k": ["dep"], "use": "Depresión en adultos.", "know": "Actúa más sobre la noradrenalina que otros IRSN, lo que puede ayudar con la falta de energía.", "se": "Náuseas, estreñimiento, sudoración, pulso más rápido, dificultad para orinar, problemas de erección.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Puede subir el pulso y la presión arterial.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Levomilnacipran"}, {"g": "Bupropión", "b": "Wellbutrin SR / XL, Aplenzin, Zyban", "c": "atyp", "k": ["dep"], "o": ["adhd"], "pp": false, "use": "Depresión, trastorno afectivo estacional, dejar de fumar. A veces se usa fuera de indicación para el TDAH.", "know": "Actúa sobre la dopamina y la noradrenalina en lugar de la serotonina. Pocos o ningún efecto sexual o aumento de peso, por eso se elige a menudo o se añade a un ISRS. Puede ser activador.", "se": "Boca seca, dificultad para dormir, dolor de cabeza, náuseas, sensación de inquietud, menos apetito.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Aumenta el riesgo de convulsiones; no se usa en personas con epilepsia o trastornos de la conducta alimentaria (anorexia, bulimia), ni al dejar de golpe el alcohol o los sedantes.", "preg": "Coméntalo con quien te receta.", "q": "Bupropion"}, {"g": "Mirtazapina", "b": "Remeron, Remeron SolTab", "c": "atyp", "k": ["dep"], "o": ["anx"], "use": "Depresión. A veces se usa fuera de indicación para la ansiedad y el sueño.", "know": "Da sueño y aumenta el apetito, lo que puede ayudar cuando la depresión viene con insomnio y pérdida de peso. Pocos efectos sexuales.", "se": "Somnolencia, más apetito, aumento de peso, boca seca, mareo.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Rara vez baja los glóbulos blancos: avisa si tienes fiebre o dolor de garganta.", "preg": "Coméntalo con quien te receta.", "q": "Mirtazapine"}, {"g": "Trazodona", "b": "Desyrel (marca descontinuada; genérico)", "c": "atyp", "k": ["dep"], "use": "Depresión. Se receta sobre todo en dosis bajas, fuera de indicación, para dormir.", "know": "En dosis antidepresivas da bastante sueño, así que hoy se usa sobre todo como ayuda para dormir junto con otro antidepresivo.", "se": "Somnolencia, mareo, boca seca, dolor de cabeza, presión baja al ponerse de pie.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan). Rara vez erección prolongada y dolorosa (priapismo), que requiere atención urgente. Puede afectar el ritmo cardíaco.", "preg": "Coméntalo con quien te receta.", "q": "Trazodone"}, {"g": "Vilazodona", "b": "Viibryd", "c": "atyp", "k": ["dep"], "use": "Depresión en adultos.", "know": "Un ISRS con un efecto adicional sobre un receptor de serotonina. Debe tomarse con comida para absorberse bien.", "se": "Diarrea, náuseas, vómitos, dificultad para dormir.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan).", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Vilazodone"}, {"g": "Vortioxetina", "b": "Trintellix", "c": "atyp", "k": ["dep"], "use": "Depresión en adultos.", "know": "Actúa sobre varios receptores de serotonina. Se ha estudiado su posible beneficio sobre el pensamiento y la concentración en la depresión. Menos aumento de peso.", "se": "Náuseas (frecuentes al principio), estreñimiento, vómitos, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan).", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Vortioxetine"}, {"g": "Gepirona ER", "b": "Exxua", "c": "atyp", "k": ["dep"], "use": "Depresión en adultos (aprobada en 2023; llegó a las farmacias de EE. UU. en 2026).", "know": "Actúa sobre el receptor de serotonina 5-HT1A, como la buspirona. Su ficha técnica no menciona efectos sexuales ni aumento de peso. Requiere controles del ritmo cardíaco (ECG). Puede que haya que pedirla especialmente a la farmacia.", "se": "Mareo, náuseas, dificultad para dormir, dolor de estómago, indigestión.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Prolongación del QT: no se usa con un QT prolongado ni con fármacos que bloquean fuertemente la enzima CYP3A4; ECG antes y durante el tratamiento.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Gepirone"}, {"g": "Esketamina (aerosol nasal)", "b": "Spravato", "c": "rapid", "k": ["dep"], "use": "Depresión resistente al tratamiento en adultos (sola o con un antidepresivo oral, desde enero de 2025) y depresión con pensamientos suicidas agudos (con un antidepresivo oral).", "know": "Solo se administra en una clínica certificada dentro del programa REMS de Spravato. Te vigilan al menos 2 horas después de cada dosis y no puedes conducir hasta el día siguiente, tras una noche de sueño.", "se": "Sensación de desconexión o de estar soñando (disociación), mareo, náuseas, somnolencia, presión arterial alta.", "warn": "Advertencia de recuadro: sedación, disociación, problemas respiratorios, abuso y uso indebido, y pensamientos suicidas en personas jóvenes. Sustancia controlada de la Lista III.", "preg": "No se recomienda durante el embarazo ni la lactancia.", "q": "Esketamine"}, {"g": "Dextrometorfano–bupropión", "b": "Auvelity", "c": "rapid", "k": ["dep"], "use": "Depresión en adultos (aprobado en 2022).", "know": "Una pastilla oral. El bupropión hace que el cuerpo descomponga más lento el dextrometorfano, lo que le permite actuar sobre los receptores de glutamato (NMDA). En los estudios mostró mejoría desde la primera semana.", "se": "Mareo, dolor de cabeza, diarrea, somnolencia, boca seca, efectos sexuales, sudoración.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Riesgo de convulsiones (por el bupropión). Posible síndrome serotoninérgico al combinarlo con otros fármacos serotoninérgicos (otros antidepresivos, triptanes, tramadol, hierba de San Juan).", "preg": "No se recomienda en el embarazo; habla de alternativas.", "q": "dextromethorphan bupropion"}, {"g": "Zuranolona", "b": "Zurzuvae", "c": "ppd", "k": ["ppd"], "use": "Depresión posparto en adultos (aprobada en agosto de 2023). La primera pastilla creada específicamente para la depresión posparto.", "know": "Se toma una vez al día por la noche, con una comida que contenga grasa, durante solo 14 días. Puede hacer efecto en días. Normalmente se toma en casa.", "se": "Somnolencia, mareo, diarrea, cansancio, síntomas de resfriado, infección urinaria.", "warn": "Advertencia de recuadro: capacidad reducida para conducir. No conduzcas ni hagas actividades de riesgo durante al menos 12 horas después de cada dosis. Sustancia controlada de la Lista IV. Vigila los pensamientos suicidas. Puede dañar al bebé en desarrollo: usa anticonceptivos durante el tratamiento y 1 semana después.", "preg": "Pasa a la leche materna en pequeñas cantidades; habla de cómo alimentar al bebé con quien te receta.", "q": "Zuranolone"}, {"g": "Brexanolona", "b": "Zulresso", "c": "ppd", "k": ["ppd"], "gone": true, "use": "Depresión posparto (aprobada en 2019). Retirada del mercado de EE. UU. en abril de 2025.", "know": "Era una infusión intravenosa continua de 60 horas en un centro de salud con vigilancia. Su fabricante la descontinuó tras la llegada de la opción oral, la zuranolona. Se incluye como referencia.", "se": "Somnolencia, boca seca, pérdida del conocimiento, enrojecimiento.", "warn": "Advertencia de recuadro: sedación excesiva y pérdida repentina del conocimiento, por eso requería vigilancia continua.", "preg": "", "q": "Brexanolone"}, {"g": "Amitriptilina", "b": "Elavil (marca descontinuada; genérico)", "c": "older", "k": ["dep"], "use": "Depresión. Muy usada fuera de indicación en dosis bajas para el dolor neuropático, prevenir la migraña y dormir.", "know": "Un tricíclico. Da mucho sueño y tiene fuertes efectos anticolinérgicos. Las dosis pequeñas para el dolor son muy inferiores a las de la depresión.", "se": "Somnolencia, boca seca, estreñimiento, visión borrosa, aumento de peso, mareo al ponerse de pie.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Muy peligrosa en sobredosis (ritmo cardíaco). Puede afectar la conducción cardíaca; precaución en enfermedades del corazón y en adultos mayores.", "preg": "Coméntalo con quien te receta.", "q": "Amitriptyline"}, {"g": "Nortriptilina", "b": "Pamelor", "c": "older", "k": ["dep"], "use": "Depresión. También se usa fuera de indicación para el dolor neuropático y dejar de fumar.", "know": "Un tricíclico con efectos secundarios más leves que la amitriptilina. Se pueden medir sus niveles en sangre para ajustar la dosis.", "se": "Boca seca, estreñimiento, somnolencia, mareo.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Peligrosa en sobredosis. Puede afectar el ritmo cardíaco.", "preg": "Coméntalo con quien te receta.", "q": "Nortriptyline"}, {"g": "Fenelzina", "b": "Nardil", "c": "older", "k": ["dep"], "o": ["anx"], "use": "Depresión, sobre todo la depresión “atípica” (dormir y comer de más, ánimo que mejora con buenas noticias). Se usa fuera de indicación para la ansiedad social y el pánico.", "know": "Un IMAO. Puede funcionar cuando otros antidepresivos no lo han hecho, pero requiere una dieta baja en tiramina (evitar quesos curados, embutidos curados, cerveza de barril y alimentos similares) y revisar con cuidado cualquier otro medicamento.", "se": "Mareo al ponerse de pie, somnolencia o insomnio, aumento de peso, efectos sexuales.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Subidas peligrosas de la presión arterial con alimentos ricos en tiramina o ciertos fármacos; riesgo grave de síndrome serotoninérgico con muchos medicamentos. Hace falta un periodo de lavado al cambiar de medicamento.", "preg": "Coméntalo con quien te receta.", "q": "Phenelzine"}, {"g": "Selegilina (parche)", "b": "Emsam", "c": "older", "k": ["dep"], "use": "Depresión en adultos.", "know": "Un IMAO en forma de parche diario sobre la piel. Con la dosis más baja no hace falta la dieta especial; con las más altas, sí.", "se": "Irritación de la piel donde va el parche, dolor de cabeza, dificultad para dormir, mareo.", "warn": "Advertencia de recuadro (todos los antidepresivos): aumento de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes menores de 25 años, sobre todo al inicio y tras cambios de dosis. Muchas interacciones; riesgo de síndrome serotoninérgico. Restricciones de dieta con dosis altas.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Selegiline"}, {"g": "Aripiprazol", "b": "Abilify", "c": "aug", "k": ["dep"], "use": "Complemento para la depresión en adultos. También aprobado para esquizofrenia, trastorno bipolar, irritabilidad en el autismo y síndrome de Tourette.", "know": "Como complemento se usan dosis bajas. La inquietud interna (acatisia) es el efecto secundario a vigilar.", "se": "Inquietud, aumento de peso, cansancio, visión borrosa, estreñimiento.", "warn": "Advertencias de recuadro: mayor mortalidad en adultos mayores con psicosis relacionada con demencia; pensamientos suicidas en personas jóvenes (por su uso en depresión). Puede causar inquietud (acatisia), aumento de peso, aumento del azúcar y el colesterol en sangre y, rara vez, discinesia tardía (movimientos involuntarios). Rara vez impulsos compulsivos de apostar, comprar o comer.", "preg": "Coméntalo con quien te receta.", "q": "Aripiprazole"}, {"g": "Brexpiprazol", "b": "Rexulti", "c": "aug", "k": ["dep"], "use": "Complemento para la depresión en adultos. También esquizofrenia y agitación en la demencia por Alzheimer.", "know": "Pariente del aripiprazol, con algo menos de inquietud para muchas personas.", "se": "Aumento de peso, inquietud, somnolencia.", "warn": "Advertencias de recuadro: mayor mortalidad en adultos mayores con psicosis relacionada con demencia; pensamientos suicidas en personas jóvenes (por su uso en depresión). Puede causar inquietud (acatisia), aumento de peso, aumento del azúcar y el colesterol en sangre y, rara vez, discinesia tardía (movimientos involuntarios).", "preg": "Coméntalo con quien te receta.", "q": "Brexpiprazole"}, {"g": "Quetiapina XR", "b": "Seroquel XR", "c": "aug", "k": ["dep"], "use": "Complemento para la depresión en adultos. También trastorno bipolar y esquizofrenia.", "know": "Da bastante sueño; normalmente se toma por la noche.", "se": "Somnolencia, boca seca, mareo, más apetito y aumento de peso, estreñimiento.", "warn": "Advertencias de recuadro: mayor mortalidad en adultos mayores con psicosis relacionada con demencia; pensamientos suicidas en personas jóvenes (por su uso en depresión). Puede causar inquietud (acatisia), aumento de peso, aumento del azúcar y el colesterol en sangre y, rara vez, discinesia tardía (movimientos involuntarios).", "preg": "Coméntalo con quien te receta.", "q": "Quetiapine"}, {"g": "Cariprazina", "b": "Vraylar", "c": "aug", "k": ["dep"], "use": "Complemento para la depresión en adultos (desde 2022). También trastorno bipolar y esquizofrenia.", "know": "Dura muchísimo en el cuerpo, así que los efectos y los efectos secundarios pueden tardar semanas en estabilizarse o desaparecer.", "se": "Inquietud, insomnio, náuseas, aumento de peso.", "warn": "Advertencias de recuadro: mayor mortalidad en adultos mayores con psicosis relacionada con demencia; pensamientos suicidas en personas jóvenes (por su uso en depresión). Puede causar inquietud (acatisia), aumento de peso, aumento del azúcar y el colesterol en sangre y, rara vez, discinesia tardía (movimientos involuntarios).", "preg": "Coméntalo con quien te receta.", "q": "Cariprazine"}, {"g": "Buspirona", "b": "Buspar (marca descontinuada; genérico)", "c": "anx", "k": ["anx"], "use": "Trastorno de ansiedad generalizada.", "know": "No crea hábito ni da sueño. Se toma todos los días, no según necesidad, y tarda de 2 a 4 semanas en ayudar. A veces se añade a un ISRS.", "se": "Mareo, náuseas, dolor de cabeza, nerviosismo, sensación de aturdimiento.", "warn": "Sin advertencia de recuadro. Evitar con IMAO. El jugo de toronja puede aumentar sus niveles.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Buspirone"}, {"g": "Hidroxizina", "b": "Vistaril, Atarax (genérico)", "c": "anx", "k": ["anx"], "use": "Alivio a corto plazo de la ansiedad y la tensión; picazón y alergias.", "know": "Un antihistamínico. No crea hábito, por eso se usa a menudo como opción según necesidad en lugar de una benzodiacepina.", "se": "Somnolencia, boca seca, dolor de cabeza.", "warn": "Puede afectar el ritmo cardíaco (QT). Evitar al inicio del embarazo. Suma sedación con el alcohol y otros sedantes.", "preg": "No se usa al inicio del embarazo.", "q": "Hydroxyzine"}, {"g": "Alprazolam", "b": "Xanax, Xanax XR", "c": "anx", "k": ["anx"], "use": "Trastorno de ansiedad generalizada, trastorno de pánico.", "know": "Una benzodiacepina de acción corta. Actúa en menos de una hora, lo que lo hace útil a corto plazo, pero el uso regular lleva a tolerancia y dependencia. En términos de TCC, usarlo para escapar de la ansiedad puede funcionar como una conducta de seguridad que mantiene el miedo. Su acción corta hace más probable la ansiedad de rebote entre dosis.", "se": "Somnolencia, mareo, reflejos más lentos, problemas de memoria, inestabilidad.", "warn": "Advertencia de recuadro: riesgo de abuso, uso indebido y adicción; dependencia física y abstinencia peligrosa (incluidas convulsiones) si se deja de golpe; sedación profunda, respiración lenta y muerte si se combina con opioides. Sustancia controlada de la Lista IV.", "preg": "Por lo general se evita, sobre todo al final del embarazo (abstinencia en el recién nacido).", "q": "Alprazolam"}, {"g": "Clonazepam", "b": "Klonopin", "c": "anx", "k": ["anx"], "use": "Trastorno de pánico; ciertos trastornos convulsivos.", "know": "Una benzodiacepina de acción más larga. Actúa en menos de una hora, lo que lo hace útil a corto plazo, pero el uso regular lleva a tolerancia y dependencia. En términos de TCC, usarlo para escapar de la ansiedad puede funcionar como una conducta de seguridad que mantiene el miedo.", "se": "Somnolencia, mareo, reflejos más lentos, problemas de memoria, inestabilidad.", "warn": "Advertencia de recuadro: riesgo de abuso, uso indebido y adicción; dependencia física y abstinencia peligrosa (incluidas convulsiones) si se deja de golpe; sedación profunda, respiración lenta y muerte si se combina con opioides. Sustancia controlada de la Lista IV.", "preg": "Por lo general se evita, sobre todo al final del embarazo (abstinencia en el recién nacido).", "q": "Clonazepam"}, {"g": "Lorazepam", "b": "Ativan", "c": "anx", "k": ["anx"], "use": "Trastornos de ansiedad y alivio a corto plazo de la ansiedad.", "know": "Una benzodiacepina de acción intermedia. Actúa en menos de una hora, lo que lo hace útil a corto plazo, pero el uso regular lleva a tolerancia y dependencia. En términos de TCC, usarlo para escapar de la ansiedad puede funcionar como una conducta de seguridad que mantiene el miedo.", "se": "Somnolencia, mareo, reflejos más lentos, problemas de memoria, inestabilidad.", "warn": "Advertencia de recuadro: riesgo de abuso, uso indebido y adicción; dependencia física y abstinencia peligrosa (incluidas convulsiones) si se deja de golpe; sedación profunda, respiración lenta y muerte si se combina con opioides. Sustancia controlada de la Lista IV.", "preg": "Por lo general se evita, sobre todo al final del embarazo (abstinencia en el recién nacido).", "q": "Lorazepam"}, {"g": "Diazepam", "b": "Valium", "c": "anx", "k": ["anx"], "use": "Trastornos de ansiedad; abstinencia de alcohol; espasmos musculares; convulsiones.", "know": "Una benzodiacepina de acción larga. Actúa en menos de una hora, lo que lo hace útil a corto plazo, pero el uso regular lleva a tolerancia y dependencia. En términos de TCC, usarlo para escapar de la ansiedad puede funcionar como una conducta de seguridad que mantiene el miedo.", "se": "Somnolencia, mareo, reflejos más lentos, problemas de memoria, inestabilidad.", "warn": "Advertencia de recuadro: riesgo de abuso, uso indebido y adicción; dependencia física y abstinencia peligrosa (incluidas convulsiones) si se deja de golpe; sedación profunda, respiración lenta y muerte si se combina con opioides. Sustancia controlada de la Lista IV.", "preg": "Por lo general se evita, sobre todo al final del embarazo (abstinencia en el recién nacido).", "q": "Diazepam"}, {"g": "Propranolol", "b": "Inderal (genérico)", "c": "anx", "k": [], "o": ["anx"], "use": "Aprobado para la presión arterial, problemas cardíacos y la migraña. Se usa fuera de indicación para la ansiedad de desempeño (hablar en público, exámenes).", "know": "Un betabloqueante. Calma las señales de alarma del cuerpo (corazón acelerado, temblor) sin sedar la mente. Normalmente se toma una vez, más o menos una hora antes del evento.", "se": "Cansancio, manos frías, mareo, sueños vívidos.", "warn": "No para personas con asma o algunos problemas cardíacos. Puede ocultar los signos de azúcar baja en la diabetes. No lo dejes de golpe si lo tomas a diario.", "preg": "Coméntalo con quien te receta.", "q": "Propranolol"}, {"g": "Metilfenidato", "b": "Ritalin, Concerta, Jornay PM, Daytrana (parche), Quillichew, otros", "c": "stim", "k": ["adhd"], "use": "TDAH (desde los 6 años y adultos, según la presentación). Ritalin también para la narcolepsia.", "know": "Bloquea la recaptación de dopamina y noradrenalina. Viene en muchas formas de acción corta y larga, incluidos un parche y una forma que se toma por la noche.", "se": "Menos apetito, dificultad para dormir, dolor de cabeza, dolor de estómago, boca seca, pulso más rápido, irritabilidad cuando se pasa el efecto.", "warn": "Advertencia de recuadro: alto potencial de abuso, uso indebido y adicción. Sustancia controlada de la Lista II. Puede subir el pulso y la presión arterial; hay que revisar antes los antecedentes cardíacos. Puede empeorar la ansiedad o los tics y, rara vez, causar psicosis o manía.", "preg": "Datos limitados. Muchas personas suspenden o reducen los estimulantes en el embarazo; es una decisión individual con quien te receta.", "q": "Methylphenidate"}, {"g": "Dexmetilfenidato", "b": "Focalin, Focalin XR; Azstarys (con serdexmetilfenidato)", "c": "stim", "k": ["adhd"], "use": "TDAH (desde los 6 años y adultos).", "know": "La mitad más activa del metilfenidato, por eso las dosis son más pequeñas.", "se": "Menos apetito, dificultad para dormir, dolor de cabeza, dolor de estómago, boca seca, pulso más rápido, irritabilidad cuando se pasa el efecto.", "warn": "Advertencia de recuadro: alto potencial de abuso, uso indebido y adicción. Sustancia controlada de la Lista II. Puede subir el pulso y la presión arterial; hay que revisar antes los antecedentes cardíacos. Puede empeorar la ansiedad o los tics y, rara vez, causar psicosis o manía.", "preg": "Datos limitados. Muchas personas suspenden o reducen los estimulantes en el embarazo; es una decisión individual con quien te receta.", "q": "Dexmethylphenidate"}, {"g": "Sales mixtas de anfetamina", "b": "Adderall, Adderall XR, Mydayis", "c": "stim", "k": ["adhd"], "use": "TDAH. Adderall (liberación inmediata) también para la narcolepsia.", "know": "Libera dopamina y noradrenalina además de bloquear su recaptación. La escasez ha afectado el suministro en los últimos años.", "se": "Menos apetito, dificultad para dormir, dolor de cabeza, dolor de estómago, boca seca, pulso más rápido, irritabilidad cuando se pasa el efecto.", "warn": "Advertencia de recuadro: alto potencial de abuso, uso indebido y adicción. Sustancia controlada de la Lista II. Puede subir el pulso y la presión arterial; hay que revisar antes los antecedentes cardíacos. Puede empeorar la ansiedad o los tics y, rara vez, causar psicosis o manía.", "preg": "Datos limitados. Muchas personas suspenden o reducen los estimulantes en el embarazo; es una decisión individual con quien te receta.", "q": "amphetamine"}, {"g": "Lisdexanfetamina", "b": "Vyvanse, Vyvanse masticable", "c": "stim", "k": ["adhd"], "use": "TDAH (desde los 6 años y adultos); trastorno por atracón moderado a grave en adultos.", "know": "Un “profármaco”: está inactivo hasta que el cuerpo lo transforma, lo que da un efecto suave durante todo el día y dificulta el uso indebido.", "se": "Menos apetito, dificultad para dormir, dolor de cabeza, dolor de estómago, boca seca, pulso más rápido, irritabilidad cuando se pasa el efecto.", "warn": "Advertencia de recuadro: alto potencial de abuso, uso indebido y adicción. Sustancia controlada de la Lista II. Puede subir el pulso y la presión arterial; hay que revisar antes los antecedentes cardíacos. Puede empeorar la ansiedad o los tics y, rara vez, causar psicosis o manía.", "preg": "Datos limitados. Muchas personas suspenden o reducen los estimulantes en el embarazo; es una decisión individual con quien te receta.", "q": "Lisdexamfetamine"}, {"g": "Dextroanfetamina", "b": "Dexedrine Spansule, Zenzedi, ProCentra, Xelstrym (parche)", "c": "stim", "k": ["adhd"], "use": "TDAH; narcolepsia.", "know": "La forma más activa de la anfetamina. Disponible en tabletas, cápsulas de acción prolongada, líquido y parche.", "se": "Menos apetito, dificultad para dormir, dolor de cabeza, dolor de estómago, boca seca, pulso más rápido, irritabilidad cuando se pasa el efecto.", "warn": "Advertencia de recuadro: alto potencial de abuso, uso indebido y adicción. Sustancia controlada de la Lista II. Puede subir el pulso y la presión arterial; hay que revisar antes los antecedentes cardíacos. Puede empeorar la ansiedad o los tics y, rara vez, causar psicosis o manía.", "preg": "Datos limitados. Muchas personas suspenden o reducen los estimulantes en el embarazo; es una decisión individual con quien te receta.", "q": "Dextroamphetamine"}, {"g": "Atomoxetina", "b": "Strattera", "c": "nonstim", "k": ["adhd"], "use": "TDAH (desde los 6 años y adultos).", "know": "Aumenta la noradrenalina. Tarda de 2 a 6 semanas en hacer efecto completo y actúa todo el día. Útil cuando hay ansiedad o tics junto con el TDAH.", "se": "Malestar de estómago, menos apetito, cansancio, mareo, efectos sexuales en adultos.", "warn": "Advertencia de recuadro: pensamientos suicidas en niños y adolescentes. Rara vez daño hepático. Puede subir el pulso y la presión arterial.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Atomoxetine"}, {"g": "Viloxazina ER", "b": "Qelbree", "c": "nonstim", "k": ["adhd"], "use": "TDAH (desde los 6 años y adultos).", "know": "Actúa sobre la noradrenalina. La cápsula se puede abrir y espolvorear sobre la comida. Aumenta los niveles de cafeína, así que conviene tomar menos café.", "se": "Somnolencia, menos apetito, cansancio, náuseas, dificultad para dormir, irritabilidad.", "warn": "Advertencia de recuadro: pensamientos y conductas suicidas. No se usa con ciertos IMAO ni con fármacos que elimina la enzima hepática CYP1A2.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Viloxazine"}, {"g": "Guanfacina ER", "b": "Intuniv", "c": "nonstim", "k": ["adhd"], "use": "TDAH de 6 a 17 años, solo o añadido a un estimulante. Se usa fuera de indicación en adultos.", "know": "Calma las señales de “alarma” en la corteza prefrontal. Puede ayudar con la impulsividad, los arrebatos emocionales y el sueño. Originalmente era un medicamento para la presión arterial.", "se": "Somnolencia, cansancio, presión baja, mareo, dolor de estómago.", "warn": "No lo dejes de golpe: la presión arterial puede subir de rebote. Riesgo de desmayo con deshidratación o calor.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Guanfacine"}, {"g": "Clonidina ER", "b": "Kapvay (clonidina ER genérica)", "c": "nonstim", "k": ["adhd"], "use": "TDAH de 6 a 17 años, solo o añadido a un estimulante.", "know": "Parecida a la guanfacina pero da más sueño. A veces se usa para ayudar con los problemas de sueño en el TDAH.", "se": "Somnolencia, cansancio, irritabilidad, presión baja, boca seca.", "warn": "No la dejes de golpe: la presión arterial puede subir mucho de rebote. Precaución con problemas cardíacos.", "preg": "Datos limitados; coméntalo con quien te receta.", "q": "Clonidine"}], "cond": {"dep": "Depresión", "anx": "Ansiedad", "adhd": "TDAH", "ppd": "Depresión posparto"}, "ui": {"count": "{n} medicamentos", "countOne": "1 medicamento", "none": "Ningún medicamento coincide. Prueba con un nombre comercial o genérico, o quita el filtro.", "approved": "Aprobado por la FDA", "offlabel": "fuera de indicación", "ppUse": "se usa en DPP", "gone": "Retirado en 2025", "use": "Se usa para", "know": "Qué saber", "se": "Efectos secundarios comunes", "warn": "Advertencias graves", "preg": "Embarazo y lactancia", "label": "Ficha técnica completa en DailyMed (en inglés) ↗"}}};
+(function(){
+'use strict';
+const D=window.PSY96_DATA, U=D.ui;
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(s,v)=>String(s).replace(/\{(\w+)\}/g,(m,k)=>v[k]!=null?v[k]:m);
+let storageOK=true;
+try{localStorage.setItem('psy96.t','1');localStorage.removeItem('psy96.t')}catch(e){storageOK=false}
+const store={
+  get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){storageOK=false;return false}},
+  del(k){try{localStorage.removeItem(k)}catch(e){}}
+};
+const LOCALE=D.locale;
+const LEC=D.lec;
+const PILL={l1:'pill t',l2:'pill',l3:'pill',l4:'pill',l5:'pill b',toolkit:'pill t'};
+
+/* ============ LANGUAGE LINKS keep the current hash ============ */
+$$('.langs a').forEach(a=>a.addEventListener('click',e=>{if(location.hash){e.preventDefault();location.href=a.getAttribute('href')+location.hash}}));
+
+/* ============ ROUTER ============ */
+const PAGES=['guide','cards','quiz','journal','meds'];
+const SECS=['l1','l2','l3','l4','l5','toolkit'];
+const SECNAME=D.secname, TITLES=D.titles;
+let curPage=null,curSec=null;
+function showSec(s){
+  if(s===curSec)return false;curSec=s;
+  SECS.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.toggle('on',id===s)});
+  $$('#page-guide .road').forEach(a=>{if(a.getAttribute('href')==='#guide/'+s)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+  const i=SECS.indexOf(s),prev=$('#pg-prev'),next=$('#pg-next');
+  if(i>0){prev.href='#guide/'+SECS[i-1];prev.querySelector('span').textContent=SECNAME[SECS[i-1]];prev.style.visibility=''}
+  else prev.style.visibility='hidden';
+  if(i<SECS.length-1){next.href='#guide/'+SECS[i+1];next.querySelector('span').textContent=SECNAME[SECS[i+1]]}
+  else{next.href='#cards';next.querySelector('span').textContent=U.toFlash}
+  return true;
+}
+function route(){
+  let parts=(location.hash.slice(1)||'guide').split('/'),p=parts[0],sub=parts[1];
+  if(SECS.includes(p)){sub=p;p='guide'}
+  if(!PAGES.includes(p))p='guide';
+  const changed=p!==curPage;curPage=p;
+  $$('.page').forEach(el=>el.classList.toggle('on',el.id==='page-'+p));
+  $$('.tab').forEach(t=>{if(t.dataset.p===p)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+  document.title=TITLES[p]+' · PSY96';
+  if(p==='guide'){
+    const s=SECS.includes(sub)?sub:'l1';
+    const secChanged=showSec(s);
+    if(changed||!sub)window.scrollTo(0,0);
+    else if(secChanged)document.getElementById(s).scrollIntoView({block:'start'});
+  }else if(changed)window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+
+/* ============ FLASH CARDS ============ */
+const CARDS=D.cards.map((c,i)=>Object.assign({},c,{id:i}));
+let fcFilter='all',fcOnly=false,fcDeck=[],fcI=0;
+let known=new Set(store.get('psy96.cards.known',[]));
+const fcEl=$('#fc');
+function saveKnown(){store.set('psy96.cards.known',[...known])}
+function fcSet(){return CARDS.filter(c=>fcFilter==='all'||c.k===fcFilter)}
+function fcBuild(){fcDeck=fcSet().filter(c=>!fcOnly||!known.has(c.id));fcI=0;fcRender()}
+function unflip(){fcEl.classList.add('instant');fcEl.classList.remove('flipped');void fcEl.offsetWidth;fcEl.classList.remove('instant');$('.fc-back').setAttribute('aria-hidden','true')}
+function fcRender(){
+  unflip();
+  const set=fcSet(),kn=set.filter(c=>known.has(c.id)).length,total=fcDeck.length;
+  $('#fc-known').textContent=fmt(U.cardsMarked,{n:kn,t:set.length});
+  const empty=!total;
+  $('#fc-empty').hidden=!empty;$('#fc-stage').hidden=empty;$('#fc-controls').hidden=empty;
+  if(empty){$('#fc-pos').textContent=U.noCards;$('#fc-bar').style.width='100%';return}
+  if(fcI>=total)fcI=0;
+  const c=fcDeck[fcI];
+  $('#fc-pos').textContent=fmt(U.cardPos,{i:fcI+1,t:total});
+  $('#fc-bar').style.width=((fcI+1)/total*100)+'%';
+  ['#fc-k1','#fc-k2'].forEach(s=>{const p=$(s);p.className=PILL[c.k];p.textContent=LEC[c.k]});
+  $('#fc-q').textContent=c.q;$('#fc-a').textContent=c.a;$('#fc-x').textContent=c.x||'';
+  $('#fc-state').textContent=known.has(c.id)?U.gotIt:'';
+}
+function fcFlip(){fcEl.classList.toggle('flipped');$('.fc-back').setAttribute('aria-hidden',fcEl.classList.contains('flipped')?'false':'true')}
+function fcMove(d){if(!fcDeck.length)return;fcI=(fcI+d+fcDeck.length)%fcDeck.length;fcRender()}
+function fcMark(got){
+  if(!fcDeck.length)return;const c=fcDeck[fcI];
+  if(got)known.add(c.id);else known.delete(c.id);saveKnown();
+  if(fcOnly&&got){fcDeck.splice(fcI,1);if(fcI>=fcDeck.length)fcI=0;fcRender()}else fcMove(1);
+}
+fcEl.addEventListener('click',fcFlip);
+$('#fc-prev').onclick=()=>fcMove(-1);$('#fc-next').onclick=()=>fcMove(1);
+$('#fc-got').onclick=()=>fcMark(true);$('#fc-learning').onclick=()=>fcMark(false);
+$('#fc-shuffle').onclick=()=>{for(let i=fcDeck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[fcDeck[i],fcDeck[j]]=[fcDeck[j],fcDeck[i]]}fcI=0;fcRender()};
+$('#fc-only').onchange=e=>{fcOnly=e.target.checked;fcBuild()};
+const resetMarks=()=>{known.clear();saveKnown();fcBuild()};
+$('#fc-reset').onclick=resetMarks;$('#fc-empty-reset').onclick=resetMarks;
+$('#fc-filter').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;fcFilter=b.dataset.k;$$('#fc-filter .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));fcBuild()});
+$('#fc-count').textContent=CARDS.length;
+
+/* ============ QUIZ ============ */
+const QUIZ=D.quiz;
+const L='ABCD';
+let qz={order:QUIZ.map((_,i)=>i),pos:0,ans:{}};
+const qzEl=$('#qz');
+function qzBest(){const b=store.get('psy96.quiz.best',null);$('#qz-best').textContent=b==null?'':fmt(U.best,{n:b,t:QUIZ.length})}
+function qzCorrect(){return Object.keys(qz.ans).filter(i=>qz.ans[i]===QUIZ[i].a).length}
+function qzRender(){
+  if(qz.pos>=qz.order.length)return qzResults();
+  const qi=qz.order[qz.pos],q=QUIZ[qi],n=QUIZ.length,answered=Object.keys(qz.ans).length,last=qz.pos===n-1;
+  qzEl.innerHTML=
+   '<div class="row"><span class="label">'+esc(fmt(U.qPos,{i:qz.pos+1,t:n}))+'</span><span class="label" id="qz-score">'+esc(fmt(U.score,{c:qzCorrect(),n:answered}))+'</span></div>'+
+   '<div class="prog" aria-hidden="true"><i style="width:'+(qz.pos/n*100)+'%"></i></div>'+
+   '<div class="q-card"><div><span class="'+PILL[q.k]+'">'+esc(LEC[q.k])+'</span></div><p class="q-text">'+esc(q.q)+'</p>'+
+   '<div class="opts" role="group" aria-label="'+esc(U.choices)+'">'+q.o.map((o,j)=>'<button type="button" class="opt" data-j="'+j+'"><span class="k">'+L[j]+'</span><span>'+esc(o)+'</span><span class="mk"></span></button>').join('')+'</div>'+
+   '<div class="explain" hidden></div></div>'+
+   '<div class="qz-nav"><button type="button" class="btn" id="qz-back"'+(qz.pos===0?' disabled':'')+'>'+esc(U.back)+'</button>'+
+   '<button type="button" class="btn primary" id="qz-next" disabled>'+esc(last?U.seeResults:U.nextQ)+' →</button></div>';
+  $$('.opt',qzEl).forEach(b=>b.onclick=()=>qzPick(+b.dataset.j));
+  $('#qz-back').onclick=()=>{qz.pos--;qzRender()};
+  $('#qz-next').onclick=()=>{qz.pos++;qzRender();window.scrollTo({top:qzEl.offsetTop-90})};
+  if(qz.ans[qi]!==undefined)qzReveal(qi);
+}
+function qzPick(j){const qi=qz.order[qz.pos];if(qz.ans[qi]!==undefined)return;qz.ans[qi]=j;qzReveal(qi);
+  const r=$('#qz-score');if(r)r.textContent=fmt(U.score,{c:qzCorrect(),n:Object.keys(qz.ans).length});$('#qz-next').focus()}
+function qzReveal(qi){
+  const q=QUIZ[qi],j=qz.ans[qi],ok=j===q.a;
+  $$('.opt',qzEl).forEach(b=>{const k=+b.dataset.j;b.disabled=true;
+    if(k===q.a){b.classList.add('right');b.querySelector('.mk').textContent=U.correctMk}
+    else if(k===j){b.classList.add('wrong');b.querySelector('.mk').textContent=U.yourPick}
+    else b.classList.add('dim')});
+  const ex=$('.explain',qzEl);ex.hidden=false;
+  ex.innerHTML='<b class="'+(ok?'ans-right':'ans-wrong')+'">'+esc(ok?U.correct:fmt(U.notQuite,{L:L[q.a]}))+'</b>'+esc(q.e);
+  $('#qz-next').disabled=false;
+}
+function qzResults(){
+  const n=QUIZ.length,c=qzCorrect(),pct=Math.round(c/n*100);
+  const best=store.get('psy96.quiz.best',null);if(best==null||c>best)store.set('psy96.quiz.best',c);qzBest();
+  const msg=c>=27?U.msg27:c>=21?U.msg21:c>=15?U.msg15:U.msg0;
+  const bars=['l1','l2','l3','l4','l5'].map(k=>{const qs=QUIZ.map((q,i)=>[q,i]).filter(([q])=>q.k===k);const ok=qs.filter(([q,i])=>qz.ans[i]===q.a).length;
+    return '<div class="lec-bar"><a href="#guide/'+k+'">'+esc(LEC[k])+'</a><div class="prog"><i style="width:'+(ok/qs.length*100)+'%"></i></div><span class="n">'+ok+'/'+qs.length+'</span></div>'}).join('');
+  const missed=QUIZ.map((q,i)=>[q,i]).filter(([q,i])=>qz.ans[i]!==q.a);
+  qzEl.innerHTML=
+   '<div class="q-card"><span class="label">'+esc(U.yourResult)+'</span><div class="score-big">'+c+'<small> / '+n+' · '+pct+'%</small></div><p>'+esc(msg)+'</p>'+
+   '<div class="row" style="justify-content:flex-start"><button type="button" class="btn primary" id="qz-again">'+esc(U.retake)+'</button><button type="button" class="btn" id="qz-shuf">'+esc(U.shuffleRetake)+'</button><a class="btn ghost" href="#cards">'+esc(U.practiceCards)+'</a></div></div>'+
+   '<h3 style="margin-top:12px">'+esc(U.byLecture)+'</h3><div class="lec-bars">'+bars+'</div>'+
+   (missed.length?'<h3 style="margin-top:12px">'+esc(fmt(U.toReview,{n:missed.length}))+'</h3><div class="missed">'+missed.map(([q,i])=>
+     '<div class="card"><span class="label">'+esc(LEC[q.k])+'</span><p><b>'+esc(q.q)+'</b></p>'+
+     '<p class="ans-wrong">'+esc(U.yourAnswer)+esc(q.o[qz.ans[i]])+'</p><p class="ans-right">'+esc(U.correctAns)+esc(q.o[q.a])+'</p><p class="muted">'+esc(q.e)+'</p></div>').join('')+'</div>'
+     :'<p class="note">'+esc(U.perfect)+'</p>');
+  const reset=shuffle=>{const o=QUIZ.map((_,i)=>i);if(shuffle)for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}qz={order:o,pos:0,ans:{}};qzRender();window.scrollTo(0,0)};
+  $('#qz-again').onclick=()=>reset(false);$('#qz-shuf').onclick=()=>reset(true);
+}
+
+/* ============ KEYBOARD ============ */
+document.addEventListener('keydown',e=>{
+  const t=e.target,typing=/INPUT|TEXTAREA|SELECT/.test(t.tagName);
+  if(typing||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(curPage==='cards'){
+    if(e.key==='ArrowRight'){fcMove(1);e.preventDefault()}
+    else if(e.key==='ArrowLeft'){fcMove(-1);e.preventDefault()}
+    else if(e.key===' '&&t.tagName!=='BUTTON'){fcFlip();e.preventDefault()}
+  }else if(curPage==='quiz'){
+    const m={a:0,b:1,c:2,d:3,'1':0,'2':1,'3':2,'4':3}[e.key.toLowerCase()];
+    if(m!==undefined&&$('.opt',qzEl)){qzPick(m)}
+  }
+});
+
+/* ============ JOURNAL ============ */
+/* Feelings and distortions are stored by their English id, so entries read the same in every language. */
+const EMO=D.emo, EMOL={}, THEME={};EMO.forEach(e=>{EMOL[e.id]=e.label;THEME[e.id]=e.theme});
+const DIST=D.dist, DISTL={};DIST.forEach(d=>DISTL[d.id]=d.label);
+const REFLECT=D.reflect;
+const FIELDS=D.fields;
+const TEXTKEYS=['reflection','situation','thought','evFor','evAgainst','balanced','givenA','givenB','friend','strength','pleasure','mastery','tiny','whyNotLower','approach','wentOk','learned'];
+const jf=$('#jf');
+$('#j-emos').innerHTML=EMO.map(e=>'<button type="button" class="chip" data-v="'+esc(e.id)+'" aria-pressed="false">'+esc(e.label)+'</button>').join('');
+$('#j-dist').innerHTML=DIST.map(d=>'<button type="button" class="chip" data-v="'+esc(d.id)+'" aria-pressed="false">'+esc(d.label)+'</button>').join('');
+const today=new Date();
+$('#j-date').textContent=today.toLocaleDateString(LOCALE,{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+const dayN=Math.floor((today-new Date(today.getFullYear(),0,0))/864e5);
+let rIdx=dayN%REFLECT.length,lastEmo=null;
+function setReflect(i){rIdx=(i+REFLECT.length)%REFLECT.length;const r=REFLECT[rIdx];$('#j-rq').textContent=r.q;const p=$('#j-rk');p.className=PILL[r.k];p.textContent=fmt(U.from,{lec:LEC[r.k]})}
+function validationText(a,b){return fmt(U.validation,{a:a||'…',b:b||'…'})}
+function collect(){const d={};$$('[data-f]',jf).forEach(el=>d[el.dataset.f]=el.value);
+  $$('.chips[data-g]',jf).forEach(g=>d[g.dataset.g]=$$('.chip[aria-pressed="true"]',g).map(c=>c.dataset.v));
+  d.rIdx=rIdx;d.reflectionQ=REFLECT[rIdx].q;
+  if(d.givenA.trim()||d.givenB.trim())d.validation=validationText(d.givenA.trim(),d.givenB.trim());
+  return d}
+function fill(d){$$('[data-f]',jf).forEach(el=>{if(d[el.dataset.f]!=null)el.value=d[el.dataset.f]});
+  $$('.chips[data-g]',jf).forEach(g=>{const v=d[g.dataset.g]||[];$$('.chip',g).forEach(c=>c.setAttribute('aria-pressed',v.includes(c.dataset.v)))});
+  if(typeof d.rIdx==='number')setReflect(d.rIdx);syncUI()}
+function hasContent(d){return TEXTKEYS.some(k=>d[k]&&d[k].trim())||(d.emotions&&d.emotions.length)||(d.distortions&&d.distortions.length)}
+function syncUI(){
+  $$('input[type="range"]',jf).forEach(r=>{const o=jf.querySelector('output[for="'+r.id+'"]');if(o)o.textContent=r.value});
+  const v=+$('#j-int').value,z=$('#j-zone');
+  if(v>=9){z.className='zone-note high';z.innerHTML=U.zoneHigh}
+  else if(v>=2){z.className='zone-note work';z.innerHTML=U.zoneWork}
+  else{z.className='zone-note';z.innerHTML=U.zoneLow}
+  const sel=$$('#j-emos .chip[aria-pressed="true"]').map(c=>c.dataset.v);
+  const e=sel.includes(lastEmo)?lastEmo:sel[sel.length-1];
+  $('#j-theme').innerHTML=e?THEME[e]:U.themeDefault;
+  const a=$('#j-ga').value.trim(),b=$('#j-gb').value.trim(),p=$('#j-vprev');
+  p.textContent=validationText(a,b);p.classList.toggle('has',!!(a&&b));
+}
+let draftT;
+const timeFmt=d=>d.toLocaleTimeString(LOCALE,{hour:'numeric',minute:'2-digit'});
+function status(t){$('#j-status').textContent=t}
+function saveDraft(){clearTimeout(draftT);draftT=setTimeout(()=>{const d=collect();if(hasContent(d)){if(store.set('psy96.journal.draft',d))$('#j-draft').textContent=fmt(U.draftSaved,{t:timeFmt(new Date())})}else store.del('psy96.journal.draft')},400)}
+jf.addEventListener('input',()=>{syncUI();saveDraft()});
+jf.addEventListener('click',e=>{const c=e.target.closest('.chips[data-g] .chip');if(!c)return;const on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);if(c.closest('#j-emos')&&on)lastEmo=c.dataset.v;syncUI();saveDraft()});
+$('#j-shuffle').onclick=()=>{setReflect(rIdx+1);saveDraft()};
+function clearForm(){jf.reset();$$('.chip',jf).forEach(c=>c.setAttribute('aria-pressed','false'));lastEmo=null;store.del('psy96.journal.draft');setReflect(dayN);syncUI();$('#j-draft').textContent=U.draftsAuto}
+function twoClick(btn,label,armedLabel,fn){let armed=false,t;btn.addEventListener('click',()=>{if(!armed){armed=true;btn.classList.add('armed');btn.textContent=armedLabel;t=setTimeout(()=>{armed=false;btn.classList.remove('armed');btn.textContent=label},3000)}else{clearTimeout(t);armed=false;btn.classList.remove('armed');btn.textContent=label;fn()}})}
+twoClick($('#j-clear'),U.clear,U.clearArm,()=>{clearForm();status(U.cleared)});
+let jMem=null;
+function entries(){return jMem||store.get('psy96.journal.entries',[])}
+$('#j-save').onclick=()=>{const d=collect();if(!hasContent(d)){status(U.writeFirst);return}
+  const list=entries();list.unshift({id:Date.now(),date:new Date().toISOString(),d});
+  if(!store.set('psy96.journal.entries',list)){$('#j-nostore').hidden=false;status(U.cantSave);jMem=list;jRender();return}
+  clearForm();jRender();status(U.saved);$('#j-past').scrollIntoView({behavior:'smooth',block:'start'})};
+function fmtDate(iso){const d=new Date(iso);return d.toLocaleDateString(LOCALE,{weekday:'short',month:'short',day:'numeric',year:'numeric'})+' · '+timeFmt(d)}
+const emoNames=v=>(v||[]).map(x=>EMOL[x]||x).join(U.listSep);
+const distNames=v=>(v||[]).map(x=>DISTL[x]||x).join(U.listSep);
+function jRender(){
+  const list=entries(),el=$('#j-list');
+  $('#j-n').textContent=list.length?fmt(list.length===1?U.entry1:U.entryN,{n:list.length}):'';
+  if(!list.length){el.innerHTML='<p class="note">'+esc(U.noEntries)+'</p>';return}
+  el.innerHTML=list.map(e=>{const d=e.d;
+    const rows=FIELDS.filter(([k])=>d[k]&&String(d[k]).trim()).map(([k,l])=>'<div><dt class="label">'+esc(l)+'</dt><dd>'+(k==='reflection'?'<span class="rq">'+esc(d.reflectionQ)+'</span>':'')+esc(d[k])+'</dd></div>').join('');
+    const tags=[d.emotions&&d.emotions.length?'<div><dt class="label">'+esc(U.feelings)+'</dt><dd>'+esc(emoNames(d.emotions))+'</dd></div>':'',d.distortions&&d.distortions.length?'<div><dt class="label">'+esc(U.distSpotted)+'</dt><dd>'+esc(distNames(d.distortions))+'</dd></div>':''].join('');
+    return '<details class="entry"><summary><b>'+esc(fmtDate(e.date))+'</b><span class="label">'+esc(fmt(U.moodLine,{a:d.mood,b:d.moodAfter,c:d.intensity}))+'</span></summary>'+
+      '<div class="body"><dl>'+tags+rows+'</dl><div><button type="button" class="btn sm ghost" data-del="'+e.id+'">'+esc(U.del)+'</button></div></div></details>'}).join('');
+  $$('[data-del]',el).forEach(b=>twoClick(b,U.del,U.delArm,()=>{const id=+b.dataset.del;const l=entries().filter(x=>x.id!==id);if(jMem)jMem=l;else store.set('psy96.journal.entries',l);jRender();status(U.deleted)}));
+}
+$('#j-export').onclick=()=>{const list=entries();if(!list.length){status(U.nothingExport);return}
+  let md=U.mdTitle+'\n\n';
+  list.slice().reverse().forEach(e=>{const d=e.d;md+='## '+fmtDate(e.date)+'\n\n- '+U.mdMood+': '+d.mood+'/10 → '+d.moodAfter+'/10\n- '+U.mdIntensity+': '+d.intensity+'/10\n';
+    if(d.emotions&&d.emotions.length)md+='- '+U.feelings+': '+emoNames(d.emotions)+'\n';
+    if(d.distortions&&d.distortions.length)md+='- '+U.distSpotted+': '+distNames(d.distortions)+'\n';
+    md+='\n';FIELDS.forEach(([k,l])=>{if(d[k]&&String(d[k]).trim())md+='**'+l+'**'+(k==='reflection'?' — _'+d.reflectionQ+'_':'')+'\n\n'+d[k].trim()+'\n\n'});md+='---\n\n'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));a.download='psy96-journal.md';document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);status(U.exported)};
+
+/* ============ MEDICATIONS ============ */
+const MD=D.meds, MU=MD.ui;
+let mdCond='all', mdQ='';
+const mdNorm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function mdTags(m){
+  let t='';
+  if(m.gone)t+='<span class="tg gone">'+esc(MU.gone)+'</span>';
+  (m.k||[]).forEach(c=>{t+='<span class="tg">'+esc(MD.cond[c])+'</span>'});
+  (m.o||[]).forEach(c=>{t+='<span class="tg off">'+esc(MD.cond[c])+' · '+esc(MU.offlabel)+'</span>'});
+  if(m.pp)t+='<span class="tg off">'+esc(MD.cond.ppd)+' · '+esc(MU.ppUse)+'</span>';
+  return t;
+}
+function mdItem(m){
+  const q=encodeURIComponent(m.q||m.g);
+  const row=(k,v,cls)=>v?'<dt>'+esc(MU[k])+'</dt><dd'+(cls?' class="'+cls+'"':'')+'>'+esc(v)+'</dd>':'';
+  return '<details class="md'+(m.gone?' gone':'')+'"><summary><span class="nm">'+esc(m.g)+'</span><span class="chev" aria-hidden="true">›</span>'+
+    '<span class="br">'+esc(m.b)+'</span><span class="tags">'+mdTags(m)+'</span></summary>'+
+    '<div class="body"><dl>'+row('use',m.use)+row('know',m.know)+row('se',m.se)+row('warn',m.warn,'w')+row('preg',m.preg)+'</dl>'+
+    (m.gone?'':'<a href="https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query='+q+'" target="_blank" rel="noopener">'+esc(MU.label)+'</a>')+
+    '</div></details>';
+}
+function mdMatch(m){
+  if(mdCond!=='all'){
+    const hit=(m.k||[]).includes(mdCond)||(m.o||[]).includes(mdCond)||(mdCond==='ppd'&&m.pp);
+    if(!hit)return false;
+  }
+  if(!mdQ)return true;
+  return mdNorm(m.g+' '+m.b+' '+(m.q||'')).includes(mdQ);
+}
+function mdRender(){
+  const open=new Set($$('#md-list details[open] .nm').map(e=>e.textContent));
+  let html='',n=0;
+  MD.classes.forEach(([key,short,name,blurb])=>{
+    const items=MD.list.filter(m=>m.c===key&&mdMatch(m));
+    if(!items.length)return;
+    n+=items.length;
+    html+='<section class="md-group" aria-label="'+esc(name)+'"><span class="label">'+esc(short)+'</span><h2>'+esc(name)+'</h2><p>'+esc(blurb)+'</p>'+items.map(mdItem).join('')+'</section>';
+  });
+  $('#md-list').innerHTML=html;
+  $$('#md-list details').forEach(d=>{if(open.has($('.nm',d).textContent))d.open=true});
+  $('#md-count').textContent=n===1?MU.countOne:fmt(MU.count,{n});
+  const e=$('#md-empty');e.hidden=n>0;e.textContent=MU.none;
+}
+$('#md-q').addEventListener('input',e=>{mdQ=mdNorm(e.target.value.trim());mdRender()});
+$$('#md-cond .chip').forEach(b=>b.addEventListener('click',()=>{
+  mdCond=b.dataset.c;$$('#md-cond .chip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));mdRender();
+}));
+
+/* ============ INIT ============ */
+if(!storageOK)$('#j-nostore').hidden=false;
+setReflect(rIdx);
+const draft=store.get('psy96.journal.draft',null);if(draft){fill(draft);$('#j-draft').textContent=U.draftRestored}else syncUI();
+jRender();fcBuild();qzBest();qzRender();mdRender();route();
+})();
+
+</script>
+</body>
+</html>
