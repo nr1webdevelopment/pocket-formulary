@@ -1,0 +1,135 @@
+{
+  "name": "NomadCeuticals",
+  "version": "2.0.0",
+  "released": "2026-10-23",
+  "license": "CC-BY-4.0",
+  "homepage": "https://github.com/nr1webdevelopment/pocket-formulary",
+  "siteUrl": "https://nomadceuticals.com/",
+  "apiBaseUrl": "https://nomadceuticals.com/api/v1",
+  "googleTagId": "GTM-N9HSS427",
+  "counts": {
+    "medicines": 124,
+    "providers": 725,
+    "providersByCity": {
+      "ayt": 3,
+      "bcn": 5,
+      "bdo": 16,
+      "ber": 5,
+      "bkk": 49,
+      "bog": 9,
+      "bom": 16,
+      "bue": 25,
+      "can": 15,
+      "cnx": 17,
+      "cpt": 6,
+      "cun": 5,
+      "del": 15,
+      "dps": 14,
+      "dxb": 13,
+      "gdl": 9,
+      "han": 7,
+      "hkg": 24,
+      "hkt": 8,
+      "ist": 17,
+      "jkt": 22,
+      "jog": 17,
+      "kul": 24,
+      "lax": 24,
+      "lim": 24,
+      "lis": 12,
+      "lon": 23,
+      "mde": 9,
+      "mec": 3,
+      "mex": 18,
+      "mfm": 3,
+      "mty": 11,
+      "nyc": 20,
+      "par": 24,
+      "prg": 14,
+      "pvr": 10,
+      "pyx": 6,
+      "rio": 7,
+      "rom": 18,
+      "sao": 20,
+      "sel": 8,
+      "sfo": 19,
+      "sgn": 22,
+      "sha": 11,
+      "sin": 9,
+      "sub": 10,
+      "szx": 19,
+      "tpe": 6,
+      "tyo": 34
+    },
+    "providersByCondition": {
+      "adhd": 150,
+      "diabetes": 214,
+      "hiv": 440
+    },
+    "providersByVerification": {
+      "unverified": 725
+    }
+  },
+  "files": {
+    "medicines.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/medicines.json",
+      "bytes": 107617,
+      "sha256": "0b51fd60fe3d09dbb4a836e8bc8a0cafcb63302b1a560dc60f9a3ee502d2ab8e"
+    },
+    "medicines.csv": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/medicines.csv",
+      "bytes": 44731,
+      "sha256": "4efb545f5152f1f915e5f8529f2fcee8fded300dcb59921c475990b13b320fec"
+    },
+    "providers.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/providers.json",
+      "bytes": 2122729,
+      "sha256": "51a0d89556f4415de2a5d1f0a8a0d46fd46bd43858e0e09ef7200bfd57aa1687"
+    },
+    "providers.csv": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/providers.csv",
+      "bytes": 758958,
+      "sha256": "e8b7b731d876146f6d9e461960372c01a7778e141758b75ab2db00ef6dff5edb"
+    },
+    "cities.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/cities.json",
+      "bytes": 153422,
+      "sha256": "7b2bacd483ce5d59a3ccd84477aa0839b3b0f5c50ab96e1cba621eafafc65f31"
+    },
+    "cities.csv": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/cities.csv",
+      "bytes": 132102,
+      "sha256": "11a8ee563e6ff0ef37a48ebe644b9cf87637787d71035c45ce14fb1738355098"
+    },
+    "i18n/content.es.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.es.json",
+      "bytes": 124509,
+      "sha256": "7467b2f8f580790bd21eeab5b0b7589ed262c22d5a704bb56e8f4d96d476a08d"
+    },
+    "i18n/content.pt.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.pt.json",
+      "bytes": 123795,
+      "sha256": "79c972ab554d684815ea73bd7724ac48df0356a644a9b2718a3339dd3209a865"
+    },
+    "i18n/content.th.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.th.json",
+      "bytes": 183253,
+      "sha256": "335a395fa844152bcaf76705ec0b2a4a17578f1bd0e623dbef6d7edb6d3be049"
+    },
+    "i18n/content.zh-Hans.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.zh-Hans.json",
+      "bytes": 113701,
+      "sha256": "aa810f7f5027249cdc30e883d280d1908260524c7a983b2450851151aaab7101"
+    },
+    "i18n/content.zh-Hant.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/content.zh-Hant.json",
+      "bytes": 114232,
+      "sha256": "b95f1a725ab20268410ebca3a2eadd25f07f5c5e83536e144e1b7cf73e02f622"
+    },
+    "i18n/ui.json": {
+      "url": "https://raw.githubusercontent.com/nr1webdevelopment/pocket-formulary/main/dist/v1/i18n/ui.json",
+      "bytes": 103518,
+      "sha256": "6bfb9cca7eed0fb63cbd0e784af0785190e1378d98aa775b5b97aedfcd75e12e"
+    }
+  }
+}
